@@ -1946,7 +1946,7 @@
      "skill": "reading",
      "choices_es": false,
      "prompt_es": "Lee la queja y la respuesta: ¿qué problema tiene el señor Martín?",
-     "stimulus_es": "Queja de un cliente: «Buenos días. Hace una semana compré una impresora en su tienda en línea. El envío llegó ayer, pero la caja estaba rota y la impresora no funciona. Estoy muy molesto, porque la necesito para mi oficina. Quiero que me envíen una impresora nueva lo antes posible.» Respuesta de la empresa: «Estimado señor Martín: lamento que el envío llegue dañado y entiendo su situación. Tiene usted razón. Le propongo dos alternativas: le enviamos una impresora nueva de inmediato, sin coste, o le devolvemos el dinero. Además, como la impresora tiene garantía, nuestro técnico puede recoger la caja mañana. Le pido que nos conteste por escrito con la alternativa que prefiere. Esperamos que esté satisfecho con la solución. Un saludo, Ana Gil, atención al cliente.»"
+     "stimulus_es": "Queja de un cliente: «Buenos días. Hace una semana compré una impresora en su tienda en línea. El envío llegó ayer, pero la caja estaba rota y la impresora no funciona. Estoy muy molesto, porque la necesito para mi oficina. Quiero que me envíen una impresora nueva lo antes posible.» Respuesta de la empresa: «Estimado señor Martín: lamento que el envío esté dañado y entiendo su situación. Tiene usted razón. Le propongo dos alternativas: le enviamos una impresora nueva de inmediato, sin coste, o le devolvemos el dinero. Además, como la impresora tiene garantía, nuestro técnico puede recoger la caja mañana. Le pido que nos conteste por escrito con la alternativa que prefiere. Esperamos que esté satisfecho con la solución. Un saludo, Ana Gil, atención al cliente.»"
     },
     {
      "type": "choice",
@@ -1960,7 +1960,7 @@
      "skill": "reading",
      "choices_es": false,
      "prompt_es": "¿Qué quiere el señor Martín?",
-     "stimulus_es": "Queja de un cliente: «Buenos días. Hace una semana compré una impresora en su tienda en línea. El envío llegó ayer, pero la caja estaba rota y la impresora no funciona. Estoy muy molesto, porque la necesito para mi oficina. Quiero que me envíen una impresora nueva lo antes posible.» Respuesta de la empresa: «Estimado señor Martín: lamento que el envío llegue dañado y entiendo su situación. Tiene usted razón. Le propongo dos alternativas: le enviamos una impresora nueva de inmediato, sin coste, o le devolvemos el dinero. Además, como la impresora tiene garantía, nuestro técnico puede recoger la caja mañana. Le pido que nos conteste por escrito con la alternativa que prefiere. Esperamos que esté satisfecho con la solución. Un saludo, Ana Gil, atención al cliente.»"
+     "stimulus_es": "Queja de un cliente: «Buenos días. Hace una semana compré una impresora en su tienda en línea. El envío llegó ayer, pero la caja estaba rota y la impresora no funciona. Estoy muy molesto, porque la necesito para mi oficina. Quiero que me envíen una impresora nueva lo antes posible.» Respuesta de la empresa: «Estimado señor Martín: lamento que el envío esté dañado y entiendo su situación. Tiene usted razón. Le propongo dos alternativas: le enviamos una impresora nueva de inmediato, sin coste, o le devolvemos el dinero. Además, como la impresora tiene garantía, nuestro técnico puede recoger la caja mañana. Le pido que nos conteste por escrito con la alternativa que prefiere. Esperamos que esté satisfecho con la solución. Un saludo, Ana Gil, atención al cliente.»"
     },
     {
      "type": "choice",
@@ -1974,7 +1974,7 @@
      "skill": "reading",
      "choices_es": false,
      "prompt_es": "¿Qué alternativas propone Ana?",
-     "stimulus_es": "Queja de un cliente: «Buenos días. Hace una semana compré una impresora en su tienda en línea. El envío llegó ayer, pero la caja estaba rota y la impresora no funciona. Estoy muy molesto, porque la necesito para mi oficina. Quiero que me envíen una impresora nueva lo antes posible.» Respuesta de la empresa: «Estimado señor Martín: lamento que el envío llegue dañado y entiendo su situación. Tiene usted razón. Le propongo dos alternativas: le enviamos una impresora nueva de inmediato, sin coste, o le devolvemos el dinero. Además, como la impresora tiene garantía, nuestro técnico puede recoger la caja mañana. Le pido que nos conteste por escrito con la alternativa que prefiere. Esperamos que esté satisfecho con la solución. Un saludo, Ana Gil, atención al cliente.»"
+     "stimulus_es": "Queja de un cliente: «Buenos días. Hace una semana compré una impresora en su tienda en línea. El envío llegó ayer, pero la caja estaba rota y la impresora no funciona. Estoy muy molesto, porque la necesito para mi oficina. Quiero que me envíen una impresora nueva lo antes posible.» Respuesta de la empresa: «Estimado señor Martín: lamento que el envío esté dañado y entiendo su situación. Tiene usted razón. Le propongo dos alternativas: le enviamos una impresora nueva de inmediato, sin coste, o le devolvemos el dinero. Además, como la impresora tiene garantía, nuestro técnico puede recoger la caja mañana. Le pido que nos conteste por escrito con la alternativa que prefiere. Esperamos que esté satisfecho con la solución. Un saludo, Ana Gil, atención al cliente.»"
     },
     {
      "type": "choice",
@@ -1988,7 +1988,7 @@
      "skill": "reading",
      "choices_es": false,
      "prompt_es": "¿Qué le pide Ana al cliente?",
-     "stimulus_es": "Queja de un cliente: «Buenos días. Hace una semana compré una impresora en su tienda en línea. El envío llegó ayer, pero la caja estaba rota y la impresora no funciona. Estoy muy molesto, porque la necesito para mi oficina. Quiero que me envíen una impresora nueva lo antes posible.» Respuesta de la empresa: «Estimado señor Martín: lamento que el envío llegue dañado y entiendo su situación. Tiene usted razón. Le propongo dos alternativas: le enviamos una impresora nueva de inmediato, sin coste, o le devolvemos el dinero. Además, como la impresora tiene garantía, nuestro técnico puede recoger la caja mañana. Le pido que nos conteste por escrito con la alternativa que prefiere. Esperamos que esté satisfecho con la solución. Un saludo, Ana Gil, atención al cliente.»"
+     "stimulus_es": "Queja de un cliente: «Buenos días. Hace una semana compré una impresora en su tienda en línea. El envío llegó ayer, pero la caja estaba rota y la impresora no funciona. Estoy muy molesto, porque la necesito para mi oficina. Quiero que me envíen una impresora nueva lo antes posible.» Respuesta de la empresa: «Estimado señor Martín: lamento que el envío esté dañado y entiendo su situación. Tiene usted razón. Le propongo dos alternativas: le enviamos una impresora nueva de inmediato, sin coste, o le devolvemos el dinero. Además, como la impresora tiene garantía, nuestro técnico puede recoger la caja mañana. Le pido que nos conteste por escrito con la alternativa que prefiere. Esperamos que esté satisfecho con la solución. Un saludo, Ana Gil, atención al cliente.»"
     },
     {
      "type": "fill",
@@ -2068,8 +2068,8 @@
     },
     {
      "type": "speak",
-     "es": "Lamento que el envío llegue dañado. Le enviamos una impresora nueva sin coste.",
-     "ar": "يؤسفني أن تصل الشحنة تالفة. نرسل لك طابعة جديدة بلا تكلفة."
+     "es": "Lamento que el envío esté dañado. Le enviamos una impresora nueva sin coste.",
+     "ar": "يؤسفني أن الشحنة تالفة. نرسل لك طابعة جديدة بلا تكلفة."
     }
    ]
   }

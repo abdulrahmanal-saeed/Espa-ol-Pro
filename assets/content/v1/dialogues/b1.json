@@ -1828,6 +1828,655 @@
     }
    ],
    "source": "original-v1"
+  },
+  {
+   "id": "dlg_b1_correo_recibido",
+   "level": "b1",
+   "unit": "b1_u4",
+   "lessons": [
+    "b1_u4_l1",
+    "b1_u4_l2"
+   ],
+   "title_es": "¿Has recibido mi correo?",
+   "title_ar": "هل وصلك بريدي؟",
+   "scenario_ar": "زميلان يتابعان بريداً مرسلاً إلى عميل.",
+   "objectives_ar": [
+    "فهم ما تمّ وما لم يتمّ",
+    "فهم الوعد بموعد"
+   ],
+   "speakers": [
+    {
+     "id": "marta",
+     "name": "Marta",
+     "role_ar": "زميلة"
+    },
+    {
+     "id": "luis",
+     "name": "Luis",
+     "role_ar": "زميل"
+    }
+   ],
+   "turns": [
+    {
+     "id": "dlg_b1_correo_recibido.t1",
+     "speaker": "marta",
+     "es": "Luis, ¿has recibido mi correo?",
+     "ar": "لويس، هل استلمت بريدي؟",
+     "en": "Luis, have you received my email?"
+    },
+    {
+     "id": "dlg_b1_correo_recibido.t2",
+     "speaker": "luis",
+     "es": "Sí, lo he visto esta mañana.",
+     "ar": "نعم، رأيته هذا الصباح.",
+     "en": "Yes, I saw it this morning."
+    },
+    {
+     "id": "dlg_b1_correo_recibido.t3",
+     "speaker": "marta",
+     "es": "¿Y has hecho los cambios?",
+     "ar": "وهل أجريت التعديلات؟",
+     "en": "And have you made the changes?"
+    },
+    {
+     "id": "dlg_b1_correo_recibido.t4",
+     "speaker": "luis",
+     "es": "Todavía no. Últimamente tengo mucho trabajo.",
+     "ar": "ليس بعد. لديّ عمل كثير مؤخراً.",
+     "en": "Not yet. I've had a lot of work lately."
+    },
+    {
+     "id": "dlg_b1_correo_recibido.t5",
+     "speaker": "marta",
+     "es": "El cliente necesita el contrato.",
+     "ar": "العميل يحتاج العقد.",
+     "en": "The client needs the contract."
+    },
+    {
+     "id": "dlg_b1_correo_recibido.t6",
+     "speaker": "luis",
+     "es": "Se lo enviaré mañana como máximo.",
+     "ar": "سأرسله له غداً كحدّ أقصى.",
+     "en": "I'll send it to them tomorrow at the latest."
+    },
+    {
+     "id": "dlg_b1_correo_recibido.t7",
+     "speaker": "marta",
+     "es": "Perfecto. Gracias, Luis.",
+     "ar": "ممتاز. شكراً يا لويس.",
+     "en": "Perfect. Thanks, Luis."
+    }
+   ],
+   "items": [
+    "he_visto",
+    "ultimamente",
+    "se_lo_enviare",
+    "como_maximo"
+   ],
+   "grammar": [
+    "g_b1_perfect",
+    "g_b1_future"
+   ],
+   "questions": [
+    {
+     "type": "choice",
+     "turn": "dlg_b1_correo_recibido.t2",
+     "id": "dlg_b1_correo_recibido.q1",
+     "skill": "listening",
+     "prompt_es": "¿Qué ha visto Luis?",
+     "prompt_ar": "ماذا رأى لويس؟",
+     "choices": [
+      "بريد مارتا",
+      "العقد الموقّع",
+      "ردّ العميل"
+     ],
+     "answer": 0,
+     "choices_es": false
+    },
+    {
+     "type": "choice",
+     "turn": "dlg_b1_correo_recibido.t4",
+     "id": "dlg_b1_correo_recibido.q2",
+     "skill": "listening",
+     "prompt_es": "¿Ha hecho Luis los cambios?",
+     "prompt_ar": "هل أجرى لويس التعديلات؟",
+     "choices": [
+      "ليس بعد",
+      "نعم، أمس",
+      "لا، ولن يجريها"
+     ],
+     "answer": 0,
+     "choices_es": false
+    },
+    {
+     "type": "choice",
+     "turn": "dlg_b1_correo_recibido.t6",
+     "id": "dlg_b1_correo_recibido.q3",
+     "skill": "listening",
+     "prompt_es": "¿Cuándo enviará el contrato?",
+     "prompt_ar": "متى سيرسل العقد؟",
+     "choices": [
+      "غداً كحدّ أقصى",
+      "اليوم",
+      "الأسبوع القادم"
+     ],
+     "answer": 0,
+     "choices_es": false
+    },
+    {
+     "type": "speaker",
+     "turn": "dlg_b1_correo_recibido.t5",
+     "id": "dlg_b1_correo_recibido.q4",
+     "skill": "listening"
+    },
+    {
+     "type": "dictation",
+     "turn": "dlg_b1_correo_recibido.t2",
+     "id": "dlg_b1_correo_recibido.q5",
+     "skill": "listening"
+    }
+   ],
+   "source": "original-v1"
+  },
+  {
+   "id": "dlg_b1_condiciones",
+   "level": "b1",
+   "unit": "b1_u4",
+   "lessons": [
+    "b1_u4_l3",
+    "b1_u4_l4"
+   ],
+   "title_es": "Las condiciones de la oferta",
+   "title_ar": "شروط العرض",
+   "scenario_ar": "عميلة تسأل عن تفاصيل عرض قبل التوقيع.",
+   "objectives_ar": [
+    "فهم ما يشمله السعر",
+    "فهم شروط الدفع والموعد"
+   ],
+   "speakers": [
+    {
+     "id": "vega",
+     "name": "Sra. Vega",
+     "role_ar": "عميلة"
+    },
+    {
+     "id": "pablo",
+     "name": "Pablo",
+     "role_ar": "مورّد"
+    }
+   ],
+   "turns": [
+    {
+     "id": "dlg_b1_condiciones.t1",
+     "speaker": "vega",
+     "es": "He visto la oferta. ¿El precio incluye el transporte?",
+     "ar": "رأيت العرض. هل السعر يشمل النقل؟",
+     "en": "I've seen the offer. Does the price include transport?"
+    },
+    {
+     "id": "dlg_b1_condiciones.t2",
+     "speaker": "pablo",
+     "es": "Sí, y los impuestos también.",
+     "ar": "نعم، والضرائب أيضاً.",
+     "en": "Yes, and the taxes too."
+    },
+    {
+     "id": "dlg_b1_condiciones.t3",
+     "speaker": "vega",
+     "es": "¿Y las condiciones de pago?",
+     "ar": "وشروط الدفع؟",
+     "en": "And the payment terms?"
+    },
+    {
+     "id": "dlg_b1_condiciones.t4",
+     "speaker": "pablo",
+     "es": "El pago es a treinta días.",
+     "ar": "الدفع خلال ثلاثين يوماً.",
+     "en": "Payment is within thirty days."
+    },
+    {
+     "id": "dlg_b1_condiciones.t5",
+     "speaker": "vega",
+     "es": "Muy bien. ¿Hasta cuándo es válida la oferta?",
+     "ar": "جيد جداً. حتى متى العرض صالح؟",
+     "en": "Very good. Until when is the offer valid?"
+    },
+    {
+     "id": "dlg_b1_condiciones.t6",
+     "speaker": "pablo",
+     "es": "Es válida hasta fin de mes.",
+     "ar": "صالح حتى نهاية الشهر.",
+     "en": "It is valid until the end of the month."
+    },
+    {
+     "id": "dlg_b1_condiciones.t7",
+     "speaker": "vega",
+     "es": "De acuerdo. Le avisaré en cuanto tenga la respuesta.",
+     "ar": "موافقة. سأخبرك بمجرد أن يكون لديّ الردّ.",
+     "en": "All right. I'll let you know as soon as I have the answer."
+    },
+    {
+     "id": "dlg_b1_condiciones.t8",
+     "speaker": "pablo",
+     "es": "Gracias. Quedo a la espera de su confirmación.",
+     "ar": "شكراً. أنا بانتظار تأكيدك.",
+     "en": "Thank you. I look forward to your confirmation."
+    }
+   ],
+   "items": [
+    "incluye",
+    "valido",
+    "las_condiciones",
+    "el_pago",
+    "en_cuanto"
+   ],
+   "grammar": [
+    "g_b1_para_que",
+    "g_b1_cuando"
+   ],
+   "questions": [
+    {
+     "type": "choice",
+     "turn": "dlg_b1_condiciones.t2",
+     "id": "dlg_b1_condiciones.q1",
+     "skill": "listening",
+     "prompt_es": "¿Qué incluye el precio?",
+     "prompt_ar": "ماذا يشمل السعر؟",
+     "choices": [
+      "النقل والضرائب",
+      "النقل فقط",
+      "لا شيء إضافي"
+     ],
+     "answer": 0,
+     "choices_es": false
+    },
+    {
+     "type": "choice",
+     "turn": "dlg_b1_condiciones.t4",
+     "id": "dlg_b1_condiciones.q2",
+     "skill": "listening",
+     "prompt_es": "¿Cómo es el pago?",
+     "prompt_ar": "كيف يكون الدفع؟",
+     "choices": [
+      "خلال ثلاثين يوماً",
+      "فوراً",
+      "على دفعتين"
+     ],
+     "answer": 0,
+     "choices_es": false
+    },
+    {
+     "type": "choice",
+     "turn": "dlg_b1_condiciones.t7",
+     "id": "dlg_b1_condiciones.q3",
+     "skill": "listening",
+     "prompt_es": "¿Qué hará la señora Vega?",
+     "prompt_ar": "ماذا ستفعل السيدة بيغا؟",
+     "choices": [
+      "ستخبره حين يكون لديها الردّ",
+      "ستوقّع اليوم",
+      "ستلغي العرض"
+     ],
+     "answer": 0,
+     "choices_es": false
+    },
+    {
+     "type": "speaker",
+     "turn": "dlg_b1_condiciones.t8",
+     "id": "dlg_b1_condiciones.q4",
+     "skill": "listening"
+    },
+    {
+     "type": "dictation",
+     "turn": "dlg_b1_condiciones.t6",
+     "id": "dlg_b1_condiciones.q5",
+     "skill": "listening"
+    }
+   ],
+   "source": "original-v1"
+  },
+  {
+   "id": "dlg_b1_recordatorio",
+   "level": "b1",
+   "unit": "b1_u4",
+   "lessons": [
+    "b1_u4_l5"
+   ],
+   "title_es": "Una factura pendiente",
+   "title_ar": "فاتورة معلّقة",
+   "scenario_ar": "موظفة تذكّر عميلاً بفاتورة حلّ أجلها.",
+   "objectives_ar": [
+    "فهم تذكير مهذّب",
+    "فهم المطلوب من العميل"
+   ],
+   "speakers": [
+    {
+     "id": "ana",
+     "name": "Ana",
+     "role_ar": "قسم الفواتير"
+    },
+    {
+     "id": "gil",
+     "name": "Sr. Gil",
+     "role_ar": "عميل"
+    }
+   ],
+   "turns": [
+    {
+     "id": "dlg_b1_recordatorio.t1",
+     "speaker": "ana",
+     "es": "Buenos días. Le llamo por la factura del lunes.",
+     "ar": "صباح الخير. أتصل بك بشأن فاتورة يوم الاثنين.",
+     "en": "Good morning. I'm calling about Monday's invoice."
+    },
+    {
+     "id": "dlg_b1_recordatorio.t2",
+     "speaker": "gil",
+     "es": "Buenos días. ¿Hay algún problema?",
+     "ar": "صباح الخير. هل هناك مشكلة؟",
+     "en": "Good morning. Is there a problem?"
+    },
+    {
+     "id": "dlg_b1_recordatorio.t3",
+     "speaker": "ana",
+     "es": "Es solo un recordatorio: la factura venció la semana pasada.",
+     "ar": "مجرد تذكير: حلّ أجل الفاتورة الأسبوع الماضي.",
+     "en": "It's just a reminder: the invoice fell due last week."
+    },
+    {
+     "id": "dlg_b1_recordatorio.t4",
+     "speaker": "gil",
+     "es": "Perdone. Ya he hecho el pago.",
+     "ar": "عفواً. لقد قمت بالدفع بالفعل.",
+     "en": "Sorry. I have already made the payment."
+    },
+    {
+     "id": "dlg_b1_recordatorio.t5",
+     "speaker": "ana",
+     "es": "Perfecto. Envíeme el justificante, por favor.",
+     "ar": "ممتاز. أرسل لي الإيصال من فضلك.",
+     "en": "Perfect. Please send me the receipt."
+    },
+    {
+     "id": "dlg_b1_recordatorio.t6",
+     "speaker": "gil",
+     "es": "Se lo enviaré ahora mismo.",
+     "ar": "سأرسله لك حالاً.",
+     "en": "I'll send it to you right now."
+    },
+    {
+     "id": "dlg_b1_recordatorio.t7",
+     "speaker": "ana",
+     "es": "Muchas gracias. No dude en llamarme.",
+     "ar": "شكراً جزيلاً. لا تتردّد في الاتصال بي.",
+     "en": "Thank you very much. Don't hesitate to call me."
+    }
+   ],
+   "items": [
+    "envieme",
+    "no_dude_en",
+    "el_justificante"
+   ],
+   "grammar": [
+    "g_b1_imperative_usted"
+   ],
+   "questions": [
+    {
+     "type": "choice",
+     "turn": "dlg_b1_recordatorio.t3",
+     "id": "dlg_b1_recordatorio.q1",
+     "skill": "listening",
+     "prompt_es": "¿Por qué llama Ana?",
+     "prompt_ar": "لماذا تتصل آنا؟",
+     "choices": [
+      "لتذكيره بفاتورة حلّ أجلها",
+      "لإلغاء الفاتورة",
+      "لتغيير السعر"
+     ],
+     "answer": 0,
+     "choices_es": false
+    },
+    {
+     "type": "choice",
+     "turn": "dlg_b1_recordatorio.t4",
+     "id": "dlg_b1_recordatorio.q2",
+     "skill": "listening",
+     "prompt_es": "¿Qué dice el señor Gil?",
+     "prompt_ar": "ماذا يقول السيد خيل؟",
+     "choices": [
+      "إنه دفع بالفعل",
+      "إنه لن يدفع",
+      "إنه لم يستلم الفاتورة"
+     ],
+     "answer": 0,
+     "choices_es": false
+    },
+    {
+     "type": "choice",
+     "turn": "dlg_b1_recordatorio.t5",
+     "id": "dlg_b1_recordatorio.q3",
+     "skill": "listening",
+     "prompt_es": "¿Qué le pide Ana?",
+     "prompt_ar": "ماذا تطلب آنا؟",
+     "choices": [
+      "إيصال الدفع",
+      "نسخة من العقد",
+      "رقم هاتفه"
+     ],
+     "answer": 0,
+     "choices_es": false
+    },
+    {
+     "type": "speaker",
+     "turn": "dlg_b1_recordatorio.t6",
+     "id": "dlg_b1_recordatorio.q4",
+     "skill": "listening"
+    },
+    {
+     "type": "dictation",
+     "turn": "dlg_b1_recordatorio.t7",
+     "id": "dlg_b1_recordatorio.q5",
+     "skill": "listening"
+    }
+   ],
+   "source": "original-v1"
+  },
+  {
+   "id": "dlg_b1_cierre_correo",
+   "level": "b1",
+   "unit": "b1_u4",
+   "lessons": [
+    "b1_u4_l6"
+   ],
+   "title_es": "Solo falta la firma",
+   "title_ar": "لا ينقص سوى التوقيع",
+   "scenario_ar": "استماع أطول: المورّد والعميلة يراجعان النسخة النهائية ويتفقان على الخطوة التالية.",
+   "objectives_ar": [
+    "متابعة مكالمة من اثنتي عشرة جملة",
+    "فهم ما ينقص",
+    "فهم المواعيد"
+   ],
+   "speakers": [
+    {
+     "id": "vega",
+     "name": "Sra. Vega",
+     "role_ar": "عميلة"
+    },
+    {
+     "id": "pablo",
+     "name": "Pablo",
+     "role_ar": "مورّد"
+    }
+   ],
+   "turns": [
+    {
+     "id": "dlg_b1_cierre_correo.t1",
+     "speaker": "vega",
+     "es": "Buenos días, Pablo. He recibido la oferta definitiva.",
+     "ar": "صباح الخير يا بابلو. استلمت العرض النهائي.",
+     "en": "Good morning, Pablo. I have received the final offer."
+    },
+    {
+     "id": "dlg_b1_cierre_correo.t2",
+     "speaker": "pablo",
+     "es": "Buenos días. ¿Qué le parece?",
+     "ar": "صباح الخير. ما رأيك؟",
+     "en": "Good morning. What do you think?"
+    },
+    {
+     "id": "dlg_b1_cierre_correo.t3",
+     "speaker": "vega",
+     "es": "Me parece bien. Han hecho los cambios.",
+     "ar": "يبدو لي جيداً. أجريتم التعديلات.",
+     "en": "It looks good. You have made the changes."
+    },
+    {
+     "id": "dlg_b1_cierre_correo.t4",
+     "speaker": "pablo",
+     "es": "Sí. Tiene dos años de soporte.",
+     "ar": "نعم. لديك سنتان من الدعم.",
+     "en": "Yes. You have two years of support."
+    },
+    {
+     "id": "dlg_b1_cierre_correo.t5",
+     "speaker": "vega",
+     "es": "¿Y la instalación?",
+     "ar": "والتركيب؟",
+     "en": "And the installation?"
+    },
+    {
+     "id": "dlg_b1_cierre_correo.t6",
+     "speaker": "pablo",
+     "es": "Está prevista para el lunes por la mañana.",
+     "ar": "مقرّر صباح الاثنين.",
+     "en": "It is scheduled for Monday morning."
+    },
+    {
+     "id": "dlg_b1_cierre_correo.t7",
+     "speaker": "vega",
+     "es": "Muy bien. ¿Qué falta para empezar?",
+     "ar": "جيد جداً. ماذا ينقص لكي نبدأ؟",
+     "en": "Very good. What is missing to start?"
+    },
+    {
+     "id": "dlg_b1_cierre_correo.t8",
+     "speaker": "pablo",
+     "es": "Solo falta su firma.",
+     "ar": "لا ينقص سوى توقيعك.",
+     "en": "Only your signature is missing."
+    },
+    {
+     "id": "dlg_b1_cierre_correo.t9",
+     "speaker": "vega",
+     "es": "Le enviaré el contrato esta tarde.",
+     "ar": "سأرسل لك العقد بعد الظهر.",
+     "en": "I'll send you the contract this afternoon."
+    },
+    {
+     "id": "dlg_b1_cierre_correo.t10",
+     "speaker": "pablo",
+     "es": "En cuanto lo reciba, le enviaré la confirmación.",
+     "ar": "بمجرد أن أستلمه سأرسل لك التأكيد.",
+     "en": "As soon as I receive it, I'll send you the confirmation."
+    },
+    {
+     "id": "dlg_b1_cierre_correo.t11",
+     "speaker": "vega",
+     "es": "Le agradezco su paciencia.",
+     "ar": "أشكرك على صبرك.",
+     "en": "Thank you for your patience."
+    },
+    {
+     "id": "dlg_b1_cierre_correo.t12",
+     "speaker": "pablo",
+     "es": "Gracias a usted. No dude en llamarme.",
+     "ar": "الشكر لك. لا تتردّدي في الاتصال بي.",
+     "en": "Thank you. Don't hesitate to call me."
+    }
+   ],
+   "items": [
+    "le_agradezco",
+    "la_instalacion",
+    "definitivo"
+   ],
+   "grammar": [
+    "g_b1_email_chain"
+   ],
+   "questions": [
+    {
+     "type": "choice",
+     "turn": "dlg_b1_cierre_correo.t3",
+     "id": "dlg_b1_cierre_correo.q1",
+     "skill": "listening",
+     "prompt_es": "¿Qué han hecho los proveedores?",
+     "prompt_ar": "ماذا فعل المورّدون؟",
+     "choices": [
+      "أجروا التعديلات",
+      "غيّروا السعر",
+      "ألغوا العرض"
+     ],
+     "answer": 0,
+     "choices_es": false
+    },
+    {
+     "type": "choice",
+     "turn": "dlg_b1_cierre_correo.t6",
+     "id": "dlg_b1_cierre_correo.q2",
+     "skill": "listening",
+     "prompt_es": "¿Cuándo es la instalación?",
+     "prompt_ar": "متى التركيب؟",
+     "choices": [
+      "صباح الاثنين",
+      "مساء الاثنين",
+      "اليوم"
+     ],
+     "answer": 0,
+     "choices_es": false
+    },
+    {
+     "type": "choice",
+     "turn": "dlg_b1_cierre_correo.t8",
+     "id": "dlg_b1_cierre_correo.q3",
+     "skill": "listening",
+     "prompt_es": "¿Qué falta?",
+     "prompt_ar": "ماذا ينقص؟",
+     "choices": [
+      "توقيع العميلة",
+      "الدفع",
+      "تاريخ التركيب"
+     ],
+     "answer": 0,
+     "choices_es": false
+    },
+    {
+     "type": "choice",
+     "turn": "dlg_b1_cierre_correo.t10",
+     "id": "dlg_b1_cierre_correo.q4",
+     "skill": "listening",
+     "prompt_es": "¿Qué hará Pablo cuando reciba el contrato?",
+     "prompt_ar": "ماذا سيفعل بابلو حين يستلم العقد؟",
+     "choices": [
+      "سيرسل التأكيد",
+      "سيتصل بالفني",
+      "سيغيّر العرض"
+     ],
+     "answer": 0,
+     "choices_es": false
+    },
+    {
+     "type": "speaker",
+     "turn": "dlg_b1_cierre_correo.t11",
+     "id": "dlg_b1_cierre_correo.q5",
+     "skill": "listening"
+    },
+    {
+     "type": "dictation",
+     "turn": "dlg_b1_cierre_correo.t8",
+     "id": "dlg_b1_cierre_correo.q6",
+     "skill": "listening"
+    }
+   ],
+   "source": "original-v1"
   }
  ]
 }

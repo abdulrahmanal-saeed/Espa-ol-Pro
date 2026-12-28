@@ -3872,6 +3872,631 @@
    "lessons": [
     "b1_u3_l3"
    ]
+  },
+  {
+   "id": "recibir",
+   "infinitive": "recibir",
+   "ar": "يستلم / يتلقّى",
+   "regular": true,
+   "present": {
+    "yo": "recibo",
+    "tu": "recibes",
+    "el": "recibe",
+    "nosotros": "recibimos",
+    "vosotros": "recibís",
+    "ellos": "reciben"
+   },
+   "preterite": {
+    "yo": "recibí",
+    "tu": "recibiste",
+    "el": "recibió",
+    "nosotros": "recibimos",
+    "vosotros": "recibisteis",
+    "ellos": "recibieron"
+   },
+   "imperfect": {
+    "yo": "recibía",
+    "tu": "recibías",
+    "el": "recibía",
+    "nosotros": "recibíamos",
+    "vosotros": "recibíais",
+    "ellos": "recibían"
+   },
+   "conditional": {
+    "yo": "recibiría",
+    "tu": "recibirías",
+    "el": "recibiría",
+    "nosotros": "recibiríamos",
+    "vosotros": "recibiríais",
+    "ellos": "recibirían"
+   },
+   "subjunctive": {
+    "yo": "reciba",
+    "tu": "recibas",
+    "el": "reciba",
+    "nosotros": "recibamos",
+    "vosotros": "recibáis",
+    "ellos": "reciban"
+   },
+   "examples": [
+    {
+     "es": "He recibido su correo.",
+     "ar": "استلمت بريدك."
+    }
+   ],
+   "lessons": [
+    "b1_u4_l1"
+   ]
+  },
+  {
+   "id": "decir",
+   "infinitive": "decir",
+   "ar": "يقول",
+   "regular": false,
+   "present": {
+    "yo": "digo",
+    "tu": "dices",
+    "el": "dice",
+    "nosotros": "decimos",
+    "vosotros": "decís",
+    "ellos": "dicen"
+   },
+   "preterite": {
+    "yo": "dije",
+    "tu": "dijiste",
+    "el": "dijo",
+    "nosotros": "dijimos",
+    "vosotros": "dijisteis",
+    "ellos": "dijeron"
+   },
+   "imperfect": {
+    "yo": "decía",
+    "tu": "decías",
+    "el": "decía",
+    "nosotros": "decíamos",
+    "vosotros": "decíais",
+    "ellos": "decían"
+   },
+   "conditional": {
+    "yo": "diría",
+    "tu": "dirías",
+    "el": "diría",
+    "nosotros": "diríamos",
+    "vosotros": "diríais",
+    "ellos": "dirían"
+   },
+   "subjunctive": {
+    "yo": "diga",
+    "tu": "digas",
+    "el": "diga",
+    "nosotros": "digamos",
+    "vosotros": "digáis",
+    "ellos": "digan"
+   },
+   "imperfect_regular": true,
+   "note_ar": "participio شاذّ: dicho.",
+   "examples": [
+    {
+     "es": "¿Qué ha dicho el cliente?",
+     "ar": "ماذا قال العميل؟"
+    }
+   ],
+   "lessons": [
+    "b1_u4_l1"
+   ]
+  },
+  {
+   "id": "poner",
+   "infinitive": "poner",
+   "ar": "يضع",
+   "regular": false,
+   "present": {
+    "yo": "pongo",
+    "tu": "pones",
+    "el": "pone",
+    "nosotros": "ponemos",
+    "vosotros": "ponéis",
+    "ellos": "ponen"
+   },
+   "preterite": {
+    "yo": "puse",
+    "tu": "pusiste",
+    "el": "puso",
+    "nosotros": "pusimos",
+    "vosotros": "pusisteis",
+    "ellos": "pusieron"
+   },
+   "imperfect": {
+    "yo": "ponía",
+    "tu": "ponías",
+    "el": "ponía",
+    "nosotros": "poníamos",
+    "vosotros": "poníais",
+    "ellos": "ponían"
+   },
+   "conditional": {
+    "yo": "pondría",
+    "tu": "pondrías",
+    "el": "pondría",
+    "nosotros": "pondríamos",
+    "vosotros": "pondríais",
+    "ellos": "pondrían"
+   },
+   "subjunctive": {
+    "yo": "ponga",
+    "tu": "pongas",
+    "el": "ponga",
+    "nosotros": "pongamos",
+    "vosotros": "pongáis",
+    "ellos": "pongan"
+   },
+   "imperfect_regular": true,
+   "note_ar": "participio شاذّ: puesto.",
+   "examples": [
+    {
+     "es": "Me pondré en contacto con usted.",
+     "ar": "سأتواصل معك."
+    }
+   ],
+   "lessons": [
+    "b1_u4_l2"
+   ]
+  },
+  {
+   "id": "incluir",
+   "infinitive": "incluir",
+   "ar": "يشمل",
+   "regular": false,
+   "present": {
+    "yo": "incluyo",
+    "tu": "incluyes",
+    "el": "incluye",
+    "nosotros": "incluimos",
+    "vosotros": "incluís",
+    "ellos": "incluyen"
+   },
+   "preterite": {
+    "yo": "incluí",
+    "tu": "incluiste",
+    "el": "incluyó",
+    "nosotros": "incluimos",
+    "vosotros": "incluisteis",
+    "ellos": "incluyeron"
+   },
+   "imperfect": {
+    "yo": "incluía",
+    "tu": "incluías",
+    "el": "incluía",
+    "nosotros": "incluíamos",
+    "vosotros": "incluíais",
+    "ellos": "incluían"
+   },
+   "conditional": {
+    "yo": "incluiría",
+    "tu": "incluirías",
+    "el": "incluiría",
+    "nosotros": "incluiríamos",
+    "vosotros": "incluiríais",
+    "ellos": "incluirían"
+   },
+   "subjunctive": {
+    "yo": "incluya",
+    "tu": "incluyas",
+    "el": "incluya",
+    "nosotros": "incluyamos",
+    "vosotros": "incluyáis",
+    "ellos": "incluyan"
+   },
+   "imperfect_regular": true,
+   "conditional_regular": true,
+   "note_ar": "تُضاف y بين حرفي العلة: incluyo, incluyó.",
+   "examples": [
+    {
+     "es": "El precio incluye el transporte.",
+     "ar": "السعر يشمل النقل."
+    }
+   ],
+   "lessons": [
+    "b1_u4_l3"
+   ]
+  },
+  {
+   "id": "ofrecer",
+   "infinitive": "ofrecer",
+   "ar": "يقدّم / يعرض",
+   "regular": false,
+   "present": {
+    "yo": "ofrezco",
+    "tu": "ofreces",
+    "el": "ofrece",
+    "nosotros": "ofrecemos",
+    "vosotros": "ofrecéis",
+    "ellos": "ofrecen"
+   },
+   "preterite": {
+    "yo": "ofrecí",
+    "tu": "ofreciste",
+    "el": "ofreció",
+    "nosotros": "ofrecimos",
+    "vosotros": "ofrecisteis",
+    "ellos": "ofrecieron"
+   },
+   "imperfect": {
+    "yo": "ofrecía",
+    "tu": "ofrecías",
+    "el": "ofrecía",
+    "nosotros": "ofrecíamos",
+    "vosotros": "ofrecíais",
+    "ellos": "ofrecían"
+   },
+   "conditional": {
+    "yo": "ofrecería",
+    "tu": "ofrecerías",
+    "el": "ofrecería",
+    "nosotros": "ofreceríamos",
+    "vosotros": "ofreceríais",
+    "ellos": "ofrecerían"
+   },
+   "subjunctive": {
+    "yo": "ofrezca",
+    "tu": "ofrezcas",
+    "el": "ofrezca",
+    "nosotros": "ofrezcamos",
+    "vosotros": "ofrezcáis",
+    "ellos": "ofrezcan"
+   },
+   "preterite_regular": true,
+   "imperfect_regular": true,
+   "conditional_regular": true,
+   "note_ar": "yo ofrezco.",
+   "examples": [
+    {
+     "es": "Ofrecemos un servicio completo.",
+     "ar": "نقدّم خدمة شاملة."
+    }
+   ],
+   "lessons": [
+    "b1_u4_l3"
+   ]
+  },
+  {
+   "id": "venir",
+   "infinitive": "venir",
+   "ar": "يأتي",
+   "regular": false,
+   "present": {
+    "yo": "vengo",
+    "tu": "vienes",
+    "el": "viene",
+    "nosotros": "venimos",
+    "vosotros": "venís",
+    "ellos": "vienen"
+   },
+   "preterite": {
+    "yo": "vine",
+    "tu": "viniste",
+    "el": "vino",
+    "nosotros": "vinimos",
+    "vosotros": "vinisteis",
+    "ellos": "vinieron"
+   },
+   "imperfect": {
+    "yo": "venía",
+    "tu": "venías",
+    "el": "venía",
+    "nosotros": "veníamos",
+    "vosotros": "veníais",
+    "ellos": "venían"
+   },
+   "conditional": {
+    "yo": "vendría",
+    "tu": "vendrías",
+    "el": "vendría",
+    "nosotros": "vendríamos",
+    "vosotros": "vendríais",
+    "ellos": "vendrían"
+   },
+   "subjunctive": {
+    "yo": "venga",
+    "tu": "vengas",
+    "el": "venga",
+    "nosotros": "vengamos",
+    "vosotros": "vengáis",
+    "ellos": "vengan"
+   },
+   "imperfect_regular": true,
+   "examples": [
+    {
+     "es": "El técnico vendrá mañana.",
+     "ar": "الفني سيأتي غداً."
+    }
+   ],
+   "lessons": [
+    "b1_u4_l2"
+   ]
+  },
+  {
+   "id": "aplazar",
+   "infinitive": "aplazar",
+   "ar": "يؤجّل",
+   "regular": true,
+   "present": {
+    "yo": "aplazo",
+    "tu": "aplazas",
+    "el": "aplaza",
+    "nosotros": "aplazamos",
+    "vosotros": "aplazáis",
+    "ellos": "aplazan"
+   },
+   "preterite": {
+    "yo": "aplacé",
+    "tu": "aplazaste",
+    "el": "aplazó",
+    "nosotros": "aplazamos",
+    "vosotros": "aplazasteis",
+    "ellos": "aplazaron"
+   },
+   "imperfect": {
+    "yo": "aplazaba",
+    "tu": "aplazabas",
+    "el": "aplazaba",
+    "nosotros": "aplazábamos",
+    "vosotros": "aplazabais",
+    "ellos": "aplazaban"
+   },
+   "conditional": {
+    "yo": "aplazaría",
+    "tu": "aplazarías",
+    "el": "aplazaría",
+    "nosotros": "aplazaríamos",
+    "vosotros": "aplazaríais",
+    "ellos": "aplazarían"
+   },
+   "subjunctive": {
+    "yo": "aplace",
+    "tu": "aplaces",
+    "el": "aplace",
+    "nosotros": "aplacemos",
+    "vosotros": "aplacéis",
+    "ellos": "aplacen"
+   },
+   "examples": [
+    {
+     "es": "¿Podemos aplazar la reunión?",
+     "ar": "هل يمكننا تأجيل الاجتماع؟"
+    }
+   ],
+   "lessons": [
+    "b1_u4_l4"
+   ]
+  },
+  {
+   "id": "cancelar",
+   "infinitive": "cancelar",
+   "ar": "يلغي",
+   "regular": true,
+   "present": {
+    "yo": "cancelo",
+    "tu": "cancelas",
+    "el": "cancela",
+    "nosotros": "cancelamos",
+    "vosotros": "canceláis",
+    "ellos": "cancelan"
+   },
+   "preterite": {
+    "yo": "cancelé",
+    "tu": "cancelaste",
+    "el": "canceló",
+    "nosotros": "cancelamos",
+    "vosotros": "cancelasteis",
+    "ellos": "cancelaron"
+   },
+   "imperfect": {
+    "yo": "cancelaba",
+    "tu": "cancelabas",
+    "el": "cancelaba",
+    "nosotros": "cancelábamos",
+    "vosotros": "cancelabais",
+    "ellos": "cancelaban"
+   },
+   "conditional": {
+    "yo": "cancelaría",
+    "tu": "cancelarías",
+    "el": "cancelaría",
+    "nosotros": "cancelaríamos",
+    "vosotros": "cancelaríais",
+    "ellos": "cancelarían"
+   },
+   "subjunctive": {
+    "yo": "cancele",
+    "tu": "canceles",
+    "el": "cancele",
+    "nosotros": "cancelemos",
+    "vosotros": "canceléis",
+    "ellos": "cancelen"
+   },
+   "examples": [
+    {
+     "es": "El cliente ha cancelado la cita.",
+     "ar": "ألغى العميل الموعد."
+    }
+   ],
+   "lessons": [
+    "b1_u4_l4"
+   ]
+  },
+  {
+   "id": "firmar",
+   "infinitive": "firmar",
+   "ar": "يوقّع",
+   "regular": true,
+   "present": {
+    "yo": "firmo",
+    "tu": "firmas",
+    "el": "firma",
+    "nosotros": "firmamos",
+    "vosotros": "firmáis",
+    "ellos": "firman"
+   },
+   "preterite": {
+    "yo": "firmé",
+    "tu": "firmaste",
+    "el": "firmó",
+    "nosotros": "firmamos",
+    "vosotros": "firmasteis",
+    "ellos": "firmaron"
+   },
+   "imperfect": {
+    "yo": "firmaba",
+    "tu": "firmabas",
+    "el": "firmaba",
+    "nosotros": "firmábamos",
+    "vosotros": "firmabais",
+    "ellos": "firmaban"
+   },
+   "conditional": {
+    "yo": "firmaría",
+    "tu": "firmarías",
+    "el": "firmaría",
+    "nosotros": "firmaríamos",
+    "vosotros": "firmaríais",
+    "ellos": "firmarían"
+   },
+   "subjunctive": {
+    "yo": "firme",
+    "tu": "firmes",
+    "el": "firme",
+    "nosotros": "firmemos",
+    "vosotros": "firméis",
+    "ellos": "firmen"
+   },
+   "examples": [
+    {
+     "es": "No empezaremos hasta que usted firme.",
+     "ar": "لن نبدأ إلى أن توقّع."
+    }
+   ],
+   "lessons": [
+    "b1_u4_l4"
+   ]
+  },
+  {
+   "id": "vencer",
+   "infinitive": "vencer",
+   "ar": "يحلّ أجله",
+   "regular": false,
+   "present": {
+    "yo": "venzo",
+    "tu": "vences",
+    "el": "vence",
+    "nosotros": "vencemos",
+    "vosotros": "vencéis",
+    "ellos": "vencen"
+   },
+   "preterite": {
+    "yo": "vencí",
+    "tu": "venciste",
+    "el": "venció",
+    "nosotros": "vencimos",
+    "vosotros": "vencisteis",
+    "ellos": "vencieron"
+   },
+   "imperfect": {
+    "yo": "vencía",
+    "tu": "vencías",
+    "el": "vencía",
+    "nosotros": "vencíamos",
+    "vosotros": "vencíais",
+    "ellos": "vencían"
+   },
+   "conditional": {
+    "yo": "vencería",
+    "tu": "vencerías",
+    "el": "vencería",
+    "nosotros": "venceríamos",
+    "vosotros": "venceríais",
+    "ellos": "vencerían"
+   },
+   "subjunctive": {
+    "yo": "venza",
+    "tu": "venzas",
+    "el": "venza",
+    "nosotros": "venzamos",
+    "vosotros": "venzáis",
+    "ellos": "venzan"
+   },
+   "preterite_regular": true,
+   "imperfect_regular": true,
+   "conditional_regular": true,
+   "note_ar": "c ← z أمام o و a: venzo, venza.",
+   "examples": [
+    {
+     "es": "La factura vence el día 30.",
+     "ar": "تستحق الفاتورة يوم ٣٠."
+    }
+   ],
+   "lessons": [
+    "b1_u4_l5"
+   ]
+  },
+  {
+   "id": "agradecer",
+   "infinitive": "agradecer",
+   "ar": "يشكر",
+   "regular": false,
+   "present": {
+    "yo": "agradezco",
+    "tu": "agradeces",
+    "el": "agradece",
+    "nosotros": "agradecemos",
+    "vosotros": "agradecéis",
+    "ellos": "agradecen"
+   },
+   "preterite": {
+    "yo": "agradecí",
+    "tu": "agradeciste",
+    "el": "agradeció",
+    "nosotros": "agradecimos",
+    "vosotros": "agradecisteis",
+    "ellos": "agradecieron"
+   },
+   "imperfect": {
+    "yo": "agradecía",
+    "tu": "agradecías",
+    "el": "agradecía",
+    "nosotros": "agradecíamos",
+    "vosotros": "agradecíais",
+    "ellos": "agradecían"
+   },
+   "conditional": {
+    "yo": "agradecería",
+    "tu": "agradecerías",
+    "el": "agradecería",
+    "nosotros": "agradeceríamos",
+    "vosotros": "agradeceríais",
+    "ellos": "agradecerían"
+   },
+   "subjunctive": {
+    "yo": "agradezca",
+    "tu": "agradezcas",
+    "el": "agradezca",
+    "nosotros": "agradezcamos",
+    "vosotros": "agradezcáis",
+    "ellos": "agradezcan"
+   },
+   "preterite_regular": true,
+   "imperfect_regular": true,
+   "conditional_regular": true,
+   "note_ar": "yo agradezco، بلا por.",
+   "examples": [
+    {
+     "es": "Le agradezco su ayuda.",
+     "ar": "أشكرك على مساعدتك."
+    }
+   ],
+   "lessons": [
+    "b1_u4_l6"
+   ]
   }
  ],
  "note_ar": "vosotros يُستعمل في إسبانيا للجمع غير الرسمي؛ وفي أمريكا اللاتينية يُستعمل ustedes لكل الجمع."

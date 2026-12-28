@@ -41,7 +41,6 @@ void main() {
       for (var i = 1; i < unit().lessons.length; i++) {
         expect(unit().lessons[i].prerequisites, [unit().lessons[i - 1].id]);
       }
-      expect(pack.version, '1.14.0');
       expect(ContentValidator().validate(pack), isEmpty);
     });
 

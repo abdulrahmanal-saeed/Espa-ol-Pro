@@ -1,0 +1,2161 @@
+{
+ "grammar": [
+  {
+   "id": "g_b1_perfect",
+   "title_ar": "المضارع التام (pretérito perfecto): he recibido",
+   "body_ar": "haber في المضارع + participio:\nhe · has · ha · hemos · habéis · han\n-ar ← ado: enviar → enviado\n-er / -ir ← ido: recibir → recibido\nشاذّة: hacer → hecho · escribir → escrito · ver → visto · decir → dicho · abrir → abierto · volver → vuelto · poner → puesto\n\nلا يفصل شيء بين haber والفعل: Ya lo he enviado (وليس: He ya enviado).\nفي إسبانيا يشيع مع اليوم وهذا الأسبوع: Esta semana he escrito al cliente. وفي أمريكا اللاتينية يُستعمل الماضي البسيط أكثر: Esta semana le escribí. الاثنان مفهومان في كل مكان.",
+   "examples": [
+    {
+     "es": "He recibido su correo esta mañana.",
+     "ar": "استلمت بريدك هذا الصباح."
+    },
+    {
+     "es": "Todavía no hemos firmado el contrato.",
+     "ar": "لم نوقّع العقد بعد."
+    },
+    {
+     "es": "¿Ha visto usted mi mensaje?",
+     "ar": "هل رأيت (حضرتك) رسالتي؟"
+    }
+   ]
+  },
+  {
+   "id": "g_b1_future",
+   "title_ar": "المستقبل البسيط (futuro simple): enviaré",
+   "body_ar": "المصدر كاملاً + نهاية واحدة لكل الأفعال:\n-é · -ás · -á · -emos · -éis · -án\nenviar → enviaré · recibir → recibirá · ser → seremos\nجذور شاذّة (نفس جذور الشرطي): tendré · podré · haré · diré · vendré · saldré · pondré · querré\n\nفي الكلام نقول غالباً voy a enviar؛ أما في البريد الرسمي فـ enviaré أكثر شيوعاً.\n\nle + lo ← se lo: Le enviaré el contrato → Se lo enviaré.",
+   "examples": [
+    {
+     "es": "Le enviaré el presupuesto mañana.",
+     "ar": "سأرسل لك عرض السعر غداً."
+    },
+    {
+     "es": "La reunión será el jueves.",
+     "ar": "سيكون الاجتماع يوم الخميس."
+    },
+    {
+     "es": "Se lo enviaré esta tarde.",
+     "ar": "سأرسله لك بعد الظهر."
+    }
+   ]
+  },
+  {
+   "id": "g_b1_para_que",
+   "title_ar": "para و para que · الجملة الموصولة بـ que",
+   "body_ar": "الفاعل نفسه ← para + مصدر:\nLe escribo para enviarle la oferta.\nفاعل مختلف ← para que + subjuntivo:\nLe envío la oferta para que la revise.\n\nque الموصولة تربط جملتين، ولا تُحذف أبداً كما في الإنجليزية:\nEl servicio que ofrecemos incluye soporte.",
+   "examples": [
+    {
+     "es": "Le adjunto el catálogo para que lo vea.",
+     "ar": "أرفق لك الكتالوج لكي تطّلع عليه."
+    },
+    {
+     "es": "La oferta que recibimos es válida hasta el lunes.",
+     "ar": "العرض الذي استلمناه صالح حتى الاثنين."
+    }
+   ]
+  },
+  {
+   "id": "g_b1_cuando",
+   "title_ar": "cuando / en cuanto + subjuntivo للمستقبل",
+   "body_ar": "حدث معتاد أو ماضٍ ← indicativo:\nCuando recibo un pedido, lo confirmo. (دائماً)\nحدث لم يقع بعد ← subjuntivo:\nCuando reciba el pago, enviaré el pedido.\n\nنفس القاعدة مع en cuanto (بمجرد أن) و hasta que (إلى أن).\nلا يأتي المستقبل بعد cuando: وليس «cuando recibiré».",
+   "examples": [
+    {
+     "es": "Le avisaré en cuanto llegue el paquete.",
+     "ar": "سأخبرك بمجرد وصول الطرد."
+    },
+    {
+     "es": "Cuando tenga la respuesta, le escribiré.",
+     "ar": "حين يكون لديّ الردّ سأكتب إليك."
+    }
+   ]
+  },
+  {
+   "id": "g_b1_imperative_usted",
+   "title_ar": "الأمر الرسمي (usted): envíeme, no dude",
+   "body_ar": "الأمر مع usted هو نفسه subjuntivo:\nRevise el documento. · Escriba su nombre. · Tenga en cuenta…\nالضمير يلتصق بآخر الأمر المثبت، وتظهر علامة النبر:\nEnvíe + me ← Envíeme · Confirme + lo ← Confírmelo\nومع النفي يأتي قبله:\nNo me envíe el original.\n\nالأمر وحده قد يبدو جافاً؛ أضف por favor أو استعمل ¿Podría…?.",
+   "examples": [
+    {
+     "es": "Envíeme el justificante, por favor.",
+     "ar": "أرسل لي الإيصال من فضلك."
+    },
+    {
+     "es": "No dude en llamarme.",
+     "ar": "لا تتردّد في الاتصال بي."
+    }
+   ]
+  },
+  {
+   "id": "g_b1_email_chain",
+   "title_ar": "هيكل البريد المهني",
+   "body_ar": "١. التحية: Estimado señor Gil: / Buenos días, Ana:\n٢. السبب: He recibido… / Le escribo para…\n٣. المضمون: Le adjunto… para que…\n٤. الخطوة التالية: En cuanto reciba…, le enviaré…\n٥. الختام: Quedo a la espera de su respuesta. Atentamente,",
+   "examples": [
+    {
+     "es": "En relación con su correo, le confirmo la fecha.",
+     "ar": "بخصوص بريدك، أؤكد لك التاريخ."
+    },
+    {
+     "es": "Le agradezco su rapidez.",
+     "ar": "أشكرك على سرعتك."
+    }
+   ]
+  }
+ ],
+ "lessons": [
+  {
+   "id": "b1_u4_l1",
+   "title_ar": "لقد استلمت بريدك",
+   "title_es": "He recibido su correo",
+   "objectives_ar": [
+    "تكوين المضارع التام: haber + اسم المفعول",
+    "استعمال ya / todavía no / esta semana مع التام",
+    "الردّ على بريد بتأكيد الاستلام"
+   ],
+   "prerequisites": [
+    "b1_u3_l6"
+   ],
+   "minutes": 20,
+   "work_relevance_ar": "أول جملة في كل ردّ مهني: استلمت بريدك.",
+   "source": "original-v1",
+   "grammar": [
+    "g_b1_perfect"
+   ],
+   "items": [
+    {
+     "id": "he_recibido",
+     "es": "he recibido",
+     "ar": "لقد استلمت",
+     "en": "I have received",
+     "pos": "فعل",
+     "examples": [
+      {
+       "es": "He recibido su correo, gracias.",
+       "ar": "استلمت بريدك، شكراً."
+      },
+      {
+       "es": "Hemos recibido el pago esta semana.",
+       "ar": "استلمنا الدفعة هذا الأسبوع."
+      }
+     ],
+     "note_ar": "he + participio من recibir.",
+     "work": true
+    },
+    {
+     "id": "ha_enviado",
+     "es": "ha enviado",
+     "ar": "لقد أرسل / أرسلتَ (حضرتك)",
+     "en": "has sent",
+     "pos": "فعل",
+     "examples": [
+      {
+       "es": "El proveedor ya ha enviado la factura.",
+       "ar": "المورّد أرسل الفاتورة بالفعل."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "hemos_hecho",
+     "es": "hemos hecho",
+     "ar": "لقد فعلنا",
+     "en": "we have done",
+     "pos": "فعل",
+     "examples": [
+      {
+       "es": "Hemos hecho los cambios que nos pidió.",
+       "ar": "أجرينا التعديلات التي طلبتها منّا."
+      }
+     ],
+     "note_ar": "hecho: شاذّ من hacer.",
+     "work": true
+    },
+    {
+     "id": "he_visto",
+     "es": "he visto",
+     "ar": "لقد رأيت",
+     "en": "I have seen",
+     "pos": "فعل",
+     "examples": [
+      {
+       "es": "He visto su propuesta y me interesa.",
+       "ar": "رأيت عرضك وهو يهمّني."
+      },
+      {
+       "es": "¿Has visto el correo?",
+       "ar": "هل رأيتَ البريد؟"
+      }
+     ],
+     "note_ar": "visto: شاذّ من ver.",
+     "work": true
+    },
+    {
+     "id": "he_escrito",
+     "es": "he escrito",
+     "ar": "لقد كتبت",
+     "en": "I have written",
+     "pos": "فعل",
+     "examples": [
+      {
+       "es": "Le he escrito dos veces y no ha contestado.",
+       "ar": "كتبت إليه مرتين ولم يردّ."
+      }
+     ],
+     "note_ar": "escrito: شاذّ من escribir.",
+     "work": true
+    },
+    {
+     "id": "acusar_recibo",
+     "es": "acusar recibo",
+     "ar": "يؤكد الاستلام",
+     "en": "to acknowledge receipt",
+     "pos": "تعبير",
+     "examples": [
+      {
+       "es": "Le escribo para acusar recibo de su correo.",
+       "ar": "أكتب إليك لتأكيد استلام بريدك."
+      }
+     ],
+     "note_ar": "تعبير رسمي في المراسلات.",
+     "work": true
+    },
+    {
+     "id": "el_cambio",
+     "es": "el cambio",
+     "ar": "التغيير / التعديل",
+     "en": "change",
+     "pos": "اسم",
+     "examples": [
+      {
+       "es": "El cambio de fecha no es un problema.",
+       "ar": "تغيير الموعد ليس مشكلة."
+      }
+     ],
+     "note_ar": "المعنى الأساسي «تغيير»، و«الباقي» عند الدفع.",
+     "connections": [
+      {
+       "type": "usage",
+       "ar": "el cambio من الفعل cambiar الذي تعرفه."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "ultimamente",
+     "es": "últimamente",
+     "ar": "مؤخراً",
+     "en": "lately",
+     "pos": "ظرف",
+     "examples": [
+      {
+       "es": "Últimamente hemos tenido mucho trabajo.",
+       "ar": "لدينا عمل كثير مؤخراً."
+      }
+     ],
+     "note_ar": "يأتي عادةً مع المضارع التام.",
+     "work": true
+    }
+   ],
+   "activities": [
+    {
+     "type": "teach",
+     "item": "he_recibido"
+    },
+    {
+     "type": "teach",
+     "item": "ha_enviado"
+    },
+    {
+     "type": "mcq_meaning",
+     "item": "he_recibido"
+    },
+    {
+     "type": "listen_choose",
+     "item": "ha_enviado"
+    },
+    {
+     "type": "note",
+     "title_ar": "haber + participio",
+     "body_ar": "he, has, ha, hemos, habéis, han + enviado / recibido / hecho\nمع النفي: No he recibido nada.\nاسم المفعول هنا لا يتغيّر: Las facturas ya han llegado.",
+     "examples": [
+      {
+       "es": "Ya he enviado el archivo.",
+       "ar": "أرسلت الملف بالفعل."
+      },
+      {
+       "es": "¿Han llegado las cajas?",
+       "ar": "هل وصلت الصناديق؟"
+      }
+     ]
+    },
+    {
+     "type": "teach",
+     "item": "hemos_hecho"
+    },
+    {
+     "type": "teach",
+     "item": "he_visto"
+    },
+    {
+     "type": "teach",
+     "item": "he_escrito"
+    },
+    {
+     "type": "mcq_reverse",
+     "item": "hemos_hecho"
+    },
+    {
+     "type": "listen_pick_es",
+     "item": "he_visto"
+    },
+    {
+     "type": "mcq_meaning",
+     "item": "he_escrito"
+    },
+    {
+     "type": "teach",
+     "item": "acusar_recibo"
+    },
+    {
+     "type": "teach",
+     "item": "el_cambio"
+    },
+    {
+     "type": "teach",
+     "item": "ultimamente"
+    },
+    {
+     "type": "mcq_meaning",
+     "item": "ultimamente"
+    },
+    {
+     "type": "listen_choose",
+     "item": "acusar_recibo"
+    },
+    {
+     "type": "mcq_reverse",
+     "item": "el_cambio"
+    },
+    {
+     "type": "listen_pick_es",
+     "item": "hemos_hecho"
+    },
+    {
+     "type": "choice",
+     "prompt_ar": "اختر الصيغة الصحيحة:",
+     "choices": [
+      "he recibido",
+      "ha recibido",
+      "recibido"
+     ],
+     "answer": 0,
+     "skill": "grammar",
+     "choices_es": true,
+     "stimulus_es": "Todavía no ___ su respuesta.",
+     "explain_ar": "أنا (yo) ← he + participio: he recibido."
+    },
+    {
+     "type": "fill",
+     "es": "El cliente ya ___ firmado el contrato.",
+     "answer": "ha",
+     "ar": "وقّع العميل العقد بالفعل.",
+     "options": [
+      "ha",
+      "he",
+      "hay"
+     ],
+     "explain_ar": "el cliente ← ha + participio. و hay معناها «يوجد»."
+    },
+    {
+     "type": "fill",
+     "es": "Le he ___ un correo esta mañana.",
+     "answer": "escrito",
+     "ar": "كتبت إليه بريداً هذا الصباح.",
+     "options": [
+      "escrito",
+      "escribido",
+      "escribir"
+     ],
+     "explain_ar": "participio من escribir شاذّ: escrito."
+    },
+    {
+     "type": "match",
+     "items": [
+      "ha_enviado",
+      "he_visto",
+      "he_escrito",
+      "el_cambio"
+     ]
+    },
+    {
+     "type": "type_es",
+     "item": "el_cambio"
+    },
+    {
+     "type": "type_es",
+     "item": "ultimamente"
+    },
+    {
+     "type": "order",
+     "es": "Ya hemos enviado la factura al cliente.",
+     "ar": "أرسلنا الفاتورة إلى العميل بالفعل."
+    },
+    {
+     "type": "dictation",
+     "es": "He recibido su correo y he visto los cambios.",
+     "ar": "استلمت بريدك ورأيت التعديلات."
+    },
+    {
+     "type": "choice",
+     "prompt_ar": "ماذا فعلت مارتا؟",
+     "choices": [
+      "راجعت التقرير ولم تتحدث مع العميل بعد",
+      "تحدثت مع العميل ولم تراجع التقرير",
+      "أرسلت التقرير إلى العميل"
+     ],
+     "answer": 0,
+     "skill": "reading",
+     "choices_es": false,
+     "prompt_es": "¿Qué ha hecho Marta?",
+     "stimulus_es": "Correo de Marta: «Hola, Luis: he recibido el informe y lo he revisado. Todavía no he hablado con el cliente. Le escribo esta tarde. Un saludo.»"
+    },
+    {
+     "type": "choice",
+     "prompt_ar": "استمع: ما المشكلة؟",
+     "choices": [
+      "لم يردّ رغم رسالتين",
+      "أرسل بريداً خاطئاً",
+      "نسي الموعد"
+     ],
+     "answer": 0,
+     "skill": "listening",
+     "choices_es": false,
+     "prompt_es": "¿Qué problema hay?",
+     "audio_es": "Le he escrito dos veces, pero todavía no ha contestado."
+    },
+    {
+     "type": "respond",
+     "prompt_ar": "ردّ على عميل (usted): «استلمت بريدك، شكراً».",
+     "accepted": [
+      "He recibido su correo, gracias.",
+      "Recibí su correo, gracias.",
+      "He recibido su correo. Muchas gracias."
+     ],
+     "audio_es": "He recibido su correo, gracias."
+    },
+    {
+     "type": "speak",
+     "es": "He recibido su correo y ya he hecho los cambios.",
+     "ar": "استلمت بريدك وأجريت التعديلات بالفعل."
+    }
+   ]
+  },
+  {
+   "id": "b1_u4_l2",
+   "title_ar": "سأرسله لك غداً",
+   "title_es": "Se lo enviaré mañana",
+   "objectives_ar": [
+    "تكوين المستقبل البسيط",
+    "الوعد وتحديد الموعد كتابةً",
+    "دمج الضميرين: se lo / se la"
+   ],
+   "prerequisites": [
+    "b1_u4_l1"
+   ],
+   "minutes": 20,
+   "work_relevance_ar": "الوعد بموعد واضح في البريد يبني ثقة العميل.",
+   "source": "original-v1",
+   "grammar": [
+    "g_b1_future"
+   ],
+   "items": [
+    {
+     "id": "le_enviare",
+     "es": "le enviaré…",
+     "ar": "سأرسل لك (حضرتك)…",
+     "en": "I will send you",
+     "pos": "فعل",
+     "examples": [
+      {
+       "es": "Le enviaré el contrato el lunes.",
+       "ar": "سأرسل لك العقد يوم الاثنين."
+      }
+     ],
+     "note_ar": "enviar + é.",
+     "work": true
+    },
+    {
+     "id": "tendra",
+     "es": "tendrá",
+     "ar": "سيكون لديك / سيكون لديه",
+     "en": "you / he will have",
+     "pos": "فعل",
+     "examples": [
+      {
+       "es": "Tendrá nuestra respuesta antes del viernes.",
+       "ar": "سيكون لديك ردّنا قبل يوم الجمعة."
+      }
+     ],
+     "note_ar": "جذر شاذّ: tendr-.",
+     "work": true
+    },
+    {
+     "id": "podremos",
+     "es": "podremos",
+     "ar": "سنستطيع",
+     "en": "we will be able to",
+     "pos": "فعل",
+     "examples": [
+      {
+       "es": "Podremos empezar el proyecto en enero.",
+       "ar": "سنستطيع بدء المشروع في يناير."
+      }
+     ],
+     "note_ar": "جذر شاذّ: podr-.",
+     "work": true
+    },
+    {
+     "id": "me_pondre_en_contacto",
+     "es": "me pondré en contacto",
+     "ar": "سأتواصل معك",
+     "en": "I will get in touch",
+     "pos": "تعبير",
+     "examples": [
+      {
+       "es": "Me pondré en contacto con usted la próxima semana.",
+       "ar": "سأتواصل معك الأسبوع القادم."
+      }
+     ],
+     "note_ar": "ponerse en contacto con: يتواصل مع.",
+     "work": true
+    },
+    {
+     "id": "se_lo_enviare",
+     "es": "se lo enviaré",
+     "ar": "سأرسله لك (حضرتك)",
+     "en": "I will send it to you",
+     "pos": "تعبير",
+     "examples": [
+      {
+       "es": "¿El informe? Se lo enviaré hoy.",
+       "ar": "التقرير؟ سأرسله لك اليوم."
+      }
+     ],
+     "note_ar": "le + lo ← se lo. لا نقول «le lo».",
+     "work": true
+    },
+    {
+     "id": "a_partir_de",
+     "es": "a partir de",
+     "ar": "ابتداءً من",
+     "en": "starting from",
+     "pos": "تعبير",
+     "examples": [
+      {
+       "es": "A partir de mañana usted tendrá acceso al servicio.",
+       "ar": "ابتداءً من الغد سيكون لديك وصول إلى الخدمة."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "como_maximo",
+     "es": "como máximo",
+     "ar": "كحدّ أقصى",
+     "en": "at most, at the latest",
+     "pos": "تعبير",
+     "examples": [
+      {
+       "es": "Contestaremos en dos días como máximo.",
+       "ar": "سنردّ خلال يومين كحدّ أقصى."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "el_acceso",
+     "es": "el acceso",
+     "ar": "الوصول / صلاحية الدخول",
+     "en": "access",
+     "pos": "اسم",
+     "examples": [
+      {
+       "es": "Necesito acceso al documento.",
+       "ar": "أحتاج صلاحية الوصول إلى المستند."
+      }
+     ],
+     "work": true
+    }
+   ],
+   "activities": [
+    {
+     "type": "teach",
+     "item": "le_enviare"
+    },
+    {
+     "type": "teach",
+     "item": "tendra"
+    },
+    {
+     "type": "mcq_meaning",
+     "item": "le_enviare"
+    },
+    {
+     "type": "listen_choose",
+     "item": "tendra"
+    },
+    {
+     "type": "note",
+     "title_ar": "enviaré = المصدر + é",
+     "body_ar": "yo enviaré · tú enviarás · usted enviará\nnosotros enviaremos · ustedes enviarán\nle + lo / la ← se lo / se la",
+     "examples": [
+      {
+       "es": "Se la enviaré mañana (la factura).",
+       "ar": "سأرسلها لك غداً (الفاتورة)."
+      },
+      {
+       "es": "Haremos los cambios hoy.",
+       "ar": "سنجري التعديلات اليوم."
+      }
+     ]
+    },
+    {
+     "type": "teach",
+     "item": "podremos"
+    },
+    {
+     "type": "teach",
+     "item": "me_pondre_en_contacto"
+    },
+    {
+     "type": "teach",
+     "item": "se_lo_enviare"
+    },
+    {
+     "type": "mcq_reverse",
+     "item": "podremos"
+    },
+    {
+     "type": "listen_pick_es",
+     "item": "me_pondre_en_contacto"
+    },
+    {
+     "type": "mcq_meaning",
+     "item": "se_lo_enviare"
+    },
+    {
+     "type": "teach",
+     "item": "a_partir_de"
+    },
+    {
+     "type": "teach",
+     "item": "como_maximo"
+    },
+    {
+     "type": "teach",
+     "item": "el_acceso"
+    },
+    {
+     "type": "mcq_meaning",
+     "item": "el_acceso"
+    },
+    {
+     "type": "listen_choose",
+     "item": "a_partir_de"
+    },
+    {
+     "type": "mcq_reverse",
+     "item": "como_maximo"
+    },
+    {
+     "type": "listen_pick_es",
+     "item": "podremos"
+    },
+    {
+     "type": "choice",
+     "prompt_ar": "اختر الصيغة الصحيحة:",
+     "choices": [
+      "Se la",
+      "Le la",
+      "La se"
+     ],
+     "answer": 0,
+     "skill": "grammar",
+     "choices_es": true,
+     "stimulus_es": "¿La factura? ___ enviaré esta tarde.",
+     "explain_ar": "le + la ← se la. الضمير غير المباشر أولاً، ويصبح se."
+    },
+    {
+     "type": "fill",
+     "es": "Le ___ una respuesta antes del jueves.",
+     "answer": "daré",
+     "ar": "سأعطيك ردّاً قبل يوم الخميس.",
+     "options": [
+      "daré",
+      "daría",
+      "dar"
+     ],
+     "explain_ar": "وعد في المستقبل: dar + é ← daré."
+    },
+    {
+     "type": "fill",
+     "es": "Mañana ___ hablar con el director.",
+     "answer": "podré",
+     "ar": "غداً سأستطيع التحدث مع المدير.",
+     "options": [
+      "podré",
+      "poderé",
+      "podría"
+     ],
+     "explain_ar": "poder جذره شاذّ في المستقبل: podr- ← podré."
+    },
+    {
+     "type": "match",
+     "items": [
+      "tendra",
+      "me_pondre_en_contacto",
+      "se_lo_enviare",
+      "como_maximo"
+     ]
+    },
+    {
+     "type": "type_es",
+     "item": "a_partir_de"
+    },
+    {
+     "type": "type_es",
+     "item": "el_acceso"
+    },
+    {
+     "type": "order",
+     "es": "Se lo enviaré mañana como máximo.",
+     "ar": "سأرسله لك غداً كحدّ أقصى."
+    },
+    {
+     "type": "dictation",
+     "es": "Me pondré en contacto con usted la próxima semana.",
+     "ar": "سأتواصل معك الأسبوع القادم."
+    },
+    {
+     "type": "choice",
+     "prompt_ar": "متى سيكون عرض السعر لدى العميل؟",
+     "choices": [
+      "يوم الأربعاء كحدّ أقصى",
+      "يوم الخميس",
+      "الأسبوع القادم"
+     ],
+     "answer": 0,
+     "skill": "reading",
+     "choices_es": false,
+     "prompt_es": "¿Cuándo tendrá el cliente el presupuesto?",
+     "stimulus_es": "«Estimada señora Vega: gracias por su correo. Le enviaré el presupuesto el miércoles como máximo. A partir del jueves podremos hablar por teléfono. Un saludo.»"
+    },
+    {
+     "type": "choice",
+     "prompt_ar": "استمع: ماذا سيحدث ابتداءً من الغد؟",
+     "choices": [
+      "سيكون له وصول إلى الخدمة",
+      "ستنتهي الخدمة",
+      "سيتصل به الفني"
+     ],
+     "answer": 0,
+     "skill": "listening",
+     "choices_es": false,
+     "prompt_es": "¿Qué pasará a partir de mañana?",
+     "audio_es": "A partir de mañana usted tendrá acceso al servicio."
+    },
+    {
+     "type": "respond",
+     "prompt_ar": "اكتب لعميل (usted) عن العقد (el contrato): «سأرسله لك غداً».",
+     "accepted": [
+      "Se lo enviaré mañana.",
+      "Se lo voy a enviar mañana.",
+      "Se lo mandaré mañana.",
+      "Mañana se lo enviaré."
+     ],
+     "audio_es": "Se lo enviaré mañana."
+    },
+    {
+     "type": "speak",
+     "es": "Le enviaré el contrato hoy y me pondré en contacto con usted el lunes.",
+     "ar": "سأرسل لك العقد اليوم وسأتواصل معك يوم الاثنين."
+    }
+   ]
+  },
+  {
+   "id": "b1_u4_l3",
+   "title_ar": "عرض مكتوب",
+   "title_es": "Una oferta por escrito",
+   "objectives_ar": [
+    "تقديم عرض بشروطه",
+    "ربط الجمل بـ que و para que",
+    "ذكر ما يشمله العرض ومدّته"
+   ],
+   "prerequisites": [
+    "b1_u4_l2"
+   ],
+   "minutes": 20,
+   "work_relevance_ar": "عرض السعر المكتوب يجب أن يوضح السعر وما يشمله ومدته.",
+   "source": "original-v1",
+   "grammar": [
+    "g_b1_para_que"
+   ],
+   "items": [
+    {
+     "id": "para_que",
+     "es": "para que",
+     "ar": "لكي (+ فاعل آخر)",
+     "en": "so that",
+     "pos": "تعبير",
+     "examples": [
+      {
+       "es": "Le envío el documento para que lo firme.",
+       "ar": "أرسل لك المستند لكي توقّعه."
+      }
+     ],
+     "note_ar": "بعدها subjuntivo دائماً.",
+     "work": true
+    },
+    {
+     "id": "incluye",
+     "es": "incluye",
+     "ar": "يشمل / يتضمّن",
+     "en": "includes",
+     "pos": "فعل",
+     "examples": [
+      {
+       "es": "El precio incluye el transporte.",
+       "ar": "السعر يشمل النقل."
+      }
+     ],
+     "note_ar": "من incluir: تُضاف y.",
+     "work": true
+    },
+    {
+     "id": "ofrecemos",
+     "es": "ofrecemos",
+     "ar": "نقدّم / نعرض",
+     "en": "we offer",
+     "pos": "فعل",
+     "examples": [
+      {
+       "es": "El servicio que ofrecemos es muy completo.",
+       "ar": "الخدمة التي نقدّمها شاملة جداً."
+      }
+     ],
+     "note_ar": "ofrecer: yo ofrezco.",
+     "work": true
+    },
+    {
+     "id": "valido",
+     "es": "válido",
+     "ar": "صالح / ساري المفعول",
+     "en": "valid",
+     "pos": "صفة",
+     "examples": [
+      {
+       "es": "La oferta es válida hasta fin de mes.",
+       "ar": "العرض صالح حتى نهاية الشهر."
+      },
+      {
+       "es": "El contrato no es válido sin firma.",
+       "ar": "العقد غير صالح بلا توقيع."
+      }
+     ],
+     "alt": [
+      "válida"
+     ],
+     "work": true
+    },
+    {
+     "id": "las_condiciones",
+     "es": "las condiciones",
+     "ar": "الشروط",
+     "en": "terms, conditions",
+     "pos": "اسم",
+     "examples": [
+      {
+       "es": "Las condiciones de pago están en el documento.",
+       "ar": "شروط الدفع موجودة في المستند."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "el_pago",
+     "es": "el pago",
+     "ar": "الدفع / الدفعة",
+     "en": "payment",
+     "pos": "اسم",
+     "examples": [
+      {
+       "es": "El pago es a treinta días.",
+       "ar": "الدفع خلال ثلاثين يوماً."
+      }
+     ],
+     "note_ar": "a treinta días: خلال ٣٠ يوماً من الفاتورة.",
+     "work": true
+    },
+    {
+     "id": "el_importe_total",
+     "es": "el importe total",
+     "ar": "المبلغ الإجمالي",
+     "en": "total amount",
+     "pos": "تعبير",
+     "examples": [
+      {
+       "es": "El importe total es de cinco mil euros.",
+       "ar": "المبلغ الإجمالي خمسة آلاف يورو."
+      }
+     ],
+     "note_ar": "مع المبالغ: es de + رقم.",
+     "work": true
+    },
+    {
+     "id": "impuestos_incluidos",
+     "es": "impuestos incluidos",
+     "ar": "شاملاً الضرائب",
+     "en": "taxes included",
+     "pos": "تعبير",
+     "examples": [
+      {
+       "es": "Son mil euros, impuestos incluidos.",
+       "ar": "ألف يورو شاملاً الضرائب."
+      }
+     ],
+     "work": true
+    }
+   ],
+   "activities": [
+    {
+     "type": "teach",
+     "item": "para_que"
+    },
+    {
+     "type": "teach",
+     "item": "incluye"
+    },
+    {
+     "type": "mcq_meaning",
+     "item": "para_que"
+    },
+    {
+     "type": "listen_choose",
+     "item": "incluye"
+    },
+    {
+     "type": "note",
+     "title_ar": "para أم para que؟",
+     "body_ar": "para + مصدر: أنا أفعل الاثنين.\npara que + subjuntivo: أنا أفعل لكي تفعل أنت.",
+     "examples": [
+      {
+       "es": "Le llamo para confirmar la cita.",
+       "ar": "أتصل بك لتأكيد الموعد."
+      },
+      {
+       "es": "Le llamo para que me confirme la cita.",
+       "ar": "أتصل بك لكي تؤكد لي الموعد."
+      }
+     ]
+    },
+    {
+     "type": "teach",
+     "item": "ofrecemos"
+    },
+    {
+     "type": "teach",
+     "item": "valido"
+    },
+    {
+     "type": "teach",
+     "item": "las_condiciones"
+    },
+    {
+     "type": "mcq_reverse",
+     "item": "ofrecemos"
+    },
+    {
+     "type": "listen_pick_es",
+     "item": "valido"
+    },
+    {
+     "type": "mcq_meaning",
+     "item": "las_condiciones"
+    },
+    {
+     "type": "teach",
+     "item": "el_pago"
+    },
+    {
+     "type": "teach",
+     "item": "el_importe_total"
+    },
+    {
+     "type": "teach",
+     "item": "impuestos_incluidos"
+    },
+    {
+     "type": "mcq_meaning",
+     "item": "impuestos_incluidos"
+    },
+    {
+     "type": "listen_choose",
+     "item": "el_pago"
+    },
+    {
+     "type": "mcq_reverse",
+     "item": "el_importe_total"
+    },
+    {
+     "type": "listen_pick_es",
+     "item": "ofrecemos"
+    },
+    {
+     "type": "choice",
+     "prompt_ar": "اختر الصيغة الصحيحة:",
+     "choices": [
+      "revise",
+      "revisa",
+      "revisar"
+     ],
+     "answer": 0,
+     "skill": "grammar",
+     "choices_es": true,
+     "stimulus_es": "Le envío la oferta para que la ___.",
+     "explain_ar": "para que ← subjuntivo دائماً: revise."
+    },
+    {
+     "type": "fill",
+     "es": "El precio ___ el transporte y el soporte.",
+     "answer": "incluye",
+     "ar": "السعر يشمل النقل والدعم.",
+     "options": [
+      "incluye",
+      "incluyo",
+      "incluir"
+     ],
+     "explain_ar": "el precio ← incluye (incluir تُضاف فيه y)."
+    },
+    {
+     "type": "fill",
+     "es": "La oferta ___ recibimos ayer es muy buena.",
+     "answer": "que",
+     "ar": "العرض الذي استلمناه أمس جيد جداً.",
+     "options": [
+      "que",
+      "qué",
+      "quien"
+     ],
+     "explain_ar": "que الموصولة بلا علامة نبر. و qué للسؤال."
+    },
+    {
+     "type": "match",
+     "items": [
+      "incluye",
+      "valido",
+      "las_condiciones",
+      "el_importe_total"
+     ]
+    },
+    {
+     "type": "type_es",
+     "item": "valido"
+    },
+    {
+     "type": "type_es",
+     "item": "el_pago"
+    },
+    {
+     "type": "order",
+     "es": "Le envío el contrato para que lo firme.",
+     "ar": "أرسل لك العقد لكي توقّعه."
+    },
+    {
+     "type": "dictation",
+     "es": "La oferta es válida hasta el viernes y el precio incluye el transporte.",
+     "ar": "العرض صالح حتى الجمعة والسعر يشمل النقل."
+    },
+    {
+     "type": "choice",
+     "prompt_ar": "ماذا يشمل المبلغ الإجمالي؟",
+     "choices": [
+      "التركيب وسنة دعم والضرائب",
+      "التركيب فقط بلا ضرائب",
+      "ثلاثين يوماً من الدعم"
+     ],
+     "answer": 0,
+     "skill": "reading",
+     "choices_es": false,
+     "prompt_es": "¿Qué incluye el importe total?",
+     "stimulus_es": "«Oferta 214. El servicio que ofrecemos incluye la instalación y un año de soporte. El importe total es de tres mil euros, impuestos incluidos. Condiciones de pago: treinta días. Oferta válida hasta el 15 de mayo.»"
+    },
+    {
+     "type": "choice",
+     "prompt_ar": "استمع: حتى متى العرض صالح؟",
+     "choices": [
+      "حتى نهاية الشهر",
+      "حتى نهاية الأسبوع",
+      "حتى نهاية السنة"
+     ],
+     "answer": 0,
+     "skill": "listening",
+     "choices_es": false,
+     "prompt_es": "¿Hasta cuándo es válida la oferta?",
+     "audio_es": "La oferta es válida hasta fin de mes."
+    },
+    {
+     "type": "respond",
+     "prompt_ar": "اكتب لعميل (usted) عن المستند: «أرسل لك المستند لكي توقّعه».",
+     "accepted": [
+      "Le envío el documento para que lo firme.",
+      "Le mando el documento para que lo firme.",
+      "Le adjunto el documento para que lo firme."
+     ],
+     "audio_es": "Le envío el documento para que lo firme."
+    },
+    {
+     "type": "speak",
+     "es": "El precio incluye el transporte y la oferta es válida hasta fin de mes.",
+     "ar": "السعر يشمل النقل والعرض صالح حتى نهاية الشهر."
+    }
+   ]
+  },
+  {
+   "id": "b1_u4_l4",
+   "title_ar": "حين أستلم التأكيد",
+   "title_es": "Cuando reciba la confirmación",
+   "objectives_ar": [
+    "الحديث عن حدث قادم بـ cuando + subjuntivo",
+    "تأكيد موعد وتغييره",
+    "ذكر الخطوة التالية"
+   ],
+   "prerequisites": [
+    "b1_u4_l3"
+   ],
+   "minutes": 20,
+   "work_relevance_ar": "ربط الخطوة التالية بشرط زمني واضح يمنع سوء الفهم.",
+   "source": "original-v1",
+   "grammar": [
+    "g_b1_cuando"
+   ],
+   "items": [
+    {
+     "id": "cuando_reciba",
+     "es": "cuando reciba…",
+     "ar": "حين أستلم… (مستقبلاً)",
+     "en": "when I receive",
+     "pos": "تعبير",
+     "examples": [
+      {
+       "es": "Cuando reciba la factura, haré el pago.",
+       "ar": "حين أستلم الفاتورة سأقوم بالدفع."
+      }
+     ],
+     "note_ar": "cuándo بنبر للسؤال فقط.",
+     "work": true
+    },
+    {
+     "id": "en_cuanto",
+     "es": "en cuanto",
+     "ar": "بمجرد أن",
+     "en": "as soon as",
+     "pos": "تعبير",
+     "examples": [
+      {
+       "es": "En cuanto tenga la fecha, se la enviaré.",
+       "ar": "بمجرد أن يكون لديّ التاريخ سأرسله لك."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "hasta_que",
+     "es": "hasta que",
+     "ar": "إلى أن",
+     "en": "until",
+     "pos": "تعبير",
+     "examples": [
+      {
+       "es": "No empezaremos hasta que usted firme.",
+       "ar": "لن نبدأ إلى أن توقّع."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "la_confirmacion",
+     "es": "la confirmación",
+     "ar": "التأكيد",
+     "en": "confirmation",
+     "pos": "اسم",
+     "examples": [
+      {
+       "es": "Quedo a la espera de su confirmación.",
+       "ar": "أنا بانتظار تأكيدك."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "aplazar",
+     "es": "aplazar",
+     "ar": "يؤجّل",
+     "en": "to postpone",
+     "pos": "فعل",
+     "examples": [
+      {
+       "es": "¿Podemos aplazar la reunión al martes?",
+       "ar": "هل يمكننا تأجيل الاجتماع إلى الثلاثاء؟"
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "cancelar",
+     "es": "cancelar",
+     "ar": "يلغي",
+     "en": "to cancel",
+     "pos": "فعل",
+     "examples": [
+      {
+       "es": "El cliente ha cancelado la cita.",
+       "ar": "ألغى العميل الموعد."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "previsto",
+     "es": "previsto",
+     "ar": "مقرّر / متوقّع",
+     "en": "planned, scheduled",
+     "pos": "صفة",
+     "examples": [
+      {
+       "es": "La entrega está prevista para el jueves.",
+       "ar": "التسليم مقرّر يوم الخميس."
+      },
+      {
+       "es": "Todo va según lo previsto.",
+       "ar": "كل شيء يسير حسب المقرّر."
+      }
+     ],
+     "alt": [
+      "prevista"
+     ],
+     "work": true
+    },
+    {
+     "id": "disponible",
+     "es": "disponible",
+     "ar": "متاح / متفرّغ",
+     "en": "available",
+     "pos": "صفة",
+     "examples": [
+      {
+       "es": "Estaré disponible toda la mañana.",
+       "ar": "سأكون متاحاً طوال الصباح."
+      }
+     ],
+     "work": true
+    }
+   ],
+   "activities": [
+    {
+     "type": "teach",
+     "item": "cuando_reciba"
+    },
+    {
+     "type": "teach",
+     "item": "en_cuanto"
+    },
+    {
+     "type": "mcq_meaning",
+     "item": "cuando_reciba"
+    },
+    {
+     "type": "listen_choose",
+     "item": "en_cuanto"
+    },
+    {
+     "type": "note",
+     "title_ar": "قاعدة سريعة",
+     "body_ar": "اسأل: هل حدث فعلاً أو يتكرر؟ ← indicativo\nلم يحدث بعد؟ ← subjuntivo\nوالجملة الرئيسية في المستقبل أو الأمر.",
+     "examples": [
+      {
+       "es": "En cuanto llegue, le llamaré.",
+       "ar": "بمجرد أن أصل سأتصل بك."
+      },
+      {
+       "es": "Cuando llego a la oficina, reviso el correo.",
+       "ar": "حين أصل إلى المكتب (عادةً) أراجع البريد."
+      }
+     ]
+    },
+    {
+     "type": "teach",
+     "item": "hasta_que"
+    },
+    {
+     "type": "teach",
+     "item": "la_confirmacion"
+    },
+    {
+     "type": "teach",
+     "item": "aplazar"
+    },
+    {
+     "type": "mcq_reverse",
+     "item": "hasta_que"
+    },
+    {
+     "type": "listen_pick_es",
+     "item": "la_confirmacion"
+    },
+    {
+     "type": "mcq_meaning",
+     "item": "aplazar"
+    },
+    {
+     "type": "teach",
+     "item": "cancelar"
+    },
+    {
+     "type": "teach",
+     "item": "previsto"
+    },
+    {
+     "type": "teach",
+     "item": "disponible"
+    },
+    {
+     "type": "mcq_meaning",
+     "item": "disponible"
+    },
+    {
+     "type": "listen_choose",
+     "item": "cancelar"
+    },
+    {
+     "type": "mcq_reverse",
+     "item": "previsto"
+    },
+    {
+     "type": "listen_pick_es",
+     "item": "hasta_que"
+    },
+    {
+     "type": "choice",
+     "prompt_ar": "اختر الصيغة الصحيحة:",
+     "choices": [
+      "recibamos",
+      "recibiremos",
+      "recibimos"
+     ],
+     "answer": 0,
+     "skill": "grammar",
+     "choices_es": true,
+     "stimulus_es": "Cuando ___ la confirmación, enviaremos el pedido.",
+     "explain_ar": "حدث لم يقع بعد ← cuando + subjuntivo: recibamos."
+    },
+    {
+     "type": "fill",
+     "es": "Le avisaré en cuanto ___ el paquete.",
+     "answer": "llegue",
+     "ar": "سأخبرك بمجرد وصول الطرد.",
+     "options": [
+      "llegue",
+      "llega",
+      "llegará"
+     ],
+     "explain_ar": "en cuanto + حدث قادم ← subjuntivo: llegue."
+    },
+    {
+     "type": "fill",
+     "es": "Cuando ___ a la oficina, siempre reviso el correo.",
+     "answer": "llego",
+     "ar": "حين أصل إلى المكتب أراجع البريد دائماً.",
+     "options": [
+      "llego",
+      "llegue",
+      "llegaré"
+     ],
+     "explain_ar": "عادة متكررة (siempre) ← indicativo: llego."
+    },
+    {
+     "type": "match",
+     "items": [
+      "en_cuanto",
+      "la_confirmacion",
+      "aplazar",
+      "previsto"
+     ]
+    },
+    {
+     "type": "type_es",
+     "item": "la_confirmacion"
+    },
+    {
+     "type": "type_es",
+     "item": "previsto"
+    },
+    {
+     "type": "order",
+     "es": "Le escribiré cuando tenga la respuesta.",
+     "ar": "سأكتب إليك حين يكون لديّ الردّ."
+    },
+    {
+     "type": "dictation",
+     "es": "La reunión está prevista para el martes. Quedo a la espera de su confirmación.",
+     "ar": "الاجتماع مقرّر يوم الثلاثاء. أنا بانتظار تأكيدك."
+    },
+    {
+     "type": "choice",
+     "prompt_ar": "ماذا تحتاج الشركة لكي تبدأ؟",
+     "choices": [
+      "توقيع العقد",
+      "تأكيد الفني",
+      "دفع المبلغ كاملاً"
+     ],
+     "answer": 0,
+     "skill": "reading",
+     "choices_es": false,
+     "prompt_es": "¿Qué necesita la empresa para empezar?",
+     "stimulus_es": "«Estimado señor Ortiz: la instalación está prevista para el lunes 8. No podremos empezar hasta que usted firme el contrato. En cuanto lo recibamos, le enviaremos la confirmación.»"
+    },
+    {
+     "type": "choice",
+     "prompt_ar": "استمع: ماذا يريد المتكلّم؟",
+     "choices": [
+      "تأجيل الاجتماع إلى الثلاثاء",
+      "إلغاء الاجتماع",
+      "تقديم الاجتماع إلى الاثنين"
+     ],
+     "answer": 0,
+     "skill": "listening",
+     "choices_es": false,
+     "prompt_es": "¿Qué quiere hacer la persona que habla?",
+     "audio_es": "¿Podemos aplazar la reunión al martes? El lunes no estaré disponible."
+    },
+    {
+     "type": "respond",
+     "prompt_ar": "اكتب لعميل (usted): «سأكتب إليك حين يكون لديّ الردّ».",
+     "accepted": [
+      "Le escribiré cuando tenga la respuesta.",
+      "Le voy a escribir cuando tenga la respuesta.",
+      "Cuando tenga la respuesta, le escribiré."
+     ],
+     "audio_es": "Le escribiré cuando tenga la respuesta."
+    },
+    {
+     "type": "speak",
+     "es": "En cuanto reciba su confirmación, le enviaré el pedido.",
+     "ar": "بمجرد أن أستلم تأكيدك سأرسل لك الطلب."
+    }
+   ]
+  },
+  {
+   "id": "b1_u4_l5",
+   "title_ar": "تذكير مهذّب",
+   "title_es": "Un recordatorio amable",
+   "objectives_ar": [
+    "تذكير عميل بأدب",
+    "الأمر الرسمي مع usted: envíeme, no dude en",
+    "تخفيف الطلب"
+   ],
+   "prerequisites": [
+    "b1_u4_l4"
+   ],
+   "minutes": 20,
+   "work_relevance_ar": "التذكير بفاتورة متأخرة دون أن تخسر العميل.",
+   "source": "original-v1",
+   "grammar": [
+    "g_b1_imperative_usted"
+   ],
+   "items": [
+    {
+     "id": "envieme",
+     "es": "envíeme",
+     "ar": "أرسل لي (حضرتك)",
+     "en": "send me (formal)",
+     "pos": "فعل",
+     "examples": [
+      {
+       "es": "Envíeme la factura, por favor.",
+       "ar": "أرسل لي الفاتورة من فضلك."
+      }
+     ],
+     "note_ar": "النبر المكتوب يبقى: envíeme.",
+     "work": true
+    },
+    {
+     "id": "no_dude_en",
+     "es": "no dude en…",
+     "ar": "لا تتردّد في…",
+     "en": "do not hesitate to",
+     "pos": "تعبير",
+     "examples": [
+      {
+       "es": "No dude en contactar con nosotros.",
+       "ar": "لا تتردّد في التواصل معنا."
+      }
+     ],
+     "note_ar": "بعدها مصدر.",
+     "work": true
+    },
+    {
+     "id": "tenga_en_cuenta_que",
+     "es": "tenga en cuenta que…",
+     "ar": "ضع في اعتبارك أن…",
+     "en": "bear in mind that",
+     "pos": "تعبير",
+     "examples": [
+      {
+       "es": "Tenga en cuenta que el plazo termina mañana.",
+       "ar": "ضع في اعتبارك أن المهلة تنتهي غداً."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "el_recordatorio",
+     "es": "el recordatorio",
+     "ar": "التذكير",
+     "en": "reminder",
+     "pos": "اسم",
+     "examples": [
+      {
+       "es": "Este correo es solo un recordatorio.",
+       "ar": "هذا البريد مجرد تذكير."
+      },
+      {
+       "es": "Le he enviado un recordatorio amable.",
+       "ar": "أرسلت لك تذكيراً لطيفاً."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "el_justificante",
+     "es": "el justificante",
+     "ar": "الإيصال / المستند المثبت",
+     "en": "receipt, proof",
+     "pos": "اسم",
+     "examples": [
+      {
+       "es": "¿Podría enviarme el justificante de pago?",
+       "ar": "هل يمكنك إرسال إثبات الدفع لي؟"
+      }
+     ],
+     "note_ar": "في أمريكا اللاتينية: el comprobante.",
+     "work": true
+    },
+    {
+     "id": "vencer",
+     "es": "vencer",
+     "ar": "يحلّ أجلها / تنتهي مدتها",
+     "en": "to fall due, expire",
+     "pos": "فعل",
+     "examples": [
+      {
+       "es": "La factura vence el día 30.",
+       "ar": "تستحق الفاتورة يوم ٣٠."
+      },
+      {
+       "es": "La factura venció la semana pasada.",
+       "ar": "حلّ أجل الفاتورة الأسبوع الماضي."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "en_caso_de_que",
+     "es": "en caso de que",
+     "ar": "في حال (أن)",
+     "en": "in case",
+     "pos": "تعبير",
+     "examples": [
+      {
+       "es": "En caso de que ya haya pagado, ignore este mensaje.",
+       "ar": "في حال أنك دفعت بالفعل تجاهل هذه الرسالة."
+      }
+     ],
+     "note_ar": "بعدها subjuntivo. haya pagado = التام في subjuntivo.",
+     "work": true
+    },
+    {
+     "id": "ignorar",
+     "es": "ignorar",
+     "ar": "يتجاهل",
+     "en": "to ignore",
+     "pos": "فعل",
+     "examples": [
+      {
+       "es": "Puede ignorar el primer correo.",
+       "ar": "يمكنك تجاهل البريد الأول."
+      }
+     ],
+     "connections": [
+      {
+       "type": "false_friend",
+       "ar": "ignorar تعني أيضاً «يجهل»: Ignoro la razón = أجهل السبب."
+      }
+     ],
+     "work": true
+    }
+   ],
+   "activities": [
+    {
+     "type": "teach",
+     "item": "envieme"
+    },
+    {
+     "type": "teach",
+     "item": "no_dude_en"
+    },
+    {
+     "type": "mcq_meaning",
+     "item": "envieme"
+    },
+    {
+     "type": "listen_choose",
+     "item": "no_dude_en"
+    },
+    {
+     "type": "note",
+     "title_ar": "أدب التذكير",
+     "body_ar": "١. ذكّر بلا اتهام: Este correo es solo un recordatorio.\n٢. اذكر الحقيقة: La factura venció el lunes.\n٣. اترك مخرجاً: En caso de que ya haya pagado, ignore este mensaje.",
+     "examples": [
+      {
+       "es": "Confírmelo por escrito, por favor.",
+       "ar": "أكّده كتابةً من فضلك."
+      },
+      {
+       "es": "No lo envíe todavía.",
+       "ar": "لا ترسله بعد."
+      }
+     ]
+    },
+    {
+     "type": "teach",
+     "item": "tenga_en_cuenta_que"
+    },
+    {
+     "type": "teach",
+     "item": "el_recordatorio"
+    },
+    {
+     "type": "teach",
+     "item": "el_justificante"
+    },
+    {
+     "type": "mcq_reverse",
+     "item": "tenga_en_cuenta_que"
+    },
+    {
+     "type": "listen_pick_es",
+     "item": "el_recordatorio"
+    },
+    {
+     "type": "mcq_meaning",
+     "item": "el_justificante"
+    },
+    {
+     "type": "teach",
+     "item": "vencer"
+    },
+    {
+     "type": "teach",
+     "item": "en_caso_de_que"
+    },
+    {
+     "type": "teach",
+     "item": "ignorar"
+    },
+    {
+     "type": "mcq_meaning",
+     "item": "ignorar"
+    },
+    {
+     "type": "listen_choose",
+     "item": "vencer"
+    },
+    {
+     "type": "mcq_reverse",
+     "item": "en_caso_de_que"
+    },
+    {
+     "type": "listen_pick_es",
+     "item": "tenga_en_cuenta_que"
+    },
+    {
+     "type": "choice",
+     "prompt_ar": "اختر الصيغة الصحيحة:",
+     "choices": [
+      "Envíeme",
+      "Me envíe",
+      "Envíame usted"
+     ],
+     "answer": 0,
+     "skill": "grammar",
+     "choices_es": true,
+     "stimulus_es": "___ el justificante, por favor.",
+     "explain_ar": "في الأمر المثبت يلتصق الضمير بآخر الفعل: envíeme."
+    },
+    {
+     "type": "fill",
+     "es": "No ___ en llamarnos si tiene cualquier duda.",
+     "answer": "dude",
+     "ar": "لا تتردّد في الاتصال بنا إذا كان لديك أي استفسار.",
+     "options": [
+      "dude",
+      "duda",
+      "dudar"
+     ],
+     "explain_ar": "الأمر المنفي مع usted ← subjuntivo: no dude."
+    },
+    {
+     "type": "fill",
+     "es": "___ en cuenta que el plazo termina el viernes.",
+     "answer": "Tenga",
+     "ar": "ضع في اعتبارك أن المهلة تنتهي الجمعة.",
+     "options": [
+      "Tenga",
+      "Tiene",
+      "Tener"
+     ],
+     "explain_ar": "الأمر مع usted من tener ← tenga."
+    },
+    {
+     "type": "match",
+     "items": [
+      "no_dude_en",
+      "el_recordatorio",
+      "el_justificante",
+      "en_caso_de_que"
+     ]
+    },
+    {
+     "type": "type_es",
+     "item": "el_recordatorio"
+    },
+    {
+     "type": "type_es",
+     "item": "ignorar"
+    },
+    {
+     "type": "order",
+     "es": "No dude en ponerse en contacto con nosotros.",
+     "ar": "لا تتردّد في التواصل معنا."
+    },
+    {
+     "type": "dictation",
+     "es": "Este correo es solo un recordatorio. La factura venció el lunes.",
+     "ar": "هذا البريد مجرد تذكير. حلّ أجل الفاتورة يوم الاثنين."
+    },
+    {
+     "type": "choice",
+     "prompt_ar": "ماذا يفعل العميل إذا كان قد دفع بالفعل؟",
+     "choices": [
+      "يرسل الإيصال ويتجاهل التذكير",
+      "يدفع مرة أخرى",
+      "يتصل بالبنك"
+     ],
+     "answer": 0,
+     "skill": "reading",
+     "choices_es": false,
+     "prompt_es": "¿Qué debe hacer el cliente si ya ha pagado?",
+     "stimulus_es": "«Estimado cliente: le recordamos que la factura 87 venció el día 10. En caso de que ya haya pagado, envíenos el justificante e ignore este recordatorio. Gracias.»"
+    },
+    {
+     "type": "choice",
+     "prompt_ar": "استمع: ماذا يطلب المتكلّم؟",
+     "choices": [
+      "إيصال الدفع",
+      "عرض السعر",
+      "موعداً جديداً"
+     ],
+     "answer": 0,
+     "skill": "listening",
+     "choices_es": false,
+     "prompt_es": "¿Qué pide la persona que habla?",
+     "audio_es": "Envíeme el justificante de pago, por favor."
+    },
+    {
+     "type": "respond",
+     "prompt_ar": "اكتب لعميل (usted): «لا تتردّد في الاتصال بي».",
+     "accepted": [
+      "No dude en llamarme.",
+      "No dude en llamarme por teléfono."
+     ],
+     "audio_es": "No dude en llamarme."
+    },
+    {
+     "type": "speak",
+     "es": "Tenga en cuenta que la factura vence mañana. No dude en llamarme.",
+     "ar": "ضع في اعتبارك أن الفاتورة تستحق غداً. لا تتردّد في الاتصال بي."
+    }
+   ]
+  },
+  {
+   "id": "b1_u4_l6",
+   "title_ar": "قراءة واستماع: سلسلة بريد كاملة",
+   "title_es": "Lectura y escucha: una cadena de correos",
+   "objectives_ar": [
+    "فهم سلسلة رسائل بين مورّد وعميل",
+    "متابعة مكالمة من اثنتي عشرة جملة",
+    "كتابة ردّ يغلق الموضوع"
+   ],
+   "prerequisites": [
+    "b1_u4_l5"
+   ],
+   "minutes": 25,
+   "work_relevance_ar": "تتبّع ما اتُّفق عليه عبر عدة رسائل.",
+   "source": "original-v1",
+   "grammar": [
+    "g_b1_email_chain"
+   ],
+   "items": [
+    {
+     "id": "atentamente",
+     "es": "atentamente",
+     "ar": "مع خالص الاحترام (في ختام البريد)",
+     "en": "sincerely",
+     "pos": "تعبير",
+     "examples": [
+      {
+       "es": "Atentamente, Ana Gil.",
+       "ar": "مع خالص الاحترام، آنا خيل."
+      }
+     ],
+     "note_ar": "ختام رسمي، أكثر رسمية من Un saludo.",
+     "work": true
+    },
+    {
+     "id": "en_relacion_con",
+     "es": "en relación con…",
+     "ar": "بخصوص… / فيما يتعلق بـ…",
+     "en": "regarding",
+     "pos": "تعبير",
+     "examples": [
+      {
+       "es": "En relación con su pedido, tenemos buenas noticias.",
+       "ar": "بخصوص طلبك، لدينا أخبار جيدة."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "le_agradezco",
+     "es": "le agradezco…",
+     "ar": "أشكرك على…",
+     "en": "I thank you for",
+     "pos": "تعبير",
+     "examples": [
+      {
+       "es": "Le agradezco su paciencia.",
+       "ar": "أشكرك على صبرك."
+      }
+     ],
+     "note_ar": "agradecer بلا por: agradezco su ayuda.",
+     "work": true
+    },
+    {
+     "id": "la_instalacion",
+     "es": "la instalación",
+     "ar": "التركيب / التثبيت",
+     "en": "installation",
+     "pos": "اسم",
+     "examples": [
+      {
+       "es": "La instalación dura tres horas.",
+       "ar": "التركيب يستغرق ثلاث ساعات."
+      },
+      {
+       "es": "El equipo técnico hace la instalación el lunes por la mañana.",
+       "ar": "الفريق الفني يقوم بالتركيب صباح الاثنين."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "la_firma",
+     "es": "la firma",
+     "ar": "التوقيع",
+     "en": "signature",
+     "pos": "اسم",
+     "examples": [
+      {
+       "es": "Solo falta su firma.",
+       "ar": "لا ينقص سوى توقيعك."
+      }
+     ],
+     "connections": [
+      {
+       "type": "false_friend",
+       "ar": "ليست firm (شركة)؛ الشركة = la empresa."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "faltar",
+     "es": "faltar",
+     "ar": "ينقص / يتبقّى",
+     "en": "to be missing",
+     "pos": "فعل",
+     "examples": [
+      {
+       "es": "Faltan dos documentos.",
+       "ar": "ينقص مستندان."
+      },
+      {
+       "es": "¿Qué falta para empezar?",
+       "ar": "ماذا ينقص لكي نبدأ؟"
+      }
+     ],
+     "note_ar": "مثل gustar: falta / faltan حسب الشيء.",
+     "work": true
+    },
+    {
+     "id": "definitivo",
+     "es": "definitivo",
+     "ar": "نهائي",
+     "en": "final, definitive",
+     "pos": "صفة",
+     "examples": [
+      {
+       "es": "Esta es la versión definitiva del contrato.",
+       "ar": "هذه هي النسخة النهائية من العقد."
+      }
+     ],
+     "alt": [
+      "definitiva"
+     ],
+     "work": true
+    }
+   ],
+   "activities": [
+    {
+     "type": "teach",
+     "item": "atentamente"
+    },
+    {
+     "type": "teach",
+     "item": "en_relacion_con"
+    },
+    {
+     "type": "mcq_meaning",
+     "item": "atentamente"
+    },
+    {
+     "type": "listen_choose",
+     "item": "en_relacion_con"
+    },
+    {
+     "type": "note",
+     "title_ar": "من الرسالة إلى الإغلاق",
+     "body_ar": "الاستلام ← التعديل ← التأكيد ← الخطوة التالية\nHe recibido… ← Hemos hecho… ← Le confirmo… ← En cuanto…",
+     "examples": [
+      {
+       "es": "Le agradezco su respuesta.",
+       "ar": "أشكرك على ردّك."
+      }
+     ]
+    },
+    {
+     "type": "teach",
+     "item": "le_agradezco"
+    },
+    {
+     "type": "teach",
+     "item": "la_instalacion"
+    },
+    {
+     "type": "teach",
+     "item": "la_firma"
+    },
+    {
+     "type": "mcq_reverse",
+     "item": "le_agradezco"
+    },
+    {
+     "type": "listen_pick_es",
+     "item": "la_instalacion"
+    },
+    {
+     "type": "mcq_meaning",
+     "item": "la_firma"
+    },
+    {
+     "type": "teach",
+     "item": "faltar"
+    },
+    {
+     "type": "teach",
+     "item": "definitivo"
+    },
+    {
+     "type": "mcq_meaning",
+     "item": "definitivo"
+    },
+    {
+     "type": "listen_choose",
+     "item": "faltar"
+    },
+    {
+     "type": "listen_pick_es",
+     "item": "le_agradezco"
+    },
+    {
+     "type": "choice",
+     "prompt_ar": "اقرأ الرسائل: ما التعديلات التي تطلبها لاورا؟",
+     "choices": [
+      "تركيب قبل يوم ٢٠ وسنتا دعم",
+      "سعر أقل وتركيب أسرع",
+      "سنة دعم وخصم"
+     ],
+     "answer": 0,
+     "skill": "reading",
+     "choices_es": false,
+     "prompt_es": "¿Qué cambios pide Laura?",
+     "stimulus_es": "Correo 1. De: Laura Vega. «Buenos días, señor Ruiz: he recibido su oferta y la he revisado con mi equipo. Nos interesa, pero necesitamos dos cambios. En primer lugar, la instalación debería ser antes del día 20. En segundo lugar, nos gustaría tener dos años de soporte en lugar de uno. ¿Sería posible? Un saludo, Laura Vega.» Correo 2. De: Pablo Ruiz. «Estimada señora Vega: le agradezco su respuesta. En relación con la fecha, no hay problema: la instalación está prevista para el día 18. El segundo año de soporte cuesta trescientos euros más. Le adjunto la oferta definitiva para que la revise. En cuanto recibamos su firma, le enviaremos la confirmación. Atentamente, Pablo Ruiz.» Correo 3. De: Laura Vega. «Estimado señor Ruiz: me parece bien el precio. Le envío el contrato con mi firma. Quedo a la espera de su confirmación. Un saludo.»"
+    },
+    {
+     "type": "choice",
+     "prompt_ar": "متى سيكون التركيب؟",
+     "choices": [
+      "يوم ١٨",
+      "يوم ٢٠",
+      "بعد شهر"
+     ],
+     "answer": 0,
+     "skill": "reading",
+     "choices_es": false,
+     "prompt_es": "¿Cuándo será la instalación?",
+     "stimulus_es": "Correo 1. De: Laura Vega. «Buenos días, señor Ruiz: he recibido su oferta y la he revisado con mi equipo. Nos interesa, pero necesitamos dos cambios. En primer lugar, la instalación debería ser antes del día 20. En segundo lugar, nos gustaría tener dos años de soporte en lugar de uno. ¿Sería posible? Un saludo, Laura Vega.» Correo 2. De: Pablo Ruiz. «Estimada señora Vega: le agradezco su respuesta. En relación con la fecha, no hay problema: la instalación está prevista para el día 18. El segundo año de soporte cuesta trescientos euros más. Le adjunto la oferta definitiva para que la revise. En cuanto recibamos su firma, le enviaremos la confirmación. Atentamente, Pablo Ruiz.» Correo 3. De: Laura Vega. «Estimado señor Ruiz: me parece bien el precio. Le envío el contrato con mi firma. Quedo a la espera de su confirmación. Un saludo.»"
+    },
+    {
+     "type": "choice",
+     "prompt_ar": "كم تكلفة سنة الدعم الثانية؟",
+     "choices": [
+      "ثلاثمئة يورو إضافية",
+      "بلا تكلفة",
+      "ثلاثة آلاف يورو"
+     ],
+     "answer": 0,
+     "skill": "reading",
+     "choices_es": false,
+     "prompt_es": "¿Cuánto cuesta el segundo año de soporte?",
+     "stimulus_es": "Correo 1. De: Laura Vega. «Buenos días, señor Ruiz: he recibido su oferta y la he revisado con mi equipo. Nos interesa, pero necesitamos dos cambios. En primer lugar, la instalación debería ser antes del día 20. En segundo lugar, nos gustaría tener dos años de soporte en lugar de uno. ¿Sería posible? Un saludo, Laura Vega.» Correo 2. De: Pablo Ruiz. «Estimada señora Vega: le agradezco su respuesta. En relación con la fecha, no hay problema: la instalación está prevista para el día 18. El segundo año de soporte cuesta trescientos euros más. Le adjunto la oferta definitiva para que la revise. En cuanto recibamos su firma, le enviaremos la confirmación. Atentamente, Pablo Ruiz.» Correo 3. De: Laura Vega. «Estimado señor Ruiz: me parece bien el precio. Le envío el contrato con mi firma. Quedo a la espera de su confirmación. Un saludo.»"
+    },
+    {
+     "type": "choice",
+     "prompt_ar": "ماذا يتبقّى بعد الرسالة الثالثة؟",
+     "choices": [
+      "أن يرسل بابلو التأكيد",
+      "أن توقّع لاورا",
+      "أن يغيّر بابلو السعر"
+     ],
+     "answer": 0,
+     "skill": "reading",
+     "choices_es": false,
+     "prompt_es": "¿Qué falta después del correo 3?",
+     "stimulus_es": "Correo 1. De: Laura Vega. «Buenos días, señor Ruiz: he recibido su oferta y la he revisado con mi equipo. Nos interesa, pero necesitamos dos cambios. En primer lugar, la instalación debería ser antes del día 20. En segundo lugar, nos gustaría tener dos años de soporte en lugar de uno. ¿Sería posible? Un saludo, Laura Vega.» Correo 2. De: Pablo Ruiz. «Estimada señora Vega: le agradezco su respuesta. En relación con la fecha, no hay problema: la instalación está prevista para el día 18. El segundo año de soporte cuesta trescientos euros más. Le adjunto la oferta definitiva para que la revise. En cuanto recibamos su firma, le enviaremos la confirmación. Atentamente, Pablo Ruiz.» Correo 3. De: Laura Vega. «Estimado señor Ruiz: me parece bien el precio. Le envío el contrato con mi firma. Quedo a la espera de su confirmación. Un saludo.»"
+    },
+    {
+     "type": "choice",
+     "prompt_ar": "اختر الصيغة الصحيحة:",
+     "choices": [
+      "recibamos",
+      "recibimos",
+      "recibiremos"
+     ],
+     "answer": 0,
+     "skill": "grammar",
+     "choices_es": true,
+     "stimulus_es": "En cuanto ___ su firma, le enviaremos la confirmación.",
+     "explain_ar": "en cuanto + حدث قادم ← subjuntivo: recibamos."
+    },
+    {
+     "type": "fill",
+     "es": "Le adjunto la oferta para que la ___.",
+     "answer": "revise",
+     "ar": "أرفق لك العرض لكي تراجعه.",
+     "options": [
+      "revise",
+      "revisa",
+      "revisar"
+     ],
+     "explain_ar": "para que ← subjuntivo: revise."
+    },
+    {
+     "type": "match",
+     "items": [
+      "en_relacion_con",
+      "la_instalacion",
+      "la_firma",
+      "definitivo"
+     ]
+    },
+    {
+     "type": "type_es",
+     "item": "faltar"
+    },
+    {
+     "type": "type_es",
+     "item": "definitivo"
+    },
+    {
+     "type": "order",
+     "es": "Le agradezco su paciencia y su confianza.",
+     "ar": "أشكرك على صبرك وثقتك."
+    },
+    {
+     "type": "dictation",
+     "es": "En relación con su pedido, solo falta la firma.",
+     "ar": "بخصوص طلبك، لا ينقص سوى التوقيع."
+    },
+    {
+     "type": "choice",
+     "prompt_ar": "استمع: ماذا ينقص؟",
+     "choices": [
+      "توقيع المدير",
+      "رقم الفاتورة",
+      "تاريخ التركيب"
+     ],
+     "answer": 0,
+     "skill": "listening",
+     "choices_es": false,
+     "prompt_es": "¿Qué falta?",
+     "audio_es": "He recibido el contrato, pero falta la firma del director."
+    },
+    {
+     "type": "choice",
+     "prompt_ar": "استمع: على ماذا تشكره الشركة؟",
+     "choices": [
+      "على ردّه",
+      "على الدفع",
+      "على الزيارة"
+     ],
+     "answer": 0,
+     "skill": "listening",
+     "choices_es": false,
+     "prompt_es": "¿Qué le agradece la empresa?",
+     "audio_es": "Le agradezco su respuesta. Esta es la versión definitiva."
+    },
+    {
+     "type": "respond",
+     "prompt_ar": "اكتب لعميل (usted): «أشكرك على ردّك».",
+     "accepted": [
+      "Le agradezco su respuesta.",
+      "Le agradezco mucho su respuesta."
+     ],
+     "audio_es": "Le agradezco su respuesta."
+    },
+    {
+     "type": "speak",
+     "es": "En relación con su correo, le confirmo que la instalación será el lunes.",
+     "ar": "بخصوص بريدك، أؤكد لك أن التركيب سيكون يوم الاثنين."
+    }
+   ]
+  }
+ ]
+}
