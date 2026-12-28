@@ -1,5 +1,5 @@
 {
- "version": "1.20.0",
+ "version": "1.23.0",
  "sources": [
   {
    "id": "original-v1",
@@ -14,14 +14,16 @@
   "dialogues/a1.json",
   "dialogues/a2.json",
   "dialogues/b1.json",
-  "dialogues/b2.json"
+  "dialogues/b2.json",
+  "dialogues/c1.json"
  ],
  "assessment_files": [
   "assessments/pre_a1.json",
   "assessments/a1.json",
   "assessments/a2.json",
   "assessments/b1.json",
-  "assessments/b2.json"
+  "assessments/b2.json",
+  "assessments/c1.json"
  ],
  "verb_file": "verbs.json",
  "levels": [
@@ -362,29 +364,35 @@
     {
      "id": "c1_u1",
      "title_ar": "الإقناع والمحاجّة",
-     "description_ar": "البنى المعقّدة والأسلوب الرسمي.",
+     "description_ar": "الإقناع المنظّم: التنازل البلاغي، الشرط المستحيل في الماضي، إبراز الفكرة، تفنيد الحجج، والتخفيف الدقيق للأحكام، مع مقال رأي ومناظرة مسموعة.",
      "objectives_ar": [
-      "بناء حجة مقنعة ومتماسكة"
+      "بناء حجة مقنعة ومنظّمة",
+      "تفنيد حجة مضادة باحترام",
+      "التعبير عن درجات اليقين"
      ],
-     "status": "planned"
+     "status": "available"
     },
     {
      "id": "c1_u2",
      "title_ar": "الكتابة المهنية الدقيقة",
-     "description_ar": "التقارير والمقترحات والأسلوب.",
+     "description_ar": "الكتابة الدقيقة: التسمية بدل الفعل، الروابط الرسمية، التحفّظ والمبني للمجهول، مقترح عمل كامل، والجمل التشاركية وcuyo، مع قراءة تقرير تنفيذي.",
      "objectives_ar": [
-      "كتابة مقترح أعمال متكامل"
+      "كتابة نص مهني متماسك",
+      "صياغة مقترح عمل",
+      "مراجعة النص وتكثيفه"
      ],
-     "status": "planned"
+     "status": "available"
     },
     {
      "id": "c1_u3",
      "title_ar": "الاستماع المتقدم واللهجات",
-     "description_ar": "تنوّع اللهجات والسرعة الطبيعية.",
+     "description_ar": "فهم المتحدثين الأصليين: السرعة والحذف في الكلام، فروق إسبانيا وأمريكا اللاتينية، vos، حشو الكلام، التعابير المهنية العامية، وحوار متعدد الأطراف، ثم اختبار مستوى C1.",
      "objectives_ar": [
-      "متابعة نقاش سريع متعدد الأطراف"
+      "فهم كلام طبيعي سريع",
+      "التعرّف على فروق اللهجات ومفرداتها",
+      "متابعة حوار متعدد الأطراف"
      ],
-     "status": "planned"
+     "status": "available"
     }
    ],
    "requires_pass": "lvl_b2"
@@ -419,7 +427,8 @@
      ],
      "status": "planned"
     }
-   ]
+   ],
+   "requires_pass": "lvl_c1"
   }
  ]
 }

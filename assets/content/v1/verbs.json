@@ -7476,6 +7476,1577 @@
    "lessons": [
     "b2_u5_l6"
    ]
+  },
+  {
+   "id": "persuadir",
+   "infinitive": "persuadir",
+   "ar": "يُقنع",
+   "regular": true,
+   "present": {
+    "yo": "persuado",
+    "tu": "persuades",
+    "el": "persuade",
+    "nosotros": "persuadimos",
+    "vosotros": "persuadís",
+    "ellos": "persuaden"
+   },
+   "preterite": {
+    "yo": "persuadí",
+    "tu": "persuadiste",
+    "el": "persuadió",
+    "nosotros": "persuadimos",
+    "vosotros": "persuadisteis",
+    "ellos": "persuadieron"
+   },
+   "imperfect": {
+    "yo": "persuadía",
+    "tu": "persuadías",
+    "el": "persuadía",
+    "nosotros": "persuadíamos",
+    "vosotros": "persuadíais",
+    "ellos": "persuadían"
+   },
+   "conditional": {
+    "yo": "persuadiría",
+    "tu": "persuadirías",
+    "el": "persuadiría",
+    "nosotros": "persuadiríamos",
+    "vosotros": "persuadiríais",
+    "ellos": "persuadirían"
+   },
+   "subjunctive": {
+    "yo": "persuada",
+    "tu": "persuadas",
+    "el": "persuada",
+    "nosotros": "persuadamos",
+    "vosotros": "persuadáis",
+    "ellos": "persuadan"
+   },
+   "examples": [
+    {
+     "es": "Me persuadió de aceptar.",
+     "ar": "أقنعني بالقبول."
+    }
+   ],
+   "lessons": [
+    "c1_u1_l1"
+   ]
+  },
+  {
+   "id": "insistir",
+   "infinitive": "insistir",
+   "ar": "يصرّ",
+   "regular": true,
+   "present": {
+    "yo": "insisto",
+    "tu": "insistes",
+    "el": "insiste",
+    "nosotros": "insistimos",
+    "vosotros": "insistís",
+    "ellos": "insisten"
+   },
+   "preterite": {
+    "yo": "insistí",
+    "tu": "insististe",
+    "el": "insistió",
+    "nosotros": "insistimos",
+    "vosotros": "insististeis",
+    "ellos": "insistieron"
+   },
+   "imperfect": {
+    "yo": "insistía",
+    "tu": "insistías",
+    "el": "insistía",
+    "nosotros": "insistíamos",
+    "vosotros": "insistíais",
+    "ellos": "insistían"
+   },
+   "conditional": {
+    "yo": "insistiría",
+    "tu": "insistirías",
+    "el": "insistiría",
+    "nosotros": "insistiríamos",
+    "vosotros": "insistiríais",
+    "ellos": "insistirían"
+   },
+   "subjunctive": {
+    "yo": "insista",
+    "tu": "insistas",
+    "el": "insista",
+    "nosotros": "insistamos",
+    "vosotros": "insistáis",
+    "ellos": "insistan"
+   },
+   "note_ar": "insistir en.",
+   "examples": [
+    {
+     "es": "Insisten en verlo.",
+     "ar": "يصرّون على رؤيته."
+    }
+   ],
+   "lessons": [
+    "c1_u1_l1"
+   ]
+  },
+  {
+   "id": "arrepentir",
+   "infinitive": "arrepentir",
+   "ar": "(se) يندم",
+   "regular": false,
+   "present": {
+    "yo": "arrepiento",
+    "tu": "arrepientes",
+    "el": "arrepiente",
+    "nosotros": "arrepentimos",
+    "vosotros": "arrepentís",
+    "ellos": "arrepienten"
+   },
+   "preterite": {
+    "yo": "arrepentí",
+    "tu": "arrepentiste",
+    "el": "arrepintió",
+    "nosotros": "arrepentimos",
+    "vosotros": "arrepentisteis",
+    "ellos": "arrepintieron"
+   },
+   "imperfect": {
+    "yo": "arrepentía",
+    "tu": "arrepentías",
+    "el": "arrepentía",
+    "nosotros": "arrepentíamos",
+    "vosotros": "arrepentíais",
+    "ellos": "arrepentían"
+   },
+   "conditional": {
+    "yo": "arrepentiría",
+    "tu": "arrepentirías",
+    "el": "arrepentiría",
+    "nosotros": "arrepentiríamos",
+    "vosotros": "arrepentiríais",
+    "ellos": "arrepentirían"
+   },
+   "subjunctive": {
+    "yo": "arrepienta",
+    "tu": "arrepientas",
+    "el": "arrepienta",
+    "nosotros": "arrepintamos",
+    "vosotros": "arrepintáis",
+    "ellos": "arrepientan"
+   },
+   "imperfect_regular": true,
+   "conditional_regular": true,
+   "note_ar": "يُستعمل دائماً مع الضمير: arrepentirse. والماضي: se arrepintió.",
+   "examples": [
+    {
+     "es": "No me arrepiento.",
+     "ar": "لا أندم."
+    }
+   ],
+   "lessons": [
+    "c1_u1_l2"
+   ]
+  },
+  {
+   "id": "prever",
+   "infinitive": "prever",
+   "ar": "يتوقّع",
+   "regular": false,
+   "present": {
+    "yo": "preveo",
+    "tu": "prevés",
+    "el": "prevé",
+    "nosotros": "prevemos",
+    "vosotros": "prevéis",
+    "ellos": "prevén"
+   },
+   "preterite": {
+    "yo": "preví",
+    "tu": "previste",
+    "el": "previó",
+    "nosotros": "previmos",
+    "vosotros": "previsteis",
+    "ellos": "previeron"
+   },
+   "imperfect": {
+    "yo": "prevía",
+    "tu": "prevías",
+    "el": "prevía",
+    "nosotros": "prevíamos",
+    "vosotros": "prevíais",
+    "ellos": "prevían"
+   },
+   "conditional": {
+    "yo": "prevería",
+    "tu": "preverías",
+    "el": "prevería",
+    "nosotros": "preveríamos",
+    "vosotros": "preveríais",
+    "ellos": "preverían"
+   },
+   "subjunctive": {
+    "yo": "prevea",
+    "tu": "preveas",
+    "el": "prevea",
+    "nosotros": "preveamos",
+    "vosotros": "preveáis",
+    "ellos": "prevean"
+   },
+   "preterite_regular": true,
+   "imperfect_regular": true,
+   "conditional_regular": true,
+   "note_ar": "مثل ver؛ والـ participio: previsto.",
+   "examples": [
+    {
+     "es": "No lo habíamos previsto.",
+     "ar": "لم نكن قد توقّعنا ذلك."
+    }
+   ],
+   "lessons": [
+    "c1_u1_l2"
+   ]
+  },
+  {
+   "id": "subrayar",
+   "infinitive": "subrayar",
+   "ar": "يشدّد على",
+   "regular": true,
+   "present": {
+    "yo": "subrayo",
+    "tu": "subrayas",
+    "el": "subraya",
+    "nosotros": "subrayamos",
+    "vosotros": "subrayáis",
+    "ellos": "subrayan"
+   },
+   "preterite": {
+    "yo": "subrayé",
+    "tu": "subrayaste",
+    "el": "subrayó",
+    "nosotros": "subrayamos",
+    "vosotros": "subrayasteis",
+    "ellos": "subrayaron"
+   },
+   "imperfect": {
+    "yo": "subrayaba",
+    "tu": "subrayabas",
+    "el": "subrayaba",
+    "nosotros": "subrayábamos",
+    "vosotros": "subrayabais",
+    "ellos": "subrayaban"
+   },
+   "conditional": {
+    "yo": "subrayaría",
+    "tu": "subrayarías",
+    "el": "subrayaría",
+    "nosotros": "subrayaríamos",
+    "vosotros": "subrayaríais",
+    "ellos": "subrayarían"
+   },
+   "subjunctive": {
+    "yo": "subraye",
+    "tu": "subrayes",
+    "el": "subraye",
+    "nosotros": "subrayemos",
+    "vosotros": "subrayéis",
+    "ellos": "subrayen"
+   },
+   "examples": [
+    {
+     "es": "Subrayó la importancia del plazo.",
+     "ar": "شدّد على أهمية المهلة."
+    }
+   ],
+   "lessons": [
+    "c1_u1_l3"
+   ]
+  },
+  {
+   "id": "demostrar",
+   "infinitive": "demostrar",
+   "ar": "يُثبت",
+   "regular": false,
+   "present": {
+    "yo": "demuestro",
+    "tu": "demuestras",
+    "el": "demuestra",
+    "nosotros": "demostramos",
+    "vosotros": "demostráis",
+    "ellos": "demuestran"
+   },
+   "preterite": {
+    "yo": "demostré",
+    "tu": "demostraste",
+    "el": "demostró",
+    "nosotros": "demostramos",
+    "vosotros": "demostrasteis",
+    "ellos": "demostraron"
+   },
+   "imperfect": {
+    "yo": "demostraba",
+    "tu": "demostrabas",
+    "el": "demostraba",
+    "nosotros": "demostrábamos",
+    "vosotros": "demostrabais",
+    "ellos": "demostraban"
+   },
+   "conditional": {
+    "yo": "demostraría",
+    "tu": "demostrarías",
+    "el": "demostraría",
+    "nosotros": "demostraríamos",
+    "vosotros": "demostraríais",
+    "ellos": "demostrarían"
+   },
+   "subjunctive": {
+    "yo": "demuestre",
+    "tu": "demuestres",
+    "el": "demuestre",
+    "nosotros": "demostremos",
+    "vosotros": "demostréis",
+    "ellos": "demuestren"
+   },
+   "preterite_regular": true,
+   "imperfect_regular": true,
+   "conditional_regular": true,
+   "note_ar": "o ← ue: demuestro.",
+   "examples": [
+    {
+     "es": "Los datos lo demuestran.",
+     "ar": "البيانات تثبت ذلك."
+    }
+   ],
+   "lessons": [
+    "c1_u1_l4"
+   ]
+  },
+  {
+   "id": "carecer",
+   "infinitive": "carecer",
+   "ar": "يفتقر إلى",
+   "regular": false,
+   "present": {
+    "yo": "carezco",
+    "tu": "careces",
+    "el": "carece",
+    "nosotros": "carecemos",
+    "vosotros": "carecéis",
+    "ellos": "carecen"
+   },
+   "preterite": {
+    "yo": "carecí",
+    "tu": "careciste",
+    "el": "careció",
+    "nosotros": "carecimos",
+    "vosotros": "carecisteis",
+    "ellos": "carecieron"
+   },
+   "imperfect": {
+    "yo": "carecía",
+    "tu": "carecías",
+    "el": "carecía",
+    "nosotros": "carecíamos",
+    "vosotros": "carecíais",
+    "ellos": "carecían"
+   },
+   "conditional": {
+    "yo": "carecería",
+    "tu": "carecerías",
+    "el": "carecería",
+    "nosotros": "careceríamos",
+    "vosotros": "careceríais",
+    "ellos": "carecerían"
+   },
+   "subjunctive": {
+    "yo": "carezca",
+    "tu": "carezcas",
+    "el": "carezca",
+    "nosotros": "carezcamos",
+    "vosotros": "carezcáis",
+    "ellos": "carezcan"
+   },
+   "preterite_regular": true,
+   "imperfect_regular": true,
+   "conditional_regular": true,
+   "note_ar": "carecer de.",
+   "examples": [
+    {
+     "es": "Carece de sentido.",
+     "ar": "يفتقر إلى المعنى."
+    }
+   ],
+   "lessons": [
+    "c1_u1_l4"
+   ]
+  },
+  {
+   "id": "tender",
+   "infinitive": "tender",
+   "ar": "يميل إلى",
+   "regular": false,
+   "present": {
+    "yo": "tiendo",
+    "tu": "tiendes",
+    "el": "tiende",
+    "nosotros": "tendemos",
+    "vosotros": "tendéis",
+    "ellos": "tienden"
+   },
+   "preterite": {
+    "yo": "tendí",
+    "tu": "tendiste",
+    "el": "tendió",
+    "nosotros": "tendimos",
+    "vosotros": "tendisteis",
+    "ellos": "tendieron"
+   },
+   "imperfect": {
+    "yo": "tendía",
+    "tu": "tendías",
+    "el": "tendía",
+    "nosotros": "tendíamos",
+    "vosotros": "tendíais",
+    "ellos": "tendían"
+   },
+   "conditional": {
+    "yo": "tendería",
+    "tu": "tenderías",
+    "el": "tendería",
+    "nosotros": "tenderíamos",
+    "vosotros": "tenderíais",
+    "ellos": "tenderían"
+   },
+   "subjunctive": {
+    "yo": "tienda",
+    "tu": "tiendas",
+    "el": "tienda",
+    "nosotros": "tendamos",
+    "vosotros": "tendáis",
+    "ellos": "tiendan"
+   },
+   "preterite_regular": true,
+   "imperfect_regular": true,
+   "conditional_regular": true,
+   "note_ar": "tender a.",
+   "examples": [
+    {
+     "es": "Los precios tienden a subir.",
+     "ar": "تميل الأسعار إلى الارتفاع."
+    }
+   ],
+   "lessons": [
+    "c1_u1_l5"
+   ]
+  },
+  {
+   "id": "sostener",
+   "infinitive": "sostener",
+   "ar": "يرى / يدعم",
+   "regular": false,
+   "present": {
+    "yo": "sostengo",
+    "tu": "sostienes",
+    "el": "sostiene",
+    "nosotros": "sostenemos",
+    "vosotros": "sostenéis",
+    "ellos": "sostienen"
+   },
+   "preterite": {
+    "yo": "sostuve",
+    "tu": "sostuviste",
+    "el": "sostuvo",
+    "nosotros": "sostuvimos",
+    "vosotros": "sostuvisteis",
+    "ellos": "sostuvieron"
+   },
+   "imperfect": {
+    "yo": "sostenía",
+    "tu": "sostenías",
+    "el": "sostenía",
+    "nosotros": "sosteníamos",
+    "vosotros": "sosteníais",
+    "ellos": "sostenían"
+   },
+   "conditional": {
+    "yo": "sostendría",
+    "tu": "sostendrías",
+    "el": "sostendría",
+    "nosotros": "sostendríamos",
+    "vosotros": "sostendríais",
+    "ellos": "sostendrían"
+   },
+   "subjunctive": {
+    "yo": "sostenga",
+    "tu": "sostengas",
+    "el": "sostenga",
+    "nosotros": "sostengamos",
+    "vosotros": "sostengáis",
+    "ellos": "sostengan"
+   },
+   "imperfect_regular": true,
+   "note_ar": "مثل tener: sostengo, sostuvo.",
+   "examples": [
+    {
+     "es": "Sostiene que es posible.",
+     "ar": "يرى أن ذلك ممكن."
+    }
+   ],
+   "lessons": [
+    "c1_u1_l6"
+   ]
+  },
+  {
+   "id": "cuestionar",
+   "infinitive": "cuestionar",
+   "ar": "يشكّك في",
+   "regular": true,
+   "present": {
+    "yo": "cuestiono",
+    "tu": "cuestionas",
+    "el": "cuestiona",
+    "nosotros": "cuestionamos",
+    "vosotros": "cuestionáis",
+    "ellos": "cuestionan"
+   },
+   "preterite": {
+    "yo": "cuestioné",
+    "tu": "cuestionaste",
+    "el": "cuestionó",
+    "nosotros": "cuestionamos",
+    "vosotros": "cuestionasteis",
+    "ellos": "cuestionaron"
+   },
+   "imperfect": {
+    "yo": "cuestionaba",
+    "tu": "cuestionabas",
+    "el": "cuestionaba",
+    "nosotros": "cuestionábamos",
+    "vosotros": "cuestionabais",
+    "ellos": "cuestionaban"
+   },
+   "conditional": {
+    "yo": "cuestionaría",
+    "tu": "cuestionarías",
+    "el": "cuestionaría",
+    "nosotros": "cuestionaríamos",
+    "vosotros": "cuestionaríais",
+    "ellos": "cuestionarían"
+   },
+   "subjunctive": {
+    "yo": "cuestione",
+    "tu": "cuestiones",
+    "el": "cuestione",
+    "nosotros": "cuestionemos",
+    "vosotros": "cuestionéis",
+    "ellos": "cuestionen"
+   },
+   "examples": [
+    {
+     "es": "Cuestionaron los datos.",
+     "ar": "شكّكوا في البيانات."
+    }
+   ],
+   "lessons": [
+    "c1_u1_l6"
+   ]
+  },
+  {
+   "id": "llevar",
+   "infinitive": "llevar",
+   "ar": "يحمل / يأخذ",
+   "regular": true,
+   "present": {
+    "yo": "llevo",
+    "tu": "llevas",
+    "el": "lleva",
+    "nosotros": "llevamos",
+    "vosotros": "lleváis",
+    "ellos": "llevan"
+   },
+   "preterite": {
+    "yo": "llevé",
+    "tu": "llevaste",
+    "el": "llevó",
+    "nosotros": "llevamos",
+    "vosotros": "llevasteis",
+    "ellos": "llevaron"
+   },
+   "imperfect": {
+    "yo": "llevaba",
+    "tu": "llevabas",
+    "el": "llevaba",
+    "nosotros": "llevábamos",
+    "vosotros": "llevabais",
+    "ellos": "llevaban"
+   },
+   "conditional": {
+    "yo": "llevaría",
+    "tu": "llevarías",
+    "el": "llevaría",
+    "nosotros": "llevaríamos",
+    "vosotros": "llevaríais",
+    "ellos": "llevarían"
+   },
+   "subjunctive": {
+    "yo": "lleve",
+    "tu": "lleves",
+    "el": "lleve",
+    "nosotros": "llevemos",
+    "vosotros": "llevéis",
+    "ellos": "lleven"
+   },
+   "note_ar": "llevar a cabo = ينفّذ.",
+   "examples": [
+    {
+     "es": "Se llevará a cabo en mayo.",
+     "ar": "سيُنفَّذ في مايو."
+    }
+   ],
+   "lessons": [
+    "c1_u2_l1"
+   ]
+  },
+  {
+   "id": "apuntar",
+   "infinitive": "apuntar",
+   "ar": "يشير / يدوّن",
+   "regular": true,
+   "present": {
+    "yo": "apunto",
+    "tu": "apuntas",
+    "el": "apunta",
+    "nosotros": "apuntamos",
+    "vosotros": "apuntáis",
+    "ellos": "apuntan"
+   },
+   "preterite": {
+    "yo": "apunté",
+    "tu": "apuntaste",
+    "el": "apuntó",
+    "nosotros": "apuntamos",
+    "vosotros": "apuntasteis",
+    "ellos": "apuntaron"
+   },
+   "imperfect": {
+    "yo": "apuntaba",
+    "tu": "apuntabas",
+    "el": "apuntaba",
+    "nosotros": "apuntábamos",
+    "vosotros": "apuntabais",
+    "ellos": "apuntaban"
+   },
+   "conditional": {
+    "yo": "apuntaría",
+    "tu": "apuntarías",
+    "el": "apuntaría",
+    "nosotros": "apuntaríamos",
+    "vosotros": "apuntaríais",
+    "ellos": "apuntarían"
+   },
+   "subjunctive": {
+    "yo": "apunte",
+    "tu": "apuntes",
+    "el": "apunte",
+    "nosotros": "apuntemos",
+    "vosotros": "apuntéis",
+    "ellos": "apunten"
+   },
+   "examples": [
+    {
+     "es": "Todo apunta a un error.",
+     "ar": "كل شيء يشير إلى خطأ."
+    }
+   ],
+   "lessons": [
+    "c1_u2_l3"
+   ]
+  },
+  {
+   "id": "sugerir",
+   "infinitive": "sugerir",
+   "ar": "يقترح",
+   "regular": false,
+   "present": {
+    "yo": "sugiero",
+    "tu": "sugieres",
+    "el": "sugiere",
+    "nosotros": "sugerimos",
+    "vosotros": "sugerís",
+    "ellos": "sugieren"
+   },
+   "preterite": {
+    "yo": "sugerí",
+    "tu": "sugeriste",
+    "el": "sugirió",
+    "nosotros": "sugerimos",
+    "vosotros": "sugeristeis",
+    "ellos": "sugirieron"
+   },
+   "imperfect": {
+    "yo": "sugería",
+    "tu": "sugerías",
+    "el": "sugería",
+    "nosotros": "sugeríamos",
+    "vosotros": "sugeríais",
+    "ellos": "sugerían"
+   },
+   "conditional": {
+    "yo": "sugeriría",
+    "tu": "sugerirías",
+    "el": "sugeriría",
+    "nosotros": "sugeriríamos",
+    "vosotros": "sugeriríais",
+    "ellos": "sugerirían"
+   },
+   "subjunctive": {
+    "yo": "sugiera",
+    "tu": "sugieras",
+    "el": "sugiera",
+    "nosotros": "sugiramos",
+    "vosotros": "sugiráis",
+    "ellos": "sugieran"
+   },
+   "imperfect_regular": true,
+   "conditional_regular": true,
+   "note_ar": "e ← ie: sugiero؛ والماضي sugirió.",
+   "examples": [
+    {
+     "es": "Sugirió otro título.",
+     "ar": "اقترح عنواناً آخر."
+    }
+   ],
+   "lessons": [
+    "c1_u2_l3"
+   ]
+  },
+  {
+   "id": "citar",
+   "infinitive": "citar",
+   "ar": "يستشهد بـ",
+   "regular": true,
+   "present": {
+    "yo": "cito",
+    "tu": "citas",
+    "el": "cita",
+    "nosotros": "citamos",
+    "vosotros": "citáis",
+    "ellos": "citan"
+   },
+   "preterite": {
+    "yo": "cité",
+    "tu": "citaste",
+    "el": "citó",
+    "nosotros": "citamos",
+    "vosotros": "citasteis",
+    "ellos": "citaron"
+   },
+   "imperfect": {
+    "yo": "citaba",
+    "tu": "citabas",
+    "el": "citaba",
+    "nosotros": "citábamos",
+    "vosotros": "citabais",
+    "ellos": "citaban"
+   },
+   "conditional": {
+    "yo": "citaría",
+    "tu": "citarías",
+    "el": "citaría",
+    "nosotros": "citaríamos",
+    "vosotros": "citaríais",
+    "ellos": "citarían"
+   },
+   "subjunctive": {
+    "yo": "cite",
+    "tu": "cites",
+    "el": "cite",
+    "nosotros": "citemos",
+    "vosotros": "citéis",
+    "ellos": "citen"
+   },
+   "examples": [
+    {
+     "es": "Cite la fuente.",
+     "ar": "اذكر المصدر."
+    }
+   ],
+   "lessons": [
+    "c1_u2_l3"
+   ]
+  },
+  {
+   "id": "facilitar",
+   "infinitive": "facilitar",
+   "ar": "يوفّر",
+   "regular": true,
+   "present": {
+    "yo": "facilito",
+    "tu": "facilitas",
+    "el": "facilita",
+    "nosotros": "facilitamos",
+    "vosotros": "facilitáis",
+    "ellos": "facilitan"
+   },
+   "preterite": {
+    "yo": "facilité",
+    "tu": "facilitaste",
+    "el": "facilitó",
+    "nosotros": "facilitamos",
+    "vosotros": "facilitasteis",
+    "ellos": "facilitaron"
+   },
+   "imperfect": {
+    "yo": "facilitaba",
+    "tu": "facilitabas",
+    "el": "facilitaba",
+    "nosotros": "facilitábamos",
+    "vosotros": "facilitabais",
+    "ellos": "facilitaban"
+   },
+   "conditional": {
+    "yo": "facilitaría",
+    "tu": "facilitarías",
+    "el": "facilitaría",
+    "nosotros": "facilitaríamos",
+    "vosotros": "facilitaríais",
+    "ellos": "facilitarían"
+   },
+   "subjunctive": {
+    "yo": "facilite",
+    "tu": "facilites",
+    "el": "facilite",
+    "nosotros": "facilitemos",
+    "vosotros": "facilitéis",
+    "ellos": "faciliten"
+   },
+   "examples": [
+    {
+     "es": "Facilitaremos los datos.",
+     "ar": "سنوفّر البيانات."
+    }
+   ],
+   "lessons": [
+    "c1_u2_l4"
+   ]
+  },
+  {
+   "id": "desglosar",
+   "infinitive": "desglosar",
+   "ar": "يفصّل",
+   "regular": true,
+   "present": {
+    "yo": "desgloso",
+    "tu": "desglosas",
+    "el": "desglosa",
+    "nosotros": "desglosamos",
+    "vosotros": "desglosáis",
+    "ellos": "desglosan"
+   },
+   "preterite": {
+    "yo": "desglosé",
+    "tu": "desglosaste",
+    "el": "desglosó",
+    "nosotros": "desglosamos",
+    "vosotros": "desglosasteis",
+    "ellos": "desglosaron"
+   },
+   "imperfect": {
+    "yo": "desglosaba",
+    "tu": "desglosabas",
+    "el": "desglosaba",
+    "nosotros": "desglosábamos",
+    "vosotros": "desglosabais",
+    "ellos": "desglosaban"
+   },
+   "conditional": {
+    "yo": "desglosaría",
+    "tu": "desglosarías",
+    "el": "desglosaría",
+    "nosotros": "desglosaríamos",
+    "vosotros": "desglosaríais",
+    "ellos": "desglosarían"
+   },
+   "subjunctive": {
+    "yo": "desglose",
+    "tu": "desgloses",
+    "el": "desglose",
+    "nosotros": "desglosemos",
+    "vosotros": "desgloséis",
+    "ellos": "desglosen"
+   },
+   "examples": [
+    {
+     "es": "Desgloso los costes aquí.",
+     "ar": "أفصّل التكاليف هنا."
+    }
+   ],
+   "lessons": [
+    "c1_u2_l4"
+   ]
+  },
+  {
+   "id": "contener",
+   "infinitive": "contener",
+   "ar": "يحتوي على",
+   "regular": false,
+   "present": {
+    "yo": "contengo",
+    "tu": "contienes",
+    "el": "contiene",
+    "nosotros": "contenemos",
+    "vosotros": "contenéis",
+    "ellos": "contienen"
+   },
+   "preterite": {
+    "yo": "contuve",
+    "tu": "contuviste",
+    "el": "contuvo",
+    "nosotros": "contuvimos",
+    "vosotros": "contuvisteis",
+    "ellos": "contuvieron"
+   },
+   "imperfect": {
+    "yo": "contenía",
+    "tu": "contenías",
+    "el": "contenía",
+    "nosotros": "conteníamos",
+    "vosotros": "conteníais",
+    "ellos": "contenían"
+   },
+   "conditional": {
+    "yo": "contendría",
+    "tu": "contendrías",
+    "el": "contendría",
+    "nosotros": "contendríamos",
+    "vosotros": "contendríais",
+    "ellos": "contendrían"
+   },
+   "subjunctive": {
+    "yo": "contenga",
+    "tu": "contengas",
+    "el": "contenga",
+    "nosotros": "contengamos",
+    "vosotros": "contengáis",
+    "ellos": "contengan"
+   },
+   "imperfect_regular": true,
+   "note_ar": "مثل tener.",
+   "examples": [
+    {
+     "es": "Contiene tres partes.",
+     "ar": "يحتوي على ثلاثة أجزاء."
+    }
+   ],
+   "lessons": [
+    "c1_u2_l5"
+   ]
+  },
+  {
+   "id": "redactar",
+   "infinitive": "redactar",
+   "ar": "يصوغ",
+   "regular": true,
+   "present": {
+    "yo": "redacto",
+    "tu": "redactas",
+    "el": "redacta",
+    "nosotros": "redactamos",
+    "vosotros": "redactáis",
+    "ellos": "redactan"
+   },
+   "preterite": {
+    "yo": "redacté",
+    "tu": "redactaste",
+    "el": "redactó",
+    "nosotros": "redactamos",
+    "vosotros": "redactasteis",
+    "ellos": "redactaron"
+   },
+   "imperfect": {
+    "yo": "redactaba",
+    "tu": "redactabas",
+    "el": "redactaba",
+    "nosotros": "redactábamos",
+    "vosotros": "redactabais",
+    "ellos": "redactaban"
+   },
+   "conditional": {
+    "yo": "redactaría",
+    "tu": "redactarías",
+    "el": "redactaría",
+    "nosotros": "redactaríamos",
+    "vosotros": "redactaríais",
+    "ellos": "redactarían"
+   },
+   "subjunctive": {
+    "yo": "redacte",
+    "tu": "redactes",
+    "el": "redacte",
+    "nosotros": "redactemos",
+    "vosotros": "redactéis",
+    "ellos": "redacten"
+   },
+   "examples": [
+    {
+     "es": "Redactó el informe.",
+     "ar": "صاغ التقرير."
+    }
+   ],
+   "lessons": [
+    "c1_u2_l5"
+   ]
+  },
+  {
+   "id": "reformular",
+   "infinitive": "reformular",
+   "ar": "يعيد الصياغة",
+   "regular": true,
+   "present": {
+    "yo": "reformulo",
+    "tu": "reformulas",
+    "el": "reformula",
+    "nosotros": "reformulamos",
+    "vosotros": "reformuláis",
+    "ellos": "reformulan"
+   },
+   "preterite": {
+    "yo": "reformulé",
+    "tu": "reformulaste",
+    "el": "reformuló",
+    "nosotros": "reformulamos",
+    "vosotros": "reformulasteis",
+    "ellos": "reformularon"
+   },
+   "imperfect": {
+    "yo": "reformulaba",
+    "tu": "reformulabas",
+    "el": "reformulaba",
+    "nosotros": "reformulábamos",
+    "vosotros": "reformulabais",
+    "ellos": "reformulaban"
+   },
+   "conditional": {
+    "yo": "reformularía",
+    "tu": "reformularías",
+    "el": "reformularía",
+    "nosotros": "reformularíamos",
+    "vosotros": "reformularíais",
+    "ellos": "reformularían"
+   },
+   "subjunctive": {
+    "yo": "reformule",
+    "tu": "reformules",
+    "el": "reformule",
+    "nosotros": "reformulemos",
+    "vosotros": "reformuléis",
+    "ellos": "reformulen"
+   },
+   "examples": [
+    {
+     "es": "Reformule la pregunta.",
+     "ar": "أعد صياغة السؤال."
+    }
+   ],
+   "lessons": [
+    "c1_u2_l6"
+   ]
+  },
+  {
+   "id": "sobrar",
+   "infinitive": "sobrar",
+   "ar": "يزيد عن الحاجة",
+   "regular": true,
+   "present": {
+    "yo": "sobro",
+    "tu": "sobras",
+    "el": "sobra",
+    "nosotros": "sobramos",
+    "vosotros": "sobráis",
+    "ellos": "sobran"
+   },
+   "preterite": {
+    "yo": "sobré",
+    "tu": "sobraste",
+    "el": "sobró",
+    "nosotros": "sobramos",
+    "vosotros": "sobrasteis",
+    "ellos": "sobraron"
+   },
+   "imperfect": {
+    "yo": "sobraba",
+    "tu": "sobrabas",
+    "el": "sobraba",
+    "nosotros": "sobrábamos",
+    "vosotros": "sobrabais",
+    "ellos": "sobraban"
+   },
+   "conditional": {
+    "yo": "sobraría",
+    "tu": "sobrarías",
+    "el": "sobraría",
+    "nosotros": "sobraríamos",
+    "vosotros": "sobraríais",
+    "ellos": "sobrarían"
+   },
+   "subjunctive": {
+    "yo": "sobre",
+    "tu": "sobres",
+    "el": "sobre",
+    "nosotros": "sobremos",
+    "vosotros": "sobréis",
+    "ellos": "sobren"
+   },
+   "examples": [
+    {
+     "es": "Sobran dos frases.",
+     "ar": "جملتان زائدتان."
+    }
+   ],
+   "lessons": [
+    "c1_u2_l6"
+   ]
+  },
+  {
+   "id": "pronunciar",
+   "infinitive": "pronunciar",
+   "ar": "ينطق",
+   "regular": true,
+   "present": {
+    "yo": "pronuncio",
+    "tu": "pronuncias",
+    "el": "pronuncia",
+    "nosotros": "pronunciamos",
+    "vosotros": "pronunciáis",
+    "ellos": "pronuncian"
+   },
+   "preterite": {
+    "yo": "pronuncié",
+    "tu": "pronunciaste",
+    "el": "pronunció",
+    "nosotros": "pronunciamos",
+    "vosotros": "pronunciasteis",
+    "ellos": "pronunciaron"
+   },
+   "imperfect": {
+    "yo": "pronunciaba",
+    "tu": "pronunciabas",
+    "el": "pronunciaba",
+    "nosotros": "pronunciábamos",
+    "vosotros": "pronunciabais",
+    "ellos": "pronunciaban"
+   },
+   "conditional": {
+    "yo": "pronunciaría",
+    "tu": "pronunciarías",
+    "el": "pronunciaría",
+    "nosotros": "pronunciaríamos",
+    "vosotros": "pronunciaríais",
+    "ellos": "pronunciarían"
+   },
+   "subjunctive": {
+    "yo": "pronuncie",
+    "tu": "pronuncies",
+    "el": "pronuncie",
+    "nosotros": "pronunciemos",
+    "vosotros": "pronunciéis",
+    "ellos": "pronuncien"
+   },
+   "examples": [
+    {
+     "es": "No pronuncia la última letra.",
+     "ar": "لا ينطق الحرف الأخير."
+    }
+   ],
+   "lessons": [
+    "c1_u3_l1"
+   ]
+  },
+  {
+   "id": "deducir",
+   "infinitive": "deducir",
+   "ar": "يستنتج",
+   "regular": false,
+   "present": {
+    "yo": "deduzco",
+    "tu": "deduces",
+    "el": "deduce",
+    "nosotros": "deducimos",
+    "vosotros": "deducís",
+    "ellos": "deducen"
+   },
+   "preterite": {
+    "yo": "deduje",
+    "tu": "dedujiste",
+    "el": "dedujo",
+    "nosotros": "dedujimos",
+    "vosotros": "dedujisteis",
+    "ellos": "dedujeron"
+   },
+   "imperfect": {
+    "yo": "deducía",
+    "tu": "deducías",
+    "el": "deducía",
+    "nosotros": "deducíamos",
+    "vosotros": "deducíais",
+    "ellos": "deducían"
+   },
+   "conditional": {
+    "yo": "deduciría",
+    "tu": "deducirías",
+    "el": "deduciría",
+    "nosotros": "deduciríamos",
+    "vosotros": "deduciríais",
+    "ellos": "deducirían"
+   },
+   "subjunctive": {
+    "yo": "deduzca",
+    "tu": "deduzcas",
+    "el": "deduzca",
+    "nosotros": "deduzcamos",
+    "vosotros": "deduzcáis",
+    "ellos": "deduzcan"
+   },
+   "imperfect_regular": true,
+   "conditional_regular": true,
+   "note_ar": "مثل reducir: deduzco, deduje.",
+   "examples": [
+    {
+     "es": "Lo deduje por el contexto.",
+     "ar": "استنتجته من السياق."
+    }
+   ],
+   "lessons": [
+    "c1_u3_l1"
+   ]
+  },
+  {
+   "id": "manejar",
+   "infinitive": "manejar",
+   "ar": "يقود / يتعامل",
+   "regular": true,
+   "present": {
+    "yo": "manejo",
+    "tu": "manejas",
+    "el": "maneja",
+    "nosotros": "manejamos",
+    "vosotros": "manejáis",
+    "ellos": "manejan"
+   },
+   "preterite": {
+    "yo": "manejé",
+    "tu": "manejaste",
+    "el": "manejó",
+    "nosotros": "manejamos",
+    "vosotros": "manejasteis",
+    "ellos": "manejaron"
+   },
+   "imperfect": {
+    "yo": "manejaba",
+    "tu": "manejabas",
+    "el": "manejaba",
+    "nosotros": "manejábamos",
+    "vosotros": "manejabais",
+    "ellos": "manejaban"
+   },
+   "conditional": {
+    "yo": "manejaría",
+    "tu": "manejarías",
+    "el": "manejaría",
+    "nosotros": "manejaríamos",
+    "vosotros": "manejaríais",
+    "ellos": "manejarían"
+   },
+   "subjunctive": {
+    "yo": "maneje",
+    "tu": "manejes",
+    "el": "maneje",
+    "nosotros": "manejemos",
+    "vosotros": "manejéis",
+    "ellos": "manejen"
+   },
+   "examples": [
+    {
+     "es": "Maneja bien el programa.",
+     "ar": "يتعامل جيداً مع البرنامج."
+    }
+   ],
+   "lessons": [
+    "c1_u3_l2"
+   ]
+  },
+  {
+   "id": "significar",
+   "infinitive": "significar",
+   "ar": "يعني",
+   "regular": true,
+   "present": {
+    "yo": "significo",
+    "tu": "significas",
+    "el": "significa",
+    "nosotros": "significamos",
+    "vosotros": "significáis",
+    "ellos": "significan"
+   },
+   "preterite": {
+    "yo": "signifiqué",
+    "tu": "significaste",
+    "el": "significó",
+    "nosotros": "significamos",
+    "vosotros": "significasteis",
+    "ellos": "significaron"
+   },
+   "imperfect": {
+    "yo": "significaba",
+    "tu": "significabas",
+    "el": "significaba",
+    "nosotros": "significábamos",
+    "vosotros": "significabais",
+    "ellos": "significaban"
+   },
+   "conditional": {
+    "yo": "significaría",
+    "tu": "significarías",
+    "el": "significaría",
+    "nosotros": "significaríamos",
+    "vosotros": "significaríais",
+    "ellos": "significarían"
+   },
+   "subjunctive": {
+    "yo": "signifique",
+    "tu": "signifiques",
+    "el": "signifique",
+    "nosotros": "signifiquemos",
+    "vosotros": "signifiquéis",
+    "ellos": "signifiquen"
+   },
+   "examples": [
+    {
+     "es": "¿Qué significa?",
+     "ar": "ماذا يعني؟"
+    }
+   ],
+   "lessons": [
+    "c1_u3_l2"
+   ]
+  },
+  {
+   "id": "mudar",
+   "infinitive": "mudar",
+   "ar": "(se) ينتقل للسكن",
+   "regular": true,
+   "present": {
+    "yo": "mudo",
+    "tu": "mudas",
+    "el": "muda",
+    "nosotros": "mudamos",
+    "vosotros": "mudáis",
+    "ellos": "mudan"
+   },
+   "preterite": {
+    "yo": "mudé",
+    "tu": "mudaste",
+    "el": "mudó",
+    "nosotros": "mudamos",
+    "vosotros": "mudasteis",
+    "ellos": "mudaron"
+   },
+   "imperfect": {
+    "yo": "mudaba",
+    "tu": "mudabas",
+    "el": "mudaba",
+    "nosotros": "mudábamos",
+    "vosotros": "mudabais",
+    "ellos": "mudaban"
+   },
+   "conditional": {
+    "yo": "mudaría",
+    "tu": "mudarías",
+    "el": "mudaría",
+    "nosotros": "mudaríamos",
+    "vosotros": "mudaríais",
+    "ellos": "mudarían"
+   },
+   "subjunctive": {
+    "yo": "mude",
+    "tu": "mudes",
+    "el": "mude",
+    "nosotros": "mudemos",
+    "vosotros": "mudéis",
+    "ellos": "muden"
+   },
+   "examples": [
+    {
+     "es": "Nos mudamos en mayo.",
+     "ar": "ننتقل في مايو."
+    }
+   ],
+   "lessons": [
+    "c1_u3_l3"
+   ]
+  },
+  {
+   "id": "echar",
+   "infinitive": "echar",
+   "ar": "يلقي / يضع",
+   "regular": true,
+   "present": {
+    "yo": "echo",
+    "tu": "echas",
+    "el": "echa",
+    "nosotros": "echamos",
+    "vosotros": "echáis",
+    "ellos": "echan"
+   },
+   "preterite": {
+    "yo": "eché",
+    "tu": "echaste",
+    "el": "echó",
+    "nosotros": "echamos",
+    "vosotros": "echasteis",
+    "ellos": "echaron"
+   },
+   "imperfect": {
+    "yo": "echaba",
+    "tu": "echabas",
+    "el": "echaba",
+    "nosotros": "echábamos",
+    "vosotros": "echabais",
+    "ellos": "echaban"
+   },
+   "conditional": {
+    "yo": "echaría",
+    "tu": "echarías",
+    "el": "echaría",
+    "nosotros": "echaríamos",
+    "vosotros": "echaríais",
+    "ellos": "echarían"
+   },
+   "subjunctive": {
+    "yo": "eche",
+    "tu": "eches",
+    "el": "eche",
+    "nosotros": "echemos",
+    "vosotros": "echéis",
+    "ellos": "echen"
+   },
+   "examples": [
+    {
+     "es": "Te echo una mano.",
+     "ar": "أساعدك."
+    }
+   ],
+   "lessons": [
+    "c1_u3_l5"
+   ]
+  },
+  {
+   "id": "tirar",
+   "infinitive": "tirar",
+   "ar": "يرمي",
+   "regular": true,
+   "present": {
+    "yo": "tiro",
+    "tu": "tiras",
+    "el": "tira",
+    "nosotros": "tiramos",
+    "vosotros": "tiráis",
+    "ellos": "tiran"
+   },
+   "preterite": {
+    "yo": "tiré",
+    "tu": "tiraste",
+    "el": "tiró",
+    "nosotros": "tiramos",
+    "vosotros": "tirasteis",
+    "ellos": "tiraron"
+   },
+   "imperfect": {
+    "yo": "tiraba",
+    "tu": "tirabas",
+    "el": "tiraba",
+    "nosotros": "tirábamos",
+    "vosotros": "tirabais",
+    "ellos": "tiraban"
+   },
+   "conditional": {
+    "yo": "tiraría",
+    "tu": "tirarías",
+    "el": "tiraría",
+    "nosotros": "tiraríamos",
+    "vosotros": "tiraríais",
+    "ellos": "tirarían"
+   },
+   "subjunctive": {
+    "yo": "tire",
+    "tu": "tires",
+    "el": "tire",
+    "nosotros": "tiremos",
+    "vosotros": "tiréis",
+    "ellos": "tiren"
+   },
+   "examples": [
+    {
+     "es": "No tires la toalla.",
+     "ar": "لا تستسلم."
+    }
+   ],
+   "lessons": [
+    "c1_u3_l5"
+   ]
+  },
+  {
+   "id": "activar",
+   "infinitive": "activar",
+   "ar": "يفعّل",
+   "regular": true,
+   "present": {
+    "yo": "activo",
+    "tu": "activas",
+    "el": "activa",
+    "nosotros": "activamos",
+    "vosotros": "activáis",
+    "ellos": "activan"
+   },
+   "preterite": {
+    "yo": "activé",
+    "tu": "activaste",
+    "el": "activó",
+    "nosotros": "activamos",
+    "vosotros": "activasteis",
+    "ellos": "activaron"
+   },
+   "imperfect": {
+    "yo": "activaba",
+    "tu": "activabas",
+    "el": "activaba",
+    "nosotros": "activábamos",
+    "vosotros": "activabais",
+    "ellos": "activaban"
+   },
+   "conditional": {
+    "yo": "activaría",
+    "tu": "activarías",
+    "el": "activaría",
+    "nosotros": "activaríamos",
+    "vosotros": "activaríais",
+    "ellos": "activarían"
+   },
+   "subjunctive": {
+    "yo": "active",
+    "tu": "actives",
+    "el": "active",
+    "nosotros": "activemos",
+    "vosotros": "activéis",
+    "ellos": "activen"
+   },
+   "examples": [
+    {
+     "es": "Activa el micrófono.",
+     "ar": "افتح الميكروفون."
+    }
+   ],
+   "lessons": [
+    "c1_u3_l6"
+   ]
   }
  ],
  "note_ar": "vosotros يُستعمل في إسبانيا للجمع غير الرسمي؛ وفي أمريكا اللاتينية يُستعمل ustedes لكل الجمع."
