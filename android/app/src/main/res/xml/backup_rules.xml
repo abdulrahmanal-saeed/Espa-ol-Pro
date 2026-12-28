@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Android 11 and lower. The tutor's API keys (encrypted, in shared
+     preferences) never leave this phone. Learning data is still backed up. -->
+<full-backup-content>
+    <exclude domain="sharedpref" path="." />
+</full-backup-content>

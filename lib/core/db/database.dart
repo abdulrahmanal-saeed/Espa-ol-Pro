@@ -228,6 +228,20 @@ class AssessmentAnswers extends Table {
   TextColumn get expected => text().withDefault(const Constant(''))();
 }
 
+/// Tutor requests and tokens per local day (schema v6). Not learning data:
+/// left out of backups and untouched by reset and restore, so none of them
+/// can reset a spending limit.
+class AiUsage extends Table {
+  /// Local calendar day, `YYYY-MM-DD`.
+  TextColumn get day => text()();
+  IntColumn get requests => integer().withDefault(const Constant(0))();
+  IntColumn get inputTokens => integer().withDefault(const Constant(0))();
+  IntColumn get outputTokens => integer().withDefault(const Constant(0))();
+
+  @override
+  Set<Column> get primaryKey => {day};
+}
+
 @DriftDatabase(
   tables: [
     Settings,
@@ -240,6 +254,7 @@ class AssessmentAnswers extends Table {
     SavedPhrases,
     AssessmentAttempts,
     AssessmentAnswers,
+    AiUsage,
   ],
 )
 class AppDatabase extends _$AppDatabase {
@@ -256,7 +271,7 @@ class AppDatabase extends _$AppDatabase {
     );
   }
 
-  static const int latestSchemaVersion = 5;
+  static const int latestSchemaVersion = 6;
 
   @override
   int get schemaVersion => latestSchemaVersion;
@@ -288,6 +303,10 @@ class AppDatabase extends _$AppDatabase {
         // v5: checkpoint and level assessment results. New tables only.
         await m.createTable(assessmentAttempts);
         await m.createTable(assessmentAnswers);
+      }
+      if (from < 6) {
+        // v6: tutor usage counter. New table only.
+        await m.createTable(aiUsage);
       }
       await _createIndexes();
     },

@@ -6,8 +6,12 @@ cannot tell whether a sentence is natural, a translation is accurate or a
 register is right. Content stays `author_reviewed` in `curriculum.json` until
 a human has worked through this list.
 
-Scope at content v1.1.0: 12 lessons (`assets/content/v1/units/`), 14 grammar
-notes, 6 dialogues (`assets/content/v1/dialogues/`).
+Scope at content 1.26.0: 140 lessons (`assets/content/v1/units/`), 148 grammar
+notes, 86 dialogues (`dialogues/`), 34 checkpoints and level tests
+(`assessments/`), 182 verbs (`verbs/`), 17 readings, 8 missions and 12
+interview answers (`skills/`). None has been reviewed by a native teacher.
+Suggested order: Pre-A1 to B1 first (used first), then C1 and C2, where subtle
+register errors are likeliest, then B2.
 
 ## For every Spanish sentence
 

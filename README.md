@@ -5,10 +5,11 @@ professional from zero Spanish toward working proficiency (Pre-A1 → C2 roadmap
 B2 as the first professional milestone). Arabic RTL interface, Spanish LTR
 content, FSRS spaced repetition, no accounts, no ads, no tracking.
 
-> **Status: Phase 1 (educational foundation) implemented and under review.**
-> What is and is not done is tracked honestly in
-> [`docs/IMPLEMENTATION_STATUS.md`](docs/IMPLEMENTATION_STATUS.md).
-> AI tutor, voice conversation and pronunciation scoring are **not** implemented.
+> **Status: feature-complete release candidate.** All seven levels, the
+> skills library and the optional AI tutor are built and tested automatically.
+> Still open: checks on a real phone, a native Spanish review of the content,
+> live tests of the AI services with the owner's keys, and release signing.
+> Details: [`docs/IMPLEMENTATION_STATUS.md`](docs/IMPLEMENTATION_STATUS.md).
 
 | Home | Learning path | Lesson | Feedback |
 |---|---|---|---|
@@ -16,18 +17,21 @@ content, FSRS spaced repetition, no accounts, no ads, no tracking.
 
 ## What works today
 
-- 74 original lessons (9 Pre-A1, 23 A1, 25 A2, 17 B1), 621 vocabulary items,
-  1329 graded exercises, 82 grammar notes, 42 dialogues, 19 checkpoints and
-  level tests, a 68-verb conjugation reference (present, past, and from B1
-  the imperfect, the conditional and the present subjunctive) — plus the
-  full Pre-A1 → C2 curriculum map.
-- From B1, missing written accents count as mistakes, and selected reading
-  and listening instructions are in Spanish first (Arabic one tap away).
-- B1 opens only after passing the A2 level test (every can-do at ≥ 75 %);
-  the path, the lesson and the home screen explain this in Arabic.
-- Lesson engine with 11 exercise types (meaning choice, listening, dictation,
-  fill-in, sentence ordering, matching, typed translation, situational reply,
-  listen-and-repeat…). Wrong answers are explained, retried and logged.
+- 140 original lessons from Pre-A1 to C2 in 28 units: 1138 vocabulary items,
+  2671 graded exercises, 148 grammar notes, 86 dialogues, 34 checkpoints and
+  level tests, and a 182-verb conjugation reference.
+- From B1, missing written accents count as mistakes, and selected
+  instructions are in Spanish first (Arabic one tap away). Each level from B1
+  opens only after passing the previous level's test.
+- Lesson engine with 11 exercise types. Wrong answers are explained, retried
+  and logged.
+- 17 graded readings, 8 work missions (reception, complaint, delay,
+  negotiation…) and an interview coach with 12 questions and model answers.
+- Record yourself and compare with the model by ear. The recording stays on
+  the phone, is deleted when you leave, and is never scored.
+- Optional AI tutor with your own key (ChatGPT, Claude, Gemini or OpenCode):
+  chat, role-play, writing correction. Off by default, with daily and monthly
+  limits. See [`docs/AI_TUTOR.md`](docs/AI_TUTOR.md).
 - FSRS-6 spaced repetition (recognition + active-production cards).
 - Deterministic, explainable daily plan for 20 / 45 / 60-minute sessions.
 - Personal dictionary, grammar reference, error notebook, progress analytics.
@@ -70,6 +74,8 @@ CI (`.github/workflows/ci.yml`) runs all of the above and builds the debug APK.
 | [`docs/CURRICULUM.md`](docs/CURRICULUM.md) | Curriculum map, lesson model, pedagogy |
 | [`docs/CONTENT_SCHEMA.md`](docs/CONTENT_SCHEMA.md) | Content package format and validation rules |
 | [`docs/DATABASE.md`](docs/DATABASE.md) | Schema diagram, migrations, backup format |
+| [`docs/AI_TUTOR.md`](docs/AI_TUTOR.md) | AI tutor: services, keys, limits, privacy |
+| [`docs/RELEASE.md`](docs/RELEASE.md) | Signing, updating, release checklist |
 | [`docs/ROADMAP.md`](docs/ROADMAP.md) | Phases 1–5 with acceptance criteria |
 | [`docs/IMPLEMENTATION_STATUS.md`](docs/IMPLEMENTATION_STATUS.md) | Implemented / tested / incomplete / blocked |
 | [`docs/REVIEW_HANDOFF.md`](docs/REVIEW_HANDOFF.md) | How to inspect, build, test and evaluate |
@@ -78,5 +84,7 @@ CI (`.github/workflows/ci.yml`) runs all of the above and builds the debug APK.
 
 ## Privacy
 
-Everything stays on the device. Phase 1 makes no network requests, has no
-analytics and needs no secrets (see `.env.example`).
+Learning data stays on the device: no account, no analytics, no ads. The only
+network use is the AI tutor, which is off until you turn it on. It sends what
+you write to it, recent messages of that chat and your level to the service
+you chose. The repository needs no secrets.

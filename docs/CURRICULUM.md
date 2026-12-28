@@ -50,14 +50,20 @@ Pre-A1 is a preparatory stage, not a DELE level.
 | **B1** | Opinion and reasoning (5 lessons, connectors and the conditional) | ✅ available (content 1.11.0) |
 | | Narration and experiences (6 lessons, imperfecto vs indefinido, with a longer reading and listening lesson) | ✅ available (content 1.13.0) |
 | | Solving client problems (6 lessons, first subjunctive, with a longer reading and listening lesson) | ✅ available (content 1.14.0) |
-| | Professional correspondence | planned |
-| **B2** | Meetings · Presentations · Job interviews · Discovery and negotiation · Explaining technical services | planned |
-| **C1** | Persuasion · Precise professional writing · Advanced listening and accents | planned |
-| **C2** | Precision and nuance · Professional and academic discourse | planned |
+| | Professional correspondence (6 lessons) | ✅ available |
+| | **B1 level assessment** | ✅ available |
+| **B2** | Meetings · Presentations · Job interviews · Discovery and negotiation · Explaining technical services (6 lessons each) | ✅ available |
+| | **B2 level assessment** | ✅ available |
+| **C1** | Persuasion · Precise professional writing · Advanced listening and accents | ✅ available |
+| | **C1 level assessment** | ✅ available |
+| **C2** | Precision and nuance · Professional and academic discourse | ✅ available |
+| | **C2 level assessment** | ✅ available |
 
-"Planned" units exist in `curriculum.json` with titles and objectives so the
-whole road is visible in the app, clearly labelled "قيد الإعداد". They contain
-no lessons and are never counted as progress.
+Totals at content 1.26.0: 140 lessons, 1138 vocabulary items, 4097 activities,
+148 grammar notes, 86 dialogues, 34 assessments, 182 verbs, 17 readings,
+8 missions, 12 interview questions. Passing a level test shows that this app's
+tasks were done, not an official CEFR certificate. Accent lessons describe
+regional features; the phone's voice does not reproduce them.
 
 ## Shipped lessons (content v1.0.2; unchanged in v1.1.0)
 

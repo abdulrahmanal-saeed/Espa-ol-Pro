@@ -3,13 +3,66 @@
 owner: Claude Code
 implementer: Claude Code
 handoff_status: READY_FOR_REVIEW
-handoff_id: PHASE4-005
-updated_at_utc: 2026-11-23T15:30:00Z
-review_requested_for_sha: 2fd7ae8 (REVIEW-021 fixes on top of 631c2fc)
-branch: claude/hopeful-knuth-wbn3n3
-pull_request: https://github.com/abdulrahmanal-saeed/Espa-ol-Pro/pull/19 (the owner asked to keep stacking B1 units on #19)
+handoff_id: PHASE5-001
+updated_at_utc: 2026-12-29T00:00:00Z
+review_requested_for_sha: the head of PR #20
+branch: claude/brave-rubin-dshmrt
+pull_request: https://github.com/abdulrahmanal-saeed/Espa-ol-Pro/pull/20 (contains the commits of #19)
 last_review_acknowledged: REVIEW-021
-project_status: B1_U1_MERGED__B1_U2_U3_IN_PR19__DEVICE_AND_NATIVE_QA_PENDING
+project_status: FEATURE_COMPLETE__DEVICE_NATIVE_AND_LIVE_AI_QA_PENDING
+
+## PHASE5-001: the rest of the app, at the owner's request
+
+The owner asked on 2026-12-28 for the whole app to be finished in one
+unattended run. Nothing was merged. This batch is far larger than the usual
+one-unit handoff; reviewing commit by commit is easiest.
+
+**Owner decisions:** AI services are ChatGPT, Claude, Google API and OpenCode,
+all four, with no budget amount given; a teacher the owner knows will review the Spanish at the very
+end; the repository stays public.
+
+### What was added
+
+| Part | Where to look |
+|---|---|
+| B1-U4, B2 (5 units), C1 (3), C2 (2): 66 lessons, dialogues, checkpoints, four level tests, gates B1→B2→C1→C2 | `assets/content/v1`, `test/advanced_*` |
+| Skills: 17 readings, 8 missions, 12 interview questions | `assets/content/v1/skills`, `lib/features/skills`, `lib/core/content/skills_validator.dart` |
+| Recording: one temporary take, compared by ear, never scored | `lib/core/recording`, `lib/core/widgets/shadowing_card.dart` |
+| AI tutor with the learner's own key | `lib/core/ai`, `lib/features/tutor`, `docs/AI_TUTOR.md` |
+| Schema v6 (`ai_usage`), additive | `lib/core/db/database.dart`, `test/persistence_test.dart` |
+| Release build and signing | `android/app/build.gradle.kts`, `.github/workflows/ci.yml`, `docs/RELEASE.md` |
+
+### Deviations from the plan
+
+1. **No backend proxy.** One user owns the phone and the key, so a proxy would
+   add a server without protecting anyone. Reasons and limits are in
+   `docs/AI_TUTOR.md`. If the app is ever given to others, revisit this.
+2. **140 lessons, not the early ~280 estimate.** Units hold six dense lessons
+   at the upper levels, and part of the practice moved to skills and the tutor.
+3. **New permissions:** `INTERNET` (tutor only) and `RECORD_AUDIO` (asked for
+   on the first tap of record).
+
+### Honest limits
+
+- No live AI call was made. Request shapes come from each service's
+  documentation and are tested against fake responses only.
+- Microphone, playback, Keystore and the release APK have not run on a phone.
+- All Spanish was written by an AI model and is `author_reviewed`. Subtle
+  register errors are likeliest in C1 and C2.
+- The phone's voice does not reproduce the regional accents that C1 describes.
+- One intermediate commit was pushed with two failing tests; the next fixed it.
+
+### Questions for ChatGPT
+
+1. Can any path send data while the tutor switch is off, or put a key in a
+   URL, a log, an error, a backup or SQLite?
+2. Can the daily or monthly limit be passed by more than the last answer?
+3. Can tutor output reach progress, FSRS or skill evidence without a tap?
+4. In C1 and C2, which answers have a second correct form that is marked wrong?
+
+---
+
+# Earlier handoffs
 
 ## Update: REVIEW-021 fixed (`2fd7ae8`)
 

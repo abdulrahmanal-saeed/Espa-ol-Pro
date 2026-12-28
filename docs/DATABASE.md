@@ -1,7 +1,7 @@
 # Database
 
 SQLite via Drift. File: `espanol_pro.sqlite` in the app documents directory.
-Schema version **5**. Source: `lib/core/db/database.dart`.
+Schema version **6**. Source: `lib/core/db/database.dart`.
 
 Only learner-generated data is stored. Curriculum entities (levels, units,
 lessons, vocabulary, grammar, sources, licences) live in the versioned content
@@ -164,6 +164,13 @@ least one answer, and stored totals equal its answers.
 Reset progress deletes assessment results (they are progress); saved phrases
 are kept. A backup from before v5 leaves the device's results untouched.
 
+## Tutor usage (v6)
+
+`ai_usage(day PK, requests, input_tokens, output_tokens)` enforces the
+learner's own tutor limits. It is deliberately **not** in backups and not
+touched by restore or "reset progress", so no action on learning data can
+reset a spending limit. API keys and conversations are never in the database.
+
 ## Migrations
 
 Rule: migrations are additive and never drop learner data.
@@ -175,9 +182,10 @@ Rule: migrations are additive and never drop learner data.
 | 3 | + `activity_attempts.attempt_number` (default 1) — separates first attempts from prompted retries |
 | 4 | + `saved_phrases` table — the learner's saved sentences |
 | 5 | + `assessment_attempts`, `assessment_answers` tables — checkpoint results |
+| 6 | + `ai_usage` table — tutor requests and tokens per local day |
 
 `test/persistence_test.dart` builds real v1 and v2 database files from the
-verbatim historical DDL (and v3/v4 files by removing later tables from the
+verbatim historical DDL (and v3/v4/v5 files by removing later tables from the
 current schema), fills them, opens them with the current code and
 asserts that every row survives, new columns default correctly, new tables
 work and `user_version` becomes the latest. Add a fixture + test for every future version.

@@ -1,14 +1,23 @@
 # Implementation status
 
-**Phase 1 — Working educational foundation.** PR #1 and PR #2 are merged
-into `main` (PR #2 merge: `ef35c1e`). REVIEW-004 approved the Phase 1
-engineering fixes (last reviewed application code: `65324da`). CI on the
-merge passed with 105 tests and a debug APK
-([run 43918437105](https://github.com/abdulrahmanal-saeed/Espa-ol-Pro/actions/runs/43918437105)).
+**Release candidate.** Every planned feature is built and covered by automated
+tests, except DELE-style practice. It is on PR #20, not merged. The sections
+below keep the history of each part.
 
-The owner confirmed five Android device checks with Codex (see below).
-The remaining Phase 1 acceptance gate is a human review of the Spanish
-content. Phase 1.1 work is in progress on later PRs.
+## Completion batch (content 1.15.0 → 1.26.0, PR #20)
+
+| Area | Evidence |
+|---|---|
+| B1-U4, all of B2, C1 and C2: 66 lessons, their dialogues, checkpoints and level tests; every level from B1 gated by the previous test | `advanced_units_test`, `advanced_*_run_test` (every lesson completed in the app), validator |
+| AI tutor: four services, encrypted key, limits, kill switch, corrections to the notebook | `ai_provider_test`, `tutor_screen_test` |
+| Schema v6 (`ai_usage`), v5 → v6 on a real file | `persistence_test` |
+| Voice recording with playback next to the model, in speaking steps, missions and the interview coach | `tutor_screen_test`, `skills_test` (fake recorder) |
+| Reading library (17), work missions (8), interview coach (12) | `skills_test`, validator |
+| Release signing from `key.properties` or CI secrets, with a debug fallback | CI builds the release APK |
+
+**Not verified:** any live AI service (needs the owner's keys); microphone,
+playback, Keystore and network on a real phone; the Spanish by a native
+teacher. All content was written by an AI model and is `author_reviewed`.
 
 ## Implemented and covered by automated tests
 
@@ -269,15 +278,12 @@ detect it.
 9. Review study time is checkpointed with completed ratings. Time spent on
    the last unrated card is lost if the learner exits or the app terminates.
 
-## Blocked
+## Waiting on the owner
 
-| Item | Blocked on |
+| Item | Needs |
 |---|---|
-| Remaining physical Android checks | Device checklist in `REVIEW_HANDOFF.md` |
-| Phase 2 AI features | Owner decision: provider, backend, budget |
-| `native_reviewed` content | A human Spanish teacher |
-
-## Next recommended milestone
-
-Finish device verification and obtain independent sign-off. The next
-curriculum and practice milestones are listed in [the roadmap](ROADMAP.md).
+| Device checks | A phone; list in [`RELEASE.md`](RELEASE.md) |
+| Live tutor test | The owner's own API keys |
+| `native_reviewed` content | The owner's Spanish teacher |
+| Signed release | A signing key ([`RELEASE.md`](RELEASE.md)) |
+| Merge | The owner's explicit approval |

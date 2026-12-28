@@ -1,5 +1,6 @@
 import '../learning/answer_evaluator.dart';
 import 'models.dart';
+import 'skills_validator.dart';
 
 class ContentIssue {
   const ContentIssue(this.where, this.message);
@@ -336,6 +337,7 @@ class ContentValidator {
     _validateAssessments(pack, sourceIds, err);
     _validateVerbs(pack, err);
     _validateFinalStressWords(pack, err);
+    issues.addAll(validateSkills(pack));
     return issues;
   }
 

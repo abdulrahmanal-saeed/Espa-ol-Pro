@@ -1,0 +1,1303 @@
+{
+ "readings": [
+  {
+   "id": "read_primer_dia",
+   "level": "pre_a1",
+   "unit": "pa1_u3",
+   "lessons": [
+    "pa1_u3_l3"
+   ],
+   "title_es": "El primer día",
+   "title_ar": "اليوم الأول",
+   "intro_ar": "رسالة قصيرة من زميلة جديدة في المكتب.",
+   "paragraphs": [
+    {
+     "es": "¡Buenos días! Me llamo Laura. Soy de México.",
+     "ar": "صباح الخير! اسمي لاورا. أنا من المكسيك."
+    },
+    {
+     "es": "El trabajo es en una oficina. Mi número es el siete, dos, cinco.",
+     "ar": "العمل في مكتب. رقمي سبعة، اثنان، خمسة."
+    },
+    {
+     "es": "Mucho gusto y hasta mañana.",
+     "ar": "تشرّفت بك، وإلى الغد."
+    }
+   ],
+   "glossary": [
+    {
+     "es": "una",
+     "ar": "واحدة / أداة نكرة للمؤنث"
+    }
+   ],
+   "steps": [
+    {
+     "id": "read_primer_dia.q1",
+     "type": "choice",
+     "prompt_ar": "من أين لاورا؟",
+     "choices": [
+      "من المكسيك",
+      "من إسبانيا",
+      "من مصر"
+     ],
+     "answer": 0,
+     "choices_es": false,
+     "explain_ar": "Soy de México = أنا من المكسيك."
+    },
+    {
+     "id": "read_primer_dia.q2",
+     "type": "choice",
+     "prompt_ar": "ما رقمها؟",
+     "choices": [
+      "725",
+      "752",
+      "625"
+     ],
+     "answer": 0,
+     "choices_es": false,
+     "explain_ar": "siete, dos, cinco."
+    },
+    {
+     "id": "read_primer_dia.q3",
+     "type": "choice",
+     "prompt_ar": "كيف تختم رسالتها؟",
+     "choices": [
+      "hasta mañana",
+      "buenas noches",
+      "perdón"
+     ],
+     "answer": 0,
+     "choices_es": true,
+     "explain_ar": "hasta mañana = إلى الغد."
+    }
+   ]
+  },
+  {
+   "id": "read_tarjeta_omar",
+   "level": "a1",
+   "unit": "a1_u1",
+   "lessons": [
+    "a1_u1_l2"
+   ],
+   "title_es": "Omar, vendedor",
+   "title_ar": "عمر، موظف مبيعات",
+   "intro_ar": "تعريف مهني قصير على موقع شركة.",
+   "paragraphs": [
+    {
+     "es": "Hola, soy Omar. Soy egipcio, de El Cairo, y trabajo en una empresa de tecnología.",
+     "ar": "مرحباً، أنا عمر. أنا مصري من القاهرة، وأعمل في شركة تقنية."
+    },
+    {
+     "es": "Soy vendedor. Hablo árabe e inglés, y también un poco de español.",
+     "ar": "أنا موظف مبيعات. أتحدث العربية والإنجليزية، وقليلاً من الإسبانية أيضاً."
+    },
+    {
+     "es": "La gerente es Marta. Es española y habla inglés muy bien.",
+     "ar": "المديرة هي مارتا. إنها إسبانية وتتحدث الإنجليزية جيداً جداً."
+    }
+   ],
+   "glossary": [
+    {
+     "es": "e",
+     "ar": "و (بدل y قبل صوت i)"
+    },
+    {
+     "es": "El Cairo",
+     "ar": "القاهرة"
+    }
+   ],
+   "steps": [
+    {
+     "id": "read_tarjeta_omar.q1",
+     "type": "choice",
+     "prompt_ar": "ماذا يعمل عمر؟",
+     "choices": [
+      "موظف مبيعات",
+      "مدير الشركة",
+      "مدرّس"
+     ],
+     "answer": 0,
+     "choices_es": false,
+     "explain_ar": "Soy vendedor."
+    },
+    {
+     "id": "read_tarjeta_omar.q2",
+     "type": "choice",
+     "prompt_ar": "أي لغة يتحدثها عمر قليلاً؟",
+     "choices": [
+      "الإسبانية",
+      "الإنجليزية",
+      "العربية"
+     ],
+     "answer": 0,
+     "choices_es": false,
+     "explain_ar": "un poco de español."
+    },
+    {
+     "id": "read_tarjeta_omar.q3",
+     "type": "choice",
+     "prompt_ar": "من مارتا؟",
+     "choices": [
+      "المديرة",
+      "عميلة",
+      "بائعة"
+     ],
+     "answer": 0,
+     "choices_es": false,
+     "explain_ar": "La gerente es Marta."
+    }
+   ]
+  },
+  {
+   "id": "read_mi_equipo",
+   "level": "a1",
+   "unit": "a1_u2",
+   "lessons": [
+    "a1_u2_l4"
+   ],
+   "title_es": "Mi equipo",
+   "title_ar": "فريقي",
+   "intro_ar": "أحمد يصف عائلته وفريقه.",
+   "paragraphs": [
+    {
+     "es": "Me llamo Ahmed y tengo cuarenta años. Estoy casado y tengo dos hijos.",
+     "ar": "اسمي أحمد وعمري أربعون عاماً. أنا متزوج ولديّ ولدان."
+    },
+    {
+     "es": "Mi esposa se llama Nadia. Es inteligente y muy simpática.",
+     "ar": "زوجتي اسمها نادية. إنها ذكية ولطيفة جداً."
+    },
+    {
+     "es": "En el trabajo, mi jefa es Carmen. Es seria, pero amable. Este es Luis: es joven y muy trabajador.",
+     "ar": "في العمل مديرتي كارمن. إنها جادة لكنها ودودة. وهذا لويس: شابّ ومجتهد جداً."
+    }
+   ],
+   "glossary": [
+    {
+     "es": "la jefa",
+     "ar": "المديرة (مؤنث el jefe)"
+    }
+   ],
+   "steps": [
+    {
+     "id": "read_mi_equipo.q1",
+     "type": "choice",
+     "prompt_ar": "كم ولداً لدى أحمد؟",
+     "choices": [
+      "ولدان",
+      "ولد واحد",
+      "ثلاثة"
+     ],
+     "answer": 0,
+     "choices_es": false,
+     "explain_ar": "tengo dos hijos."
+    },
+    {
+     "id": "read_mi_equipo.q2",
+     "type": "choice",
+     "prompt_ar": "كيف هي كارمن؟",
+     "choices": [
+      "جادة لكنها ودودة",
+      "مرحة وشابّة",
+      "ليست ودودة"
+     ],
+     "answer": 0,
+     "choices_es": false,
+     "explain_ar": "Es seria, pero amable."
+    },
+    {
+     "id": "read_mi_equipo.q3",
+     "type": "choice",
+     "prompt_ar": "مَن المجتهد جداً؟",
+     "choices": [
+      "لويس",
+      "نادية",
+      "كارمن"
+     ],
+     "answer": 0,
+     "choices_es": false,
+     "explain_ar": "es joven y muy trabajador."
+    }
+   ]
+  },
+  {
+   "id": "read_dia_normal",
+   "level": "a1",
+   "unit": "a1_u3",
+   "lessons": [
+    "a1_u3_l4"
+   ],
+   "title_es": "Un lunes normal",
+   "title_ar": "يوم اثنين عادي",
+   "intro_ar": "جدول يوم عمل. انتبه إلى الساعات.",
+   "paragraphs": [
+    {
+     "es": "Los lunes me levanto a las seis y media. Desayuno en casa y llego a la oficina a las ocho en punto.",
+     "ar": "أيام الاثنين أستيقظ في السادسة والنصف. أتناول الفطور في البيت وأصل إلى المكتب في الثامنة تماماً."
+    },
+    {
+     "es": "Por la mañana tengo una reunión con el equipo. Como a las dos y termino a las cinco y cuarto.",
+     "ar": "في الصباح لديّ اجتماع مع الفريق. أتغدّى في الثانية وأنتهي في الخامسة والربع."
+    },
+    {
+     "es": "Por la tarde estoy ocupado con la familia. El martes por la mañana estoy libre.",
+     "ar": "بعد الظهر أكون مشغولاً مع العائلة. أما صباح الثلاثاء فأنا متفرّغ."
+    }
+   ],
+   "glossary": [
+    {
+     "es": "en casa",
+     "ar": "في البيت"
+    }
+   ],
+   "steps": [
+    {
+     "id": "read_dia_normal.q1",
+     "type": "choice",
+     "prompt_ar": "متى يصل إلى المكتب؟",
+     "choices": [
+      "8:00",
+      "6:30",
+      "8:15"
+     ],
+     "answer": 0,
+     "choices_es": false,
+     "explain_ar": "a las ocho en punto = في الثامنة تماماً."
+    },
+    {
+     "id": "read_dia_normal.q2",
+     "type": "choice",
+     "prompt_ar": "متى ينتهي من العمل؟",
+     "choices": [
+      "5:15",
+      "5:45",
+      "4:45"
+     ],
+     "answer": 0,
+     "choices_es": false,
+     "explain_ar": "las cinco y cuarto = الخامسة والربع."
+    },
+    {
+     "id": "read_dia_normal.q3",
+     "type": "choice",
+     "prompt_ar": "متى يمكنك تحديد موعد معه؟",
+     "choices": [
+      "صباح الثلاثاء",
+      "ظهر الاثنين",
+      "مساء الثلاثاء"
+     ],
+     "answer": 0,
+     "choices_es": false,
+     "explain_ar": "El martes por la mañana estoy libre."
+    }
+   ]
+  },
+  {
+   "id": "read_pedido_oficina",
+   "level": "a1",
+   "unit": "a1_u4",
+   "lessons": [
+    "a1_u4_l4"
+   ],
+   "title_es": "Un pedido urgente",
+   "title_ar": "طلب عاجل",
+   "intro_ar": "رسالة إلى مقهى قريب من المكتب.",
+   "paragraphs": [
+    {
+     "es": "Buenos días. Necesito un pedido para una reunión hoy a las once. Es urgente.",
+     "ar": "صباح الخير. أحتاج طلباً لاجتماع اليوم في الحادية عشرة. إنه عاجل."
+    },
+    {
+     "es": "Para diez personas: diez cafés, cuatro tés y dos cajas de agua. Para mí, un té con leche.",
+     "ar": "لعشرة أشخاص: عشرة أكواب قهوة، وأربعة شاي، وصندوقا ماء. وبالنسبة إليّ شاي بالحليب."
+    },
+    {
+     "es": "¿Cuánto cuesta? Necesito la factura y quiero pagar con tarjeta, por favor.",
+     "ar": "كم السعر؟ أحتاج الفاتورة وأريد الدفع بالبطاقة من فضلك."
+    }
+   ],
+   "glossary": [
+    {
+     "es": "con",
+     "ar": "مع / بـ"
+    }
+   ],
+   "steps": [
+    {
+     "id": "read_pedido_oficina.q1",
+     "type": "choice",
+     "prompt_ar": "لماذا الطلب عاجل؟",
+     "choices": [
+      "لأن الاجتماع اليوم",
+      "لأن المقهى يغلق",
+      "لأن السعر رخيص"
+     ],
+     "answer": 0,
+     "choices_es": false,
+     "explain_ar": "una reunión hoy a las once."
+    },
+    {
+     "id": "read_pedido_oficina.q2",
+     "type": "choice",
+     "prompt_ar": "كم كوب قهوة طلب؟",
+     "choices": [
+      "10",
+      "4",
+      "2"
+     ],
+     "answer": 0,
+     "choices_es": false,
+     "explain_ar": "diez cafés."
+    },
+    {
+     "id": "read_pedido_oficina.q3",
+     "type": "choice",
+     "prompt_ar": "كيف يريد الدفع؟",
+     "choices": [
+      "بالبطاقة",
+      "نقداً",
+      "بتحويل مصرفي"
+     ],
+     "answer": 0,
+     "choices_es": false,
+     "explain_ar": "pagar con tarjeta."
+    }
+   ]
+  },
+  {
+   "id": "read_hotel_metro",
+   "level": "a1",
+   "unit": "a1_u5",
+   "lessons": [
+    "a1_u5_l4"
+   ],
+   "title_es": "Del aeropuerto al hotel",
+   "title_ar": "من المطار إلى الفندق",
+   "intro_ar": "تعليمات أرسلها الفندق إلى نزيل.",
+   "paragraphs": [
+    {
+     "es": "Bienvenido, señor Hassan. El hotel está cerca de la estación de metro. El aeropuerto está lejos: el taxi cuesta treinta euros y el metro, cinco.",
+     "ar": "أهلاً بك يا سيد حسن. الفندق قريب من محطة المترو. المطار بعيد: سيارة الأجرة بثلاثين يورو والمترو بخمسة."
+    },
+    {
+     "es": "De la estación, todo recto, y a la derecha está el banco. El hotel está al lado del banco.",
+     "ar": "من المحطة سر إلى الأمام مباشرة، وعلى اليمين يقع البنك. الفندق بجانب البنك."
+    },
+    {
+     "es": "Tiene una reserva para tres noches. Necesitamos su pasaporte. El desayuno es a las siete.",
+     "ar": "لديك حجز لثلاث ليالٍ. نحتاج جواز سفرك. الفطور في السابعة."
+    }
+   ],
+   "glossary": [
+    {
+     "es": "necesitamos",
+     "ar": "نحتاج"
+    },
+    {
+     "es": "del",
+     "ar": "دمج de مع el"
+    }
+   ],
+   "steps": [
+    {
+     "id": "read_hotel_metro.q1",
+     "type": "choice",
+     "prompt_ar": "ما أرخص وسيلة من المطار؟",
+     "choices": [
+      "المترو",
+      "سيارة الأجرة",
+      "الحافلة"
+     ],
+     "answer": 0,
+     "choices_es": false,
+     "explain_ar": "المترو بخمسة يورو."
+    },
+    {
+     "id": "read_hotel_metro.q2",
+     "type": "choice",
+     "prompt_ar": "أين الفندق؟",
+     "choices": [
+      "بجانب البنك",
+      "مقابل المحطة",
+      "بعيد عن المترو"
+     ],
+     "answer": 0,
+     "choices_es": false,
+     "explain_ar": "al lado del banco."
+    },
+    {
+     "id": "read_hotel_metro.q3",
+     "type": "choice",
+     "prompt_ar": "ماذا يحتاج الفندق منه؟",
+     "choices": [
+      "جواز السفر",
+      "الفاتورة",
+      "البطاقة"
+     ],
+     "answer": 0,
+     "choices_es": false,
+     "explain_ar": "Necesitamos su pasaporte."
+    }
+   ]
+  },
+  {
+   "id": "read_correo_tareas",
+   "level": "a1",
+   "unit": "a1_u6",
+   "lessons": [
+    "a1_u6_l4"
+   ],
+   "title_es": "Tareas para hoy",
+   "title_ar": "مهام اليوم",
+   "intro_ar": "بريد من مديرة إلى فريقها.",
+   "paragraphs": [
+    {
+     "es": "Hola, equipo: hoy tenemos mucho trabajo. Trabajamos en el proyecto nuevo y tenemos una reunión a las doce en la sala de reuniones.",
+     "ar": "مرحباً يا فريق: لدينا اليوم عمل كثير. نعمل على المشروع الجديد ولدينا اجتماع في الثانية عشرة في قاعة الاجتماعات."
+    },
+    {
+     "es": "Omar, tú vas a revisar el informe ahora. Sara va a enviar el correo al cliente más tarde.",
+     "ar": "عمر، ستراجع أنت التقرير الآن. سترسل سارة البريد إلى العميل لاحقاً."
+    },
+    {
+     "es": "La impresora no está en la oficina hoy. Yo voy a llamar a la empresa. Gracias. Elena",
+     "ar": "الطابعة ليست في المكتب اليوم. سأتصل أنا بالشركة. شكراً. إيلينا"
+    }
+   ],
+   "glossary": [],
+   "steps": [
+    {
+     "id": "read_correo_tareas.q1",
+     "type": "choice",
+     "prompt_ar": "ماذا يفعل عمر الآن؟",
+     "choices": [
+      "يراجع التقرير",
+      "يرسل البريد",
+      "يتصل بالشركة"
+     ],
+     "answer": 0,
+     "choices_es": false,
+     "explain_ar": "vas a revisar el informe ahora."
+    },
+    {
+     "id": "read_correo_tareas.q2",
+     "type": "choice",
+     "prompt_ar": "متى ترسل سارة البريد؟",
+     "choices": [
+      "لاحقاً",
+      "الآن",
+      "غداً"
+     ],
+     "answer": 0,
+     "choices_es": false,
+     "explain_ar": "más tarde = لاحقاً."
+    },
+    {
+     "id": "read_correo_tareas.q3",
+     "type": "choice",
+     "prompt_ar": "مَن سيتصل بالشركة؟",
+     "choices": [
+      "إيلينا",
+      "سارة",
+      "عمر"
+     ],
+     "answer": 0,
+     "choices_es": false,
+     "explain_ar": "Yo voy a llamar، والتوقيع لإيلينا."
+    }
+   ]
+  },
+  {
+   "id": "read_reclamacion",
+   "level": "a2",
+   "unit": "a2_u1",
+   "lessons": [
+    "a2_u1_l5"
+   ],
+   "title_es": "Dos veces la misma factura",
+   "title_ar": "الفاتورة نفسها مرتين",
+   "intro_ar": "عميل يكتب، والشركة ترد.",
+   "paragraphs": [
+    {
+     "es": "Buenas tardes: hay un error en mi factura. El pedido es correcto, pero tengo dos facturas de cien euros. ¿Me puede ayudar?",
+     "ar": "مساء الخير: يوجد خطأ في فاتورتي. الطلب صحيح، لكن لديّ فاتورتان بمئة يورو. هل يمكنك مساعدتي؟"
+    },
+    {
+     "es": "Estimado cliente: disculpe las molestias. Voy a comprobar su número de pedido ahora mismo.",
+     "ar": "عزيزي العميل: نعتذر عن الإزعاج. سأتحقق من رقم طلبك حالاً."
+    },
+    {
+     "es": "Sí, es un error. Vamos a devolver el dinero a su cuenta bancaria lo antes posible. Tarda tres días. Gracias por su paciencia.",
+     "ar": "نعم، إنه خطأ. سنعيد المبلغ إلى حسابك المصرفي في أقرب وقت ممكن. يستغرق الأمر ثلاثة أيام. شكراً على صبرك."
+    }
+   ],
+   "glossary": [
+    {
+     "es": "la misma",
+     "ar": "نفسها"
+    },
+    {
+     "es": "tarda",
+     "ar": "يستغرق"
+    }
+   ],
+   "steps": [
+    {
+     "id": "read_reclamacion.q1",
+     "type": "choice",
+     "prompt_ar": "ما مشكلة العميل؟",
+     "choices": [
+      "وصلته فاتورتان للطلب نفسه",
+      "لم يصل الطلب",
+      "المنتج مكسور"
+     ],
+     "answer": 0,
+     "choices_es": false,
+     "explain_ar": "tengo dos facturas."
+    },
+    {
+     "id": "read_reclamacion.q2",
+     "type": "choice",
+     "prompt_ar": "ماذا ستفعل الشركة؟",
+     "choices": [
+      "تعيد المال",
+      "ترسل طلباً جديداً",
+      "تلغي الحساب"
+     ],
+     "answer": 0,
+     "choices_es": false,
+     "explain_ar": "devolver el dinero."
+    },
+    {
+     "id": "read_reclamacion.q3",
+     "type": "choice",
+     "prompt_ar": "كم يستغرق ذلك؟",
+     "choices": [
+      "ثلاثة أيام",
+      "أسبوعين",
+      "يوماً واحداً"
+     ],
+     "answer": 0,
+     "choices_es": false,
+     "explain_ar": "Tarda tres días."
+    }
+   ]
+  },
+  {
+   "id": "read_viaje_madrid",
+   "level": "a2",
+   "unit": "a2_u2",
+   "lessons": [
+    "a2_u2_l5"
+   ],
+   "title_es": "Un viaje a Madrid",
+   "title_ar": "رحلة إلى مدريد",
+   "intro_ar": "رسالة إلى زميل بعد رحلة عمل.",
+   "paragraphs": [
+    {
+     "es": "La semana pasada fui a Madrid. El vuelo salió tarde, pero llegué bien al hotel.",
+     "ar": "ذهبت الأسبوع الماضي إلى مدريد. أقلعت الطائرة متأخرة، لكني وصلت إلى الفندق بخير."
+    },
+    {
+     "es": "El martes visité a un cliente. Se quejó del servicio: el técnico no llegó. Expliqué el problema y llamé a la oficina.",
+     "ar": "زرت يوم الثلاثاء عميلاً. اشتكى من الخدمة: لم يصل الفني. شرحت المشكلة واتصلت بالمكتب."
+    },
+    {
+     "es": "Al día siguiente, el técnico arregló la pantalla. Por eso, el cliente terminó contento. Después comimos juntos.",
+     "ar": "في اليوم التالي أصلح الفني الشاشة. لذلك كان العميل راضياً في النهاية. ثم تناولنا الغداء معاً."
+    }
+   ],
+   "glossary": [
+    {
+     "es": "contento",
+     "ar": "راضٍ / مسرور"
+    },
+    {
+     "es": "juntos",
+     "ar": "معاً"
+    }
+   ],
+   "steps": [
+    {
+     "id": "read_viaje_madrid.q1",
+     "type": "choice",
+     "prompt_ar": "لماذا اشتكى العميل؟",
+     "choices": [
+      "لأن الفني لم يصل",
+      "لأن السعر مرتفع",
+      "لأن الرحلة تأخرت"
+     ],
+     "answer": 0,
+     "choices_es": false,
+     "explain_ar": "el técnico no llegó."
+    },
+    {
+     "id": "read_viaje_madrid.q2",
+     "type": "choice",
+     "prompt_ar": "ماذا حدث في اليوم التالي؟",
+     "choices": [
+      "أُصلحت الشاشة",
+      "أُلغي العقد",
+      "سافر الكاتب"
+     ],
+     "answer": 0,
+     "choices_es": false,
+     "explain_ar": "el técnico arregló la pantalla."
+    },
+    {
+     "id": "read_viaje_madrid.q3",
+     "type": "choice",
+     "prompt_ar": "رتّب الأحداث: ما الذي حدث أولاً؟",
+     "choices": [
+      "زيارة العميل",
+      "إصلاح الشاشة",
+      "الغداء معاً"
+     ],
+     "answer": 0,
+     "choices_es": false,
+     "explain_ar": "الزيارة الثلاثاء، ثم الإصلاح في اليوم التالي، ثم الغداء."
+    }
+   ]
+  },
+  {
+   "id": "read_plan_feria",
+   "level": "a2",
+   "unit": "a2_u3",
+   "lessons": [
+    "a2_u3_l5"
+   ],
+   "title_es": "La feria de mayo",
+   "title_ar": "معرض مايو",
+   "intro_ar": "خطة مشروع قصيرة. انتبه إلى المواعيد.",
+   "paragraphs": [
+    {
+     "es": "Vamos a participar en una feria en Sevilla. Empieza el diez de mayo y termina el trece.",
+     "ar": "سنشارك في معرض في إشبيلية. يبدأ في العاشر من مايو وينتهي في الثالث عشر."
+    },
+    {
+     "es": "El objetivo es hablar con cincuenta clientes nuevos. El presupuesto es de cinco mil euros.",
+     "ar": "الهدف أن نتحدث مع خمسين عميلاً جديداً. والميزانية خمسة آلاف يورو."
+    },
+    {
+     "es": "Tenemos que enviar el formulario antes del viernes. Si todo va bien, vamos a confirmar el hotel a finales de mes.",
+     "ar": "علينا إرسال الاستمارة قبل يوم الجمعة. وإذا سار كل شيء على ما يرام فسنؤكد الفندق في نهاية الشهر."
+    }
+   ],
+   "glossary": [
+    {
+     "es": "participar",
+     "ar": "يشارك"
+    },
+    {
+     "es": "mil",
+     "ar": "ألف"
+    },
+    {
+     "es": "mayo",
+     "ar": "مايو"
+    }
+   ],
+   "steps": [
+    {
+     "id": "read_plan_feria.q1",
+     "type": "choice",
+     "prompt_ar": "كم يوماً يستمر المعرض؟",
+     "choices": [
+      "أربعة أيام",
+      "يومين",
+      "أسبوعاً"
+     ],
+     "answer": 0,
+     "choices_es": false,
+     "explain_ar": "من 10 إلى 13 مايو."
+    },
+    {
+     "id": "read_plan_feria.q2",
+     "type": "choice",
+     "prompt_ar": "ما المطلوب قبل الجمعة؟",
+     "choices": [
+      "إرسال الاستمارة",
+      "تأكيد الفندق",
+      "دفع الميزانية"
+     ],
+     "answer": 0,
+     "choices_es": false,
+     "explain_ar": "enviar el formulario antes del viernes."
+    },
+    {
+     "id": "read_plan_feria.q3",
+     "type": "choice",
+     "prompt_ar": "ما الهدف؟",
+     "choices": [
+      "التحدث مع 50 عميلاً جديداً",
+      "بيع 50 منتجاً",
+      "توفير 5000 يورو"
+     ],
+     "answer": 0,
+     "choices_es": false,
+     "explain_ar": "hablar con cincuenta clientes nuevos."
+    }
+   ]
+  },
+  {
+   "id": "read_dos_ofertas",
+   "level": "a2",
+   "unit": "a2_u4",
+   "lessons": [
+    "a2_u4_l5"
+   ],
+   "title_es": "¿Cuál es la mejor opción?",
+   "title_ar": "ما الخيار الأفضل؟",
+   "intro_ar": "مقارنة قصيرة بين موردين.",
+   "paragraphs": [
+    {
+     "es": "Tenemos dos ofertas. La empresa Norte es más barata que Sur, pero tarda tres semanas en enviar el pedido.",
+     "ar": "لدينا عرضان. شركة «نورتي» أرخص من «سور»، لكنها تستغرق ثلاثة أسابيع لإرسال الطلب."
+    },
+    {
+     "es": "Sur es más cara, aunque la calidad es mejor y el servicio es tan bueno como el de Norte.",
+     "ar": "«سور» أغلى، وإن كانت الجودة أفضل والخدمة بجودة خدمة «نورتي»."
+    },
+    {
+     "es": "En mi opinión, la mejor opción es Sur: necesitamos el pedido la semana que viene.",
+     "ar": "في رأيي، الخيار الأفضل هو «سور»: نحتاج الطلب الأسبوع القادم."
+    }
+   ],
+   "glossary": [
+    {
+     "es": "cara",
+     "ar": "غالية"
+    },
+    {
+     "es": "bueno",
+     "ar": "جيد"
+    }
+   ],
+   "steps": [
+    {
+     "id": "read_dos_ofertas.q1",
+     "type": "choice",
+     "prompt_ar": "ما عيب عرض «نورتي»؟",
+     "choices": [
+      "يتأخر ثلاثة أسابيع",
+      "سعره أعلى",
+      "خدمته سيئة"
+     ],
+     "answer": 0,
+     "choices_es": false,
+     "explain_ar": "tarda tres semanas."
+    },
+    {
+     "id": "read_dos_ofertas.q2",
+     "type": "choice",
+     "prompt_ar": "كيف الخدمة في الشركتين؟",
+     "choices": [
+      "متساوية",
+      "أفضل في «نورتي»",
+      "أسوأ في «سور»"
+     ],
+     "answer": 0,
+     "choices_es": false,
+     "explain_ar": "tan bueno como = بالقدر نفسه."
+    },
+    {
+     "id": "read_dos_ofertas.q3",
+     "type": "choice",
+     "prompt_ar": "لماذا يوصي بـ«سور»؟",
+     "choices": [
+      "لأن الطلب مطلوب قريباً",
+      "لأنها الأرخص",
+      "لأنها قريبة"
+     ],
+     "answer": 0,
+     "choices_es": false,
+     "explain_ar": "necesitamos el pedido la semana que viene."
+    }
+   ]
+  },
+  {
+   "id": "read_seguimiento",
+   "level": "a2",
+   "unit": "a2_u5",
+   "lessons": [
+    "a2_u5_l5"
+   ],
+   "title_es": "Un correo de seguimiento",
+   "title_ar": "بريد متابعة",
+   "intro_ar": "بريد بعد أسبوع من الاجتماع.",
+   "paragraphs": [
+    {
+     "es": "Estimada señora Ruiz: le escribo para saber si pudo revisar la propuesta de la semana pasada.",
+     "ar": "السيدة رويث المحترمة: أكتب إليكِ لأعرف إن تمكنتِ من مراجعة عرض الأسبوع الماضي."
+    },
+    {
+     "es": "En la reunión quedamos en enviar el contrato el jueves. Le recuerdo que tenemos una pregunta pendiente: la fecha de la primera entrega.",
+     "ar": "اتفقنا في الاجتماع على إرسال العقد يوم الخميس. وأذكّركِ بأن لدينا سؤالاً معلّقاً: تاريخ أول تسليم."
+    },
+    {
+     "es": "Adjunto el catálogo nuevo. Quedo a la espera de su respuesta. Saludos cordiales, Omar",
+     "ar": "أرفق الكتالوج الجديد. بانتظار ردّكم. مع أطيب التحيات، عمر"
+    }
+   ],
+   "glossary": [
+    {
+     "es": "saber",
+     "ar": "يعرف"
+    },
+    {
+     "es": "primera",
+     "ar": "أولى"
+    }
+   ],
+   "steps": [
+    {
+     "id": "read_seguimiento.q1",
+     "type": "choice",
+     "prompt_ar": "ما الغرض الأساسي من البريد؟",
+     "choices": [
+      "متابعة العرض",
+      "شكوى",
+      "اعتذار"
+     ],
+     "answer": 0,
+     "choices_es": false,
+     "explain_ar": "pudo revisar la propuesta."
+    },
+    {
+     "id": "read_seguimiento.q2",
+     "type": "choice",
+     "prompt_ar": "ما السؤال المعلّق؟",
+     "choices": [
+      "تاريخ أول تسليم",
+      "سعر العقد",
+      "اسم المدير"
+     ],
+     "answer": 0,
+     "choices_es": false,
+     "explain_ar": "la fecha de la primera entrega."
+    },
+    {
+     "id": "read_seguimiento.q3",
+     "type": "choice",
+     "prompt_ar": "ماذا أرفق عمر؟",
+     "choices": [
+      "الكتالوج الجديد",
+      "العقد",
+      "الفاتورة"
+     ],
+     "answer": 0,
+     "choices_es": false,
+     "explain_ar": "Adjunto el catálogo nuevo."
+    }
+   ]
+  },
+  {
+   "id": "read_teletrabajo",
+   "level": "b1",
+   "unit": "b1_u1",
+   "lessons": [
+    "b1_u1_l5"
+   ],
+   "title_es": "¿Oficina o casa?",
+   "title_ar": "المكتب أم المنزل؟",
+   "intro_ar": "موظفة تعرض رأيها وأسبابها.",
+   "paragraphs": [
+    {
+     "es": "Mi empresa quiere saber qué pensamos del trabajo desde casa. En mi opinión, dos días a la semana serían ideales, porque así ahorramos tiempo de transporte.",
+     "ar": "تريد شركتي أن تعرف رأينا في العمل من المنزل. في رأيي سيكون يومان في الأسبوع مثاليين، لأننا بذلك نوفّر وقت المواصلات."
+    },
+    {
+     "es": "Sin embargo, no me gustaría trabajar siempre sola. Cuando hay un problema difícil, prefiero hablarlo con el equipo en persona.",
+     "ar": "ومع ذلك لا أودّ أن أعمل وحدي دائماً. فعندما تكون هناك مشكلة صعبة أفضّل مناقشتها مع الفريق وجهاً لوجه."
+    },
+    {
+     "es": "Por eso propongo una prueba de tres meses. Si los resultados son buenos, podríamos ampliarla; si no, deberíamos volver al sistema actual.",
+     "ar": "لذلك أقترح تجربة لثلاثة أشهر. إذا كانت النتائج جيدة يمكننا تمديدها، وإلا فعلينا العودة إلى النظام الحالي."
+    }
+   ],
+   "glossary": [
+    {
+     "es": "ahorrar",
+     "ar": "يوفّر"
+    },
+    {
+     "es": "en persona",
+     "ar": "وجهاً لوجه"
+    },
+    {
+     "es": "ampliar",
+     "ar": "يمدّد / يوسّع"
+    }
+   ],
+   "steps": [
+    {
+     "id": "read_teletrabajo.q1",
+     "type": "choice",
+     "prompt_ar": "ما رأي الكاتبة؟",
+     "choices": [
+      "يومان من المنزل أسبوعياً",
+      "العمل من المنزل دائماً",
+      "العودة الكاملة إلى المكتب"
+     ],
+     "answer": 0,
+     "choices_es": false,
+     "explain_ar": "dos días a la semana serían ideales."
+    },
+    {
+     "id": "read_teletrabajo.q2",
+     "type": "choice",
+     "prompt_ar": "لماذا لا تريد العمل من المنزل دائماً؟",
+     "choices": [
+      "تفضّل حلّ المشكلات الصعبة مع الفريق",
+      "المواصلات سهلة",
+      "ليس لديها حاسوب"
+     ],
+     "answer": 0,
+     "choices_es": false,
+     "explain_ar": "prefiero hablarlo con el equipo en persona."
+    },
+    {
+     "id": "read_teletrabajo.q3",
+     "type": "choice",
+     "prompt_ar": "ماذا يحدث إن لم تنجح التجربة؟",
+     "choices": [
+      "العودة إلى النظام الحالي",
+      "تمديد التجربة",
+      "تغيير الشركة"
+     ],
+     "answer": 0,
+     "choices_es": false,
+     "explain_ar": "deberíamos volver al sistema actual."
+    }
+   ]
+  },
+  {
+   "id": "read_primer_proyecto",
+   "level": "b1",
+   "unit": "b1_u2",
+   "lessons": [
+    "b1_u2_l5"
+   ],
+   "title_es": "Lo que aprendí",
+   "title_ar": "ما تعلّمته",
+   "intro_ar": "قصة مشروع بدأ بداية سيئة. لاحظ الفرق بين الوصف والحدث.",
+   "paragraphs": [
+    {
+     "es": "Cuando empecé en la empresa, tenía veinticinco años y no conocía a nadie. Trabajábamos en una oficina pequeña y todo era nuevo para mí.",
+     "ar": "حين بدأت في الشركة كان عمري خمسة وعشرين عاماً ولم أكن أعرف أحداً. كنا نعمل في مكتب صغير وكان كل شيء جديداً عليّ."
+    },
+    {
+     "es": "Un día, mientras preparábamos una entrega, el sistema dejó de funcionar. Eran las seis de la tarde y el cliente esperaba los datos al día siguiente.",
+     "ar": "ذات يوم، بينما كنا نجهّز تسليماً، توقف النظام عن العمل. كانت السادسة مساءً وكان العميل ينتظر البيانات في اليوم التالي."
+    },
+    {
+     "es": "Llamé al cliente, le expliqué la situación y le pedí un día más. Aceptó. Aquel día aprendí que avisar pronto es mejor que prometer demasiado.",
+     "ar": "اتصلت بالعميل وشرحت له الوضع وطلبت يوماً إضافياً. فوافق. تعلمت في ذلك اليوم أن الإبلاغ المبكر خير من الإفراط في الوعود."
+    }
+   ],
+   "glossary": [
+    {
+     "es": "dejar de + inf.",
+     "ar": "يتوقف عن"
+    },
+    {
+     "es": "prometer",
+     "ar": "يَعِد"
+    },
+    {
+     "es": "demasiado",
+     "ar": "أكثر من اللازم"
+    }
+   ],
+   "steps": [
+    {
+     "id": "read_primer_proyecto.q1",
+     "type": "choice",
+     "prompt_ar": "ماذا كانوا يفعلون حين تعطّل النظام؟",
+     "choices": [
+      "يجهّزون تسليماً",
+      "يجتمعون مع العميل",
+      "يغادرون المكتب"
+     ],
+     "answer": 0,
+     "choices_es": false,
+     "explain_ar": "mientras preparábamos una entrega."
+    },
+    {
+     "id": "read_primer_proyecto.q2",
+     "type": "choice",
+     "prompt_ar": "ماذا طلب من العميل؟",
+     "choices": [
+      "يوماً إضافياً",
+      "مالاً أكثر",
+      "اجتماعاً"
+     ],
+     "answer": 0,
+     "choices_es": false,
+     "explain_ar": "le pedí un día más."
+    },
+    {
+     "id": "read_primer_proyecto.q3",
+     "type": "choice",
+     "prompt_ar": "ما الدرس؟",
+     "choices": [
+      "أبلِغ مبكراً ولا تفرط في الوعود",
+      "لا تتصل بالعميل",
+      "اعمل وحدك"
+     ],
+     "answer": 0,
+     "choices_es": false,
+     "explain_ar": "avisar pronto es mejor que prometer demasiado."
+    }
+   ]
+  },
+  {
+   "id": "read_pregunta_correcta",
+   "level": "b2",
+   "unit": "b2_u4",
+   "lessons": [
+    "b2_u4_l2"
+   ],
+   "title_es": "El precio no era el problema",
+   "title_ar": "لم يكن السعر هو المشكلة",
+   "intro_ar": "مقال قصير عن اعتراض شائع في المبيعات.",
+   "paragraphs": [
+    {
+     "es": "«Es demasiado caro» es la objeción que más escuchan los vendedores. Lo habitual es responder con un descuento, como si el cliente hubiera pedido un precio y no una explicación.",
+     "ar": "«غالٍ جداً» هو الاعتراض الذي يسمعه البائعون أكثر من غيره. والمعتاد أن يُردّ عليه بخصم، وكأن العميل طلب سعراً لا تفسيراً."
+    },
+    {
+     "es": "Una comercial de Bilbao lo hizo de otra manera. Preguntó: «¿Caro en comparación con qué?». El cliente reconoció que su proveedor actual cobraba menos, pero que perdía dos días al mes por averías.",
+     "ar": "تصرفت مندوبة مبيعات من بلباو بطريقة أخرى. سألت: «غالٍ مقارنةً بماذا؟». فأقرّ العميل بأن مورّده الحالي يتقاضى أقل، لكنه يخسر يومين في الشهر بسبب الأعطال."
+    },
+    {
+     "es": "A partir de ahí, la conversación dejó de tratar del precio y empezó a tratar del coste. Si ella hubiera ofrecido el descuento enseguida, nunca habría sabido cuál era el verdadero problema.",
+     "ar": "منذ تلك اللحظة لم يعد الحديث عن السعر، بل عن التكلفة. ولو أنها عرضت الخصم فوراً لما عرفت قط ما المشكلة الحقيقية."
+    }
+   ],
+   "glossary": [
+    {
+     "es": "la avería",
+     "ar": "العطل"
+    },
+    {
+     "es": "el descuento",
+     "ar": "الخصم"
+    },
+    {
+     "es": "tratar de",
+     "ar": "يدور حول"
+    },
+    {
+     "es": "enseguida",
+     "ar": "فوراً"
+    }
+   ],
+   "steps": [
+    {
+     "id": "read_pregunta_correcta.q1",
+     "type": "choice",
+     "prompt_ar": "ما الذي ينتقده الكاتب؟",
+     "choices": [
+      "الرد على الاعتراض بخصم مباشرة",
+      "ارتفاع الأسعار",
+      "كثرة الأسئلة"
+     ],
+     "answer": 0,
+     "choices_es": false,
+     "explain_ar": "Lo habitual es responder con un descuento…"
+    },
+    {
+     "id": "read_pregunta_correcta.q2",
+     "type": "choice",
+     "prompt_ar": "ما المشكلة الحقيقية لدى العميل؟",
+     "choices": [
+      "الأعطال تكلّفه يومين شهرياً",
+      "سعر المورد الحالي أعلى",
+      "لا يملك ميزانية"
+     ],
+     "answer": 0,
+     "choices_es": false,
+     "explain_ar": "perdía dos días al mes por averías."
+    },
+    {
+     "id": "read_pregunta_correcta.q3",
+     "type": "choice",
+     "prompt_ar": "ماذا تعني الجملة الشرطية الأخيرة؟",
+     "choices": [
+      "لم تعرض الخصم فوراً، فعرفت المشكلة",
+      "عرضت الخصم ففشلت",
+      "ستعرض الخصم لاحقاً"
+     ],
+     "answer": 0,
+     "choices_es": false,
+     "explain_ar": "شرط غير متحقق في الماضي: Si hubiera ofrecido… nunca habría sabido."
+    }
+   ]
+  },
+  {
+   "id": "read_sigla",
+   "level": "c1",
+   "unit": "c1_u2",
+   "lessons": [
+    "c1_u2_l2"
+   ],
+   "title_es": "Escribir para que se entienda",
+   "title_ar": "الكتابة لكي تُفهم",
+   "intro_ar": "افتتاحية قصيرة عن لغة الشركات.",
+   "paragraphs": [
+    {
+     "es": "Hay informes que parecen escritos para demostrar que su autor ha trabajado mucho, no para que alguien los lea. Abundan en ellos las siglas sin explicar, las frases de cuatro líneas y un vocabulario que nadie emplearía en voz alta.",
+     "ar": "ثمة تقارير تبدو كأنها كُتبت لإثبات أن كاتبها عمل كثيراً، لا ليقرأها أحد. تكثر فيها الاختصارات غير المشروحة والجمل ذات الأسطر الأربعة ومفردات لا يستعملها أحد في الكلام."
+    },
+    {
+     "es": "Se suele alegar que el lenguaje técnico es inevitable. Lo es, sin duda, cuando el lector lo comparte; deja de serlo cuando quien debe decidir no lo domina y, por prudencia, prefiere callar antes que preguntar.",
+     "ar": "كثيراً ما يُحتجّ بأن اللغة التقنية لا مفرّ منها. وهي كذلك بلا شك حين يشترك القارئ فيها، لكنها لا تعود كذلك حين لا يتقنها صاحب القرار فيؤثر الصمت حذراً على السؤال."
+    },
+    {
+     "es": "La claridad, en suma, no consiste en simplificar las ideas, sino en no obligar al lector a reconstruirlas. De ahí que un buen resumen cueste más que diez páginas confusas.",
+     "ar": "فالوضوح، إجمالاً، ليس تبسيط الأفكار، بل ألا نُجبر القارئ على إعادة بنائها. ومن هنا يكلّف الملخص الجيد جهداً أكبر من عشر صفحات مشوّشة."
+    }
+   ],
+   "glossary": [
+    {
+     "es": "la sigla",
+     "ar": "الاختصار"
+    },
+    {
+     "es": "alegar",
+     "ar": "يحتجّ بـ"
+    },
+    {
+     "es": "de ahí que + subj.",
+     "ar": "ومن هنا أنّ"
+    }
+   ],
+   "steps": [
+    {
+     "id": "read_sigla.q1",
+     "type": "choice",
+     "prompt_ar": "ما موقف الكاتب من اللغة التقنية؟",
+     "choices": [
+      "مقبولة حين يفهمها القارئ",
+      "مرفوضة دائماً",
+      "ضرورية في كل تقرير"
+     ],
+     "answer": 0,
+     "choices_es": false,
+     "explain_ar": "Lo es… cuando el lector lo comparte."
+    },
+    {
+     "id": "read_sigla.q2",
+     "type": "choice",
+     "prompt_ar": "لماذا يصمت صاحب القرار أحياناً؟",
+     "choices": [
+      "حذراً، بدل أن يعترف بأنه لم يفهم",
+      "لأنه موافق",
+      "لأن التقرير قصير"
+     ],
+     "answer": 0,
+     "choices_es": false,
+     "explain_ar": "por prudencia, prefiere callar antes que preguntar."
+    },
+    {
+     "id": "read_sigla.q3",
+     "type": "choice",
+     "prompt_ar": "ما الوضوح في رأي الكاتب؟",
+     "choices": [
+      "ألا يعيد القارئ بناء الأفكار بنفسه",
+      "حذف الأفكار الصعبة",
+      "كتابة عشر صفحات"
+     ],
+     "answer": 0,
+     "choices_es": false,
+     "explain_ar": "no obligar al lector a reconstruirlas."
+    }
+   ]
+  },
+  {
+   "id": "read_cortesia",
+   "level": "c2",
+   "unit": "c2_u1",
+   "lessons": [
+    "c2_u1_l2"
+   ],
+   "title_es": "La cortesía que no lo es",
+   "title_ar": "مجاملة ليست بمجاملة",
+   "intro_ar": "مقال تأمّلي. ابحث عن المعنى غير المصرّح به.",
+   "paragraphs": [
+    {
+     "es": "«Con el debido respeto» rara vez anuncia respeto. Quien ha asistido a suficientes reuniones sabe que la fórmula funciona como el relámpago: avisa de lo que viene, pero no lo evita.",
+     "ar": "نادراً ما تُنذر عبارة «مع كامل الاحترام» بالاحترام. ومن حضر ما يكفي من الاجتماعات يعلم أن العبارة تعمل عمل البرق: تنبّه إلى ما هو آتٍ، لكنها لا تمنعه."
+    },
+    {
+     "es": "No es hipocresía, o no solo. La fórmula reconoce una norma en el mismo instante en que la infringe, y ese reconocimiento, por mínimo que sea, permite que la conversación sobreviva al golpe.",
+     "ar": "ليس هذا نفاقاً، أو ليس نفاقاً فحسب. فالعبارة تعترف بقاعدة في اللحظة نفسها التي تنتهكها فيها، وهذا الاعتراف، مهما كان ضئيلاً، يتيح للحوار أن ينجو من الضربة."
+    },
+    {
+     "es": "Tal vez por eso resulte más inquietante quien discrepa sin preámbulo alguno: no porque sea más duro, sino porque ha dejado de creer que haya algo que proteger.",
+     "ar": "ولعل هذا ما يجعل من يعارض بلا أي تمهيد أكثر إثارة للقلق: لا لأنه أقسى، بل لأنه لم يعد يؤمن بوجود ما يستحق الحماية."
+    }
+   ],
+   "glossary": [
+    {
+     "es": "el relámpago",
+     "ar": "البرق"
+    },
+    {
+     "es": "infringir",
+     "ar": "ينتهك"
+    },
+    {
+     "es": "el preámbulo",
+     "ar": "التمهيد"
+    },
+    {
+     "es": "discrepar",
+     "ar": "يخالف الرأي"
+    }
+   ],
+   "steps": [
+    {
+     "id": "read_cortesia.q1",
+     "type": "choice",
+     "prompt_ar": "لماذا يشبّه الكاتب العبارة بالبرق؟",
+     "choices": [
+      "تنبّه إلى الهجوم ولا تمنعه",
+      "لأنها نادرة",
+      "لأنها جميلة"
+     ],
+     "answer": 0,
+     "choices_es": false,
+     "explain_ar": "avisa de lo que viene, pero no lo evita."
+    },
+    {
+     "id": "read_cortesia.q2",
+     "type": "choice",
+     "prompt_ar": "ما فائدة العبارة في رأيه؟",
+     "choices": [
+      "تُبقي الحوار ممكناً",
+      "تُخفي الكذب",
+      "تُنهي الاجتماع"
+     ],
+     "answer": 0,
+     "choices_es": false,
+     "explain_ar": "permite que la conversación sobreviva al golpe."
+    },
+    {
+     "id": "read_cortesia.q3",
+     "type": "choice",
+     "prompt_ar": "ما الذي يقلق الكاتب في المعارض بلا تمهيد؟",
+     "choices": [
+      "أنه لم يعد يرى علاقة تستحق الحفاظ عليها",
+      "أنه أقسى لغةً",
+      "أنه لا يعرف القواعد"
+     ],
+     "answer": 0,
+     "choices_es": false,
+     "explain_ar": "ha dejado de creer que haya algo que proteger."
+    }
+   ]
+  }
+ ]
+}

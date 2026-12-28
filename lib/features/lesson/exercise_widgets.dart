@@ -8,6 +8,7 @@ import '../../core/learning/exercises.dart';
 import '../../core/phrases/saved_phrases_repository.dart';
 import '../../core/providers.dart';
 import '../../core/widgets/common.dart';
+import '../../core/widgets/shadowing_card.dart';
 import '../phrases/save_phrase_button.dart';
 
 /// Outcome of one answered exercise.
@@ -979,8 +980,10 @@ class SpeakView extends StatelessWidget {
               style: t.textTheme.bodyLarge!.copyWith(height: 1.8),
             ),
             const SizedBox(height: 12),
+            ShadowingCard(modelEs: ex.expected),
+            const SizedBox(height: 12),
             Text(
-              'هذا تدريب ذاتي: التطبيق لا يسجّل صوتك ولا يقيّم نطقك في هذه المرحلة، ولذلك لا يُحتسب في نتيجتك.',
+              'هذا تدريب ذاتي: التطبيق لا يقيّم نطقك، ولذلك لا يُحتسب في نتيجتك.',
               style: t.textTheme.bodySmall!.copyWith(
                 color: t.colorScheme.onSurfaceVariant,
                 height: 1.6,

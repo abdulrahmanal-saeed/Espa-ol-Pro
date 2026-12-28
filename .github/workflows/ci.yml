@@ -89,3 +89,27 @@ jobs:
           name: espanol-pro-debug-apk
           path: build/app/outputs/flutter-apk/app-debug.apk
           retention-days: 14
+      # Release mode shrinks the code and uses the real manifest, so it can
+      # fail where debug works. Signed with the owner's key when its secrets
+      # are set (docs/RELEASE.md), otherwise with a throwaway debug key.
+      - name: Prepare release signing
+        env:
+          KEYSTORE: ${{ secrets.ANDROID_KEYSTORE_BASE64 }}
+          STORE_PASSWORD: ${{ secrets.ANDROID_STORE_PASSWORD }}
+          KEY_ALIAS: ${{ secrets.ANDROID_KEY_ALIAS }}
+          KEY_PASSWORD: ${{ secrets.ANDROID_KEY_PASSWORD }}
+        run: |
+          if [ -z "$KEYSTORE" ]; then echo "No signing secrets: debug key"; exit 0; fi
+          printf '%s' "$KEYSTORE" | base64 -d > "$RUNNER_TEMP/release.jks"
+          {
+            printf 'storeFile=%s\n' "$RUNNER_TEMP/release.jks"
+            printf 'storePassword=%s\n' "$STORE_PASSWORD"
+            printf 'keyAlias=%s\n' "$KEY_ALIAS"
+            printf 'keyPassword=%s\n' "$KEY_PASSWORD"
+          } > android/key.properties
+      - run: flutter build apk --release
+      - uses: actions/upload-artifact@v4
+        with:
+          name: espanol-pro-release-apk
+          path: build/app/outputs/flutter-apk/app-release.apk
+          retention-days: 14

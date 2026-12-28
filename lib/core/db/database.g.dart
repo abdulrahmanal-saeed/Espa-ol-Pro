@@ -5723,6 +5723,328 @@ class AssessmentAnswersCompanion extends UpdateCompanion<AssessmentAnswer> {
   }
 }
 
+class $AiUsageTable extends AiUsage with TableInfo<$AiUsageTable, AiUsageData> {
+  @override
+  final GeneratedDatabase attachedDatabase;
+  final String? _alias;
+  $AiUsageTable(this.attachedDatabase, [this._alias]);
+  static const VerificationMeta _dayMeta = const VerificationMeta('day');
+  @override
+  late final GeneratedColumn<String> day = GeneratedColumn<String>(
+    'day',
+    aliasedName,
+    false,
+    type: DriftSqlType.string,
+    requiredDuringInsert: true,
+  );
+  static const VerificationMeta _requestsMeta = const VerificationMeta(
+    'requests',
+  );
+  @override
+  late final GeneratedColumn<int> requests = GeneratedColumn<int>(
+    'requests',
+    aliasedName,
+    false,
+    type: DriftSqlType.int,
+    requiredDuringInsert: false,
+    defaultValue: const Constant(0),
+  );
+  static const VerificationMeta _inputTokensMeta = const VerificationMeta(
+    'inputTokens',
+  );
+  @override
+  late final GeneratedColumn<int> inputTokens = GeneratedColumn<int>(
+    'input_tokens',
+    aliasedName,
+    false,
+    type: DriftSqlType.int,
+    requiredDuringInsert: false,
+    defaultValue: const Constant(0),
+  );
+  static const VerificationMeta _outputTokensMeta = const VerificationMeta(
+    'outputTokens',
+  );
+  @override
+  late final GeneratedColumn<int> outputTokens = GeneratedColumn<int>(
+    'output_tokens',
+    aliasedName,
+    false,
+    type: DriftSqlType.int,
+    requiredDuringInsert: false,
+    defaultValue: const Constant(0),
+  );
+  @override
+  List<GeneratedColumn> get $columns => [
+    day,
+    requests,
+    inputTokens,
+    outputTokens,
+  ];
+  @override
+  String get aliasedName => _alias ?? actualTableName;
+  @override
+  String get actualTableName => $name;
+  static const String $name = 'ai_usage';
+  @override
+  VerificationContext validateIntegrity(
+    Insertable<AiUsageData> instance, {
+    bool isInserting = false,
+  }) {
+    final context = VerificationContext();
+    final data = instance.toColumns(true);
+    if (data.containsKey('day')) {
+      context.handle(
+        _dayMeta,
+        day.isAcceptableOrUnknown(data['day']!, _dayMeta),
+      );
+    } else if (isInserting) {
+      context.missing(_dayMeta);
+    }
+    if (data.containsKey('requests')) {
+      context.handle(
+        _requestsMeta,
+        requests.isAcceptableOrUnknown(data['requests']!, _requestsMeta),
+      );
+    }
+    if (data.containsKey('input_tokens')) {
+      context.handle(
+        _inputTokensMeta,
+        inputTokens.isAcceptableOrUnknown(
+          data['input_tokens']!,
+          _inputTokensMeta,
+        ),
+      );
+    }
+    if (data.containsKey('output_tokens')) {
+      context.handle(
+        _outputTokensMeta,
+        outputTokens.isAcceptableOrUnknown(
+          data['output_tokens']!,
+          _outputTokensMeta,
+        ),
+      );
+    }
+    return context;
+  }
+
+  @override
+  Set<GeneratedColumn> get $primaryKey => {day};
+  @override
+  AiUsageData map(Map<String, dynamic> data, {String? tablePrefix}) {
+    final effectivePrefix = tablePrefix != null ? '$tablePrefix.' : '';
+    return AiUsageData(
+      day: attachedDatabase.typeMapping.read(
+        DriftSqlType.string,
+        data['${effectivePrefix}day'],
+      )!,
+      requests: attachedDatabase.typeMapping.read(
+        DriftSqlType.int,
+        data['${effectivePrefix}requests'],
+      )!,
+      inputTokens: attachedDatabase.typeMapping.read(
+        DriftSqlType.int,
+        data['${effectivePrefix}input_tokens'],
+      )!,
+      outputTokens: attachedDatabase.typeMapping.read(
+        DriftSqlType.int,
+        data['${effectivePrefix}output_tokens'],
+      )!,
+    );
+  }
+
+  @override
+  $AiUsageTable createAlias(String alias) {
+    return $AiUsageTable(attachedDatabase, alias);
+  }
+}
+
+class AiUsageData extends DataClass implements Insertable<AiUsageData> {
+  /// Local calendar day, `YYYY-MM-DD`.
+  final String day;
+  final int requests;
+  final int inputTokens;
+  final int outputTokens;
+  const AiUsageData({
+    required this.day,
+    required this.requests,
+    required this.inputTokens,
+    required this.outputTokens,
+  });
+  @override
+  Map<String, Expression> toColumns(bool nullToAbsent) {
+    final map = <String, Expression>{};
+    map['day'] = Variable<String>(day);
+    map['requests'] = Variable<int>(requests);
+    map['input_tokens'] = Variable<int>(inputTokens);
+    map['output_tokens'] = Variable<int>(outputTokens);
+    return map;
+  }
+
+  AiUsageCompanion toCompanion(bool nullToAbsent) {
+    return AiUsageCompanion(
+      day: Value(day),
+      requests: Value(requests),
+      inputTokens: Value(inputTokens),
+      outputTokens: Value(outputTokens),
+    );
+  }
+
+  factory AiUsageData.fromJson(
+    Map<String, dynamic> json, {
+    ValueSerializer? serializer,
+  }) {
+    serializer ??= driftRuntimeOptions.defaultSerializer;
+    return AiUsageData(
+      day: serializer.fromJson<String>(json['day']),
+      requests: serializer.fromJson<int>(json['requests']),
+      inputTokens: serializer.fromJson<int>(json['inputTokens']),
+      outputTokens: serializer.fromJson<int>(json['outputTokens']),
+    );
+  }
+  @override
+  Map<String, dynamic> toJson({ValueSerializer? serializer}) {
+    serializer ??= driftRuntimeOptions.defaultSerializer;
+    return <String, dynamic>{
+      'day': serializer.toJson<String>(day),
+      'requests': serializer.toJson<int>(requests),
+      'inputTokens': serializer.toJson<int>(inputTokens),
+      'outputTokens': serializer.toJson<int>(outputTokens),
+    };
+  }
+
+  AiUsageData copyWith({
+    String? day,
+    int? requests,
+    int? inputTokens,
+    int? outputTokens,
+  }) => AiUsageData(
+    day: day ?? this.day,
+    requests: requests ?? this.requests,
+    inputTokens: inputTokens ?? this.inputTokens,
+    outputTokens: outputTokens ?? this.outputTokens,
+  );
+  AiUsageData copyWithCompanion(AiUsageCompanion data) {
+    return AiUsageData(
+      day: data.day.present ? data.day.value : this.day,
+      requests: data.requests.present ? data.requests.value : this.requests,
+      inputTokens: data.inputTokens.present
+          ? data.inputTokens.value
+          : this.inputTokens,
+      outputTokens: data.outputTokens.present
+          ? data.outputTokens.value
+          : this.outputTokens,
+    );
+  }
+
+  @override
+  String toString() {
+    return (StringBuffer('AiUsageData(')
+          ..write('day: $day, ')
+          ..write('requests: $requests, ')
+          ..write('inputTokens: $inputTokens, ')
+          ..write('outputTokens: $outputTokens')
+          ..write(')'))
+        .toString();
+  }
+
+  @override
+  int get hashCode => Object.hash(day, requests, inputTokens, outputTokens);
+  @override
+  bool operator ==(Object other) =>
+      identical(this, other) ||
+      (other is AiUsageData &&
+          other.day == this.day &&
+          other.requests == this.requests &&
+          other.inputTokens == this.inputTokens &&
+          other.outputTokens == this.outputTokens);
+}
+
+class AiUsageCompanion extends UpdateCompanion<AiUsageData> {
+  final Value<String> day;
+  final Value<int> requests;
+  final Value<int> inputTokens;
+  final Value<int> outputTokens;
+  final Value<int> rowid;
+  const AiUsageCompanion({
+    this.day = const Value.absent(),
+    this.requests = const Value.absent(),
+    this.inputTokens = const Value.absent(),
+    this.outputTokens = const Value.absent(),
+    this.rowid = const Value.absent(),
+  });
+  AiUsageCompanion.insert({
+    required String day,
+    this.requests = const Value.absent(),
+    this.inputTokens = const Value.absent(),
+    this.outputTokens = const Value.absent(),
+    this.rowid = const Value.absent(),
+  }) : day = Value(day);
+  static Insertable<AiUsageData> custom({
+    Expression<String>? day,
+    Expression<int>? requests,
+    Expression<int>? inputTokens,
+    Expression<int>? outputTokens,
+    Expression<int>? rowid,
+  }) {
+    return RawValuesInsertable({
+      if (day != null) 'day': day,
+      if (requests != null) 'requests': requests,
+      if (inputTokens != null) 'input_tokens': inputTokens,
+      if (outputTokens != null) 'output_tokens': outputTokens,
+      if (rowid != null) 'rowid': rowid,
+    });
+  }
+
+  AiUsageCompanion copyWith({
+    Value<String>? day,
+    Value<int>? requests,
+    Value<int>? inputTokens,
+    Value<int>? outputTokens,
+    Value<int>? rowid,
+  }) {
+    return AiUsageCompanion(
+      day: day ?? this.day,
+      requests: requests ?? this.requests,
+      inputTokens: inputTokens ?? this.inputTokens,
+      outputTokens: outputTokens ?? this.outputTokens,
+      rowid: rowid ?? this.rowid,
+    );
+  }
+
+  @override
+  Map<String, Expression> toColumns(bool nullToAbsent) {
+    final map = <String, Expression>{};
+    if (day.present) {
+      map['day'] = Variable<String>(day.value);
+    }
+    if (requests.present) {
+      map['requests'] = Variable<int>(requests.value);
+    }
+    if (inputTokens.present) {
+      map['input_tokens'] = Variable<int>(inputTokens.value);
+    }
+    if (outputTokens.present) {
+      map['output_tokens'] = Variable<int>(outputTokens.value);
+    }
+    if (rowid.present) {
+      map['rowid'] = Variable<int>(rowid.value);
+    }
+    return map;
+  }
+
+  @override
+  String toString() {
+    return (StringBuffer('AiUsageCompanion(')
+          ..write('day: $day, ')
+          ..write('requests: $requests, ')
+          ..write('inputTokens: $inputTokens, ')
+          ..write('outputTokens: $outputTokens, ')
+          ..write('rowid: $rowid')
+          ..write(')'))
+        .toString();
+  }
+}
+
 abstract class _$AppDatabase extends GeneratedDatabase {
   _$AppDatabase(QueryExecutor e) : super(e);
   $AppDatabaseManager get managers => $AppDatabaseManager(this);
@@ -5740,6 +6062,7 @@ abstract class _$AppDatabase extends GeneratedDatabase {
       $AssessmentAttemptsTable(this);
   late final $AssessmentAnswersTable assessmentAnswers =
       $AssessmentAnswersTable(this);
+  late final $AiUsageTable aiUsage = $AiUsageTable(this);
   @override
   Iterable<TableInfo<Table, Object?>> get allTables =>
       allSchemaEntities.whereType<TableInfo<Table, Object?>>();
@@ -5755,6 +6078,7 @@ abstract class _$AppDatabase extends GeneratedDatabase {
     savedPhrases,
     assessmentAttempts,
     assessmentAnswers,
+    aiUsage,
   ];
   @override
   StreamQueryUpdateRules get streamUpdateRules => const StreamQueryUpdateRules([
@@ -9097,6 +9421,195 @@ typedef $$AssessmentAnswersTableProcessedTableManager =
       AssessmentAnswer,
       PrefetchHooks Function({bool attemptId})
     >;
+typedef $$AiUsageTableCreateCompanionBuilder = AiUsageCompanion Function({
+  required String day,
+  Value<int> requests,
+  Value<int> inputTokens,
+  Value<int> outputTokens,
+  Value<int> rowid,
+});
+typedef $$AiUsageTableUpdateCompanionBuilder = AiUsageCompanion Function({
+  Value<String> day,
+  Value<int> requests,
+  Value<int> inputTokens,
+  Value<int> outputTokens,
+  Value<int> rowid,
+});
+
+class $$AiUsageTableFilterComposer
+    extends Composer<_$AppDatabase, $AiUsageTable> {
+  $$AiUsageTableFilterComposer({
+    required super.$db,
+    required super.$table,
+    super.joinBuilder,
+    super.$addJoinBuilderToRootComposer,
+    super.$removeJoinBuilderFromRootComposer,
+  });
+  ColumnFilters<String> get day => $composableBuilder(
+    column: $table.day,
+    builder: (column) => ColumnFilters(column),
+  );
+
+  ColumnFilters<int> get requests => $composableBuilder(
+    column: $table.requests,
+    builder: (column) => ColumnFilters(column),
+  );
+
+  ColumnFilters<int> get inputTokens => $composableBuilder(
+    column: $table.inputTokens,
+    builder: (column) => ColumnFilters(column),
+  );
+
+  ColumnFilters<int> get outputTokens => $composableBuilder(
+    column: $table.outputTokens,
+    builder: (column) => ColumnFilters(column),
+  );
+}
+
+class $$AiUsageTableOrderingComposer
+    extends Composer<_$AppDatabase, $AiUsageTable> {
+  $$AiUsageTableOrderingComposer({
+    required super.$db,
+    required super.$table,
+    super.joinBuilder,
+    super.$addJoinBuilderToRootComposer,
+    super.$removeJoinBuilderFromRootComposer,
+  });
+  ColumnOrderings<String> get day => $composableBuilder(
+    column: $table.day,
+    builder: (column) => ColumnOrderings(column),
+  );
+
+  ColumnOrderings<int> get requests => $composableBuilder(
+    column: $table.requests,
+    builder: (column) => ColumnOrderings(column),
+  );
+
+  ColumnOrderings<int> get inputTokens => $composableBuilder(
+    column: $table.inputTokens,
+    builder: (column) => ColumnOrderings(column),
+  );
+
+  ColumnOrderings<int> get outputTokens => $composableBuilder(
+    column: $table.outputTokens,
+    builder: (column) => ColumnOrderings(column),
+  );
+}
+
+class $$AiUsageTableAnnotationComposer
+    extends Composer<_$AppDatabase, $AiUsageTable> {
+  $$AiUsageTableAnnotationComposer({
+    required super.$db,
+    required super.$table,
+    super.joinBuilder,
+    super.$addJoinBuilderToRootComposer,
+    super.$removeJoinBuilderFromRootComposer,
+  });
+  GeneratedColumn<String> get day =>
+      $composableBuilder(column: $table.day, builder: (column) => column);
+
+  GeneratedColumn<int> get requests =>
+      $composableBuilder(column: $table.requests, builder: (column) => column);
+
+  GeneratedColumn<int> get inputTokens => $composableBuilder(
+    column: $table.inputTokens,
+    builder: (column) => column,
+  );
+
+  GeneratedColumn<int> get outputTokens => $composableBuilder(
+    column: $table.outputTokens,
+    builder: (column) => column,
+  );
+}
+
+class $$AiUsageTableTableManager
+    extends
+        RootTableManager<
+          _$AppDatabase,
+          $AiUsageTable,
+          AiUsageData,
+          $$AiUsageTableFilterComposer,
+          $$AiUsageTableOrderingComposer,
+          $$AiUsageTableAnnotationComposer,
+          $$AiUsageTableCreateCompanionBuilder,
+          $$AiUsageTableUpdateCompanionBuilder,
+          (
+            AiUsageData,
+            BaseReferences<_$AppDatabase, $AiUsageTable, AiUsageData>,
+          ),
+          AiUsageData,
+          PrefetchHooks Function()
+        > {
+  $$AiUsageTableTableManager(_$AppDatabase db, $AiUsageTable table)
+    : super(
+        TableManagerState(
+          db: db,
+          table: table,
+          createFilteringComposer: () =>
+              $$AiUsageTableFilterComposer($db: db, $table: table),
+          createOrderingComposer: () =>
+              $$AiUsageTableOrderingComposer($db: db, $table: table),
+          createComputedFieldComposer: () =>
+              $$AiUsageTableAnnotationComposer($db: db, $table: table),
+          updateCompanionCallback:
+              ({
+                Value<String> day = const Value.absent(),
+                Value<int> requests = const Value.absent(),
+                Value<int> inputTokens = const Value.absent(),
+                Value<int> outputTokens = const Value.absent(),
+                Value<int> rowid = const Value.absent(),
+              }) => AiUsageCompanion(
+                day: day,
+                requests: requests,
+                inputTokens: inputTokens,
+                outputTokens: outputTokens,
+                rowid: rowid,
+              ),
+          createCompanionCallback:
+              ({
+                required String day,
+                Value<int> requests = const Value.absent(),
+                Value<int> inputTokens = const Value.absent(),
+                Value<int> outputTokens = const Value.absent(),
+                Value<int> rowid = const Value.absent(),
+              }) => AiUsageCompanion.insert(
+                day: day,
+                requests: requests,
+                inputTokens: inputTokens,
+                outputTokens: outputTokens,
+                rowid: rowid,
+              ),
+          withReferenceMapper: (p0) => p0
+              .map(
+                (e) => (
+                  e.readTable<$AiUsageTable, AiUsageData>(table),
+                  BaseReferences<_$AppDatabase, $AiUsageTable, AiUsageData>(
+                    db,
+                    table,
+                    e,
+                  ),
+                ),
+              )
+              .toList(),
+          prefetchHooksCallback: null,
+        ),
+      );
+}
+
+typedef $$AiUsageTableProcessedTableManager =
+    ProcessedTableManager<
+      _$AppDatabase,
+      $AiUsageTable,
+      AiUsageData,
+      $$AiUsageTableFilterComposer,
+      $$AiUsageTableOrderingComposer,
+      $$AiUsageTableAnnotationComposer,
+      $$AiUsageTableCreateCompanionBuilder,
+      $$AiUsageTableUpdateCompanionBuilder,
+      (AiUsageData, BaseReferences<_$AppDatabase, $AiUsageTable, AiUsageData>),
+      AiUsageData,
+      PrefetchHooks Function()
+    >;
 
 class $AppDatabaseManager {
   final _$AppDatabase _db;
@@ -9121,4 +9634,6 @@ class $AppDatabaseManager {
       $$AssessmentAttemptsTableTableManager(_db, _db.assessmentAttempts);
   $$AssessmentAnswersTableTableManager get assessmentAnswers =>
       $$AssessmentAnswersTableTableManager(_db, _db.assessmentAnswers);
+  $$AiUsageTableTableManager get aiUsage =>
+      $$AiUsageTableTableManager(_db, _db.aiUsage);
 }

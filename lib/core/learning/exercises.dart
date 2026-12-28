@@ -515,6 +515,59 @@ class ExerciseBuilder {
     return out;
   }
 
+  /// The questions of a reading or the steps of a mission, in authored
+  /// order, with options and words shuffled deterministically per step.
+  List<Exercise> buildSkill(SkillActivity a) {
+    final kind = a is Reading ? 'reading' : 'mission';
+    return [
+      for (final s in a.steps)
+        switch (s.type) {
+          'choice' => () {
+            final options = [...s.choices]..shuffle(Random(stableHash(s.id)));
+            final correct = s.choices[s.answer];
+            return ChoiceExercise(
+              s.id,
+              type: '${kind}_choice',
+              skill: 'reading',
+              promptAr: s.promptAr,
+              expected: correct,
+              stimulusEs: s.textEs,
+              options: options,
+              correctIndex: options.indexOf(correct),
+              optionsAreSpanish: s.choicesEs,
+              explainAr: s.explainAr,
+            );
+          }(),
+          'write' => TypeExercise(
+            s.id,
+            type: s.templateEs == null ? 'respond' : 'fill',
+            skill: 'writing',
+            promptAr: s.promptAr,
+            expected: s.accepted.first,
+            accepted: s.accepted,
+            templateEs: s.templateEs,
+            strictAccents: strictAccentsAt(a.levelId),
+          ),
+          'order' => OrderExercise(
+            s.id,
+            type: 'order',
+            skill: 'grammar',
+            promptAr: 'رتّب الكلمات لتقول:',
+            expected: s.words.join(' '),
+            targetAr: s.promptAr,
+            tokens: [...s.words, ...s.extra]..shuffle(Random(stableHash(s.id))),
+            answer: s.words,
+          ),
+          _ => SpeakExercise(
+            s.id,
+            promptAr: 'قل الجملة بصوت مسموع',
+            expected: s.es,
+            ar: s.ar,
+          ),
+        },
+    ];
+  }
+
   List<Exercise> buildPractice({
     required String mode,
     required List<VocabItem> items,

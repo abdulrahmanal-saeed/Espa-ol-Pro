@@ -2,7 +2,11 @@ import 'dart:async';
 
 import 'package:flutter/widgets.dart' show AppLifecycleListener, ValueNotifier;
 import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:http/http.dart' as http;
 
+import 'ai/ai_usage_repository.dart';
+import 'ai/secret_store.dart';
+import 'ai/tutor_engine.dart';
 import 'assessment/assessment_engine.dart';
 import 'assessment/assessment_repository.dart';
 import 'backup/backup_service.dart';
@@ -11,6 +15,7 @@ import 'db/database.dart';
 import 'learning/exercises.dart';
 import 'learning/progress_repository.dart';
 import 'phrases/saved_phrases_repository.dart';
+import 'recording/voice_recorder.dart';
 import 'reminders/plugin_reminder_platform.dart';
 import 'reminders/reminder_service.dart';
 import 'settings.dart';
@@ -259,4 +264,45 @@ final levelGatesProvider = Provider<LevelGates>(
     ref.watch(contentProvider),
     ref.watch(assessmentRecordsProvider).value ?? const [],
   ),
+);
+
+// ---- AI tutor and voice recording --------------------------------------------
+
+/// Overridden with a fake in tests: no test may reach a real service.
+final httpClientProvider = Provider<http.Client>((ref) {
+  final client = http.Client();
+  ref.onDispose(client.close);
+  return client;
+});
+
+final secretStoreProvider = Provider<SecretStore>(
+  (ref) => const DeviceSecretStore(),
+);
+
+/// Whether a key is saved for a provider id. Invalidate after changing one.
+final hasAiKeyProvider = FutureProvider.autoDispose.family<bool, String>(
+  (ref, id) async => await ref.watch(secretStoreProvider).read(id) != null,
+);
+
+final aiUsageRepositoryProvider = Provider<AiUsageRepository>(
+  (ref) => AiUsageRepository(
+    ref.watch(databaseProvider),
+    clock: ref.watch(clockProvider),
+  ),
+);
+
+final aiUsageProvider = StreamProvider<AiUsageSummary>(
+  (ref) => ref.watch(aiUsageRepositoryProvider).watch(),
+);
+
+final tutorEngineProvider = Provider<TutorEngine>(
+  (ref) => TutorEngine(
+    client: ref.watch(httpClientProvider),
+    secrets: ref.watch(secretStoreProvider),
+    usage: ref.watch(aiUsageRepositoryProvider),
+  ),
+);
+
+final voiceRecorderProvider = Provider<VoiceRecorder>(
+  (ref) => DeviceVoiceRecorder(),
 );

@@ -1,6 +1,7 @@
 import 'dart:io';
 
 import 'package:espanol_pro/app/app.dart';
+import 'package:espanol_pro/core/ai/secret_store.dart';
 import 'package:espanol_pro/core/content/models.dart';
 import 'package:espanol_pro/core/db/database.dart';
 import 'package:espanol_pro/core/learning/exercises.dart';
@@ -10,8 +11,10 @@ import 'package:espanol_pro/core/speech/speech_service.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:http/http.dart' as http;
 import 'package:material_ui/material_ui.dart';
 
+import 'fake_ai.dart';
 import 'fake_reminders.dart';
 import 'support.dart';
 
@@ -52,17 +55,27 @@ String _flutterRoot() {
 }
 
 class TestApp {
-  TestApp(this.pack, {bool voice = true, SilentSpeech? speech})
-    : db = memoryDb(),
-      clock = FakeClock(),
-      speech = speech ?? SilentSpeech(available: voice),
-      reminders = FakeReminderPlatform();
+  TestApp(
+    this.pack, {
+    bool voice = true,
+    SilentSpeech? speech,
+    http.Client? httpClient,
+  }) : httpClient = httpClient ?? noNetwork(),
+       db = memoryDb(),
+       clock = FakeClock(),
+       speech = speech ?? SilentSpeech(available: voice),
+       reminders = FakeReminderPlatform();
 
   final ContentPack pack;
   final AppDatabase db;
   final FakeClock clock;
   final SilentSpeech speech;
   final FakeReminderPlatform reminders;
+
+  /// Fails the test on any request unless one is given.
+  final http.Client httpClient;
+  final MemorySecretStore secrets = MemorySecretStore();
+  final FakeRecorder recorder = FakeRecorder();
 
   Future<void> pump(
     WidgetTester tester, {
@@ -84,6 +97,9 @@ class TestApp {
           clockProvider.overrideWithValue(clock.call),
           fsrsFuzzProvider.overrideWithValue(false),
           reminderPlatformProvider.overrideWithValue(reminders),
+          httpClientProvider.overrideWithValue(httpClient),
+          secretStoreProvider.overrideWithValue(secrets),
+          voiceRecorderProvider.overrideWithValue(recorder),
         ],
         child: EspanolProApp(initialLocation: location),
       ),

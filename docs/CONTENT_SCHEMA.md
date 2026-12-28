@@ -294,3 +294,37 @@ hand and marked `"regular": false`.
 `"kind": "level"` with no `unit`. Its can-dos may point at lessons anywhere in
 the level. It opens only when every available lesson of the level is
 completed, and appears at the end of the level on the learning path.
+
+## Skills content (content ≥ 1.26.0)
+
+`curriculum.json` → `skill_files` names three optional files. A reading or a
+mission opens when every lesson in `lessons` is completed; interview questions
+are always open. Validated by `lib/core/content/skills_validator.dart`.
+
+```jsonc
+// skills/readings.json
+{ "readings": [{
+  "id": "read_dia_normal", "level": "a1", "unit": "a1_u3",
+  "lessons": ["a1_u3_l4"], "title_es", "title_ar", "intro_ar",
+  "paragraphs": [{ "es", "ar" }],
+  "glossary": [{ "es", "ar" }],        // words the lessons have not taught
+  "steps": [ … ]                        // `choice` only, at least 3
+}]}
+// skills/missions.json: same header with "scenario_ar", "goals_ar", "steps"
+// skills/interview.json
+{ "questions": [{ "id", "level", "es", "ar", "tips_ar": [], "frames": [{ "es", "ar" }],
+                  "model_es", "model_ar" }]}
+```
+
+| Step type | Fields | Becomes |
+|---|---|---|
+| `choice` | `prompt_ar`, `text_es?`, `choices` (≥ 3), `answer`, `choices_es`, `explain_ar` | choice; options are shuffled per step |
+| `write` | `prompt_ar`, `accepted` (model first), `template_es?` with one `___` | typed answer, strict accents from B1 |
+| `order` | `prompt_ar` (the Arabic sentence), `words`, `extra?` | sentence ordering |
+| `speak` | `es`, `ar` | listen, record, compare; never measured |
+
+Step ids start with their parent's id. A mission needs at least one `write` or
+`order` step. Answers are stored as attempts with context `reading` or
+`mission`; completion is derived from them, not stored.
+
+Readings and model answers are `author_reviewed`, like all other content.

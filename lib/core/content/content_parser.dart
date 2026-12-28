@@ -152,6 +152,13 @@ Future<ContentPack> parseContentPack(ContentReader read) async {
       );
     }
   }
+  final skillFiles = root['skill_files'] as Map? ?? const {};
+  Future<List<Map<String, dynamic>>> skills(String file, String key) async {
+    final path = skillFiles[file] as String?;
+    if (path == null) return const [];
+    return _maps((jsonDecode(await read(path)) as Map)[key]);
+  }
+
   return ContentPack(
     version: version,
     levels: levels,
@@ -159,8 +166,81 @@ Future<ContentPack> parseContentPack(ContentReader read) async {
     dialogues: dialogues,
     assessments: assessments,
     verbs: verbs,
+    readings: [
+      for (final j in await skills('readings', 'readings'))
+        Reading(
+          id: j['id'] as String,
+          levelId: j['level'] as String? ?? '',
+          unitId: j['unit'] as String? ?? '',
+          lessonIds: _strings(j['lessons']),
+          titleEs: j['title_es'] as String? ?? '',
+          titleAr: j['title_ar'] as String? ?? '',
+          introAr: j['intro_ar'] as String? ?? '',
+          paragraphs: _bilingual(j['paragraphs']),
+          glossary: _bilingual(j['glossary']),
+          steps: _skillSteps(j['steps']),
+        ),
+    ],
+    missions: [
+      for (final j in await skills('missions', 'missions'))
+        Mission(
+          id: j['id'] as String,
+          levelId: j['level'] as String? ?? '',
+          unitId: j['unit'] as String? ?? '',
+          lessonIds: _strings(j['lessons']),
+          titleEs: j['title_es'] as String? ?? '',
+          titleAr: j['title_ar'] as String? ?? '',
+          scenarioAr: j['scenario_ar'] as String? ?? '',
+          goalsAr: _strings(j['goals_ar']),
+          steps: _skillSteps(j['steps']),
+        ),
+    ],
+    interview: [
+      for (final j in await skills('interview', 'questions'))
+        InterviewQuestion(
+          id: j['id'] as String,
+          levelId: j['level'] as String? ?? '',
+          es: j['es'] as String? ?? '',
+          ar: j['ar'] as String? ?? '',
+          tipsAr: _strings(j['tips_ar']),
+          frames: _bilingual(j['frames']),
+          model: BilingualText(
+            j['model_es'] as String? ?? '',
+            j['model_ar'] as String? ?? '',
+          ),
+        ),
+    ],
   );
 }
+
+List<Map<String, dynamic>> _maps(dynamic v) => [
+  for (final e in v as List? ?? const []) (e as Map).cast<String, dynamic>(),
+];
+
+List<BilingualText> _bilingual(dynamic v) => [
+  for (final j in _maps(v))
+    BilingualText(j['es'] as String? ?? '', j['ar'] as String? ?? ''),
+];
+
+List<SkillStep> _skillSteps(dynamic v) => [
+  for (final j in _maps(v))
+    SkillStep(
+      id: j['id'] as String,
+      type: j['type'] as String? ?? '',
+      promptAr: j['prompt_ar'] as String? ?? '',
+      textEs: j['text_es'] as String?,
+      choices: _strings(j['choices']),
+      answer: j['answer'] as int? ?? -1,
+      choicesEs: j['choices_es'] as bool? ?? false,
+      explainAr: j['explain_ar'] as String? ?? '',
+      accepted: _strings(j['accepted']),
+      templateEs: j['template_es'] as String?,
+      words: _strings(j['words']),
+      extra: _strings(j['extra']),
+      es: j['es'] as String? ?? '',
+      ar: j['ar'] as String? ?? '',
+    ),
+];
 
 Lesson _lesson(
   Map<String, dynamic> j, {

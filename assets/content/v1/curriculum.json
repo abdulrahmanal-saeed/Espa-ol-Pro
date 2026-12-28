@@ -1,5 +1,5 @@
 {
- "version": "1.25.0",
+ "version": "1.26.0",
  "sources": [
   {
    "id": "original-v1",
@@ -28,6 +28,11 @@
   "assessments/c2.json"
  ],
  "verb_file": "verbs.json",
+  "skill_files": {
+    "readings": "skills/readings.json",
+    "missions": "skills/missions.json",
+    "interview": "skills/interview.json"
+  },
  "levels": [
   {
    "id": "pre_a1",

@@ -435,10 +435,10 @@ void main() {
       ...(await db.select(db.assessmentAnswers).get()),
     ];
 
-    test('a v5 backup round-trips every attempt and answer', () async {
+    test('a backup round-trips every attempt and answer', () async {
       final source = await withResults();
       final doc = await exported(source);
-      expect(doc['schema_version'], 5);
+      expect(doc['schema_version'], source.schemaVersion);
       final target = memoryDb();
       await BackupService(target).restoreJson(jsonEncode(doc));
       expect(await results(target), await results(source));

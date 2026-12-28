@@ -667,6 +667,9 @@ class ContentPack {
     this.dialogues = const [],
     this.assessments = const [],
     this.verbs = const [],
+    this.readings = const [],
+    this.missions = const [],
+    this.interview = const [],
   }) {
     for (final v in verbs) {
       _verbs[v.id] = v;
@@ -702,6 +705,12 @@ class ContentPack {
   final List<Dialogue> dialogues;
   final Map<String, Dialogue> _dialogues = {};
   Dialogue? dialogue(String id) => _dialogues[id];
+
+  final List<Reading> readings;
+  final List<Mission> missions;
+  final List<InterviewQuestion> interview;
+  Reading? reading(String id) => readings.where((r) => r.id == id).firstOrNull;
+  Mission? mission(String id) => missions.where((m) => m.id == id).firstOrNull;
 
   /// Verb conjugation reference, in authored order.
   final List<Verb> verbs;
@@ -1032,4 +1041,147 @@ class Assessment {
     }
     return null;
   }
+}
+
+// ---------------------------------------------------------------------------
+// Skills content: graded readings, work missions and the interview coach.
+// ---------------------------------------------------------------------------
+
+/// A sentence or paragraph with its Arabic.
+class BilingualText {
+  const BilingualText(this.es, this.ar);
+  final String es;
+  final String ar;
+}
+
+/// One question or task of a reading or a mission.
+class SkillStep {
+  const SkillStep({
+    required this.id,
+    required this.type,
+    this.promptAr = '',
+    this.textEs,
+    this.choices = const [],
+    this.answer = 0,
+    this.choicesEs = false,
+    this.explainAr = '',
+    this.accepted = const [],
+    this.templateEs,
+    this.words = const [],
+    this.extra = const [],
+    this.es = '',
+    this.ar = '',
+  });
+
+  final String id;
+
+  /// One of [types]. `speak` is self-judged and never measured.
+  final String type;
+  final String promptAr;
+
+  /// Spanish the learner reads before choosing (a message, a reply …).
+  final String? textEs;
+  final List<String> choices;
+  final int answer;
+  final bool choicesEs;
+  final String explainAr;
+
+  /// `write`: accepted answers, the model first.
+  final List<String> accepted;
+  final String? templateEs;
+
+  /// `order`: the sentence in order, plus words that do not belong.
+  final List<String> words;
+  final List<String> extra;
+
+  /// `speak`: the sentence and its meaning.
+  final String es;
+  final String ar;
+
+  static const types = {'choice', 'write', 'order', 'speak'};
+  bool get isMeasured => type != 'speak';
+}
+
+/// A graded reading or a multi-step work mission: both open after their
+/// lessons and end in [steps].
+sealed class SkillActivity {
+  const SkillActivity({
+    required this.id,
+    required this.levelId,
+    required this.unitId,
+    required this.lessonIds,
+    required this.titleEs,
+    required this.titleAr,
+    required this.steps,
+  });
+
+  final String id;
+  final String levelId;
+  final String unitId;
+  final List<String> lessonIds;
+  final String titleEs;
+  final String titleAr;
+  final List<SkillStep> steps;
+}
+
+class Reading extends SkillActivity {
+  const Reading({
+    required super.id,
+    required super.levelId,
+    required super.unitId,
+    required super.lessonIds,
+    required super.titleEs,
+    required super.titleAr,
+    required super.steps,
+    required this.introAr,
+    required this.paragraphs,
+    required this.glossary,
+  });
+  final String introAr;
+  final List<BilingualText> paragraphs;
+
+  /// Words the lessons have not taught.
+  final List<BilingualText> glossary;
+
+  int get wordCount => paragraphs.fold(
+    0,
+    (n, p) => n + p.es.split(RegExp(r'\s+')).where((w) => w.isNotEmpty).length,
+  );
+}
+
+class Mission extends SkillActivity {
+  const Mission({
+    required super.id,
+    required super.levelId,
+    required super.unitId,
+    required super.lessonIds,
+    required super.titleEs,
+    required super.titleAr,
+    required super.steps,
+    required this.scenarioAr,
+    required this.goalsAr,
+  });
+  final String scenarioAr;
+  final List<String> goalsAr;
+}
+
+class InterviewQuestion {
+  const InterviewQuestion({
+    required this.id,
+    required this.levelId,
+    required this.es,
+    required this.ar,
+    required this.tipsAr,
+    required this.frames,
+    required this.model,
+  });
+  final String id;
+  final String levelId;
+  final String es;
+  final String ar;
+  final List<String> tipsAr;
+
+  /// Sentence starters.
+  final List<BilingualText> frames;
+  final BilingualText model;
 }
