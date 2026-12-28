@@ -6971,6 +6971,511 @@
    "lessons": [
     "b2_u4_l6"
    ]
+  },
+  {
+   "id": "consistir",
+   "infinitive": "consistir",
+   "ar": "يتمثّل في",
+   "regular": true,
+   "present": {
+    "yo": "consisto",
+    "tu": "consistes",
+    "el": "consiste",
+    "nosotros": "consistimos",
+    "vosotros": "consistís",
+    "ellos": "consisten"
+   },
+   "preterite": {
+    "yo": "consistí",
+    "tu": "consististe",
+    "el": "consistió",
+    "nosotros": "consistimos",
+    "vosotros": "consististeis",
+    "ellos": "consistieron"
+   },
+   "imperfect": {
+    "yo": "consistía",
+    "tu": "consistías",
+    "el": "consistía",
+    "nosotros": "consistíamos",
+    "vosotros": "consistíais",
+    "ellos": "consistían"
+   },
+   "conditional": {
+    "yo": "consistiría",
+    "tu": "consistirías",
+    "el": "consistiría",
+    "nosotros": "consistiríamos",
+    "vosotros": "consistiríais",
+    "ellos": "consistirían"
+   },
+   "subjunctive": {
+    "yo": "consista",
+    "tu": "consistas",
+    "el": "consista",
+    "nosotros": "consistamos",
+    "vosotros": "consistáis",
+    "ellos": "consistan"
+   },
+   "note_ar": "consistir en.",
+   "examples": [
+    {
+     "es": "¿En qué consiste el servicio?",
+     "ar": "فيمَ تتمثّل الخدمة؟"
+    }
+   ],
+   "lessons": [
+    "b2_u5_l1"
+   ]
+  },
+  {
+   "id": "guardar",
+   "infinitive": "guardar",
+   "ar": "يحفظ",
+   "regular": true,
+   "present": {
+    "yo": "guardo",
+    "tu": "guardas",
+    "el": "guarda",
+    "nosotros": "guardamos",
+    "vosotros": "guardáis",
+    "ellos": "guardan"
+   },
+   "preterite": {
+    "yo": "guardé",
+    "tu": "guardaste",
+    "el": "guardó",
+    "nosotros": "guardamos",
+    "vosotros": "guardasteis",
+    "ellos": "guardaron"
+   },
+   "imperfect": {
+    "yo": "guardaba",
+    "tu": "guardabas",
+    "el": "guardaba",
+    "nosotros": "guardábamos",
+    "vosotros": "guardabais",
+    "ellos": "guardaban"
+   },
+   "conditional": {
+    "yo": "guardaría",
+    "tu": "guardarías",
+    "el": "guardaría",
+    "nosotros": "guardaríamos",
+    "vosotros": "guardaríais",
+    "ellos": "guardarían"
+   },
+   "subjunctive": {
+    "yo": "guarde",
+    "tu": "guardes",
+    "el": "guarde",
+    "nosotros": "guardemos",
+    "vosotros": "guardéis",
+    "ellos": "guarden"
+   },
+   "examples": [
+    {
+     "es": "Guarde los cambios.",
+     "ar": "احفظ التغييرات."
+    }
+   ],
+   "lessons": [
+    "b2_u5_l1"
+   ]
+  },
+  {
+   "id": "proteger",
+   "infinitive": "proteger",
+   "ar": "يحمي",
+   "regular": false,
+   "present": {
+    "yo": "protejo",
+    "tu": "proteges",
+    "el": "protege",
+    "nosotros": "protegemos",
+    "vosotros": "protegéis",
+    "ellos": "protegen"
+   },
+   "preterite": {
+    "yo": "protegí",
+    "tu": "protegiste",
+    "el": "protegió",
+    "nosotros": "protegimos",
+    "vosotros": "protegisteis",
+    "ellos": "protegieron"
+   },
+   "imperfect": {
+    "yo": "protegía",
+    "tu": "protegías",
+    "el": "protegía",
+    "nosotros": "protegíamos",
+    "vosotros": "protegíais",
+    "ellos": "protegían"
+   },
+   "conditional": {
+    "yo": "protegería",
+    "tu": "protegerías",
+    "el": "protegería",
+    "nosotros": "protegeríamos",
+    "vosotros": "protegeríais",
+    "ellos": "protegerían"
+   },
+   "subjunctive": {
+    "yo": "proteja",
+    "tu": "protejas",
+    "el": "proteja",
+    "nosotros": "protejamos",
+    "vosotros": "protejáis",
+    "ellos": "protejan"
+   },
+   "preterite_regular": true,
+   "imperfect_regular": true,
+   "conditional_regular": true,
+   "subjunctive_regular": true,
+   "note_ar": "g ← j أمام o و a: protejo, proteja.",
+   "examples": [
+    {
+     "es": "Protegemos sus datos.",
+     "ar": "نحمي بياناتك."
+    }
+   ],
+   "lessons": [
+    "b2_u5_l2"
+   ]
+  },
+  {
+   "id": "aparecer",
+   "infinitive": "aparecer",
+   "ar": "يظهر",
+   "regular": false,
+   "present": {
+    "yo": "aparezco",
+    "tu": "apareces",
+    "el": "aparece",
+    "nosotros": "aparecemos",
+    "vosotros": "aparecéis",
+    "ellos": "aparecen"
+   },
+   "preterite": {
+    "yo": "aparecí",
+    "tu": "apareciste",
+    "el": "apareció",
+    "nosotros": "aparecimos",
+    "vosotros": "aparecisteis",
+    "ellos": "aparecieron"
+   },
+   "imperfect": {
+    "yo": "aparecía",
+    "tu": "aparecías",
+    "el": "aparecía",
+    "nosotros": "aparecíamos",
+    "vosotros": "aparecíais",
+    "ellos": "aparecían"
+   },
+   "conditional": {
+    "yo": "aparecería",
+    "tu": "aparecerías",
+    "el": "aparecería",
+    "nosotros": "apareceríamos",
+    "vosotros": "apareceríais",
+    "ellos": "aparecerían"
+   },
+   "subjunctive": {
+    "yo": "aparezca",
+    "tu": "aparezcas",
+    "el": "aparezca",
+    "nosotros": "aparezcamos",
+    "vosotros": "aparezcáis",
+    "ellos": "aparezcan"
+   },
+   "preterite_regular": true,
+   "imperfect_regular": true,
+   "conditional_regular": true,
+   "note_ar": "aparezco.",
+   "examples": [
+    {
+     "es": "Aparece un mensaje.",
+     "ar": "تظهر رسالة."
+    }
+   ],
+   "lessons": [
+    "b2_u5_l3"
+   ]
+  },
+  {
+   "id": "configurar",
+   "infinitive": "configurar",
+   "ar": "يضبط",
+   "regular": true,
+   "present": {
+    "yo": "configuro",
+    "tu": "configuras",
+    "el": "configura",
+    "nosotros": "configuramos",
+    "vosotros": "configuráis",
+    "ellos": "configuran"
+   },
+   "preterite": {
+    "yo": "configuré",
+    "tu": "configuraste",
+    "el": "configuró",
+    "nosotros": "configuramos",
+    "vosotros": "configurasteis",
+    "ellos": "configuraron"
+   },
+   "imperfect": {
+    "yo": "configuraba",
+    "tu": "configurabas",
+    "el": "configuraba",
+    "nosotros": "configurábamos",
+    "vosotros": "configurabais",
+    "ellos": "configuraban"
+   },
+   "conditional": {
+    "yo": "configuraría",
+    "tu": "configurarías",
+    "el": "configuraría",
+    "nosotros": "configuraríamos",
+    "vosotros": "configuraríais",
+    "ellos": "configurarían"
+   },
+   "subjunctive": {
+    "yo": "configure",
+    "tu": "configures",
+    "el": "configure",
+    "nosotros": "configuremos",
+    "vosotros": "configuréis",
+    "ellos": "configuren"
+   },
+   "examples": [
+    {
+     "es": "Hay que configurar la cuenta.",
+     "ar": "يجب ضبط الحساب."
+    }
+   ],
+   "lessons": [
+    "b2_u5_l3"
+   ]
+  },
+  {
+   "id": "conectar",
+   "infinitive": "conectar",
+   "ar": "يوصل / يتصل",
+   "regular": true,
+   "present": {
+    "yo": "conecto",
+    "tu": "conectas",
+    "el": "conecta",
+    "nosotros": "conectamos",
+    "vosotros": "conectáis",
+    "ellos": "conectan"
+   },
+   "preterite": {
+    "yo": "conecté",
+    "tu": "conectaste",
+    "el": "conectó",
+    "nosotros": "conectamos",
+    "vosotros": "conectasteis",
+    "ellos": "conectaron"
+   },
+   "imperfect": {
+    "yo": "conectaba",
+    "tu": "conectabas",
+    "el": "conectaba",
+    "nosotros": "conectábamos",
+    "vosotros": "conectabais",
+    "ellos": "conectaban"
+   },
+   "conditional": {
+    "yo": "conectaría",
+    "tu": "conectarías",
+    "el": "conectaría",
+    "nosotros": "conectaríamos",
+    "vosotros": "conectaríais",
+    "ellos": "conectarían"
+   },
+   "subjunctive": {
+    "yo": "conecte",
+    "tu": "conectes",
+    "el": "conecte",
+    "nosotros": "conectemos",
+    "vosotros": "conectéis",
+    "ellos": "conecten"
+   },
+   "examples": [
+    {
+     "es": "No puedo conectarme.",
+     "ar": "لا أستطيع الاتصال."
+    }
+   ],
+   "lessons": [
+    "b2_u5_l3"
+   ]
+  },
+  {
+   "id": "evitar",
+   "infinitive": "evitar",
+   "ar": "يتجنّب / يمنع",
+   "regular": true,
+   "present": {
+    "yo": "evito",
+    "tu": "evitas",
+    "el": "evita",
+    "nosotros": "evitamos",
+    "vosotros": "evitáis",
+    "ellos": "evitan"
+   },
+   "preterite": {
+    "yo": "evité",
+    "tu": "evitaste",
+    "el": "evitó",
+    "nosotros": "evitamos",
+    "vosotros": "evitasteis",
+    "ellos": "evitaron"
+   },
+   "imperfect": {
+    "yo": "evitaba",
+    "tu": "evitabas",
+    "el": "evitaba",
+    "nosotros": "evitábamos",
+    "vosotros": "evitabais",
+    "ellos": "evitaban"
+   },
+   "conditional": {
+    "yo": "evitaría",
+    "tu": "evitarías",
+    "el": "evitaría",
+    "nosotros": "evitaríamos",
+    "vosotros": "evitaríais",
+    "ellos": "evitarían"
+   },
+   "subjunctive": {
+    "yo": "evite",
+    "tu": "evites",
+    "el": "evite",
+    "nosotros": "evitemos",
+    "vosotros": "evitéis",
+    "ellos": "eviten"
+   },
+   "examples": [
+    {
+     "es": "Queremos evitar otro fallo.",
+     "ar": "نريد تجنّب عطل آخر."
+    }
+   ],
+   "lessons": [
+    "b2_u5_l5"
+   ]
+  },
+  {
+   "id": "detectar",
+   "infinitive": "detectar",
+   "ar": "يكتشف",
+   "regular": true,
+   "present": {
+    "yo": "detecto",
+    "tu": "detectas",
+    "el": "detecta",
+    "nosotros": "detectamos",
+    "vosotros": "detectáis",
+    "ellos": "detectan"
+   },
+   "preterite": {
+    "yo": "detecté",
+    "tu": "detectaste",
+    "el": "detectó",
+    "nosotros": "detectamos",
+    "vosotros": "detectasteis",
+    "ellos": "detectaron"
+   },
+   "imperfect": {
+    "yo": "detectaba",
+    "tu": "detectabas",
+    "el": "detectaba",
+    "nosotros": "detectábamos",
+    "vosotros": "detectabais",
+    "ellos": "detectaban"
+   },
+   "conditional": {
+    "yo": "detectaría",
+    "tu": "detectarías",
+    "el": "detectaría",
+    "nosotros": "detectaríamos",
+    "vosotros": "detectaríais",
+    "ellos": "detectarían"
+   },
+   "subjunctive": {
+    "yo": "detecte",
+    "tu": "detectes",
+    "el": "detecte",
+    "nosotros": "detectemos",
+    "vosotros": "detectéis",
+    "ellos": "detecten"
+   },
+   "examples": [
+    {
+     "es": "Detectamos un fallo.",
+     "ar": "اكتشفنا عطلاً."
+    }
+   ],
+   "lessons": [
+    "b2_u5_l5"
+   ]
+  },
+  {
+   "id": "trasladar",
+   "infinitive": "trasladar",
+   "ar": "ينقل",
+   "regular": true,
+   "present": {
+    "yo": "traslado",
+    "tu": "trasladas",
+    "el": "traslada",
+    "nosotros": "trasladamos",
+    "vosotros": "trasladáis",
+    "ellos": "trasladan"
+   },
+   "preterite": {
+    "yo": "trasladé",
+    "tu": "trasladaste",
+    "el": "trasladó",
+    "nosotros": "trasladamos",
+    "vosotros": "trasladasteis",
+    "ellos": "trasladaron"
+   },
+   "imperfect": {
+    "yo": "trasladaba",
+    "tu": "trasladabas",
+    "el": "trasladaba",
+    "nosotros": "trasladábamos",
+    "vosotros": "trasladabais",
+    "ellos": "trasladaban"
+   },
+   "conditional": {
+    "yo": "trasladaría",
+    "tu": "trasladarías",
+    "el": "trasladaría",
+    "nosotros": "trasladaríamos",
+    "vosotros": "trasladaríais",
+    "ellos": "trasladarían"
+   },
+   "subjunctive": {
+    "yo": "traslade",
+    "tu": "traslades",
+    "el": "traslade",
+    "nosotros": "traslademos",
+    "vosotros": "trasladéis",
+    "ellos": "trasladen"
+   },
+   "examples": [
+    {
+     "es": "Trasladaremos los datos.",
+     "ar": "سننقل البيانات."
+    }
+   ],
+   "lessons": [
+    "b2_u5_l6"
+   ]
   }
  ],
  "note_ar": "vosotros يُستعمل في إسبانيا للجمع غير الرسمي؛ وفي أمريكا اللاتينية يُستعمل ustedes لكل الجمع."

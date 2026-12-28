@@ -1,0 +1,2119 @@
+{
+ "grammar": [
+  {
+   "id": "g_b2_define",
+   "title_ar": "تعريف خدمة وفائدتها",
+   "body_ar": "التعريف: es un servicio que… · consiste en + مصدر/اسم\nالفائدة: permite + مصدر · sirve para + مصدر\nمع فاعل مختلف: permite que + subjuntivo: Permite que el equipo trabaje desde casa.\n\nconsistir en وليس consistir de:\nEl servicio consiste en guardar una copia cada noche.",
+   "examples": [
+    {
+     "es": "La nube permite trabajar desde cualquier lugar.",
+     "ar": "السحابة تتيح العمل من أي مكان."
+    },
+    {
+     "es": "Este programa sirve para gestionar citas.",
+     "ar": "هذا البرنامج يصلح لإدارة المواعيد."
+    }
+   ]
+  },
+  {
+   "id": "g_b2_como_si",
+   "title_ar": "como si + imperfecto de subjuntivo",
+   "body_ar": "تشبيه بما ليس حقيقياً ← دائماً imperfecto de subjuntivo:\nEs como si tuviera un guardia en la puerta.\nHabla como si fuera el jefe.\nحدث سابق ← hubiera + participio: Es como si nada hubiera pasado.\n\nلا يأتي المضارع بعد como si أبداً.\n\nتشبيه بحقيقة: es como + اسم: Es como una llave. · es parecido a…",
+   "examples": [
+    {
+     "es": "Es como si guardara sus papeles en un banco.",
+     "ar": "كأنك تحفظ أوراقك في بنك."
+    },
+    {
+     "es": "Todo funciona como si no hubiera pasado nada.",
+     "ar": "كل شيء يعمل كأن شيئاً لم يحدث."
+    }
+   ]
+  },
+  {
+   "id": "g_b2_relatives",
+   "title_ar": "الوصل مع حرف الجر",
+   "body_ar": "حرف الجر + el/la/los/las + que:\nla herramienta con la que trabajamos\nel problema del que hablamos (de + el = del)\nla empresa para la que trabajo\n\nمع الأشخاص أيضاً: con quien\nالمكان: donde = en el que\nالفكرة كلها: lo que / lo cual: El sistema es rápido, lo cual ayuda mucho.\n\nلا يُترك حرف الجر في آخر الجملة كالإنجليزية.",
+   "examples": [
+    {
+     "es": "Es la persona con la que hablé ayer.",
+     "ar": "إنه الشخص الذي تحدثت معه أمس."
+    },
+    {
+     "es": "Este es el panel en el que se ven los pedidos.",
+     "ar": "هذه هي اللوحة التي تظهر فيها الطلبات."
+    }
+   ]
+  },
+  {
+   "id": "g_b2_time_links",
+   "title_ar": "روابط الوقت والزمن بعدها",
+   "body_ar": "المستقبل ← subjuntivo:\nUna vez que firme, empezamos.\nEn cuanto lleguen los equipos, los instalamos.\nHasta que no termine la prueba, no pagará nada.\n\nالعادة أو الماضي ← indicativo:\nEn cuanto llegan los pedidos, los revisamos. (كل مرة)\n\na medida que = كلما تقدّم… / تدريجياً:\nA medida que crezca la empresa, necesitará más usuarios.\n\nantes de que ← subjuntivo دائماً.",
+   "examples": [
+    {
+     "es": "Una vez que terminemos, le avisaré.",
+     "ar": "بمجرد أن ننتهي سأخبرك."
+    },
+    {
+     "es": "Antes de que empiece, revise la conexión.",
+     "ar": "قبل أن يبدأ، راجع الاتصال."
+    }
+   ]
+  },
+  {
+   "id": "g_b2_avoid",
+   "title_ar": "منع وتجنّب: que + subjuntivo",
+   "body_ar": "evitar que · impedir que · hacer que + subjuntivo:\nPara evitar que vuelva a pasar, hemos cambiado…\nEsto impide que otros entren.\n\nفي الماضي ← imperfecto de subjuntivo: Evitamos que se perdieran datos.\nالفاعل نفسه ← مصدر: Evite abrir correos extraños.\n\nvolver a + مصدر = يفعل مرة أخرى: volver a pasar.",
+   "examples": [
+    {
+     "es": "La copia evitó que perdiéramos los datos.",
+     "ar": "النسخة منعت أن نخسر البيانات."
+    },
+    {
+     "es": "El sistema impide que entren usuarios sin permiso.",
+     "ar": "النظام يمنع دخول مستخدمين بلا إذن."
+    }
+   ]
+  },
+  {
+   "id": "g_b2_explain",
+   "title_ar": "نص تقني لغير التقنيين",
+   "body_ar": "١. المشكلة بكلمات العميل\n٢. الحل + تشبيه\n٣. الخطوات بروابط الوقت\n٤. المخاطر وكيف نمنعها\n\nno solo… sino también…: ليس فقط… بل أيضاً…\nNo solo ahorra tiempo, sino que también protege los datos.",
+   "examples": [
+    {
+     "es": "No solo es más rápido, sino también más seguro.",
+     "ar": "ليس أسرع فقط، بل أكثر أماناً أيضاً."
+    },
+    {
+     "es": "El cambio se hará por fases.",
+     "ar": "سيتم التغيير على مراحل."
+    }
+   ]
+  }
+ ],
+ "lessons": [
+  {
+   "id": "b2_u5_l1",
+   "title_ar": "ما الخدمة وماذا تتيح؟",
+   "title_es": "Qué es y para qué sirve",
+   "objectives_ar": [
+    "تعريف خدمة تقنية: consiste en",
+    "ذكر فائدتها: permite, sirve para",
+    "تبسيط المصطلحات"
+   ],
+   "prerequisites": [
+    "b2_u4_l6"
+   ],
+   "minutes": 24,
+   "work_relevance_ar": "العميل يشتري الفائدة لا المصطلح.",
+   "source": "original-v1",
+   "grammar": [
+    "g_b2_define"
+   ],
+   "items": [
+    {
+     "id": "consiste_en",
+     "es": "consiste en…",
+     "ar": "يتمثّل في… / يقوم على…",
+     "en": "it consists of",
+     "pos": "تعبير",
+     "examples": [
+      {
+       "es": "El servicio consiste en guardar los datos cada noche.",
+       "ar": "تتمثّل الخدمة في حفظ البيانات كل ليلة."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "la_nube",
+     "es": "la nube",
+     "ar": "السحابة (الحوسبة السحابية)",
+     "en": "the cloud",
+     "pos": "اسم",
+     "examples": [
+      {
+       "es": "Todos los documentos están en la nube.",
+       "ar": "كل المستندات على السحابة."
+      }
+     ],
+     "note_ar": "الكلمة نفسها للسحابة في السماء.",
+     "work": true
+    },
+    {
+     "id": "el_servidor",
+     "es": "el servidor",
+     "ar": "الخادم",
+     "en": "server",
+     "pos": "اسم",
+     "examples": [
+      {
+       "es": "El servidor está en Fráncfort.",
+       "ar": "الخادم موجود في فرانكفورت."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "guardar",
+     "es": "guardar",
+     "ar": "يحفظ",
+     "en": "to save, keep",
+     "pos": "فعل",
+     "examples": [
+      {
+       "es": "El programa guarda los cambios automáticamente.",
+       "ar": "البرنامج يحفظ التغييرات تلقائياً."
+      }
+     ],
+     "connections": [
+      {
+       "type": "arabic_origin",
+       "ar": "لا علاقة لها بالعربية؛ أصلها جرماني مثل guard."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "la_copia_de_seguridad",
+     "es": "la copia de seguridad",
+     "ar": "النسخة الاحتياطية",
+     "en": "backup",
+     "pos": "اسم",
+     "examples": [
+      {
+       "es": "Hacemos una copia de seguridad cada noche.",
+       "ar": "نعمل نسخة احتياطية كل ليلة."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "desde_cualquier_lugar",
+     "es": "desde cualquier lugar",
+     "ar": "من أي مكان",
+     "en": "from anywhere",
+     "pos": "تعبير",
+     "examples": [
+      {
+       "es": "Se puede entrar desde cualquier lugar.",
+       "ar": "يمكن الدخول من أي مكان."
+      }
+     ],
+     "note_ar": "cualquiera تصبح cualquier قبل الاسم.",
+     "work": true
+    },
+    {
+     "id": "el_usuario",
+     "es": "el usuario",
+     "ar": "المستخدم",
+     "en": "user",
+     "pos": "اسم",
+     "examples": [
+      {
+       "es": "Cada usuario tiene su contraseña.",
+       "ar": "لكل مستخدم كلمة مروره."
+      },
+      {
+       "es": "Los usuarios trabajan desde casa.",
+       "ar": "المستخدمون يعملون من المنزل."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "sin_necesidad_de",
+     "es": "sin necesidad de…",
+     "ar": "دون الحاجة إلى…",
+     "en": "without needing to",
+     "pos": "تعبير",
+     "examples": [
+      {
+       "es": "Funciona sin necesidad de instalar nada.",
+       "ar": "يعمل دون الحاجة إلى تركيب أي شيء."
+      }
+     ],
+     "work": true
+    }
+   ],
+   "activities": [
+    {
+     "type": "teach",
+     "item": "consiste_en"
+    },
+    {
+     "type": "teach",
+     "item": "la_nube"
+    },
+    {
+     "type": "mcq_meaning",
+     "item": "consiste_en"
+    },
+    {
+     "type": "listen_choose",
+     "item": "la_nube"
+    },
+    {
+     "type": "note",
+     "title_ar": "تعريف في جملتين",
+     "body_ar": "١. Es un servicio que… / Consiste en…\n٢. Le permite… / Sirve para…",
+     "examples": [
+      {
+       "es": "El soporte consiste en responder a los usuarios.",
+       "ar": "يتمثّل الدعم في الردّ على المستخدمين."
+      },
+      {
+       "es": "Permite que el cliente vea sus pedidos.",
+       "ar": "يتيح للعميل أن يرى طلباته."
+      }
+     ]
+    },
+    {
+     "type": "teach",
+     "item": "el_servidor"
+    },
+    {
+     "type": "teach",
+     "item": "guardar"
+    },
+    {
+     "type": "teach",
+     "item": "la_copia_de_seguridad"
+    },
+    {
+     "type": "mcq_reverse",
+     "item": "el_servidor"
+    },
+    {
+     "type": "listen_pick_es",
+     "item": "guardar"
+    },
+    {
+     "type": "mcq_meaning",
+     "item": "la_copia_de_seguridad"
+    },
+    {
+     "type": "teach",
+     "item": "desde_cualquier_lugar"
+    },
+    {
+     "type": "teach",
+     "item": "el_usuario"
+    },
+    {
+     "type": "teach",
+     "item": "sin_necesidad_de"
+    },
+    {
+     "type": "mcq_meaning",
+     "item": "sin_necesidad_de"
+    },
+    {
+     "type": "listen_choose",
+     "item": "desde_cualquier_lugar"
+    },
+    {
+     "type": "mcq_reverse",
+     "item": "el_usuario"
+    },
+    {
+     "type": "listen_pick_es",
+     "item": "el_servidor"
+    },
+    {
+     "type": "choice",
+     "prompt_ar": "اختر الصيغة الصحيحة:",
+     "choices": [
+      "en",
+      "de",
+      "por"
+     ],
+     "answer": 0,
+     "skill": "grammar",
+     "choices_es": true,
+     "stimulus_es": "El servicio consiste ___ guardar una copia cada noche.",
+     "explain_ar": "consistir en + مصدر."
+    },
+    {
+     "type": "fill",
+     "es": "Este sistema permite que el equipo ___ desde casa.",
+     "answer": "trabaje",
+     "ar": "هذا النظام يتيح للفريق أن يعمل من المنزل.",
+     "options": [
+      "trabaje",
+      "trabaja",
+      "trabajar"
+     ],
+     "explain_ar": "permitir que + فاعل آخر ← subjuntivo."
+    },
+    {
+     "type": "fill",
+     "es": "Se puede entrar desde ___ lugar.",
+     "answer": "cualquier",
+     "ar": "يمكن الدخول من أي مكان.",
+     "options": [
+      "cualquier",
+      "cualquiera",
+      "cualquieras"
+     ],
+     "explain_ar": "قبل الاسم المفرد ← cualquier."
+    },
+    {
+     "type": "match",
+     "items": [
+      "la_nube",
+      "guardar",
+      "la_copia_de_seguridad",
+      "el_usuario"
+     ]
+    },
+    {
+     "type": "type_es",
+     "item": "el_servidor"
+    },
+    {
+     "type": "type_es",
+     "item": "guardar"
+    },
+    {
+     "type": "order",
+     "es": "Funciona desde cualquier lugar, sin necesidad de instalar nada.",
+     "ar": "يعمل من أي مكان دون الحاجة إلى تركيب أي شيء."
+    },
+    {
+     "type": "dictation",
+     "es": "El servicio consiste en guardar una copia de seguridad cada noche.",
+     "ar": "تتمثّل الخدمة في حفظ نسخة احتياطية كل ليلة."
+    },
+    {
+     "type": "choice",
+     "prompt_ar": "لماذا تصلح الخدمة؟",
+     "choices": [
+      "مشاركة التقويم وتغيير المواعيد",
+      "حفظ الصور",
+      "إرسال الفواتير"
+     ],
+     "answer": 0,
+     "skill": "reading",
+     "choices_es": false,
+     "prompt_es": "¿Para qué sirve el servicio?",
+     "stimulus_es": "«Nuestra plataforma está en la nube. Consiste en un calendario que comparten todos los usuarios y permite que cada cliente cambie su cita sin llamar por teléfono.»"
+    },
+    {
+     "type": "choice",
+     "prompt_ar": "استمع: أين البيانات؟",
+     "choices": [
+      "في خادم بمدريد وعلى السحابة",
+      "على جهاز المدير",
+      "في فرانكفورت فقط"
+     ],
+     "answer": 0,
+     "skill": "listening",
+     "choices_es": false,
+     "prompt_es": "¿Dónde están los datos?",
+     "audio_es": "Los datos están en un servidor de Madrid y también en la nube."
+    },
+    {
+     "type": "respond",
+     "prompt_ar": "اشرح: «نعمل نسخة احتياطية كل ليلة».",
+     "accepted": [
+      "Hacemos una copia de seguridad cada noche.",
+      "Hacemos una copia de seguridad todas las noches.",
+      "Cada noche hacemos una copia de seguridad."
+     ],
+     "audio_es": "Hacemos una copia de seguridad cada noche."
+    },
+    {
+     "type": "speak",
+     "es": "Es un servicio en la nube que permite trabajar desde cualquier lugar.",
+     "ar": "إنها خدمة سحابية تتيح العمل من أي مكان."
+    }
+   ]
+  },
+  {
+   "id": "b2_u5_l2",
+   "title_ar": "كأنه…",
+   "title_es": "Es como si…",
+   "objectives_ar": [
+    "التشبيه بـ como si + imperfecto de subjuntivo",
+    "شرح فكرة معقدة بمثال يومي",
+    "التحقق من فهم العميل"
+   ],
+   "prerequisites": [
+    "b2_u5_l1"
+   ],
+   "minutes": 24,
+   "work_relevance_ar": "تشبيه واحد جيد يغني عن صفحة مصطلحات.",
+   "source": "original-v1",
+   "grammar": [
+    "g_b2_como_si"
+   ],
+   "items": [
+    {
+     "id": "como_si",
+     "es": "como si…",
+     "ar": "كأنّ…",
+     "en": "as if",
+     "pos": "تعبير",
+     "examples": [
+      {
+       "es": "Es como si tuviera una oficina en el móvil.",
+       "ar": "كأن لديك مكتباً في الهاتف."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "imaginese_que",
+     "es": "imagínese que…",
+     "ar": "تخيّل أن… (حضرتك)",
+     "en": "imagine that",
+     "pos": "تعبير",
+     "examples": [
+      {
+       "es": "Imagínese que su ordenador es una casa.",
+       "ar": "تخيّل أن حاسوبك بيت."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "es_parecido_a",
+     "es": "es parecido a…",
+     "ar": "يشبه…",
+     "en": "it's similar to",
+     "pos": "تعبير",
+     "examples": [
+      {
+       "es": "Es parecido a una tarjeta de hotel.",
+       "ar": "يشبه بطاقة الفندق."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "el_candado",
+     "es": "el candado",
+     "ar": "القفل",
+     "en": "padlock",
+     "pos": "اسم",
+     "examples": [
+      {
+       "es": "La contraseña es como un candado.",
+       "ar": "كلمة المرور مثل القفل."
+      },
+      {
+       "es": "Solo usted tiene la llave del candado.",
+       "ar": "أنت وحدك من يملك مفتاح القفل."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "proteger",
+     "es": "proteger",
+     "ar": "يحمي",
+     "en": "to protect",
+     "pos": "فعل",
+     "examples": [
+      {
+       "es": "El sistema protege los datos del cliente.",
+       "ar": "النظام يحمي بيانات العميل."
+      }
+     ],
+     "note_ar": "yo protejo.",
+     "work": true
+    },
+    {
+     "id": "dicho_de_otro_modo",
+     "es": "dicho de otro modo",
+     "ar": "بصيغة أخرى",
+     "en": "put another way",
+     "pos": "تعبير",
+     "examples": [
+      {
+       "es": "Dicho de otro modo, nadie más puede entrar.",
+       "ar": "بصيغة أخرى، لا أحد غيرك يستطيع الدخول."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "tiene_sentido",
+     "es": "tiene sentido",
+     "ar": "هذا منطقي",
+     "en": "it makes sense",
+     "pos": "تعبير",
+     "examples": [
+      {
+       "es": "¿Tiene sentido para usted?",
+       "ar": "هل يبدو ذلك منطقياً لك؟"
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "la_pared",
+     "es": "la pared",
+     "ar": "الجدار",
+     "en": "wall",
+     "pos": "اسم",
+     "examples": [
+      {
+       "es": "Es una pared entre su red y el exterior.",
+       "ar": "إنه جدار بين شبكتك والخارج."
+      },
+      {
+       "es": "Hay una puerta en la pared.",
+       "ar": "هناك باب في الجدار."
+      }
+     ],
+     "work": true
+    }
+   ],
+   "activities": [
+    {
+     "type": "teach",
+     "item": "como_si"
+    },
+    {
+     "type": "teach",
+     "item": "imaginese_que"
+    },
+    {
+     "type": "mcq_meaning",
+     "item": "como_si"
+    },
+    {
+     "type": "listen_choose",
+     "item": "imaginese_que"
+    },
+    {
+     "type": "note",
+     "title_ar": "تشبيه ← فائدة ← تحقّق",
+     "body_ar": "Es como si…\nDicho de otro modo, …\n¿Tiene sentido?",
+     "examples": [
+      {
+       "es": "Es como si cada cliente tuviera su propia llave.",
+       "ar": "كأن لكل عميل مفتاحه الخاص."
+      },
+      {
+       "es": "Trabajan como si fueran un solo equipo.",
+       "ar": "يعملون كأنهم فريق واحد."
+      }
+     ]
+    },
+    {
+     "type": "teach",
+     "item": "es_parecido_a"
+    },
+    {
+     "type": "teach",
+     "item": "el_candado"
+    },
+    {
+     "type": "teach",
+     "item": "proteger"
+    },
+    {
+     "type": "mcq_reverse",
+     "item": "es_parecido_a"
+    },
+    {
+     "type": "listen_pick_es",
+     "item": "el_candado"
+    },
+    {
+     "type": "mcq_meaning",
+     "item": "proteger"
+    },
+    {
+     "type": "teach",
+     "item": "dicho_de_otro_modo"
+    },
+    {
+     "type": "teach",
+     "item": "tiene_sentido"
+    },
+    {
+     "type": "teach",
+     "item": "la_pared"
+    },
+    {
+     "type": "mcq_meaning",
+     "item": "la_pared"
+    },
+    {
+     "type": "listen_choose",
+     "item": "dicho_de_otro_modo"
+    },
+    {
+     "type": "mcq_reverse",
+     "item": "tiene_sentido"
+    },
+    {
+     "type": "listen_pick_es",
+     "item": "es_parecido_a"
+    },
+    {
+     "type": "choice",
+     "prompt_ar": "اختر الصيغة الصحيحة:",
+     "choices": [
+      "tuviera",
+      "tiene",
+      "tendría"
+     ],
+     "answer": 0,
+     "skill": "grammar",
+     "choices_es": true,
+     "stimulus_es": "Es como si ___ un guardia en la puerta.",
+     "explain_ar": "como si ← imperfecto de subjuntivo دائماً: tuviera."
+    },
+    {
+     "type": "fill",
+     "es": "Habla del sistema como si ___ el director.",
+     "answer": "fuera",
+     "ar": "يتحدث عن النظام كأنه المدير.",
+     "options": [
+      "fuera",
+      "es",
+      "sería"
+     ],
+     "explain_ar": "como si ← fuera."
+    },
+    {
+     "type": "fill",
+     "es": "Todo funciona como si no ___ pasado nada.",
+     "answer": "hubiera",
+     "ar": "كل شيء يعمل كأن شيئاً لم يحدث.",
+     "options": [
+      "hubiera",
+      "ha",
+      "había"
+     ],
+     "explain_ar": "حدث سابق متخيّل ← hubiera + participio."
+    },
+    {
+     "type": "match",
+     "items": [
+      "imaginese_que",
+      "el_candado",
+      "proteger",
+      "tiene_sentido"
+     ]
+    },
+    {
+     "type": "type_es",
+     "item": "el_candado"
+    },
+    {
+     "type": "type_es",
+     "item": "proteger"
+    },
+    {
+     "type": "order",
+     "es": "Imagínese que su contraseña es la llave de su casa.",
+     "ar": "تخيّل أن كلمة مرورك هي مفتاح بيتك."
+    },
+    {
+     "type": "dictation",
+     "es": "Es como si cada cliente tuviera su propia llave. ¿Tiene sentido?",
+     "ar": "كأن لكل عميل مفتاحه الخاص. هل يبدو ذلك منطقياً؟"
+    },
+    {
+     "type": "choice",
+     "prompt_ar": "بماذا يشبّه الفني جدار الحماية؟",
+     "choices": [
+      "بحارس على الباب",
+      "بمفتاح",
+      "ببنك"
+     ],
+     "answer": 0,
+     "skill": "reading",
+     "choices_es": false,
+     "prompt_es": "¿Con qué compara el técnico el firewall?",
+     "stimulus_es": "«Un firewall protege su red. Imagínese que su empresa es una casa: el firewall es como si hubiera un guardia en la puerta que pregunta a cada persona adónde va.»"
+    },
+    {
+     "type": "choice",
+     "prompt_ar": "استمع: ماذا يشرح المتكلّم؟",
+     "choices": [
+      "رمزاً يتغيّر كل ليلة",
+      "سعر الفندق",
+      "طريقة الحجز"
+     ],
+     "answer": 0,
+     "skill": "listening",
+     "choices_es": false,
+     "prompt_es": "¿Qué explica la persona que habla?",
+     "audio_es": "Es parecido a una tarjeta de hotel: cada noche tiene un código nuevo."
+    },
+    {
+     "type": "respond",
+     "prompt_ar": "اسأل العميل (usted): «هل يبدو ذلك منطقياً لك؟»",
+     "accepted": [
+      "¿Tiene sentido para usted?",
+      "¿Tiene sentido?",
+      "¿Le parece que tiene sentido?"
+     ],
+     "audio_es": "¿Tiene sentido para usted?"
+    },
+    {
+     "type": "speak",
+     "es": "Es como si guardara sus documentos en un banco.",
+     "ar": "كأنك تحفظ مستنداتك في بنك."
+    }
+   ]
+  },
+  {
+   "id": "b2_u5_l3",
+   "title_ar": "الأداة التي بها…",
+   "title_es": "La herramienta con la que…",
+   "objectives_ar": [
+    "جمل الوصل بحرف جر: con el que, en la que",
+    "وصف مكونات خدمة",
+    "donde وcuyo باختصار"
+   ],
+   "prerequisites": [
+    "b2_u5_l2"
+   ],
+   "minutes": 24,
+   "work_relevance_ar": "جملة واحدة مترابطة بدل ثلاث جمل متقطعة.",
+   "source": "original-v1",
+   "grammar": [
+    "g_b2_relatives"
+   ],
+   "items": [
+    {
+     "id": "la_herramienta",
+     "es": "la herramienta",
+     "ar": "الأداة",
+     "en": "tool",
+     "pos": "اسم",
+     "examples": [
+      {
+       "es": "Es una herramienta muy útil.",
+       "ar": "إنها أداة مفيدة جداً."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "el_panel_de_control",
+     "es": "el panel de control",
+     "ar": "لوحة التحكم",
+     "en": "dashboard",
+     "pos": "اسم",
+     "examples": [
+      {
+       "es": "Los datos aparecen en el panel de control.",
+       "ar": "تظهر البيانات في لوحة التحكم."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "aparecer",
+     "es": "aparecer",
+     "ar": "يظهر",
+     "en": "to appear",
+     "pos": "فعل",
+     "examples": [
+      {
+       "es": "Aparece un mensaje de error.",
+       "ar": "تظهر رسالة خطأ."
+      }
+     ],
+     "note_ar": "yo aparezco.",
+     "work": true
+    },
+    {
+     "id": "lo_cual",
+     "es": "lo cual",
+     "ar": "وهو ما / الأمر الذي",
+     "en": "which (refers to the whole idea)",
+     "pos": "أداة ربط",
+     "examples": [
+      {
+       "es": "Es automático, lo cual ahorra tiempo.",
+       "ar": "إنه تلقائي، وهو ما يوفّر الوقت."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "configurar",
+     "es": "configurar",
+     "ar": "يضبط الإعدادات",
+     "en": "to set up, configure",
+     "pos": "فعل",
+     "examples": [
+      {
+       "es": "Un técnico configura el sistema en un día.",
+       "ar": "يضبط فني النظام في يوم."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "conectarse_a",
+     "es": "conectarse a…",
+     "ar": "يتصل بـ… (شبكة)",
+     "en": "to connect to",
+     "pos": "فعل",
+     "examples": [
+      {
+       "es": "No puedo conectarme a la red.",
+       "ar": "لا أستطيع الاتصال بالشبكة."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "util",
+     "es": "útil",
+     "ar": "مفيد",
+     "en": "useful",
+     "pos": "صفة",
+     "examples": [
+      {
+       "es": "Esta función es muy útil para ventas.",
+       "ar": "هذه الوظيفة مفيدة جداً للمبيعات."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "la_funcion",
+     "es": "la función",
+     "ar": "الوظيفة (خاصية)",
+     "en": "function, feature",
+     "pos": "اسم",
+     "examples": [
+      {
+       "es": "¿Qué funciones tiene el programa?",
+       "ar": "ما وظائف البرنامج؟"
+      },
+      {
+       "es": "Hay una función nueva.",
+       "ar": "هناك وظيفة جديدة."
+      }
+     ],
+     "note_ar": "مؤنث: la función, las funciones.",
+     "work": true
+    }
+   ],
+   "activities": [
+    {
+     "type": "teach",
+     "item": "la_herramienta"
+    },
+    {
+     "type": "teach",
+     "item": "el_panel_de_control"
+    },
+    {
+     "type": "mcq_meaning",
+     "item": "la_herramienta"
+    },
+    {
+     "type": "listen_choose",
+     "item": "el_panel_de_control"
+    },
+    {
+     "type": "note",
+     "title_ar": "صِل الجملتين",
+     "body_ar": "Trabajamos con una herramienta. La herramienta es nueva.\n← La herramienta con la que trabajamos es nueva.",
+     "examples": [
+      {
+       "es": "La razón por la que llamo es sencilla.",
+       "ar": "السبب الذي أتصل من أجله بسيط."
+      },
+      {
+       "es": "Las personas con las que trabajo son amables.",
+       "ar": "الأشخاص الذين أعمل معهم لطفاء."
+      }
+     ]
+    },
+    {
+     "type": "teach",
+     "item": "aparecer"
+    },
+    {
+     "type": "teach",
+     "item": "lo_cual"
+    },
+    {
+     "type": "teach",
+     "item": "configurar"
+    },
+    {
+     "type": "mcq_reverse",
+     "item": "aparecer"
+    },
+    {
+     "type": "listen_pick_es",
+     "item": "lo_cual"
+    },
+    {
+     "type": "mcq_meaning",
+     "item": "configurar"
+    },
+    {
+     "type": "teach",
+     "item": "conectarse_a"
+    },
+    {
+     "type": "teach",
+     "item": "util"
+    },
+    {
+     "type": "teach",
+     "item": "la_funcion"
+    },
+    {
+     "type": "mcq_meaning",
+     "item": "la_funcion"
+    },
+    {
+     "type": "listen_choose",
+     "item": "conectarse_a"
+    },
+    {
+     "type": "mcq_reverse",
+     "item": "util"
+    },
+    {
+     "type": "listen_pick_es",
+     "item": "aparecer"
+    },
+    {
+     "type": "choice",
+     "prompt_ar": "اختر الصيغة الصحيحة:",
+     "choices": [
+      "la que",
+      "que",
+      "el que"
+     ],
+     "answer": 0,
+     "skill": "grammar",
+     "choices_es": true,
+     "stimulus_es": "Es la herramienta con ___ trabajamos.",
+     "explain_ar": "la herramienta مؤنث + حرف جر ← con la que."
+    },
+    {
+     "type": "fill",
+     "es": "El problema ___ hablamos ayer ya está solucionado.",
+     "answer": "del que",
+     "ar": "المشكلة التي تحدثنا عنها أمس حُلّت.",
+     "options": [
+      "del que",
+      "que",
+      "de la que"
+     ],
+     "explain_ar": "hablar de + el problema ← del que."
+    },
+    {
+     "type": "fill",
+     "es": "Es automático, ___ ahorra mucho tiempo.",
+     "answer": "lo cual",
+     "ar": "إنه تلقائي، وهو ما يوفّر وقتاً كثيراً.",
+     "options": [
+      "lo cual",
+      "el cual",
+      "la que"
+     ],
+     "explain_ar": "إشارة إلى الفكرة كلها ← lo cual."
+    },
+    {
+     "type": "match",
+     "items": [
+      "el_panel_de_control",
+      "lo_cual",
+      "configurar",
+      "util"
+     ]
+    },
+    {
+     "type": "type_es",
+     "item": "aparecer"
+    },
+    {
+     "type": "type_es",
+     "item": "util"
+    },
+    {
+     "type": "order",
+     "es": "Esta es la pantalla en la que aparecen los pedidos.",
+     "ar": "هذه هي الشاشة التي تظهر فيها الطلبات."
+    },
+    {
+     "type": "dictation",
+     "es": "La herramienta con la que trabajamos es muy útil.",
+     "ar": "الأداة التي نعمل بها مفيدة جداً."
+    },
+    {
+     "type": "choice",
+     "prompt_ar": "ما مشكلة المستخدم؟",
+     "choices": [
+      "لا يستطيع الدخول ورؤية الطلبات",
+      "الشاشة لا تعمل",
+      "نسي إرسال طلب"
+     ],
+     "answer": 0,
+     "skill": "reading",
+     "choices_es": false,
+     "prompt_es": "¿Qué problema tiene el usuario?",
+     "stimulus_es": "«Buenos días. La cuenta con la que me conecto no funciona desde ayer. En la pantalla aparece un mensaje de error, lo cual me impide ver los pedidos.»"
+    },
+    {
+     "type": "choice",
+     "prompt_ar": "استمع: ماذا يفعل الفني؟",
+     "choices": [
+      "يضبط الشبكة ثم يركّب البرنامج",
+      "يصلح الشاشة",
+      "يغيّر كلمة المرور"
+     ],
+     "answer": 0,
+     "skill": "listening",
+     "choices_es": false,
+     "prompt_es": "¿Qué hace el técnico?",
+     "audio_es": "El técnico configura la red y después instala el programa."
+    },
+    {
+     "type": "respond",
+     "prompt_ar": "قل: «إنها أداة مفيدة جداً».",
+     "accepted": [
+      "Es una herramienta muy útil.",
+      "Esta es una herramienta muy útil."
+     ],
+     "audio_es": "Es una herramienta muy útil."
+    },
+    {
+     "type": "speak",
+     "es": "Es la persona con la que hablé ayer sobre el sistema.",
+     "ar": "إنه الشخص الذي تحدثت معه أمس عن النظام."
+    }
+   ]
+  },
+  {
+   "id": "b2_u5_l4",
+   "title_ar": "خطوة بخطوة",
+   "title_es": "Un proceso paso a paso",
+   "objectives_ar": [
+    "وصف عملية: una vez que, a medida que, mientras",
+    "الزمن المناسب بعد روابط الوقت",
+    "شرح التركيب والتشغيل"
+   ],
+   "prerequisites": [
+    "b2_u5_l3"
+   ],
+   "minutes": 24,
+   "work_relevance_ar": "العميل يطمئن حين يعرف ماذا سيحدث ومتى.",
+   "source": "original-v1",
+   "grammar": [
+    "g_b2_time_links"
+   ],
+   "items": [
+    {
+     "id": "una_vez_que",
+     "es": "una vez que",
+     "ar": "بمجرد أن",
+     "en": "once",
+     "pos": "أداة ربط",
+     "examples": [
+      {
+       "es": "Una vez que esté instalado, lo probamos.",
+       "ar": "بمجرد تركيبه نختبره."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "a_medida_que",
+     "es": "a medida que",
+     "ar": "كلما / بالتدريج مع",
+     "en": "as (gradually)",
+     "pos": "أداة ربط",
+     "examples": [
+      {
+       "es": "A medida que lleguen los datos, se guardan.",
+       "ar": "كلما وصلت البيانات تُحفظ."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "tan_pronto_como",
+     "es": "tan pronto como",
+     "ar": "فور أن / حالما",
+     "en": "as soon as",
+     "pos": "أداة ربط",
+     "examples": [
+      {
+       "es": "Tan pronto como termine, le llamo.",
+       "ar": "حالما أنتهي أتصل بك."
+      }
+     ],
+     "note_ar": "مرادف en cuanto، وبعدها subjuntivo للمستقبل.",
+     "work": true
+    },
+    {
+     "id": "con_antelacion",
+     "es": "con antelación",
+     "ar": "مسبقاً بوقت كافٍ",
+     "en": "in advance",
+     "pos": "تعبير",
+     "examples": [
+      {
+       "es": "Avisamos con una semana de antelación.",
+       "ar": "نُبلغ قبل أسبوع."
+      },
+      {
+       "es": "Espere hasta que aparezca el mensaje.",
+       "ar": "انتظر إلى أن تظهر الرسالة."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "el_paso",
+     "es": "el paso",
+     "ar": "الخطوة",
+     "en": "step",
+     "pos": "اسم",
+     "examples": [
+      {
+       "es": "El primer paso es crear una cuenta.",
+       "ar": "الخطوة الأولى هي إنشاء حساب."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "a_continuacion",
+     "es": "a continuación",
+     "ar": "بعد ذلك مباشرة",
+     "en": "next, then",
+     "pos": "تعبير",
+     "examples": [
+      {
+       "es": "A continuación, el equipo recibe un curso.",
+       "ar": "بعد ذلك يتلقى الفريق دورة."
+      }
+     ],
+     "note_ar": "ثم في الختام: por último.",
+     "work": true
+    },
+    {
+     "id": "probar",
+     "es": "probar",
+     "ar": "يجرّب / يختبر",
+     "en": "to try, test",
+     "pos": "فعل",
+     "examples": [
+      {
+       "es": "Hay que probar el sistema antes.",
+       "ar": "يجب اختبار النظام أولاً."
+      },
+      {
+       "es": "Pruébelo durante un mes.",
+       "ar": "جرّبه لمدة شهر."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "la_puesta_en_marcha",
+     "es": "la puesta en marcha",
+     "ar": "التشغيل / الإطلاق",
+     "en": "launch, start-up",
+     "pos": "اسم",
+     "examples": [
+      {
+       "es": "La puesta en marcha dura dos semanas.",
+       "ar": "يستغرق التشغيل أسبوعين."
+      }
+     ],
+     "work": true
+    }
+   ],
+   "activities": [
+    {
+     "type": "teach",
+     "item": "una_vez_que"
+    },
+    {
+     "type": "teach",
+     "item": "a_medida_que"
+    },
+    {
+     "type": "mcq_meaning",
+     "item": "una_vez_que"
+    },
+    {
+     "type": "listen_choose",
+     "item": "a_medida_que"
+    },
+    {
+     "type": "note",
+     "title_ar": "ترتيب العملية",
+     "body_ar": "Primero… → una vez que… → mientras… → por último…\nوحدّد المدة لكل خطوة.",
+     "examples": [
+      {
+       "es": "Mientras instalamos, ustedes pueden trabajar.",
+       "ar": "أثناء التركيب يمكنكم العمل."
+      },
+      {
+       "es": "No pague nada hasta que funcione.",
+       "ar": "لا تدفع شيئاً إلى أن يعمل."
+      }
+     ]
+    },
+    {
+     "type": "teach",
+     "item": "tan_pronto_como"
+    },
+    {
+     "type": "teach",
+     "item": "con_antelacion"
+    },
+    {
+     "type": "teach",
+     "item": "el_paso"
+    },
+    {
+     "type": "mcq_reverse",
+     "item": "tan_pronto_como"
+    },
+    {
+     "type": "listen_pick_es",
+     "item": "con_antelacion"
+    },
+    {
+     "type": "mcq_meaning",
+     "item": "el_paso"
+    },
+    {
+     "type": "teach",
+     "item": "a_continuacion"
+    },
+    {
+     "type": "teach",
+     "item": "probar"
+    },
+    {
+     "type": "teach",
+     "item": "la_puesta_en_marcha"
+    },
+    {
+     "type": "mcq_meaning",
+     "item": "la_puesta_en_marcha"
+    },
+    {
+     "type": "listen_choose",
+     "item": "a_continuacion"
+    },
+    {
+     "type": "mcq_reverse",
+     "item": "probar"
+    },
+    {
+     "type": "listen_pick_es",
+     "item": "tan_pronto_como"
+    },
+    {
+     "type": "choice",
+     "prompt_ar": "اختر الصيغة الصحيحة:",
+     "choices": [
+      "firme",
+      "firma",
+      "firmará"
+     ],
+     "answer": 0,
+     "skill": "grammar",
+     "choices_es": true,
+     "stimulus_es": "Una vez que ___ el contrato, empezamos la instalación.",
+     "explain_ar": "مستقبل بعد una vez que ← subjuntivo: firme."
+    },
+    {
+     "type": "fill",
+     "es": "En cuanto ___ los equipos, los instalamos. (la semana que viene)",
+     "answer": "lleguen",
+     "ar": "فور وصول الأجهزة نركّبها.",
+     "options": [
+      "lleguen",
+      "llegan",
+      "llegarán"
+     ],
+     "explain_ar": "مستقبل ← en cuanto + subjuntivo."
+    },
+    {
+     "type": "fill",
+     "es": "Todos los días, en cuanto ___ los pedidos, los revisamos.",
+     "answer": "llegan",
+     "ar": "كل يوم، فور وصول الطلبات نراجعها.",
+     "options": [
+      "llegan",
+      "lleguen",
+      "llegaran"
+     ],
+     "explain_ar": "عادة متكررة ← indicativo: llegan."
+    },
+    {
+     "type": "match",
+     "items": [
+      "a_medida_que",
+      "con_antelacion",
+      "el_paso",
+      "probar"
+     ]
+    },
+    {
+     "type": "type_es",
+     "item": "el_paso"
+    },
+    {
+     "type": "type_es",
+     "item": "probar"
+    },
+    {
+     "type": "order",
+     "es": "Por último, hay que probar el sistema durante una semana.",
+     "ar": "وأخيراً يجب اختبار النظام لمدة أسبوع."
+    },
+    {
+     "type": "dictation",
+     "es": "Espere hasta que aparezca el mensaje en la pantalla.",
+     "ar": "انتظر إلى أن تظهر الرسالة على الشاشة."
+    },
+    {
+     "type": "choice",
+     "prompt_ar": "ماذا يحدث بعد التوقيع؟",
+     "choices": [
+      "يُضبط الخادم",
+      "تبدأ الدورة",
+      "تُدفع الفاتورة"
+     ],
+     "answer": 0,
+     "skill": "reading",
+     "choices_es": false,
+     "prompt_es": "¿Qué pasa después de firmar?",
+     "stimulus_es": "«El primer paso es firmar el contrato. Una vez que esté firmado, configuramos el servidor. A medida que lleguen los usuarios, creamos sus cuentas. Por último, hacemos un curso.»"
+    },
+    {
+     "type": "choice",
+     "prompt_ar": "استمع: متى يبدؤون؟",
+     "choices": [
+      "فور استلام الموافقة",
+      "الأسبوع القادم",
+      "بعد الدورة"
+     ],
+     "answer": 0,
+     "skill": "listening",
+     "choices_es": false,
+     "prompt_es": "¿Cuándo empiezan?",
+     "audio_es": "Empezamos en cuanto recibamos el visto bueno."
+    },
+    {
+     "type": "respond",
+     "prompt_ar": "قل للعميل (usted): «فور أن أنتهي أتصل بك».",
+     "accepted": [
+      "En cuanto termine, le llamo.",
+      "En cuanto termine le llamo.",
+      "En cuanto termine, le llamaré.",
+      "En cuanto termine, lo llamo.",
+      "En cuanto termine, la llamo."
+     ],
+     "audio_es": "En cuanto termine, le llamo."
+    },
+    {
+     "type": "speak",
+     "es": "Una vez que esté instalado, lo probamos durante una semana.",
+     "ar": "بمجرد تركيبه نختبره لمدة أسبوع."
+    }
+   ]
+  },
+  {
+   "id": "b2_u5_l5",
+   "title_ar": "عطل وأمان",
+   "title_es": "Incidencias y seguridad",
+   "objectives_ar": [
+    "شرح عطل وسببه دون تهويل",
+    "evitar que, impedir que + subjuntivo",
+    "طمأنة العميل بخطوات محددة"
+   ],
+   "prerequisites": [
+    "b2_u5_l4"
+   ],
+   "minutes": 24,
+   "work_relevance_ar": "وقت العطل، الهدوء والوضوح يحفظان العميل.",
+   "source": "original-v1",
+   "grammar": [
+    "g_b2_avoid"
+   ],
+   "items": [
+    {
+     "id": "se_ha_caido_el_sistema",
+     "es": "se ha caído el sistema",
+     "ar": "تعطّل النظام (توقّف)",
+     "en": "the system has gone down",
+     "pos": "تعبير",
+     "examples": [
+      {
+       "es": "Se ha caído el sistema esta mañana.",
+       "ar": "تعطّل النظام هذا الصباح."
+      }
+     ],
+     "note_ar": "caerse = يسقط، وتُستعمل للخوادم والمواقع.",
+     "work": true
+    },
+    {
+     "id": "evitar_que",
+     "es": "evitar que…",
+     "ar": "يمنع أن… / يتجنّب أن…",
+     "en": "to prevent",
+     "pos": "تعبير",
+     "examples": [
+      {
+       "es": "Queremos evitar que se repita.",
+       "ar": "نريد أن نمنع تكراره."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "volver_a",
+     "es": "volver a…",
+     "ar": "يعود إلى فعل… / مرة أخرى",
+     "en": "to do again",
+     "pos": "تعبير",
+     "examples": [
+      {
+       "es": "El problema no volverá a pasar.",
+       "ar": "لن تحدث المشكلة مرة أخرى."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "el_fallo",
+     "es": "el fallo",
+     "ar": "العطل / الخلل",
+     "en": "fault, failure",
+     "pos": "اسم",
+     "examples": [
+      {
+       "es": "Hubo un fallo en el servidor.",
+       "ar": "حدث عطل في الخادم."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "detectar",
+     "es": "detectar",
+     "ar": "يكتشف / يرصد",
+     "en": "to detect",
+     "pos": "فعل",
+     "examples": [
+      {
+       "es": "Detectamos el fallo a las ocho.",
+       "ar": "اكتشفنا العطل في الثامنة."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "el_permiso",
+     "es": "el permiso",
+     "ar": "الإذن / الصلاحية",
+     "en": "permission",
+     "pos": "اسم",
+     "examples": [
+      {
+       "es": "No tiene permiso para entrar.",
+       "ar": "ليس لديك صلاحية الدخول."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "estar_al_tanto",
+     "es": "estar al tanto",
+     "ar": "يكون على اطلاع",
+     "en": "to be kept informed",
+     "pos": "تعبير",
+     "examples": [
+      {
+       "es": "Le mantendremos al tanto.",
+       "ar": "سنبقيك على اطلاع."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "la_tranquilidad",
+     "es": "la tranquilidad",
+     "ar": "راحة البال / الهدوء",
+     "en": "peace of mind",
+     "pos": "اسم",
+     "examples": [
+      {
+       "es": "Con dos copias tiene más tranquilidad.",
+       "ar": "مع نسختين لديك راحة بال أكبر."
+      }
+     ],
+     "work": true
+    }
+   ],
+   "activities": [
+    {
+     "type": "teach",
+     "item": "se_ha_caido_el_sistema"
+    },
+    {
+     "type": "teach",
+     "item": "evitar_que"
+    },
+    {
+     "type": "mcq_meaning",
+     "item": "se_ha_caido_el_sistema"
+    },
+    {
+     "type": "listen_choose",
+     "item": "evitar_que"
+    },
+    {
+     "type": "note",
+     "title_ar": "رسالة عطل واضحة",
+     "body_ar": "١. ماذا حدث: Hubo un fallo en…\n٢. ماذا فعلتم: Lo detectamos y…\n٣. المنع: Para evitar que vuelva a pasar…",
+     "examples": [
+      {
+       "es": "Ningún dato se ha perdido.",
+       "ar": "لم تُفقد أي بيانات."
+      },
+      {
+       "es": "Le avisaremos cuando vuelva a funcionar.",
+       "ar": "سنخبرك حين يعود للعمل."
+      }
+     ]
+    },
+    {
+     "type": "teach",
+     "item": "volver_a"
+    },
+    {
+     "type": "teach",
+     "item": "el_fallo"
+    },
+    {
+     "type": "teach",
+     "item": "detectar"
+    },
+    {
+     "type": "mcq_reverse",
+     "item": "volver_a"
+    },
+    {
+     "type": "listen_pick_es",
+     "item": "el_fallo"
+    },
+    {
+     "type": "mcq_meaning",
+     "item": "detectar"
+    },
+    {
+     "type": "teach",
+     "item": "el_permiso"
+    },
+    {
+     "type": "teach",
+     "item": "estar_al_tanto"
+    },
+    {
+     "type": "teach",
+     "item": "la_tranquilidad"
+    },
+    {
+     "type": "mcq_meaning",
+     "item": "la_tranquilidad"
+    },
+    {
+     "type": "listen_choose",
+     "item": "el_permiso"
+    },
+    {
+     "type": "mcq_reverse",
+     "item": "estar_al_tanto"
+    },
+    {
+     "type": "listen_pick_es",
+     "item": "volver_a"
+    },
+    {
+     "type": "choice",
+     "prompt_ar": "اختر الصيغة الصحيحة:",
+     "choices": [
+      "vuelva",
+      "vuelve",
+      "volverá"
+     ],
+     "answer": 0,
+     "skill": "grammar",
+     "choices_es": true,
+     "stimulus_es": "Queremos evitar que el fallo ___ a pasar.",
+     "explain_ar": "evitar que ← subjuntivo: vuelva."
+    },
+    {
+     "type": "fill",
+     "es": "La copia de seguridad evitó que ___ los datos.",
+     "answer": "perdiéramos",
+     "ar": "النسخة الاحتياطية منعت أن نخسر البيانات.",
+     "options": [
+      "perdiéramos",
+      "perdemos",
+      "perderíamos"
+     ],
+     "explain_ar": "evitó (ماضٍ) que ← imperfecto de subjuntivo."
+    },
+    {
+     "type": "fill",
+     "es": "El sistema ha ___ a funcionar.",
+     "answer": "vuelto",
+     "ar": "عاد النظام للعمل.",
+     "options": [
+      "vuelto",
+      "volvido",
+      "volver"
+     ],
+     "explain_ar": "participio الشاذ من volver ← vuelto."
+    },
+    {
+     "type": "match",
+     "items": [
+      "evitar_que",
+      "el_fallo",
+      "detectar",
+      "estar_al_tanto"
+     ]
+    },
+    {
+     "type": "type_es",
+     "item": "el_fallo"
+    },
+    {
+     "type": "type_es",
+     "item": "detectar"
+    },
+    {
+     "type": "order",
+     "es": "Hubo un fallo, pero no se ha perdido ningún dato.",
+     "ar": "حدث عطل، لكن لم تُفقد أي بيانات."
+    },
+    {
+     "type": "dictation",
+     "es": "Detectamos el fallo a las ocho y el sistema ya ha vuelto a funcionar.",
+     "ar": "اكتشفنا العطل في الثامنة وعاد النظام للعمل."
+    },
+    {
+     "type": "choice",
+     "prompt_ar": "ماذا فعلت الشركة لمنع عطل آخر؟",
+     "choices": [
+      "ركّبت خادماً ثانياً",
+      "غيّرت كلمات المرور",
+      "خفّضت السعر"
+     ],
+     "answer": 0,
+     "skill": "reading",
+     "choices_es": false,
+     "prompt_es": "¿Qué hizo la empresa para evitar otro fallo?",
+     "stimulus_es": "«Estimado cliente: ayer se cayó el sistema durante una hora. Detectamos un fallo en el servidor. No se ha perdido ningún dato. Para evitar que vuelva a pasar, hemos instalado un segundo servidor.»"
+    },
+    {
+     "type": "choice",
+     "prompt_ar": "استمع: ما الوضع الآن؟",
+     "choices": [
+      "عاد النظام للعمل",
+      "ما زال النظام معطّلاً",
+      "سيتوقف غداً"
+     ],
+     "answer": 0,
+     "skill": "listening",
+     "choices_es": false,
+     "prompt_es": "¿Cuál es la situación ahora?",
+     "audio_es": "El sistema ha vuelto a funcionar, pero le mantendremos al tanto."
+    },
+    {
+     "type": "respond",
+     "prompt_ar": "طمئن العميل: «لن تحدث المشكلة مرة أخرى».",
+     "accepted": [
+      "El problema no volverá a pasar.",
+      "El problema no volverá a ocurrir.",
+      "El problema no va a volver a pasar.",
+      "El problema no va a volver a ocurrir."
+     ],
+     "audio_es": "El problema no volverá a pasar."
+    },
+    {
+     "type": "speak",
+     "es": "Hemos detectado el fallo y le mantendremos al tanto.",
+     "ar": "اكتشفنا العطل وسنبقيك على اطلاع."
+    }
+   ]
+  },
+  {
+   "id": "b2_u5_l6",
+   "title_ar": "قراءة واستماع: الانتقال إلى السحابة",
+   "title_es": "Lectura y escucha: pasar a la nube",
+   "objectives_ar": [
+    "قراءة شرح تقني مبسّط",
+    "متابعة اجتماع تركيب من أربعة عشر دوراً",
+    "تمييز الخطوات والمخاوف"
+   ],
+   "prerequisites": [
+    "b2_u5_l5"
+   ],
+   "minutes": 30,
+   "work_relevance_ar": "شرح مشروع كامل لمدير غير تقني.",
+   "source": "original-v1",
+   "grammar": [
+    "g_b2_explain"
+   ],
+   "items": [
+    {
+     "id": "no_solo_sino_tambien",
+     "es": "no solo… sino también…",
+     "ar": "ليس فقط… بل أيضاً…",
+     "en": "not only… but also…",
+     "pos": "تعبير",
+     "examples": [
+      {
+       "es": "No solo es barato, sino también fácil.",
+       "ar": "ليس رخيصاً فقط، بل سهل أيضاً."
+      }
+     ],
+     "note_ar": "مع فعل: sino que también + فعل.",
+     "work": true
+    },
+    {
+     "id": "la_transicion",
+     "es": "la transición",
+     "ar": "الانتقال (التحوّل)",
+     "en": "transition",
+     "pos": "اسم",
+     "examples": [
+      {
+       "es": "La transición tiene tres fases.",
+       "ar": "الانتقال على ثلاث مراحل."
+      },
+      {
+       "es": "¿Tendremos que parar?",
+       "ar": "هل سنضطر إلى التوقف؟"
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "trasladar",
+     "es": "trasladar",
+     "ar": "ينقل",
+     "en": "to move, transfer",
+     "pos": "فعل",
+     "examples": [
+      {
+       "es": "Vamos a trasladar los datos el sábado.",
+       "ar": "سننقل البيانات يوم السبت."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "poco_a_poco",
+     "es": "poco a poco",
+     "ar": "شيئاً فشيئاً",
+     "en": "little by little",
+     "pos": "تعبير",
+     "examples": [
+      {
+       "es": "El equipo aprendió el sistema poco a poco.",
+       "ar": "تعلّم الفريق النظام شيئاً فشيئاً."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "el_mantenimiento",
+     "es": "el mantenimiento",
+     "ar": "الصيانة",
+     "en": "maintenance",
+     "pos": "اسم",
+     "examples": [
+      {
+       "es": "El mantenimiento está incluido en el precio.",
+       "ar": "الصيانة مشمولة في السعر."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "a_la_vez",
+     "es": "a la vez",
+     "ar": "في الوقت نفسه",
+     "en": "at the same time",
+     "pos": "تعبير",
+     "examples": [
+      {
+       "es": "Los dos sistemas funcionarán a la vez.",
+       "ar": "سيعمل النظامان في الوقت نفسه."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "la_interrupcion",
+     "es": "la interrupción",
+     "ar": "الانقطاع",
+     "en": "interruption, outage",
+     "pos": "اسم",
+     "examples": [
+      {
+       "es": "Trabajamos sin interrupciones.",
+       "ar": "نعمل بلا انقطاعات."
+      },
+      {
+       "es": "No habrá ninguna interrupción del servicio.",
+       "ar": "لن يكون هناك أي انقطاع في الخدمة."
+      }
+     ],
+     "work": true
+    }
+   ],
+   "activities": [
+    {
+     "type": "teach",
+     "item": "no_solo_sino_tambien"
+    },
+    {
+     "type": "teach",
+     "item": "la_transicion"
+    },
+    {
+     "type": "mcq_meaning",
+     "item": "no_solo_sino_tambien"
+    },
+    {
+     "type": "listen_choose",
+     "item": "la_transicion"
+    },
+    {
+     "type": "note",
+     "title_ar": "أسئلة العميل غير التقني",
+     "body_ar": "¿Tendremos que parar?\n¿Quién puede ver los datos?\n¿Y si algo falla?",
+     "examples": [
+      {
+       "es": "No solo guardamos los datos, sino que también los protegemos.",
+       "ar": "لا نحفظ البيانات فقط، بل نحميها أيضاً."
+      }
+     ]
+    },
+    {
+     "type": "teach",
+     "item": "trasladar"
+    },
+    {
+     "type": "teach",
+     "item": "poco_a_poco"
+    },
+    {
+     "type": "teach",
+     "item": "el_mantenimiento"
+    },
+    {
+     "type": "mcq_reverse",
+     "item": "trasladar"
+    },
+    {
+     "type": "listen_pick_es",
+     "item": "poco_a_poco"
+    },
+    {
+     "type": "mcq_meaning",
+     "item": "el_mantenimiento"
+    },
+    {
+     "type": "teach",
+     "item": "a_la_vez"
+    },
+    {
+     "type": "teach",
+     "item": "la_interrupcion"
+    },
+    {
+     "type": "mcq_meaning",
+     "item": "la_interrupcion"
+    },
+    {
+     "type": "listen_choose",
+     "item": "a_la_vez"
+    },
+    {
+     "type": "listen_pick_es",
+     "item": "trasladar"
+    },
+    {
+     "type": "choice",
+     "prompt_ar": "اقرأ النص: لماذا تغيّر العيادة النظام؟",
+     "choices": [
+      "تعطّل النظام مرتين",
+      "السعر مرتفع",
+      "الأطباء طلبوا أجهزة جديدة"
+     ],
+     "answer": 0,
+     "skill": "reading",
+     "choices_es": false,
+     "prompt_es": "¿Por qué cambia la clínica de sistema?",
+     "stimulus_es": "La Clínica Sol tiene cuatro consultas y hasta ahora guardaba todos sus documentos en un servidor viejo, dentro de una habitación sin ventanas. En marzo se cayó el sistema dos veces y nadie pudo ver las citas durante una mañana. Por eso, la clínica ha decidido pasar a la nube. Para explicarlo de forma sencilla: es como si los papeles se trasladaran a un banco muy seguro, al que solo pueden entrar las personas que tienen la llave. El cambio se hará en tres fases. En la primera, se hará una copia de seguridad de todos los datos. En la segunda, los dos sistemas funcionarán a la vez durante dos semanas, para evitar que haya interrupciones. Por último, una vez que todo el equipo haya terminado el curso, se apagará el servidor antiguo. El nuevo sistema no solo es más seguro, sino que también permite que los médicos vean las citas desde casa. El mantenimiento está incluido en el precio."
+    },
+    {
+     "type": "choice",
+     "prompt_ar": "بماذا يشبّه النص السحابة؟",
+     "choices": [
+      "ببنك آمن جداً",
+      "بغرفة بلا نوافذ",
+      "بمفتاح"
+     ],
+     "answer": 0,
+     "skill": "reading",
+     "choices_es": false,
+     "prompt_es": "¿Con qué compara el texto la nube?",
+     "stimulus_es": "La Clínica Sol tiene cuatro consultas y hasta ahora guardaba todos sus documentos en un servidor viejo, dentro de una habitación sin ventanas. En marzo se cayó el sistema dos veces y nadie pudo ver las citas durante una mañana. Por eso, la clínica ha decidido pasar a la nube. Para explicarlo de forma sencilla: es como si los papeles se trasladaran a un banco muy seguro, al que solo pueden entrar las personas que tienen la llave. El cambio se hará en tres fases. En la primera, se hará una copia de seguridad de todos los datos. En la segunda, los dos sistemas funcionarán a la vez durante dos semanas, para evitar que haya interrupciones. Por último, una vez que todo el equipo haya terminado el curso, se apagará el servidor antiguo. El nuevo sistema no solo es más seguro, sino que también permite que los médicos vean las citas desde casa. El mantenimiento está incluido en el precio."
+    },
+    {
+     "type": "choice",
+     "prompt_ar": "لماذا سيعمل النظامان معاً؟",
+     "choices": [
+      "لتجنّب الانقطاع",
+      "لتوفير المال",
+      "لأن الخادم جديد"
+     ],
+     "answer": 0,
+     "skill": "reading",
+     "choices_es": false,
+     "prompt_es": "¿Por qué funcionarán los dos sistemas a la vez?",
+     "stimulus_es": "La Clínica Sol tiene cuatro consultas y hasta ahora guardaba todos sus documentos en un servidor viejo, dentro de una habitación sin ventanas. En marzo se cayó el sistema dos veces y nadie pudo ver las citas durante una mañana. Por eso, la clínica ha decidido pasar a la nube. Para explicarlo de forma sencilla: es como si los papeles se trasladaran a un banco muy seguro, al que solo pueden entrar las personas que tienen la llave. El cambio se hará en tres fases. En la primera, se hará una copia de seguridad de todos los datos. En la segunda, los dos sistemas funcionarán a la vez durante dos semanas, para evitar que haya interrupciones. Por último, una vez que todo el equipo haya terminado el curso, se apagará el servidor antiguo. El nuevo sistema no solo es más seguro, sino que también permite que los médicos vean las citas desde casa. El mantenimiento está incluido en el precio."
+    },
+    {
+     "type": "choice",
+     "prompt_ar": "متى سيُطفأ الخادم القديم؟",
+     "choices": [
+      "بعد أن ينهي الفريق الدورة",
+      "في مارس",
+      "بعد المرحلة الأولى"
+     ],
+     "answer": 0,
+     "skill": "reading",
+     "choices_es": false,
+     "prompt_es": "¿Cuándo se apagará el servidor antiguo?",
+     "stimulus_es": "La Clínica Sol tiene cuatro consultas y hasta ahora guardaba todos sus documentos en un servidor viejo, dentro de una habitación sin ventanas. En marzo se cayó el sistema dos veces y nadie pudo ver las citas durante una mañana. Por eso, la clínica ha decidido pasar a la nube. Para explicarlo de forma sencilla: es como si los papeles se trasladaran a un banco muy seguro, al que solo pueden entrar las personas que tienen la llave. El cambio se hará en tres fases. En la primera, se hará una copia de seguridad de todos los datos. En la segunda, los dos sistemas funcionarán a la vez durante dos semanas, para evitar que haya interrupciones. Por último, una vez que todo el equipo haya terminado el curso, se apagará el servidor antiguo. El nuevo sistema no solo es más seguro, sino que también permite que los médicos vean las citas desde casa. El mantenimiento está incluido en el precio."
+    },
+    {
+     "type": "choice",
+     "prompt_ar": "اختر الصيغة الصحيحة:",
+     "choices": [
+      "sino",
+      "pero",
+      "si no"
+     ],
+     "answer": 0,
+     "skill": "grammar",
+     "choices_es": true,
+     "stimulus_es": "No solo es más seguro, ___ también más rápido.",
+     "explain_ar": "no solo… sino también…."
+    },
+    {
+     "type": "fill",
+     "es": "El sistema permite que los médicos ___ las citas desde casa.",
+     "answer": "vean",
+     "ar": "النظام يتيح للأطباء رؤية المواعيد من المنزل.",
+     "options": [
+      "vean",
+      "ven",
+      "ver"
+     ],
+     "explain_ar": "permitir que ← subjuntivo: vean."
+    },
+    {
+     "type": "match",
+     "items": [
+      "la_transicion",
+      "poco_a_poco",
+      "el_mantenimiento",
+      "la_interrupcion"
+     ]
+    },
+    {
+     "type": "type_es",
+     "item": "trasladar"
+    },
+    {
+     "type": "type_es",
+     "item": "el_mantenimiento"
+    },
+    {
+     "type": "order",
+     "es": "Los dos sistemas funcionarán a la vez durante dos semanas.",
+     "ar": "سيعمل النظامان في الوقت نفسه لمدة أسبوعين."
+    },
+    {
+     "type": "dictation",
+     "es": "Vamos a trasladar los datos el sábado, sin ninguna interrupción.",
+     "ar": "سننقل البيانات يوم السبت دون أي انقطاع."
+    },
+    {
+     "type": "choice",
+     "prompt_ar": "استمع: ماذا يشمل السعر؟",
+     "choices": [
+      "التركيب وصيانة سنة",
+      "الأجهزة فقط",
+      "الدورة فقط"
+     ],
+     "answer": 0,
+     "skill": "listening",
+     "choices_es": false,
+     "prompt_es": "¿Qué incluye el precio?",
+     "audio_es": "El precio incluye la instalación y el mantenimiento de un año."
+    },
+    {
+     "type": "choice",
+     "prompt_ar": "استمع: كيف سيكون التغيير؟",
+     "choices": [
+      "بالتدريج على ثلاث مراحل",
+      "في يوم واحد",
+      "بعد ثلاث سنوات"
+     ],
+     "answer": 0,
+     "skill": "listening",
+     "choices_es": false,
+     "prompt_es": "¿Cómo será el cambio?",
+     "audio_es": "El cambio se hará poco a poco, en tres fases."
+    },
+    {
+     "type": "respond",
+     "prompt_ar": "طمئن العميل: «لن يكون هناك أي انقطاع».",
+     "accepted": [
+      "No habrá ninguna interrupción.",
+      "No va a haber ninguna interrupción.",
+      "No habrá interrupciones."
+     ],
+     "audio_es": "No habrá ninguna interrupción."
+    },
+    {
+     "type": "speak",
+     "es": "No solo ahorra tiempo, sino que también protege los datos.",
+     "ar": "لا يوفّر الوقت فقط، بل يحمي البيانات أيضاً."
+    }
+   ]
+  }
+ ]
+}

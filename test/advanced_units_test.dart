@@ -204,7 +204,11 @@ void main() {
         await app.pump(tester, location: '/lesson/${lesson.id}');
         await tester.tapKey('start-lesson');
         for (final step in steps) {
-          await tester.answer(step);
+          try {
+            await tester.answer(step);
+          } on StateError catch (e) {
+            fail('${lesson.id} / ${step.id}: ${e.message}');
+          }
           expect(tester.takeException(), isNull, reason: step.id);
         }
         expect(find.text('أكملت الدرس'), findsOneWidget, reason: lesson.id);

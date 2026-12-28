@@ -2798,6 +2798,698 @@
     }
    ],
    "source": "original-v1"
+  },
+  {
+   "id": "dlg_b2_que_es_nube",
+   "level": "b2",
+   "unit": "b2_u5",
+   "lessons": [
+    "b2_u5_l1",
+    "b2_u5_l2"
+   ],
+   "title_es": "¿Qué es la nube?",
+   "title_ar": "ما هي السحابة؟",
+   "scenario_ar": "فنيّة تشرح السحابة لمدير عيادة غير تقني.",
+   "objectives_ar": [
+    "فهم شرح مبسّط",
+    "فهم تشبيه"
+   ],
+   "speakers": [
+    {
+     "id": "sara",
+     "name": "Sara",
+     "role_ar": "فنيّة"
+    },
+    {
+     "id": "mora",
+     "name": "Dr. Mora",
+     "role_ar": "مدير العيادة"
+    }
+   ],
+   "turns": [
+    {
+     "id": "dlg_b2_que_es_nube.t1",
+     "speaker": "mora",
+     "es": "No entiendo bien qué es la nube.",
+     "ar": "لا أفهم جيداً ما هي السحابة.",
+     "en": "I don't really understand what the cloud is."
+    },
+    {
+     "id": "dlg_b2_que_es_nube.t2",
+     "speaker": "sara",
+     "es": "Consiste en guardar los datos en un servidor seguro.",
+     "ar": "تتمثّل في حفظ البيانات في خادم آمن.",
+     "en": "It consists of saving the data on a secure server."
+    },
+    {
+     "id": "dlg_b2_que_es_nube.t3",
+     "speaker": "mora",
+     "es": "¿Y no están en mi ordenador?",
+     "ar": "وليست على حاسوبي؟",
+     "en": "And they aren't on my computer?"
+    },
+    {
+     "id": "dlg_b2_que_es_nube.t4",
+     "speaker": "sara",
+     "es": "No. Es como si guardara sus papeles en un banco.",
+     "ar": "لا. كأنك تحفظ أوراقك في بنك.",
+     "en": "No. It's as if you kept your papers in a bank."
+    },
+    {
+     "id": "dlg_b2_que_es_nube.t5",
+     "speaker": "mora",
+     "es": "Tiene sentido. ¿Y puedo entrar desde casa?",
+     "ar": "هذا منطقي. وهل يمكنني الدخول من المنزل؟",
+     "en": "That makes sense. And can I get in from home?"
+    },
+    {
+     "id": "dlg_b2_que_es_nube.t6",
+     "speaker": "sara",
+     "es": "Sí, desde cualquier lugar, sin necesidad de instalar nada.",
+     "ar": "نعم، من أي مكان، دون الحاجة إلى تركيب أي شيء.",
+     "en": "Yes, from anywhere, without needing to install anything."
+    },
+    {
+     "id": "dlg_b2_que_es_nube.t7",
+     "speaker": "mora",
+     "es": "¿Y quién protege los datos?",
+     "ar": "ومن يحمي البيانات؟",
+     "en": "And who protects the data?"
+    },
+    {
+     "id": "dlg_b2_que_es_nube.t8",
+     "speaker": "sara",
+     "es": "La contraseña es la llave. Además, hay una copia de seguridad cada noche.",
+     "ar": "كلمة المرور هي المفتاح. كما أن هناك نسخة احتياطية كل ليلة.",
+     "en": "The password is the key. There's also a backup every night."
+    }
+   ],
+   "items": [
+    "consiste_en",
+    "la_nube",
+    "el_servidor",
+    "guardar",
+    "la_copia_de_seguridad",
+    "desde_cualquier_lugar",
+    "sin_necesidad_de",
+    "como_si",
+    "proteger",
+    "tiene_sentido"
+   ],
+   "grammar": [
+    "g_b2_define",
+    "g_b2_como_si"
+   ],
+   "questions": [
+    {
+     "type": "choice",
+     "turn": "dlg_b2_que_es_nube.t2",
+     "id": "dlg_b2_que_es_nube.q1",
+     "skill": "listening",
+     "prompt_es": "¿En qué consiste la nube?",
+     "prompt_ar": "فيمَ تتمثّل السحابة؟",
+     "choices": [
+      "حفظ البيانات في خادم آمن",
+      "شراء حاسوب جديد",
+      "طباعة الأوراق"
+     ],
+     "answer": 0,
+     "choices_es": false
+    },
+    {
+     "type": "choice",
+     "turn": "dlg_b2_que_es_nube.t4",
+     "id": "dlg_b2_que_es_nube.q2",
+     "skill": "listening",
+     "prompt_es": "¿Con qué la compara Sara?",
+     "prompt_ar": "بماذا تشبّهها سارة؟",
+     "choices": [
+      "ببنك",
+      "ببيت",
+      "بفندق"
+     ],
+     "answer": 0,
+     "choices_es": false
+    },
+    {
+     "type": "choice",
+     "turn": "dlg_b2_que_es_nube.t8",
+     "id": "dlg_b2_que_es_nube.q3",
+     "skill": "listening",
+     "prompt_es": "¿Qué pasa cada noche?",
+     "prompt_ar": "ماذا يحدث كل ليلة؟",
+     "choices": [
+      "نسخة احتياطية",
+      "تغيير كلمة المرور",
+      "إغلاق الخادم"
+     ],
+     "answer": 0,
+     "choices_es": false
+    },
+    {
+     "type": "speaker",
+     "turn": "dlg_b2_que_es_nube.t5",
+     "id": "dlg_b2_que_es_nube.q4",
+     "skill": "listening"
+    },
+    {
+     "type": "dictation",
+     "turn": "dlg_b2_que_es_nube.t6",
+     "id": "dlg_b2_que_es_nube.q5",
+     "skill": "listening"
+    }
+   ],
+   "source": "original-v1"
+  },
+  {
+   "id": "dlg_b2_pantalla",
+   "level": "b2",
+   "unit": "b2_u5",
+   "lessons": [
+    "b2_u5_l3"
+   ],
+   "title_es": "El mensaje de la pantalla",
+   "title_ar": "رسالة على الشاشة",
+   "scenario_ar": "مستخدم يصف مشكلة وفنيّ يرشده.",
+   "objectives_ar": [
+    "فهم وصف مشكلة تقنية",
+    "فهم تعليمات"
+   ],
+   "speakers": [
+    {
+     "id": "usuario",
+     "name": "Sr. Cano",
+     "role_ar": "مستخدم"
+    },
+    {
+     "id": "karim",
+     "name": "Karim",
+     "role_ar": "فني الدعم"
+    }
+   ],
+   "turns": [
+    {
+     "id": "dlg_b2_pantalla.t1",
+     "speaker": "usuario",
+     "es": "No puedo conectarme a la red desde esta mañana.",
+     "ar": "لا أستطيع الاتصال بالشبكة منذ هذا الصباح.",
+     "en": "I can't connect to the network since this morning."
+    },
+    {
+     "id": "dlg_b2_pantalla.t2",
+     "speaker": "karim",
+     "es": "¿Qué aparece en la pantalla?",
+     "ar": "ماذا يظهر على الشاشة؟",
+     "en": "What appears on the screen?"
+    },
+    {
+     "id": "dlg_b2_pantalla.t3",
+     "speaker": "usuario",
+     "es": "Aparece un mensaje de error.",
+     "ar": "تظهر رسالة خطأ.",
+     "en": "An error message appears."
+    },
+    {
+     "id": "dlg_b2_pantalla.t4",
+     "speaker": "karim",
+     "es": "¿Es la cuenta con la que trabaja siempre?",
+     "ar": "هل هو الحساب الذي تعمل به دائماً؟",
+     "en": "Is it the account you always work with?"
+    },
+    {
+     "id": "dlg_b2_pantalla.t5",
+     "speaker": "usuario",
+     "es": "No, es una cuenta nueva.",
+     "ar": "لا، إنه حساب جديد.",
+     "en": "No, it's a new account."
+    },
+    {
+     "id": "dlg_b2_pantalla.t6",
+     "speaker": "karim",
+     "es": "Entonces hay que configurar la cuenta. Es muy sencillo.",
+     "ar": "إذن يجب ضبط الحساب. الأمر بسيط جداً.",
+     "en": "Then the account has to be set up. It's very simple."
+    },
+    {
+     "id": "dlg_b2_pantalla.t7",
+     "speaker": "usuario",
+     "es": "¿Hay alguna herramienta para hacerlo?",
+     "ar": "هل هناك أداة لفعل ذلك؟",
+     "en": "Is there a tool to do it?"
+    },
+    {
+     "id": "dlg_b2_pantalla.t8",
+     "speaker": "karim",
+     "es": "Sí, es automática, lo cual ahorra mucho tiempo.",
+     "ar": "نعم، إنها تلقائية، وهو ما يوفّر وقتاً كثيراً.",
+     "en": "Yes, it's automatic, which saves a lot of time."
+    }
+   ],
+   "items": [
+    "la_herramienta",
+    "aparecer",
+    "lo_cual",
+    "configurar",
+    "conectarse_a"
+   ],
+   "grammar": [
+    "g_b2_relatives"
+   ],
+   "questions": [
+    {
+     "type": "choice",
+     "turn": "dlg_b2_pantalla.t1",
+     "id": "dlg_b2_pantalla.q1",
+     "skill": "listening",
+     "prompt_es": "¿Qué problema tiene el usuario?",
+     "prompt_ar": "ما مشكلة المستخدم؟",
+     "choices": [
+      "لا يستطيع الاتصال بالشبكة",
+      "نسي كلمة المرور",
+      "الشاشة مكسورة"
+     ],
+     "answer": 0,
+     "choices_es": false
+    },
+    {
+     "type": "choice",
+     "turn": "dlg_b2_pantalla.t5",
+     "id": "dlg_b2_pantalla.q2",
+     "skill": "listening",
+     "prompt_es": "¿Qué tiene de especial la cuenta?",
+     "prompt_ar": "ما الخاص بالحساب؟",
+     "choices": [
+      "أنه جديد",
+      "أنه قديم",
+      "أنه مشترك"
+     ],
+     "answer": 0,
+     "choices_es": false
+    },
+    {
+     "type": "choice",
+     "turn": "dlg_b2_pantalla.t6",
+     "id": "dlg_b2_pantalla.q3",
+     "skill": "listening",
+     "prompt_es": "¿Qué hay que hacer?",
+     "prompt_ar": "ما الذي يجب فعله؟",
+     "choices": [
+      "ضبط الحساب",
+      "تغيير الجهاز",
+      "الانتظار"
+     ],
+     "answer": 0,
+     "choices_es": false
+    },
+    {
+     "type": "speaker",
+     "turn": "dlg_b2_pantalla.t4",
+     "id": "dlg_b2_pantalla.q4",
+     "skill": "listening"
+    },
+    {
+     "type": "dictation",
+     "turn": "dlg_b2_pantalla.t3",
+     "id": "dlg_b2_pantalla.q5",
+     "skill": "listening"
+    }
+   ],
+   "source": "original-v1"
+  },
+  {
+   "id": "dlg_b2_incidencia",
+   "level": "b2",
+   "unit": "b2_u5",
+   "lessons": [
+    "b2_u5_l4",
+    "b2_u5_l5"
+   ],
+   "title_es": "Se ha caído el sistema",
+   "title_ar": "تعطّل النظام",
+   "scenario_ar": "عميلة قلقة تتصل أثناء عطل، والفني يطمئنها.",
+   "objectives_ar": [
+    "فهم سبب العطل",
+    "فهم إجراءات المنع"
+   ],
+   "speakers": [
+    {
+     "id": "vega",
+     "name": "Sra. Vega",
+     "role_ar": "عميلة"
+    },
+    {
+     "id": "karim",
+     "name": "Karim",
+     "role_ar": "فني الدعم"
+    }
+   ],
+   "turns": [
+    {
+     "id": "dlg_b2_incidencia.t1",
+     "speaker": "vega",
+     "es": "¡Se ha caído el sistema y no podemos trabajar!",
+     "ar": "تعطّل النظام ولا نستطيع العمل!",
+     "en": "The system has gone down and we can't work!"
+    },
+    {
+     "id": "dlg_b2_incidencia.t2",
+     "speaker": "karim",
+     "es": "Lo sé, señora Vega. Detectamos un fallo en el servidor a las ocho.",
+     "ar": "أعرف يا سيدة بيغا. اكتشفنا عطلاً في الخادم في الثامنة.",
+     "en": "I know, Mrs Vega. We detected a server fault at eight."
+    },
+    {
+     "id": "dlg_b2_incidencia.t3",
+     "speaker": "vega",
+     "es": "¿Hemos perdido los datos?",
+     "ar": "هل خسرنا البيانات؟",
+     "en": "Have we lost the data?"
+    },
+    {
+     "id": "dlg_b2_incidencia.t4",
+     "speaker": "karim",
+     "es": "No, no se ha perdido ningún dato.",
+     "ar": "لا، لم تُفقد أي بيانات.",
+     "en": "No, no data has been lost."
+    },
+    {
+     "id": "dlg_b2_incidencia.t5",
+     "speaker": "vega",
+     "es": "¿Y cuándo volverá a funcionar?",
+     "ar": "ومتى سيعود للعمل؟",
+     "en": "And when will it work again?"
+    },
+    {
+     "id": "dlg_b2_incidencia.t6",
+     "speaker": "karim",
+     "es": "En una hora. En cuanto termine, le llamo.",
+     "ar": "خلال ساعة. فور أن أنتهي أتصل بك.",
+     "en": "In an hour. As soon as I finish, I'll call you."
+    },
+    {
+     "id": "dlg_b2_incidencia.t7",
+     "speaker": "vega",
+     "es": "¿Y si vuelve a pasar?",
+     "ar": "وإن حدث مرة أخرى؟",
+     "en": "And if it happens again?"
+    },
+    {
+     "id": "dlg_b2_incidencia.t8",
+     "speaker": "karim",
+     "es": "Para evitar que se repita, vamos a instalar otro servidor.",
+     "ar": "لكي نمنع تكراره سنركّب خادماً آخر.",
+     "en": "To prevent it from happening again, we're going to install another server."
+    }
+   ],
+   "items": [
+    "se_ha_caido_el_sistema",
+    "evitar_que",
+    "volver_a",
+    "el_fallo",
+    "detectar"
+   ],
+   "grammar": [
+    "g_b2_time_links",
+    "g_b2_avoid"
+   ],
+   "questions": [
+    {
+     "type": "choice",
+     "turn": "dlg_b2_incidencia.t2",
+     "id": "dlg_b2_incidencia.q1",
+     "skill": "listening",
+     "prompt_es": "¿Dónde está el fallo?",
+     "prompt_ar": "أين العطل؟",
+     "choices": [
+      "في الخادم",
+      "في الشبكة",
+      "في الهاتف"
+     ],
+     "answer": 0,
+     "choices_es": false
+    },
+    {
+     "type": "choice",
+     "turn": "dlg_b2_incidencia.t4",
+     "id": "dlg_b2_incidencia.q2",
+     "skill": "listening",
+     "prompt_es": "¿Qué pasó con los datos?",
+     "prompt_ar": "ماذا حدث للبيانات؟",
+     "choices": [
+      "لم يُفقد شيء",
+      "فُقد بعضها",
+      "فُقدت كلها"
+     ],
+     "answer": 0,
+     "choices_es": false
+    },
+    {
+     "type": "choice",
+     "turn": "dlg_b2_incidencia.t8",
+     "id": "dlg_b2_incidencia.q3",
+     "skill": "listening",
+     "prompt_es": "¿Qué van a hacer para evitarlo?",
+     "prompt_ar": "ماذا سيفعلون لمنعه؟",
+     "choices": [
+      "تركيب خادم آخر",
+      "تغيير المورّد",
+      "خفض السعر"
+     ],
+     "answer": 0,
+     "choices_es": false
+    },
+    {
+     "type": "speaker",
+     "turn": "dlg_b2_incidencia.t6",
+     "id": "dlg_b2_incidencia.q4",
+     "skill": "listening"
+    },
+    {
+     "type": "dictation",
+     "turn": "dlg_b2_incidencia.t5",
+     "id": "dlg_b2_incidencia.q5",
+     "skill": "listening"
+    }
+   ],
+   "source": "original-v1"
+  },
+  {
+   "id": "dlg_b2_puesta_en_marcha",
+   "level": "b2",
+   "unit": "b2_u5",
+   "lessons": [
+    "b2_u5_l6"
+   ],
+   "title_es": "La puesta en marcha",
+   "title_ar": "التشغيل",
+   "scenario_ar": "استماع أطول: اجتماع لشرح مراحل الانتقال إلى السحابة.",
+   "objectives_ar": [
+    "متابعة شرح مراحل",
+    "فهم المخاوف والردود"
+   ],
+   "speakers": [
+    {
+     "id": "sara",
+     "name": "Sara",
+     "role_ar": "فنيّة"
+    },
+    {
+     "id": "mora",
+     "name": "Dr. Mora",
+     "role_ar": "مدير العيادة"
+    },
+    {
+     "id": "elena",
+     "name": "Elena",
+     "role_ar": "المالية"
+    }
+   ],
+   "turns": [
+    {
+     "id": "dlg_b2_puesta_en_marcha.t1",
+     "speaker": "sara",
+     "es": "El cambio se hará en tres fases, poco a poco.",
+     "ar": "سيتم التغيير على ثلاث مراحل، شيئاً فشيئاً.",
+     "en": "The change will be done in three phases, little by little."
+    },
+    {
+     "id": "dlg_b2_puesta_en_marcha.t2",
+     "speaker": "mora",
+     "es": "¿Cuál es el primer paso?",
+     "ar": "ما الخطوة الأولى؟",
+     "en": "What is the first step?"
+    },
+    {
+     "id": "dlg_b2_puesta_en_marcha.t3",
+     "speaker": "sara",
+     "es": "Hacer una copia de seguridad de todos los datos.",
+     "ar": "عمل نسخة احتياطية لكل البيانات.",
+     "en": "Making a backup of all the data."
+    },
+    {
+     "id": "dlg_b2_puesta_en_marcha.t4",
+     "speaker": "mora",
+     "es": "¿Y tendremos que parar el trabajo?",
+     "ar": "وهل سنضطر إلى إيقاف العمل؟",
+     "en": "And will we have to stop work?"
+    },
+    {
+     "id": "dlg_b2_puesta_en_marcha.t5",
+     "speaker": "sara",
+     "es": "No. Los dos sistemas funcionarán a la vez.",
+     "ar": "لا. سيعمل النظامان في الوقت نفسه.",
+     "en": "No. The two systems will work at the same time."
+    },
+    {
+     "id": "dlg_b2_puesta_en_marcha.t6",
+     "speaker": "elena",
+     "es": "¿Cuánto dura esa fase?",
+     "ar": "كم تستمر تلك المرحلة؟",
+     "en": "How long does that phase last?"
+    },
+    {
+     "id": "dlg_b2_puesta_en_marcha.t7",
+     "speaker": "sara",
+     "es": "Dos semanas, para evitar que haya interrupciones.",
+     "ar": "أسبوعين، لتجنّب أي انقطاع.",
+     "en": "Two weeks, to avoid interruptions."
+    },
+    {
+     "id": "dlg_b2_puesta_en_marcha.t8",
+     "speaker": "mora",
+     "es": "¿Y por último?",
+     "ar": "وأخيراً؟",
+     "en": "And lastly?"
+    },
+    {
+     "id": "dlg_b2_puesta_en_marcha.t9",
+     "speaker": "sara",
+     "es": "Una vez que el equipo termine el curso, trasladamos todo a la nube.",
+     "ar": "بمجرد أن ينهي الفريق الدورة ننقل كل شيء إلى السحابة.",
+     "en": "Once the team finishes the course, we move everything to the cloud."
+    },
+    {
+     "id": "dlg_b2_puesta_en_marcha.t10",
+     "speaker": "elena",
+     "es": "¿El mantenimiento está incluido?",
+     "ar": "هل الصيانة مشمولة؟",
+     "en": "Is maintenance included?"
+    },
+    {
+     "id": "dlg_b2_puesta_en_marcha.t11",
+     "speaker": "sara",
+     "es": "Sí, está incluido en el precio.",
+     "ar": "نعم، مشمولة في السعر.",
+     "en": "Yes, it's included in the price."
+    },
+    {
+     "id": "dlg_b2_puesta_en_marcha.t12",
+     "speaker": "mora",
+     "es": "¿Y quién puede ver los datos de la clínica?",
+     "ar": "ومن يستطيع رؤية بيانات العيادة؟",
+     "en": "And who can see the clinic's data?"
+    },
+    {
+     "id": "dlg_b2_puesta_en_marcha.t13",
+     "speaker": "sara",
+     "es": "Solo los usuarios que tengan permiso.",
+     "ar": "فقط المستخدمون الذين لديهم صلاحية.",
+     "en": "Only users who have permission."
+    },
+    {
+     "id": "dlg_b2_puesta_en_marcha.t14",
+     "speaker": "mora",
+     "es": "Perfecto. No solo es más seguro, sino también más fácil.",
+     "ar": "ممتاز. ليس أكثر أماناً فقط، بل أسهل أيضاً.",
+     "en": "Perfect. It's not only safer, but also easier."
+    }
+   ],
+   "items": [
+    "no_solo_sino_tambien",
+    "trasladar",
+    "poco_a_poco",
+    "el_mantenimiento",
+    "a_la_vez",
+    "la_interrupcion"
+   ],
+   "grammar": [
+    "g_b2_explain"
+   ],
+   "questions": [
+    {
+     "type": "choice",
+     "turn": "dlg_b2_puesta_en_marcha.t3",
+     "id": "dlg_b2_puesta_en_marcha.q1",
+     "skill": "listening",
+     "prompt_es": "¿Cuál es el primer paso?",
+     "prompt_ar": "ما الخطوة الأولى؟",
+     "choices": [
+      "نسخة احتياطية",
+      "دورة للفريق",
+      "إطفاء الخادم"
+     ],
+     "answer": 0,
+     "choices_es": false
+    },
+    {
+     "type": "choice",
+     "turn": "dlg_b2_puesta_en_marcha.t5",
+     "id": "dlg_b2_puesta_en_marcha.q2",
+     "skill": "listening",
+     "prompt_es": "¿Tendrán que parar?",
+     "prompt_ar": "هل سيتوقفون؟",
+     "choices": [
+      "لا، سيعمل النظامان معاً",
+      "نعم، أسبوعين",
+      "نعم، يوماً"
+     ],
+     "answer": 0,
+     "choices_es": false
+    },
+    {
+     "type": "choice",
+     "turn": "dlg_b2_puesta_en_marcha.t9",
+     "id": "dlg_b2_puesta_en_marcha.q3",
+     "skill": "listening",
+     "prompt_es": "¿Cuándo trasladan todo a la nube?",
+     "prompt_ar": "متى يُنقل كل شيء إلى السحابة؟",
+     "choices": [
+      "بعد انتهاء الدورة",
+      "بعد النسخة مباشرة",
+      "في المرحلة الأولى"
+     ],
+     "answer": 0,
+     "choices_es": false
+    },
+    {
+     "type": "choice",
+     "turn": "dlg_b2_puesta_en_marcha.t13",
+     "id": "dlg_b2_puesta_en_marcha.q4",
+     "skill": "listening",
+     "prompt_es": "¿Quién puede ver los datos?",
+     "prompt_ar": "من يستطيع رؤية البيانات؟",
+     "choices": [
+      "من لديه صلاحية فقط",
+      "الجميع",
+      "الفنيون فقط"
+     ],
+     "answer": 0,
+     "choices_es": false
+    },
+    {
+     "type": "speaker",
+     "turn": "dlg_b2_puesta_en_marcha.t11",
+     "id": "dlg_b2_puesta_en_marcha.q5",
+     "skill": "listening"
+    },
+    {
+     "type": "dictation",
+     "turn": "dlg_b2_puesta_en_marcha.t13",
+     "id": "dlg_b2_puesta_en_marcha.q6",
+     "skill": "listening"
+    }
+   ],
+   "source": "original-v1"
   }
  ]
 }
