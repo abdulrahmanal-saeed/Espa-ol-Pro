@@ -1,0 +1,801 @@
+{
+ "assessments": [
+  {
+   "id": "chk_c2_u1",
+   "version": 1,
+   "kind": "unit",
+   "level": "c2",
+   "unit": "c2_u1",
+   "title_ar": "نقطة تحقق: الدقة واللطائف",
+   "intro_ar": "نقطة تحقق قصيرة. لا تلميحات ولا إظهار للإجابات قبل النهاية، ولا إعادة للأسئلة. من مستوى B1 تُحسب علامات النبر في الإجابات المكتوبة. النتيجة دليل على ما تستطيعه الآن، وليست شهادة مستوى.",
+   "can_do": [
+    {
+     "id": "cd_c2_u1_words",
+     "ar": "أختار الكلمة الأدق وألتقط السخرية",
+     "lessons": [
+      "c2_u1_l1",
+      "c2_u1_l2"
+     ]
+    },
+    {
+     "id": "cd_c2_u1_idioms",
+     "ar": "أستعمل الأمثال وأبدّل السجل",
+     "lessons": [
+      "c2_u1_l3",
+      "c2_u1_l4"
+     ]
+    },
+    {
+     "id": "cd_c2_u1_implicit",
+     "ar": "أفهم فروق ser وestar وse والمعنى الضمني",
+     "lessons": [
+      "c2_u1_l5",
+      "c2_u1_l6"
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "id": "chk_c2_u1.q1",
+     "type": "choice",
+     "skill": "grammar",
+     "can_do": "cd_c2_u1_words",
+     "prompt_ar": "اختر الصيغة الصحيحة:",
+     "stimulus_es": "El hotel ___ de muy buena fama.",
+     "choices": [
+      "goza",
+      "alega",
+      "comete"
+     ],
+     "answer": 0,
+     "choices_es": true,
+     "explain_ar": "يتمتّع بـ ← gozar de."
+    },
+    {
+     "id": "chk_c2_u1.q2",
+     "type": "choice",
+     "skill": "listening",
+     "can_do": "cd_c2_u1_words",
+     "prompt_ar": "استمع إلى جملة من حوار «الكلمة الدقيقة»: ما نبرة المتكلّم؟",
+     "dialogue_turn": "dlg_c2_palabra_justa.t7",
+     "choices": [
+      "ساخرة",
+      "سعيدة",
+      "محايدة"
+     ],
+     "answer": 0,
+     "choices_es": false
+    },
+    {
+     "id": "chk_c2_u1.q3",
+     "type": "type",
+     "skill": "writing",
+     "can_do": "cd_c2_u1_words",
+     "prompt_ar": "اكتب بالإسبانية (انتبه لعلامات النبر)",
+     "stimulus_ar": "كلنا نرتكب أخطاء.",
+     "accepted": [
+      "todos cometemos errores"
+     ]
+    },
+    {
+     "id": "chk_c2_u1.q4",
+     "type": "choice",
+     "skill": "vocabulary",
+     "can_do": "cd_c2_u1_words",
+     "prompt_ar": "ما معنى العبارة؟",
+     "stimulus_es": "desmentir",
+     "choices": [
+      "ينفي خبراً",
+      "يكذب",
+      "يذكر"
+     ],
+     "answer": 0,
+     "choices_es": false
+    },
+    {
+     "id": "chk_c2_u1.q5",
+     "type": "choice",
+     "skill": "grammar",
+     "can_do": "cd_c2_u1_idioms",
+     "prompt_ar": "اختر الصيغة الصحيحة:",
+     "stimulus_es": "Le ruego que me ___ el documento.",
+     "choices": [
+      "envíe",
+      "envía",
+      "enviará"
+     ],
+     "answer": 0,
+     "choices_es": true,
+     "explain_ar": "rogar que ← subjuntivo."
+    },
+    {
+     "id": "chk_c2_u1.q6",
+     "type": "choice",
+     "skill": "listening",
+     "can_do": "cd_c2_u1_idioms",
+     "prompt_ar": "استمع إلى جملة من حوار «ارتكبت حماقة»: ما معنى المثل؟",
+     "dialogue_turn": "dlg_c2_refranes.t8",
+     "choices": [
+      "قد ينتج خير من أمر سيئ",
+      "لا فائدة من الشكوى",
+      "الصمت أفضل"
+     ],
+     "answer": 0,
+     "choices_es": false
+    },
+    {
+     "id": "chk_c2_u1.q7",
+     "type": "choice",
+     "skill": "reading",
+     "can_do": "cd_c2_u1_idioms",
+     "prompt_ar": "ما سجل هذا النص؟",
+     "prompt_es": "¿Qué registro usa el texto?",
+     "stimulus_es": "«Lamentamos comunicarle que no podemos acceder a su petición. Le rogamos que disculpe las molestias.»",
+     "choices": [
+      "رسمي",
+      "عامي",
+      "حيادي بين أصدقاء"
+     ],
+     "answer": 0,
+     "choices_es": false
+    },
+    {
+     "id": "chk_c2_u1.q8",
+     "type": "type",
+     "skill": "writing",
+     "can_do": "cd_c2_u1_idioms",
+     "prompt_ar": "اكتب بالإسبانية (انتبه لعلامات النبر)",
+     "stimulus_ar": "سنردّ في أقرب وقت ممكن. (رسمي: … brevedad)",
+     "accepted": [
+      "responderemos a la mayor brevedad",
+      "responderemos a la mayor brevedad posible",
+      "contestaremos a la mayor brevedad",
+      "contestaremos a la mayor brevedad posible"
+     ]
+    },
+    {
+     "id": "chk_c2_u1.q9",
+     "type": "choice",
+     "skill": "grammar",
+     "can_do": "cd_c2_u1_implicit",
+     "prompt_ar": "اختر الصيغة الصحيحة:",
+     "stimulus_es": "La clase ___ aburrida: todos se duermen.",
+     "choices": [
+      "es",
+      "está",
+      "se está"
+     ],
+     "answer": 0,
+     "choices_es": true,
+     "explain_ar": "ممل بطبعه ← ser aburrido."
+    },
+    {
+     "id": "chk_c2_u1.q10",
+     "type": "choice",
+     "skill": "listening",
+     "can_do": "cd_c2_u1_implicit",
+     "prompt_ar": "استمع إلى جملة من حوار «غداء مهذّب جداً»: ماذا تعني الجملة فعلاً؟",
+     "dialogue_turn": "dlg_c2_entre_lineas.t8",
+     "choices": [
+      "السعر مرتفع",
+      "السعر منخفض",
+      "السعر غير معروف"
+     ],
+     "answer": 0,
+     "choices_es": false
+    },
+    {
+     "id": "chk_c2_u1.q11",
+     "type": "choice",
+     "skill": "reading",
+     "can_do": "cd_c2_u1_implicit",
+     "prompt_ar": "ماذا يُفهم من هذه الرسالة؟",
+     "prompt_es": "¿Qué se entiende de esta carta?",
+     "stimulus_es": "«La señora Lamas siempre fue amable con las plantas de la oficina. Le deseamos suerte, sobre todo a su próxima empresa.»",
+     "choices": [
+      "لم تكن موظفة جيدة",
+      "كانت أفضل موظفة",
+      "تعمل في الزراعة"
+     ],
+     "answer": 0,
+     "choices_es": false
+    },
+    {
+     "id": "chk_c2_u1.q12",
+     "type": "type",
+     "skill": "writing",
+     "can_do": "cd_c2_u1_implicit",
+     "prompt_ar": "اكتب بالإسبانية (انتبه لعلامات النبر)",
+     "stimulus_ar": "نسيت أن أتصل بك. (Se me…)",
+     "accepted": [
+      "se me olvidó llamarte",
+      "se me ha olvidado llamarte",
+      "se me olvidó llamarle",
+      "se me ha olvidado llamarle"
+     ]
+    }
+   ],
+   "source": "original-v1"
+  },
+  {
+   "id": "chk_c2_u2",
+   "version": 1,
+   "kind": "unit",
+   "level": "c2",
+   "unit": "c2_u2",
+   "title_ar": "نقطة تحقق: الخطاب المهني والأكاديمي",
+   "intro_ar": "نقطة تحقق قصيرة. لا تلميحات ولا إظهار للإجابات قبل النهاية، ولا إعادة للأسئلة. من مستوى B1 تُحسب علامات النبر في الإجابات المكتوبة. النتيجة دليل على ما تستطيعه الآن، وليست شهادة مستوى.",
+   "can_do": [
+    {
+     "id": "cd_c2_u2_thesis",
+     "ar": "أصوغ أطروحة وملخصاً بدقة",
+     "lessons": [
+      "c2_u2_l1",
+      "c2_u2_l2"
+     ]
+    },
+    {
+     "id": "cd_c2_u2_moderate",
+     "ar": "أدير نقاشاً وأنقل المعنى بين نصوص",
+     "lessons": [
+      "c2_u2_l3",
+      "c2_u2_l4"
+     ]
+    },
+    {
+     "id": "cd_c2_u2_mastery",
+     "ar": "أنجز مهام إتقان وأقرأ مقالاً فكرياً",
+     "lessons": [
+      "c2_u2_l5",
+      "c2_u2_l6"
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "id": "chk_c2_u2.q1",
+     "type": "choice",
+     "skill": "grammar",
+     "can_do": "cd_c2_u2_thesis",
+     "prompt_ar": "اختر الصيغة الصحيحة:",
+     "stimulus_es": "___ se ha estudiado este tema.",
+     "choices": [
+      "Apenas",
+      "A penas",
+      "Casi que"
+     ],
+     "answer": 0,
+     "choices_es": true,
+     "explain_ar": "«قلّما» ← apenas."
+    },
+    {
+     "id": "chk_c2_u2.q2",
+     "type": "choice",
+     "skill": "listening",
+     "can_do": "cd_c2_u2_thesis",
+     "prompt_ar": "استمع إلى جملة من حوار «أطروحة نور»: ما حدود البحث؟",
+     "dialogue_turn": "dlg_c2_tesis.t7",
+     "choices": [
+      "قلة بيانات البلدان الأخرى",
+      "صغر الأطروحة",
+      "كثرة المقابلات"
+     ],
+     "answer": 0,
+     "choices_es": false
+    },
+    {
+     "id": "chk_c2_u2.q3",
+     "type": "choice",
+     "skill": "reading",
+     "can_do": "cd_c2_u2_thesis",
+     "prompt_ar": "ما حدود الدراسة؟",
+     "prompt_es": "¿Qué limitación hay?",
+     "stimulus_es": "«Pese a la claridad de los hallazgos, la muestra procede de una sola ciudad. Conviene, por tanto, leer los datos con prudencia.»",
+     "choices": [
+      "العيّنة من مدينة واحدة",
+      "النتائج غامضة",
+      "لا توجد عيّنة"
+     ],
+     "answer": 0,
+     "choices_es": false
+    },
+    {
+     "id": "chk_c2_u2.q4",
+     "type": "type",
+     "skill": "writing",
+     "can_do": "cd_c2_u2_thesis",
+     "prompt_ar": "اكتب بالإسبانية (انتبه لعلامات النبر)",
+     "stimulus_ar": "يحلّل هذا البحث ثلاث حالات.",
+     "accepted": [
+      "el presente trabajo analiza tres casos",
+      "este trabajo analiza tres casos"
+     ]
+    },
+    {
+     "id": "chk_c2_u2.q5",
+     "type": "choice",
+     "skill": "grammar",
+     "can_do": "cd_c2_u2_moderate",
+     "prompt_ar": "اختر الصيغة الصحيحة:",
+     "stimulus_es": "___ admitiendo que es difícil, es posible.",
+     "choices": [
+      "Aun",
+      "Aún",
+      "Aunque"
+     ],
+     "answer": 0,
+     "choices_es": true,
+     "explain_ar": "«حتى مع» + gerundio ← aun."
+    },
+    {
+     "id": "chk_c2_u2.q6",
+     "type": "choice",
+     "skill": "listening",
+     "can_do": "cd_c2_u2_moderate",
+     "prompt_ar": "استمع إلى جملة من حوار «الكلمة لك»: ماذا فعلت المتحدثة بحجة خصمها؟",
+     "dialogue_turn": "dlg_c2_moderar.t6",
+     "choices": [
+      "قلبتها ضدّه",
+      "وافقت عليها",
+      "لم تفهمها"
+     ],
+     "answer": 0,
+     "choices_es": false
+    },
+    {
+     "id": "chk_c2_u2.q7",
+     "type": "choice",
+     "skill": "vocabulary",
+     "can_do": "cd_c2_u2_moderate",
+     "prompt_ar": "ما معنى العبارة؟",
+     "stimulus_es": "al pie de la letra",
+     "choices": [
+      "حرفياً",
+      "على الأقدام",
+      "في أول السطر"
+     ],
+     "answer": 0,
+     "choices_es": false
+    },
+    {
+     "id": "chk_c2_u2.q8",
+     "type": "type",
+     "skill": "writing",
+     "can_do": "cd_c2_u2_moderate",
+     "prompt_ar": "اكتب بالإسبانية (انتبه لعلامات النبر)",
+     "stimulus_ar": "اسمح لي أن أخالفك الرأي.",
+     "accepted": [
+      "permítame discrepar",
+      "permítame discrepar de su opinión",
+      "permítame que discrepe"
+     ]
+    },
+    {
+     "id": "chk_c2_u2.q9",
+     "type": "choice",
+     "skill": "grammar",
+     "can_do": "cd_c2_u2_mastery",
+     "prompt_ar": "اختر الصيغة الصحيحة:",
+     "stimulus_es": "Como no ___ hoy, me voy.",
+     "choices": [
+      "llegues",
+      "llegas",
+      "llegarás"
+     ],
+     "answer": 0,
+     "choices_es": true,
+     "explain_ar": "como للتحذير ← subjuntivo."
+    },
+    {
+     "id": "chk_c2_u2.q10",
+     "type": "choice",
+     "skill": "listening",
+     "can_do": "cd_c2_u2_mastery",
+     "prompt_ar": "استمع إلى جملة من حوار «اللغة التي نسكنها»: ما تعريف المتحدث للإتقان؟",
+     "dialogue_turn": "dlg_c2_mesa_redonda.t13",
+     "choices": [
+      "فهم ما لا يُقال",
+      "محو اللكنة",
+      "حفظ القواعد"
+     ],
+     "answer": 0,
+     "choices_es": false
+    },
+    {
+     "id": "chk_c2_u2.q11",
+     "type": "choice",
+     "skill": "reading",
+     "can_do": "cd_c2_u2_mastery",
+     "prompt_ar": "ما الفكرة المركزية؟",
+     "prompt_es": "¿Cuál es la idea central?",
+     "stimulus_es": "«Quien solo busca hablar sin errores acaba callando. Una lengua se gana usándola: metiendo la pata, pidiendo perdón y volviendo a intentarlo.»",
+     "choices": [
+      "تُكتسب اللغة بالاستعمال والخطأ",
+      "الصمت أفضل من الخطأ",
+      "يجب تجنّب الأخطاء"
+     ],
+     "answer": 0,
+     "choices_es": false
+    },
+    {
+     "id": "chk_c2_u2.q12",
+     "type": "type",
+     "skill": "writing",
+     "can_do": "cd_c2_u2_mastery",
+     "prompt_ar": "اكتب بالإسبانية (انتبه لعلامات النبر)",
+     "stimulus_ar": "لغتي الأم هي العربية.",
+     "accepted": [
+      "mi lengua materna es el árabe",
+      "el árabe es mi lengua materna"
+     ]
+    }
+   ],
+   "source": "original-v1"
+  },
+  {
+   "id": "lvl_c2",
+   "version": 1,
+   "kind": "level",
+   "level": "c2",
+   "title_ar": "اختبار مستوى C2",
+   "intro_ar": "اختبار مستوى C2 داخل التطبيق: أسئلة من كل وحدات المستوى، بلا تلميحات ولا إظهار للإجابات قبل النهاية، وعلامات النبر محسوبة. النتيجة دليل تدريبي على ما تستطيعه الآن، وليست شهادة CEFR ولا امتحان DELE.",
+   "can_do": [
+    {
+     "id": "cd_lvl_c2_l_precision",
+     "ar": "أختار الكلمة والسجل الأدق وأفهم الضمني",
+     "lessons": [
+      "c2_u1_l1",
+      "c2_u1_l2",
+      "c2_u1_l3",
+      "c2_u1_l4",
+      "c2_u1_l5",
+      "c2_u1_l6"
+     ]
+    },
+    {
+     "id": "cd_lvl_c2_l_discourse",
+     "ar": "أصوغ خطاباً أكاديمياً وأنقل المعنى بإتقان",
+     "lessons": [
+      "c2_u2_l1",
+      "c2_u2_l2",
+      "c2_u2_l3",
+      "c2_u2_l4",
+      "c2_u2_l5",
+      "c2_u2_l6"
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "id": "lvl_c2.q1",
+     "type": "choice",
+     "skill": "grammar",
+     "can_do": "cd_lvl_c2_l_precision",
+     "prompt_ar": "اختر الصيغة الصحيحة:",
+     "stimulus_es": "Somos ___ del riesgo.",
+     "choices": [
+      "conscientes",
+      "consciente",
+      "concientes de"
+     ],
+     "answer": 0,
+     "choices_es": true,
+     "explain_ar": "يطابق somos ← conscientes."
+    },
+    {
+     "id": "lvl_c2.q2",
+     "type": "choice",
+     "skill": "grammar",
+     "can_do": "cd_lvl_c2_l_precision",
+     "prompt_ar": "اختر الصيغة الصحيحة:",
+     "stimulus_es": "Se ___ olvidó el documento en casa. (a mí)",
+     "choices": [
+      "me",
+      "mi",
+      "lo"
+     ],
+     "answer": 0,
+     "choices_es": true,
+     "explain_ar": "se العفوي + me."
+    },
+    {
+     "id": "lvl_c2.q3",
+     "type": "choice",
+     "skill": "grammar",
+     "can_do": "cd_lvl_c2_l_precision",
+     "prompt_ar": "اختر الصيغة الصحيحة:",
+     "stimulus_es": "La noticia es falsa: la empresa la ha ___.",
+     "choices": [
+      "desmentido",
+      "mentido",
+      "desmentida"
+     ],
+     "answer": 0,
+     "choices_es": true,
+     "explain_ar": "haber + participio ثابت: desmentido."
+    },
+    {
+     "id": "lvl_c2.q4",
+     "type": "choice",
+     "skill": "vocabulary",
+     "can_do": "cd_lvl_c2_l_precision",
+     "prompt_ar": "ما معنى العبارة؟",
+     "stimulus_es": "meter la pata",
+     "choices": [
+      "يرتكب حماقة",
+      "يمشي بسرعة",
+      "يتدخّل فيما لا يعنيه"
+     ],
+     "answer": 0,
+     "choices_es": false
+    },
+    {
+     "id": "lvl_c2.q5",
+     "type": "choice",
+     "skill": "vocabulary",
+     "can_do": "cd_lvl_c2_l_precision",
+     "prompt_ar": "ما معنى العبارة؟",
+     "stimulus_es": "gozar de",
+     "choices": [
+      "يتمتّع بـ",
+      "يعاني من",
+      "يسخر من"
+     ],
+     "answer": 0,
+     "choices_es": false
+    },
+    {
+     "id": "lvl_c2.q6",
+     "type": "choice",
+     "skill": "listening",
+     "can_do": "cd_lvl_c2_l_precision",
+     "prompt_ar": "استمع إلى جملة من حوار «الكلمة الدقيقة»: ما رأي المتكلّمة الحقيقي؟",
+     "dialogue_turn": "dlg_c2_palabra_justa.t2",
+     "choices": [
+      "جيد لكنه يحتاج إلى تدقيق",
+      "سيئ تماماً",
+      "لا رأي لها"
+     ],
+     "answer": 0,
+     "choices_es": false
+    },
+    {
+     "id": "lvl_c2.q7",
+     "type": "choice",
+     "skill": "listening",
+     "can_do": "cd_lvl_c2_l_precision",
+     "prompt_ar": "استمع إلى جملة من حوار «غداء مهذّب جداً»: هل قبلت العرض؟",
+     "dialogue_turn": "dlg_c2_entre_lineas.t12",
+     "choices": [
+      "لم تعد بأي شيء",
+      "قبلته",
+      "طلبت وقتاً"
+     ],
+     "answer": 0,
+     "choices_es": false
+    },
+    {
+     "id": "lvl_c2.q8",
+     "type": "choice",
+     "skill": "reading",
+     "can_do": "cd_lvl_c2_l_precision",
+     "prompt_ar": "ماذا يُفهم بين السطور؟",
+     "prompt_es": "¿Qué se lee entre líneas?",
+     "stimulus_es": "«El nuevo director es un hombre muy puntual: a las cinco en punto ya no queda nadie en su despacho, empezando por él.»",
+     "choices": [
+      "يغادر باكراً",
+      "يعمل حتى وقت متأخر",
+      "يصل باكراً دائماً"
+     ],
+     "answer": 0,
+     "choices_es": false
+    },
+    {
+     "id": "lvl_c2.q9",
+     "type": "choice",
+     "skill": "reading",
+     "can_do": "cd_lvl_c2_l_precision",
+     "prompt_ar": "ما التصحيح الذي يحتاجه النص؟",
+     "prompt_es": "¿Qué corrección necesita el texto?",
+     "stimulus_es": "«Estimado señor Vega: le ruego que me envíe el contrato a la mayor brevedad. ¡Venga, un abrazo, crack!»",
+     "choices": [
+      "الختام غير مناسب للسجل",
+      "التحية خاطئة",
+      "الفعل خاطئ"
+     ],
+     "answer": 0,
+     "choices_es": false
+    },
+    {
+     "id": "lvl_c2.q10",
+     "type": "type",
+     "skill": "writing",
+     "can_do": "cd_lvl_c2_l_precision",
+     "prompt_ar": "اكتب بالإسبانية (انتبه لعلامات النبر)",
+     "stimulus_ar": "أرجو أن تعذرني. (رسمي: Le ruego…)",
+     "accepted": [
+      "le ruego que me disculpe",
+      "le ruego que me perdone"
+     ]
+    },
+    {
+     "id": "lvl_c2.q11",
+     "type": "type",
+     "skill": "writing",
+     "can_do": "cd_lvl_c2_l_precision",
+     "prompt_ar": "اكتب بالإسبانية (انتبه لعلامات النبر)",
+     "stimulus_ar": "لم يقرأ حتى البريد.",
+     "accepted": [
+      "ni siquiera leyó el correo",
+      "ni siquiera ha leído el correo"
+     ]
+    },
+    {
+     "id": "lvl_c2.q12",
+     "type": "choice",
+     "skill": "grammar",
+     "can_do": "cd_lvl_c2_l_discourse",
+     "prompt_ar": "اختر الصيغة الصحيحة:",
+     "stimulus_es": "Seguimos ___ saber la causa.",
+     "choices": [
+      "sin",
+      "no",
+      "para"
+     ],
+     "answer": 0,
+     "choices_es": true,
+     "explain_ar": "seguir sin + مصدر."
+    },
+    {
+     "id": "lvl_c2.q13",
+     "type": "choice",
+     "skill": "grammar",
+     "can_do": "cd_lvl_c2_l_discourse",
+     "prompt_ar": "اختر الصيغة الصحيحة:",
+     "stimulus_es": "___ no duda no aprende.",
+     "choices": [
+      "Quien",
+      "Que",
+      "Cual"
+     ],
+     "answer": 0,
+     "choices_es": true,
+     "explain_ar": "«من يـ…» ← quien."
+    },
+    {
+     "id": "lvl_c2.q14",
+     "type": "choice",
+     "skill": "grammar",
+     "can_do": "cd_lvl_c2_l_discourse",
+     "prompt_ar": "اختر الصيغة الصحيحة:",
+     "stimulus_es": "Digan lo que ___, seguiremos.",
+     "choices": [
+      "digan",
+      "dicen",
+      "dirán"
+     ],
+     "answer": 0,
+     "choices_es": true,
+     "explain_ar": "الصيغة: digan lo que digan."
+    },
+    {
+     "id": "lvl_c2.q15",
+     "type": "choice",
+     "skill": "vocabulary",
+     "can_do": "cd_lvl_c2_l_discourse",
+     "prompt_ar": "ما معنى العبارة؟",
+     "stimulus_es": "pese a",
+     "choices": [
+      "على الرغم من",
+      "بسبب",
+      "بفضل"
+     ],
+     "answer": 0,
+     "choices_es": false
+    },
+    {
+     "id": "lvl_c2.q16",
+     "type": "choice",
+     "skill": "vocabulary",
+     "can_do": "cd_lvl_c2_l_discourse",
+     "prompt_ar": "ما معنى العبارة؟",
+     "stimulus_es": "el hallazgo",
+     "choices": [
+      "النتيجة المكتشفة",
+      "الخطأ",
+      "السؤال"
+     ],
+     "answer": 0,
+     "choices_es": false
+    },
+    {
+     "id": "lvl_c2.q17",
+     "type": "choice",
+     "skill": "listening",
+     "can_do": "cd_lvl_c2_l_discourse",
+     "prompt_ar": "استمع إلى جملة من حوار «اشرحها للعميل»: فيمَ يختلف التقريران؟",
+     "dialogue_turn": "dlg_c2_mediacion.t5",
+     "choices": [
+      "في الحلّ: الرواتب أم التدريب",
+      "في السبب",
+      "في التاريخ"
+     ],
+     "answer": 0,
+     "choices_es": false
+    },
+    {
+     "id": "lvl_c2.q18",
+     "type": "choice",
+     "skill": "listening",
+     "can_do": "cd_lvl_c2_l_discourse",
+     "prompt_ar": "استمع إلى جملة من حوار «اللغة التي نسكنها»: ما موقف المتحدث من اللكنة؟",
+     "dialogue_turn": "dlg_c2_mesa_redonda.t11",
+     "choices": [
+      "أثر لا خطأ",
+      "خطأ يجب إصلاحه",
+      "لا أهمية للموضوع إطلاقاً"
+     ],
+     "answer": 0,
+     "choices_es": false
+    },
+    {
+     "id": "lvl_c2.q19",
+     "type": "choice",
+     "skill": "reading",
+     "can_do": "cd_lvl_c2_l_discourse",
+     "prompt_ar": "ما العلاقة بين النصين المذكورين؟",
+     "prompt_es": "¿Qué relación hay entre los dos textos citados?",
+     "stimulus_es": "«Ambos estudios coinciden en que leer mejora el vocabulario. Difieren, en cambio, en la cantidad: mientras que el primero habla de una hora diaria, el segundo sostiene que bastan veinte minutos.»",
+     "choices": [
+      "يتفقان على الأثر ويختلفان على المقدار",
+      "يتناقضان تماماً",
+      "يتطابقان في كل شيء"
+     ],
+     "answer": 0,
+     "choices_es": false
+    },
+    {
+     "id": "lvl_c2.q20",
+     "type": "choice",
+     "skill": "reading",
+     "can_do": "cd_lvl_c2_l_discourse",
+     "prompt_ar": "عمّ يدافع الكاتب؟",
+     "prompt_es": "¿Qué defiende el autor?",
+     "stimulus_es": "«Aun admitiendo que la máquina traduce deprisa, traducir no es cambiar palabras: es decidir qué se pierde. Y esa decisión, hoy por hoy, sigue sin tener dueño fuera de nosotros.»",
+     "choices": [
+      "الترجمة قرار بشري",
+      "الآلة تترجم أفضل",
+      "لا حاجة إلى الترجمة"
+     ],
+     "answer": 0,
+     "choices_es": false
+    },
+    {
+     "id": "lvl_c2.q21",
+     "type": "type",
+     "skill": "writing",
+     "can_do": "cd_lvl_c2_l_discourse",
+     "prompt_ar": "اكتب بالإسبانية (انتبه لعلامات النبر)",
+     "stimulus_ar": "في السنوات الأخيرة تغيّر كل شيء.",
+     "accepted": [
+      "en los últimos años ha cambiado todo",
+      "en los últimos años todo ha cambiado",
+      "todo ha cambiado en los últimos años"
+     ]
+    },
+    {
+     "id": "lvl_c2.q22",
+     "type": "type",
+     "skill": "writing",
+     "can_do": "cd_lvl_c2_l_discourse",
+     "prompt_ar": "اكتب بالإسبانية (انتبه لعلامات النبر)",
+     "stimulus_ar": "ليقولوا ما يشاؤون، الخطة جيدة.",
+     "accepted": [
+      "digan lo que digan el plan es bueno"
+     ]
+    }
+   ],
+   "source": "original-v1"
+  }
+ ]
+}

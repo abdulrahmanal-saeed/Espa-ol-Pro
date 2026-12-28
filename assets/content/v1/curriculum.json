@@ -1,5 +1,5 @@
 {
- "version": "1.23.0",
+ "version": "1.25.0",
  "sources": [
   {
    "id": "original-v1",
@@ -15,7 +15,8 @@
   "dialogues/a2.json",
   "dialogues/b1.json",
   "dialogues/b2.json",
-  "dialogues/c1.json"
+  "dialogues/c1.json",
+  "dialogues/c2.json"
  ],
  "assessment_files": [
   "assessments/pre_a1.json",
@@ -23,7 +24,8 @@
   "assessments/a2.json",
   "assessments/b1.json",
   "assessments/b2.json",
-  "assessments/c1.json"
+  "assessments/c1.json",
+  "assessments/c2.json"
  ],
  "verb_file": "verbs.json",
  "levels": [
@@ -412,20 +414,24 @@
     {
      "id": "c2_u1",
      "title_ar": "الدقة واللطائف",
-     "description_ar": "التعابير الاصطلاحية والسجلّات اللغوية.",
+     "description_ar": "التحكم في الظلال الدقيقة: شبه المترادفات، السخرية والتلميح، الأمثال والتعابير الاصطلاحية، تبديل السجل اللغوي، وتغيّر المعنى مع ser وestar وse، مع مقال أدبي.",
      "objectives_ar": [
-      "التحكم في السجلّ اللغوي بحسب المقام"
+      "اختيار الكلمة الأدق",
+      "فهم السخرية والتلميح",
+      "تغيير السجل حسب الموقف"
      ],
-     "status": "planned"
+     "status": "available"
     },
     {
      "id": "c2_u2",
      "title_ar": "الخطاب المهني والأكاديمي",
-     "description_ar": "النصوص المتخصصة والتحضير لاختبار المستوى.",
+     "description_ar": "الخطاب المهني والأكاديمي في أعلى مستوياته: صياغة أطروحة، كتابة ملخص، إدارة مناظرة، الوساطة بين نصوص ولغات، ومهام على نمط امتحانات الإتقان، ثم اختبار مستوى C2.",
      "objectives_ar": [
-      "إنتاج خطاب متخصص رفيع المستوى"
+      "صياغة خطاب أكاديمي محكم",
+      "الوساطة والتلخيص بين نصوص ولغات",
+      "خوض مهام إتقان كاملة"
      ],
-     "status": "planned"
+     "status": "available"
     }
    ],
    "requires_pass": "lvl_c1"
