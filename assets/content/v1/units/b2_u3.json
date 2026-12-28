@@ -1,0 +1,2122 @@
+{
+ "grammar": [
+  {
+   "id": "g_b2_time_since",
+   "title_ar": "desde · desde hace · hace… que",
+   "body_ar": "نقطة البداية ← desde + تاريخ/حدث: Trabajo aquí desde 2021.\nالمدة ← desde hace + مدة: Trabajo aquí desde hace cinco años.\nأو: Hace cinco años que trabajo aquí.\nما زال مستمراً ← الفعل في المضارع (وليس الماضي كما في الإنجليزية).\n\nانتهى: Trabajé allí de 2018 a 2021. · Trabajé allí durante tres años.",
+   "examples": [
+    {
+     "es": "Vivo en Madrid desde hace tres años.",
+     "ar": "أعيش في مدريد منذ ثلاث سنوات."
+    },
+    {
+     "es": "Hace un año que busco trabajo.",
+     "ar": "أبحث عن عمل منذ سنة."
+    }
+   ]
+  },
+  {
+   "id": "g_b2_achievements",
+   "title_ar": "عرض الإنجاز",
+   "body_ar": "فعل الإنجاز في indefinido:\nLogré reducir los gastos un 15 %. · Creé un nuevo sistema.\n\nما سبق ذلك ← pluscuamperfecto:\nCuando llegué, el equipo había perdido dos clientes.\n\nal + مصدر = عند / حين:\nAl llegar a la empresa, vi el problema.\n\nلا تكتفِ بـ nosotros؛ في المقابلة قل ماذا فعلتَ أنت: yo propuse, yo organicé.",
+   "examples": [
+    {
+     "es": "Logré reducir el tiempo de respuesta.",
+     "ar": "نجحت في تقليل زمن الردّ."
+    },
+    {
+     "es": "Al terminar el proyecto, habíamos ganado diez clientes.",
+     "ar": "عند انتهاء المشروع كنا قد كسبنا عشرة عملاء."
+    }
+   ]
+  },
+  {
+   "id": "g_b2_star",
+   "title_ar": "قصة من أربع خطوات",
+   "body_ar": "الموقف (imperfecto): Trabajaba en un proyecto con un plazo corto.\nالمهمة (imperfecto): Tenía que entregar en una semana.\nالفعل (indefinido): Hablé con el cliente y repartí las tareas.\nالنتيجة (indefinido): Entregamos a tiempo.\n\nأفعال تغيّر الحال:\nponerse nervioso (يتوتّر) · quedarse sin tiempo (ينفد وقته) · darse cuenta de (يدرك)",
+   "examples": [
+    {
+     "es": "Me puse nervioso, pero encontré una solución.",
+     "ar": "توتّرت لكني وجدت حلاً."
+    },
+    {
+     "es": "Nos quedamos sin presupuesto.",
+     "ar": "نفدت ميزانيتنا."
+    }
+   ]
+  },
+  {
+   "id": "g_b2_si_imperfect",
+   "title_ar": "si + imperfecto de subjuntivo",
+   "body_ar": "موقف افتراضي الآن أو في المستقبل:\nSi + imperfecto de subjuntivo, condicional\nSi tuviera más tiempo, aprendería francés.\n\nالتكوين: من ellos في الماضي نحذف ron ونضيف:\n-ra · -ras · -ra · ´-ramos · -rais · -ran\ntuvieron → tuviera · hicieron → hiciera · fueron → fuera · hablaron → hablara\n\nقارن:\nممكن: Si tengo tiempo, voy. (حقيقي)\nافتراضي: Si tuviera tiempo, iría.\nلا يأتي condicional بعد si أبداً.",
+   "examples": [
+    {
+     "es": "Si fuera el jefe, cambiaría el horario.",
+     "ar": "لو كنت المدير لغيّرت الدوام."
+    },
+    {
+     "es": "Si pudiera elegir, trabajaría en Madrid.",
+     "ar": "لو استطعت أن أختار لعملت في مدريد."
+    }
+   ]
+  },
+  {
+   "id": "g_b2_would_like_that",
+   "title_ar": "me gustaría que + imperfecto de subjuntivo",
+   "body_ar": "حين يكون الفعل الأول condicional أو ماضياً، يأتي بعد que الماضي الالتزامي:\nMe gustaría que me explicaran el horario.\nQuería que habláramos del sueldo.\nقارن: Quiero que me expliquen… (مضارع ← مضارع)\n\nالفاعل نفسه ← مصدر: Me gustaría saber…\n\nأسئلة للشركة:\n¿Cómo es un día normal en este puesto?\n¿Cuáles son los siguientes pasos?",
+   "examples": [
+    {
+     "es": "Me gustaría que habláramos de las condiciones.",
+     "ar": "أودّ أن نتحدث عن الشروط."
+    },
+    {
+     "es": "Sería ideal que el contrato fuera fijo.",
+     "ar": "سيكون مثالياً أن يكون العقد دائماً."
+    }
+   ]
+  },
+  {
+   "id": "g_b2_relative_subj",
+   "title_ar": "نبحث عن شخص «يكون»…",
+   "body_ar": "الموصوف معروف وموجود ← indicativo:\nTenemos un técnico que habla árabe.\nالموصوف مطلوب أو غير موجود ← subjuntivo:\nBuscamos un técnico que hable árabe.\nNo hay nadie que conozca el sistema.\n\nلغة الإعلانات: se requiere, se valorará, imprescindible.",
+   "examples": [
+    {
+     "es": "Buscamos una persona que tenga experiencia.",
+     "ar": "نبحث عن شخص لديه خبرة."
+    },
+    {
+     "es": "No conozco a nadie que hable tres idiomas.",
+     "ar": "لا أعرف أحداً يتحدث ثلاث لغات."
+    }
+   ]
+  }
+ ],
+ "lessons": [
+  {
+   "id": "b2_u3_l1",
+   "title_ar": "حدّثني عن نفسك",
+   "title_es": "Hábleme de usted",
+   "objectives_ar": [
+    "تقديم المسار المهني في دقيقة",
+    "desde / desde hace / hace… que",
+    "ربط الخبرة بالوظيفة"
+   ],
+   "prerequisites": [
+    "b2_u2_l6"
+   ],
+   "minutes": 24,
+   "work_relevance_ar": "السؤال الأول في كل مقابلة تقريباً.",
+   "source": "original-v1",
+   "grammar": [
+    "g_b2_time_since"
+   ],
+   "items": [
+    {
+     "id": "la_trayectoria",
+     "es": "la trayectoria",
+     "ar": "المسار المهني",
+     "en": "career path",
+     "pos": "اسم",
+     "examples": [
+      {
+       "es": "Tiene una trayectoria muy interesante.",
+       "ar": "لديه مسار مهني مثير للاهتمام جداً."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "desde_hace",
+     "es": "desde hace…",
+     "ar": "منذ (مدة)",
+     "en": "for (a period, up to now)",
+     "pos": "تعبير",
+     "examples": [
+      {
+       "es": "Trabajo en ventas desde hace seis años.",
+       "ar": "أعمل في المبيعات منذ ست سنوات."
+      }
+     ],
+     "note_ar": "مع التاريخ: desde 2020.",
+     "work": true
+    },
+    {
+     "id": "me_especialice_en",
+     "es": "me especialicé en…",
+     "ar": "تخصّصت في…",
+     "en": "I specialised in",
+     "pos": "فعل",
+     "examples": [
+      {
+       "es": "Me especialicé en atención al cliente.",
+       "ar": "تخصّصت في خدمة العملاء."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "la_carrera",
+     "es": "la carrera",
+     "ar": "الدراسة الجامعية / المهنة",
+     "en": "degree; career",
+     "pos": "اسم",
+     "examples": [
+      {
+       "es": "Hice la carrera de Informática en El Cairo.",
+       "ar": "درست المعلوماتية في القاهرة."
+      }
+     ],
+     "connections": [
+      {
+       "type": "false_friend",
+       "ar": "hacer una carrera غالباً = يدرس في الجامعة، لا «يصنع مسيرة»."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "el_sector",
+     "es": "el sector",
+     "ar": "القطاع",
+     "en": "sector",
+     "pos": "اسم",
+     "examples": [
+      {
+       "es": "Conozco bien el sector tecnológico.",
+       "ar": "أعرف قطاع التقنية جيداً."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "actualmente",
+     "es": "actualmente",
+     "ar": "حالياً",
+     "en": "currently",
+     "pos": "ظرف",
+     "examples": [
+      {
+       "es": "Actualmente dirijo un equipo de cinco personas.",
+       "ar": "أدير حالياً فريقاً من خمسة أشخاص."
+      }
+     ],
+     "connections": [
+      {
+       "type": "false_friend",
+       "ar": "ليست actually (في الواقع = en realidad)."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "dirigir",
+     "es": "dirigir",
+     "ar": "يدير",
+     "en": "to manage, lead",
+     "pos": "فعل",
+     "examples": [
+      {
+       "es": "Quiero dirigir proyectos internacionales.",
+       "ar": "أريد أن أدير مشاريع دولية."
+      }
+     ],
+     "note_ar": "yo dirijo: g ← j للحفاظ على الصوت.",
+     "work": true
+    },
+    {
+     "id": "me_interesa_este_puesto_porque",
+     "es": "me interesa este puesto porque…",
+     "ar": "تهمّني هذه الوظيفة لأن…",
+     "en": "I'm interested in this position because",
+     "pos": "تعبير",
+     "examples": [
+      {
+       "es": "Me interesa este puesto porque quiero crecer.",
+       "ar": "تهمّني هذه الوظيفة لأنني أريد أن أتطوّر."
+      }
+     ],
+     "work": true
+    }
+   ],
+   "activities": [
+    {
+     "type": "teach",
+     "item": "la_trayectoria"
+    },
+    {
+     "type": "teach",
+     "item": "desde_hace"
+    },
+    {
+     "type": "mcq_meaning",
+     "item": "la_trayectoria"
+    },
+    {
+     "type": "listen_choose",
+     "item": "desde_hace"
+    },
+    {
+     "type": "note",
+     "title_ar": "دقيقة واحدة بثلاثة أزمنة",
+     "body_ar": "الماضي: Hice la carrera de… y empecé en…\nالحاضر: Actualmente dirijo…\nالمستقبل: Me interesa este puesto porque…",
+     "examples": [
+      {
+       "es": "Hace dos años que dirijo este equipo.",
+       "ar": "أدير هذا الفريق منذ سنتين."
+      },
+      {
+       "es": "Trabajo aquí desde enero.",
+       "ar": "أعمل هنا منذ يناير."
+      }
+     ]
+    },
+    {
+     "type": "teach",
+     "item": "me_especialice_en"
+    },
+    {
+     "type": "teach",
+     "item": "la_carrera"
+    },
+    {
+     "type": "teach",
+     "item": "el_sector"
+    },
+    {
+     "type": "mcq_reverse",
+     "item": "me_especialice_en"
+    },
+    {
+     "type": "listen_pick_es",
+     "item": "la_carrera"
+    },
+    {
+     "type": "mcq_meaning",
+     "item": "el_sector"
+    },
+    {
+     "type": "teach",
+     "item": "actualmente"
+    },
+    {
+     "type": "teach",
+     "item": "dirigir"
+    },
+    {
+     "type": "teach",
+     "item": "me_interesa_este_puesto_porque"
+    },
+    {
+     "type": "mcq_meaning",
+     "item": "me_interesa_este_puesto_porque"
+    },
+    {
+     "type": "listen_choose",
+     "item": "actualmente"
+    },
+    {
+     "type": "mcq_reverse",
+     "item": "dirigir"
+    },
+    {
+     "type": "listen_pick_es",
+     "item": "me_especialice_en"
+    },
+    {
+     "type": "choice",
+     "prompt_ar": "اختر الصيغة الصحيحة:",
+     "choices": [
+      "Trabajo",
+      "Trabajé",
+      "Trabajaré"
+     ],
+     "answer": 0,
+     "skill": "grammar",
+     "choices_es": true,
+     "stimulus_es": "___ en esta empresa desde hace cuatro años.",
+     "explain_ar": "ما زال مستمراً ← المضارع مع desde hace."
+    },
+    {
+     "type": "fill",
+     "es": "Vivo en Madrid ___ 2022.",
+     "answer": "desde",
+     "ar": "أعيش في مدريد منذ ٢٠٢٢.",
+     "options": [
+      "desde",
+      "desde hace",
+      "hace"
+     ],
+     "explain_ar": "نقطة بداية (سنة) ← desde. أما المدة ← desde hace."
+    },
+    {
+     "type": "fill",
+     "es": "Actualmente ___ un equipo de soporte.",
+     "answer": "dirijo",
+     "ar": "أدير حالياً فريق دعم.",
+     "options": [
+      "dirijo",
+      "dirigo",
+      "dirige"
+     ],
+     "explain_ar": "yo من dirigir ← dirijo (للحفاظ على صوت خ)."
+    },
+    {
+     "type": "match",
+     "items": [
+      "desde_hace",
+      "la_carrera",
+      "el_sector",
+      "dirigir"
+     ]
+    },
+    {
+     "type": "type_es",
+     "item": "el_sector"
+    },
+    {
+     "type": "type_es",
+     "item": "dirigir"
+    },
+    {
+     "type": "order",
+     "es": "Me interesa este puesto porque conozco bien el sector.",
+     "ar": "تهمّني هذه الوظيفة لأنني أعرف القطاع جيداً."
+    },
+    {
+     "type": "dictation",
+     "es": "Trabajo en ventas desde hace seis años y actualmente dirijo un equipo.",
+     "ar": "أعمل في المبيعات منذ ست سنوات وأدير حالياً فريقاً."
+    },
+    {
+     "type": "choice",
+     "prompt_ar": "ماذا يعمل عمر الآن؟",
+     "choices": [
+      "يدير فريقاً من ستة أشخاص",
+      "يدرس المعلوماتية",
+      "يبحث عن أول عمل"
+     ],
+     "answer": 0,
+     "skill": "reading",
+     "choices_es": false,
+     "prompt_es": "¿Qué hace Omar ahora?",
+     "stimulus_es": "«Me llamo Omar. Hice la carrera de Informática en El Cairo y después me especialicé en soporte técnico. Actualmente dirijo un equipo de seis personas en el sector del turismo.»"
+    },
+    {
+     "type": "choice",
+     "prompt_ar": "استمع: منذ متى يعيش في إسبانيا؟",
+     "choices": [
+      "منذ ثلاث سنوات",
+      "منذ ثلاثة أشهر",
+      "منذ ثلاثة عشر عاماً"
+     ],
+     "answer": 0,
+     "skill": "listening",
+     "choices_es": false,
+     "prompt_es": "¿Desde cuándo vive en España?",
+     "audio_es": "Hace tres años que vivo en España."
+    },
+    {
+     "type": "respond",
+     "prompt_ar": "قل في المقابلة: «أعمل في المبيعات منذ خمس سنوات».",
+     "accepted": [
+      "Trabajo en ventas desde hace cinco años.",
+      "Hace cinco años que trabajo en ventas.",
+      "Llevo cinco años trabajando en ventas."
+     ],
+     "audio_es": "Trabajo en ventas desde hace cinco años."
+    },
+    {
+     "type": "speak",
+     "es": "Actualmente dirijo un equipo y me interesa este puesto porque quiero crecer.",
+     "ar": "أدير حالياً فريقاً وتهمّني هذه الوظيفة لأنني أريد أن أتطوّر."
+    }
+   ]
+  },
+  {
+   "id": "b2_u3_l2",
+   "title_ar": "إنجازات بالأرقام",
+   "title_es": "Logros con cifras",
+   "objectives_ar": [
+    "عرض إنجاز محدد",
+    "lograr / conseguir + مصدر",
+    "ترتيب حدثين في الماضي"
+   ],
+   "prerequisites": [
+    "b2_u3_l1"
+   ],
+   "minutes": 24,
+   "work_relevance_ar": "«حسّنت المبيعات ١٥٪» أقوى من «أعمل بجد».",
+   "source": "original-v1",
+   "grammar": [
+    "g_b2_achievements"
+   ],
+   "items": [
+    {
+     "id": "el_logro",
+     "es": "el logro",
+     "ar": "الإنجاز",
+     "en": "achievement",
+     "pos": "اسم",
+     "examples": [
+      {
+       "es": "Mi mayor logro fue abrir la oficina de Málaga.",
+       "ar": "أكبر إنجاز لي كان افتتاح مكتب مالقة."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "logre",
+     "es": "logré…",
+     "ar": "نجحت في… / تمكّنت من…",
+     "en": "I managed to",
+     "pos": "فعل",
+     "examples": [
+      {
+       "es": "Logré reducir los costes a la mitad.",
+       "ar": "نجحت في خفض التكاليف إلى النصف."
+      }
+     ],
+     "note_ar": "مرادف conseguí + مصدر.",
+     "work": true
+    },
+    {
+     "id": "reducir",
+     "es": "reducir",
+     "ar": "يقلّل / يخفض",
+     "en": "to reduce",
+     "pos": "فعل",
+     "examples": [
+      {
+       "es": "Tenemos que reducir los gastos.",
+       "ar": "علينا تقليل المصاريف."
+      }
+     ],
+     "note_ar": "yo reduzco، والماضي: reduje.",
+     "work": true
+    },
+    {
+     "id": "ganar",
+     "es": "ganar",
+     "ar": "يكسب / يربح",
+     "en": "to win, earn",
+     "pos": "فعل",
+     "examples": [
+      {
+       "es": "Ganamos tres clientes nuevos en un mes.",
+       "ar": "كسبنا ثلاثة عملاء جدد في شهر."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "cree",
+     "es": "creé",
+     "ar": "أنشأتُ",
+     "en": "I created",
+     "pos": "فعل",
+     "examples": [
+      {
+       "es": "Creé un sistema para seguir los pedidos.",
+       "ar": "أنشأت نظاماً لمتابعة الطلبات."
+      }
+     ],
+     "note_ar": "من crear. و creí من creer (اعتقدت).",
+     "work": true
+    },
+    {
+     "id": "organizar",
+     "es": "organizar",
+     "ar": "ينظّم",
+     "en": "to organise",
+     "pos": "فعل",
+     "examples": [
+      {
+       "es": "Organicé una feria con cuarenta empresas.",
+       "ar": "نظّمت معرضاً بأربعين شركة."
+      }
+     ],
+     "note_ar": "z ← c قبل e: organicé.",
+     "work": true
+    },
+    {
+     "id": "el_mayor",
+     "es": "el mayor",
+     "ar": "الأكبر",
+     "en": "the biggest, greatest",
+     "pos": "صفة",
+     "examples": [
+      {
+       "es": "Ese fue el mayor problema del año.",
+       "ar": "كانت تلك أكبر مشكلة في العام."
+      },
+      {
+       "es": "Su mayor ventaja es la experiencia.",
+       "ar": "أكبر ميزة لديه هي الخبرة."
+      }
+     ],
+     "alt": [
+      "la mayor"
+     ],
+     "note_ar": "مع الأعمار: hermano mayor = الأخ الأكبر.",
+     "work": true
+    },
+    {
+     "id": "al_llegar",
+     "es": "al llegar",
+     "ar": "عند الوصول / حين وصلت",
+     "en": "on arriving",
+     "pos": "تعبير",
+     "examples": [
+      {
+       "es": "Al llegar, hablé con todo el equipo.",
+       "ar": "عند وصولي تحدثت مع الفريق كله."
+      }
+     ],
+     "work": true
+    }
+   ],
+   "activities": [
+    {
+     "type": "teach",
+     "item": "el_logro"
+    },
+    {
+     "type": "teach",
+     "item": "logre"
+    },
+    {
+     "type": "mcq_meaning",
+     "item": "el_logro"
+    },
+    {
+     "type": "listen_choose",
+     "item": "logre"
+    },
+    {
+     "type": "note",
+     "title_ar": "الإنجاز في ثلاث جمل",
+     "body_ar": "١. قبل: Cuando llegué, había muchas quejas.\n٢. فعلك: Creé… / Organicé…\n٣. النتيجة: Logré reducir… un 30 %.",
+     "examples": [
+      {
+       "es": "Al ver el problema, propuse un cambio.",
+       "ar": "حين رأيت المشكلة اقترحت تغييراً."
+      },
+      {
+       "es": "El equipo había trabajado sin plan.",
+       "ar": "كان الفريق قد عمل بلا خطة."
+      }
+     ]
+    },
+    {
+     "type": "teach",
+     "item": "reducir"
+    },
+    {
+     "type": "teach",
+     "item": "ganar"
+    },
+    {
+     "type": "teach",
+     "item": "cree"
+    },
+    {
+     "type": "mcq_reverse",
+     "item": "reducir"
+    },
+    {
+     "type": "listen_pick_es",
+     "item": "ganar"
+    },
+    {
+     "type": "mcq_meaning",
+     "item": "cree"
+    },
+    {
+     "type": "teach",
+     "item": "organizar"
+    },
+    {
+     "type": "teach",
+     "item": "el_mayor"
+    },
+    {
+     "type": "teach",
+     "item": "al_llegar"
+    },
+    {
+     "type": "mcq_meaning",
+     "item": "al_llegar"
+    },
+    {
+     "type": "listen_choose",
+     "item": "organizar"
+    },
+    {
+     "type": "mcq_reverse",
+     "item": "el_mayor"
+    },
+    {
+     "type": "listen_pick_es",
+     "item": "reducir"
+    },
+    {
+     "type": "choice",
+     "prompt_ar": "اختر الصيغة الصحيحة:",
+     "choices": [
+      "había perdido",
+      "ha perdido",
+      "pierde"
+     ],
+     "answer": 0,
+     "skill": "grammar",
+     "choices_es": true,
+     "stimulus_es": "Cuando llegué, la empresa ya ___ tres clientes.",
+     "explain_ar": "حدث سبق وصولي ← pluscuamperfecto: había perdido."
+    },
+    {
+     "type": "fill",
+     "es": "___ reducir los gastos un diez por ciento.",
+     "answer": "Logré",
+     "ar": "نجحت في تقليل المصاريف عشرة بالمئة.",
+     "options": [
+      "Logré",
+      "Logró yo",
+      "Lograba"
+     ],
+     "explain_ar": "إنجاز محدد انتهى ← indefinido مع yo: logré."
+    },
+    {
+     "type": "fill",
+     "es": "___ llegar a la empresa, vi el problema.",
+     "answer": "Al",
+     "ar": "عند وصولي إلى الشركة رأيت المشكلة.",
+     "options": [
+      "Al",
+      "En",
+      "El"
+     ],
+     "explain_ar": "al + مصدر = عند / حين."
+    },
+    {
+     "type": "match",
+     "items": [
+      "logre",
+      "ganar",
+      "cree",
+      "el_mayor"
+     ]
+    },
+    {
+     "type": "type_es",
+     "item": "reducir"
+    },
+    {
+     "type": "type_es",
+     "item": "el_mayor"
+    },
+    {
+     "type": "order",
+     "es": "Mi mayor logro fue organizar una feria internacional.",
+     "ar": "أكبر إنجاز لي كان تنظيم معرض دولي."
+    },
+    {
+     "type": "dictation",
+     "es": "Creé un nuevo sistema y logré reducir las quejas.",
+     "ar": "أنشأت نظاماً جديداً ونجحت في تقليل الشكاوى."
+    },
+    {
+     "type": "choice",
+     "prompt_ar": "ماذا حقّقت سارة؟",
+     "choices": [
+      "خفّضت الشكاوى أربعين بالمئة",
+      "كسبت خمسة عملاء",
+      "نظّمت معرضاً"
+     ],
+     "answer": 0,
+     "skill": "reading",
+     "choices_es": false,
+     "prompt_es": "¿Qué logró Sara?",
+     "stimulus_es": "«Cuando llegué al departamento, el equipo había perdido cinco clientes. Organicé reuniones cada semana y creé un plan de seguimiento. En seis meses logré reducir las quejas un cuarenta por ciento.»"
+    },
+    {
+     "type": "choice",
+     "prompt_ar": "استمع: ما أكبر إنجاز له؟",
+     "choices": [
+      "افتتاح مكتب في المكسيك",
+      "كسب عميل كبير",
+      "خفض المصاريف"
+     ],
+     "answer": 0,
+     "skill": "listening",
+     "choices_es": false,
+     "prompt_es": "¿Cuál fue su mayor logro?",
+     "audio_es": "Mi mayor logro fue abrir una oficina en México."
+    },
+    {
+     "type": "respond",
+     "prompt_ar": "قل في المقابلة: «نجحت في تقليل المصاريف».",
+     "accepted": [
+      "Logré reducir los gastos.",
+      "Conseguí reducir los gastos.",
+      "Logré reducir los costes.",
+      "Conseguí reducir los costes."
+     ],
+     "audio_es": "Logré reducir los gastos."
+    },
+    {
+     "type": "speak",
+     "es": "Al llegar, organicé el equipo y logré ganar diez clientes.",
+     "ar": "عند وصولي نظّمت الفريق ونجحت في كسب عشرة عملاء."
+    }
+   ]
+  },
+  {
+   "id": "b2_u3_l3",
+   "title_ar": "حدّثني عن موقف…",
+   "title_es": "Cuénteme una situación…",
+   "objectives_ar": [
+    "الإجابة بترتيب: الموقف، المهمة، الفعل، النتيجة",
+    "وصف خلاف وحلّه",
+    "أفعال الانعكاس والمشاعر"
+   ],
+   "prerequisites": [
+    "b2_u3_l2"
+   ],
+   "minutes": 24,
+   "work_relevance_ar": "الأسئلة السلوكية تطلب قصة حقيقية لا كلاماً عاماً.",
+   "source": "original-v1",
+   "grammar": [
+    "g_b2_star"
+   ],
+   "items": [
+    {
+     "id": "cuenteme",
+     "es": "cuénteme",
+     "ar": "احكِ لي (حضرتك)",
+     "en": "tell me",
+     "pos": "فعل",
+     "examples": [
+      {
+       "es": "Cuénteme cómo solucionó el problema.",
+       "ar": "احكِ لي كيف حللت المشكلة."
+      }
+     ],
+     "note_ar": "من contar (o ← ue).",
+     "work": true
+    },
+    {
+     "id": "el_conflicto",
+     "es": "el conflicto",
+     "ar": "الخلاف / النزاع",
+     "en": "conflict",
+     "pos": "اسم",
+     "examples": [
+      {
+       "es": "Hubo un conflicto entre dos compañeros.",
+       "ar": "حدث خلاف بين زميلين."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "enfrentarse_a",
+     "es": "enfrentarse a…",
+     "ar": "يواجه…",
+     "en": "to face",
+     "pos": "فعل",
+     "examples": [
+      {
+       "es": "Tuve que enfrentarme a un cliente difícil.",
+       "ar": "اضطررت إلى مواجهة عميل صعب."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "escuchar",
+     "es": "escuchar",
+     "ar": "يستمع إلى",
+     "en": "to listen to",
+     "pos": "فعل",
+     "examples": [
+      {
+       "es": "Primero escuché a las dos partes.",
+       "ar": "استمعت أولاً إلى الطرفين."
+      }
+     ],
+     "note_ar": "بلا «إلى» مع الأشياء: escuchar música.",
+     "work": true
+    },
+    {
+     "id": "me_puse_nervioso",
+     "es": "me puse nervioso",
+     "ar": "توتّرت",
+     "en": "I got nervous",
+     "pos": "تعبير",
+     "examples": [
+      {
+       "es": "Al principio me puse nervioso.",
+       "ar": "في البداية توتّرت."
+      }
+     ],
+     "note_ar": "المتكلّمة: me puse nerviosa.",
+     "work": true
+    },
+    {
+     "id": "llegar_a_un_acuerdo",
+     "es": "llegar a un acuerdo",
+     "ar": "يتوصّل إلى اتفاق",
+     "en": "to reach an agreement",
+     "pos": "تعبير",
+     "examples": [
+      {
+       "es": "Al final llegamos a un acuerdo.",
+       "ar": "في النهاية توصّلنا إلى اتفاق."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "aprender_de",
+     "es": "aprender de…",
+     "ar": "يتعلّم من…",
+     "en": "to learn from",
+     "pos": "فعل",
+     "examples": [
+      {
+       "es": "Es importante aprender de los errores.",
+       "ar": "من المهم التعلّم من الأخطاء."
+      },
+      {
+       "es": "Aprendo rápido.",
+       "ar": "أتعلّم بسرعة."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "bajo_presion",
+     "es": "bajo presión",
+     "ar": "تحت الضغط",
+     "en": "under pressure",
+     "pos": "تعبير",
+     "examples": [
+      {
+       "es": "Trabajo bien bajo presión.",
+       "ar": "أعمل جيداً تحت الضغط."
+      }
+     ],
+     "work": true
+    }
+   ],
+   "activities": [
+    {
+     "type": "teach",
+     "item": "cuenteme"
+    },
+    {
+     "type": "teach",
+     "item": "el_conflicto"
+    },
+    {
+     "type": "mcq_meaning",
+     "item": "cuenteme"
+    },
+    {
+     "type": "listen_choose",
+     "item": "el_conflicto"
+    },
+    {
+     "type": "note",
+     "title_ar": "الموقف ← المهمة ← الفعل ← النتيجة",
+     "body_ar": "Había…, tenía que…, entonces…, y al final…\nواختم بما تعلّمت: Aprendí que…",
+     "examples": [
+      {
+       "es": "De esa situación aprendí a escuchar.",
+       "ar": "تعلّمت من ذلك الموقف أن أستمع."
+      },
+      {
+       "es": "Cuénteme algo de su último proyecto.",
+       "ar": "احكِ لي شيئاً عن مشروعك الأخير."
+      }
+     ]
+    },
+    {
+     "type": "teach",
+     "item": "enfrentarse_a"
+    },
+    {
+     "type": "teach",
+     "item": "escuchar"
+    },
+    {
+     "type": "teach",
+     "item": "me_puse_nervioso"
+    },
+    {
+     "type": "mcq_reverse",
+     "item": "enfrentarse_a"
+    },
+    {
+     "type": "listen_pick_es",
+     "item": "escuchar"
+    },
+    {
+     "type": "mcq_meaning",
+     "item": "me_puse_nervioso"
+    },
+    {
+     "type": "teach",
+     "item": "llegar_a_un_acuerdo"
+    },
+    {
+     "type": "teach",
+     "item": "aprender_de"
+    },
+    {
+     "type": "teach",
+     "item": "bajo_presion"
+    },
+    {
+     "type": "mcq_meaning",
+     "item": "bajo_presion"
+    },
+    {
+     "type": "listen_choose",
+     "item": "llegar_a_un_acuerdo"
+    },
+    {
+     "type": "mcq_reverse",
+     "item": "aprender_de"
+    },
+    {
+     "type": "listen_pick_es",
+     "item": "enfrentarse_a"
+    },
+    {
+     "type": "choice",
+     "prompt_ar": "اختر الصيغة الصحيحة:",
+     "choices": [
+      "hablaba",
+      "hablé",
+      "había hablar"
+     ],
+     "answer": 0,
+     "skill": "grammar",
+     "choices_es": true,
+     "stimulus_es": "Mientras ___ con el cliente, me di cuenta del error.",
+     "explain_ar": "خلفية مستمرة ← imperfecto: hablaba."
+    },
+    {
+     "type": "fill",
+     "es": "Al principio me ___ nerviosa, pero encontré una solución.",
+     "answer": "puse",
+     "ar": "في البداية توتّرت لكني وجدت حلاً.",
+     "options": [
+      "puse",
+      "puso",
+      "ponía yo"
+     ],
+     "explain_ar": "ponerse في indefinido مع yo ← me puse."
+    },
+    {
+     "type": "fill",
+     "es": "Al final ___ a un acuerdo con el proveedor.",
+     "answer": "llegamos",
+     "ar": "في النهاية توصّلنا إلى اتفاق مع المورّد.",
+     "options": [
+      "llegamos",
+      "llegábamos",
+      "llegar"
+     ],
+     "explain_ar": "نتيجة انتهت ← indefinido."
+    },
+    {
+     "type": "match",
+     "items": [
+      "el_conflicto",
+      "escuchar",
+      "me_puse_nervioso",
+      "aprender_de"
+     ]
+    },
+    {
+     "type": "type_es",
+     "item": "escuchar"
+    },
+    {
+     "type": "type_es",
+     "item": "aprender_de"
+    },
+    {
+     "type": "order",
+     "es": "Tuve que enfrentarme a una situación difícil.",
+     "ar": "اضطررت إلى مواجهة موقف صعب."
+    },
+    {
+     "type": "dictation",
+     "es": "Escuché a las dos partes y llegamos a un acuerdo.",
+     "ar": "استمعت إلى الطرفين وتوصّلنا إلى اتفاق."
+    },
+    {
+     "type": "choice",
+     "prompt_ar": "كيف حلّ كريم الخلاف؟",
+     "choices": [
+      "استمع إلى الجميع وأعاد توزيع المهام",
+      "طلب من المدير التدخّل",
+      "غيّر الفريق"
+     ],
+     "answer": 0,
+     "skill": "reading",
+     "choices_es": false,
+     "prompt_es": "¿Cómo solucionó Karim el conflicto?",
+     "stimulus_es": "«En mi último trabajo hubo un conflicto entre ventas y soporte. Los dos equipos estaban bajo presión. Escuché a todos, repartí las tareas de nuevo y llegamos a un acuerdo.»"
+    },
+    {
+     "type": "choice",
+     "prompt_ar": "استمع: ماذا تعلّم المتكلّم؟",
+     "choices": [
+      "أن يسأل قبل أن يبدأ",
+      "أن يعمل وحده",
+      "أن يبدأ بسرعة"
+     ],
+     "answer": 0,
+     "skill": "listening",
+     "choices_es": false,
+     "prompt_es": "¿Qué aprendió la persona que habla?",
+     "audio_es": "De ese error aprendí a preguntar antes de empezar."
+    },
+    {
+     "type": "respond",
+     "prompt_ar": "قل في المقابلة: «أعمل جيداً تحت الضغط».",
+     "accepted": [
+      "Trabajo bien bajo presión.",
+      "Yo trabajo bien bajo presión."
+     ],
+     "audio_es": "Trabajo bien bajo presión."
+    },
+    {
+     "type": "speak",
+     "es": "Hubo un conflicto, escuché a todos y al final llegamos a un acuerdo.",
+     "ar": "حدث خلاف، استمعت إلى الجميع وفي النهاية توصّلنا إلى اتفاق."
+    }
+   ]
+  },
+  {
+   "id": "b2_u3_l4",
+   "title_ar": "لو كنتُ مكانك…",
+   "title_es": "Si tuviera que elegir…",
+   "objectives_ar": [
+    "si + imperfecto de subjuntivo + condicional",
+    "نقاط القوة ونقاط التطوير",
+    "الإجابة عن سؤال افتراضي"
+   ],
+   "prerequisites": [
+    "b2_u3_l3"
+   ],
+   "minutes": 26,
+   "work_relevance_ar": "«ماذا ستفعل لو…؟» سؤال متكرر يقيس طريقة تفكيرك.",
+   "source": "original-v1",
+   "grammar": [
+    "g_b2_si_imperfect"
+   ],
+   "items": [
+    {
+     "id": "si_tuviera",
+     "es": "si tuviera…",
+     "ar": "لو كان لديّ…",
+     "en": "if I had",
+     "pos": "تعبير",
+     "examples": [
+      {
+       "es": "Si tuviera un equipo más grande, terminaría antes.",
+       "ar": "لو كان لديّ فريق أكبر لانتهيت أبكر."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "si_fuera",
+     "es": "si fuera…",
+     "ar": "لو كنتُ / لو كان…",
+     "en": "if I were / if it were",
+     "pos": "تعبير",
+     "examples": [
+      {
+       "es": "Si fuera posible, empezaría mañana.",
+       "ar": "لو كان ممكناً لبدأت غداً."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "el_punto_fuerte",
+     "es": "el punto fuerte",
+     "ar": "نقطة القوة",
+     "en": "strength",
+     "pos": "اسم",
+     "examples": [
+      {
+       "es": "Mi punto fuerte es la organización.",
+       "ar": "نقطة قوتي هي التنظيم."
+      }
+     ],
+     "note_ar": "الجمع: los puntos fuertes.",
+     "work": true
+    },
+    {
+     "id": "el_punto_debil",
+     "es": "el punto débil",
+     "ar": "نقطة الضعف",
+     "en": "weakness",
+     "pos": "اسم",
+     "examples": [
+      {
+       "es": "¿Cuál es su punto débil?",
+       "ar": "ما نقطة ضعفك؟"
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "ser_capaz_de",
+     "es": "ser capaz de…",
+     "ar": "يكون قادراً على…",
+     "en": "to be able to, capable of",
+     "pos": "تعبير",
+     "examples": [
+      {
+       "es": "Soy capaz de trabajar con equipos internacionales.",
+       "ar": "أنا قادر على العمل مع فرق دولية."
+      }
+     ],
+     "note_ar": "الجمع: somos capaces de.",
+     "work": true
+    },
+    {
+     "id": "me_cuesta",
+     "es": "me cuesta…",
+     "ar": "يصعب عليّ…",
+     "en": "I find it hard to",
+     "pos": "تعبير",
+     "examples": [
+      {
+       "es": "Me cuesta delegar, pero estoy mejorando.",
+       "ar": "يصعب عليّ التفويض، لكني أتحسّن."
+      }
+     ],
+     "note_ar": "مثل gustar: me cuesta + مصدر.",
+     "work": true
+    },
+    {
+     "id": "delegar",
+     "es": "delegar",
+     "ar": "يفوّض (المهام)",
+     "en": "to delegate",
+     "pos": "فعل",
+     "examples": [
+      {
+       "es": "Un buen jefe tiene que delegar.",
+       "ar": "المدير الجيد يجب أن يفوّض."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "elegir",
+     "es": "elegir",
+     "ar": "يختار",
+     "en": "to choose",
+     "pos": "فعل",
+     "examples": [
+      {
+       "es": "Es difícil elegir entre los dos.",
+       "ar": "من الصعب الاختيار بين الاثنين."
+      }
+     ],
+     "note_ar": "e ← i و g ← j: elijo, eliges.",
+     "work": true
+    }
+   ],
+   "activities": [
+    {
+     "type": "teach",
+     "item": "si_tuviera"
+    },
+    {
+     "type": "teach",
+     "item": "si_fuera"
+    },
+    {
+     "type": "mcq_meaning",
+     "item": "si_tuviera"
+    },
+    {
+     "type": "listen_choose",
+     "item": "si_fuera"
+    },
+    {
+     "type": "note",
+     "title_ar": "حقيقي أم افتراضي؟",
+     "body_ar": "si + presente ← شرط ممكن\nsi + imperfecto de subjuntivo ← تخيّل\nوالنتيجة مع التخيّل: condicional",
+     "examples": [
+      {
+       "es": "Si hiciera más llamadas, vendería más.",
+       "ar": "لو أجريت اتصالات أكثر لبعت أكثر."
+      },
+      {
+       "es": "Si estuviera en su lugar, aceptaría.",
+       "ar": "لو كنت مكانك لقبلت."
+      }
+     ]
+    },
+    {
+     "type": "teach",
+     "item": "el_punto_fuerte"
+    },
+    {
+     "type": "teach",
+     "item": "el_punto_debil"
+    },
+    {
+     "type": "teach",
+     "item": "ser_capaz_de"
+    },
+    {
+     "type": "mcq_reverse",
+     "item": "el_punto_fuerte"
+    },
+    {
+     "type": "listen_pick_es",
+     "item": "el_punto_debil"
+    },
+    {
+     "type": "mcq_meaning",
+     "item": "ser_capaz_de"
+    },
+    {
+     "type": "teach",
+     "item": "me_cuesta"
+    },
+    {
+     "type": "teach",
+     "item": "delegar"
+    },
+    {
+     "type": "teach",
+     "item": "elegir"
+    },
+    {
+     "type": "mcq_meaning",
+     "item": "elegir"
+    },
+    {
+     "type": "listen_choose",
+     "item": "me_cuesta"
+    },
+    {
+     "type": "mcq_reverse",
+     "item": "delegar"
+    },
+    {
+     "type": "listen_pick_es",
+     "item": "el_punto_fuerte"
+    },
+    {
+     "type": "choice",
+     "prompt_ar": "اختر الصيغة الصحيحة:",
+     "choices": [
+      "tuviera",
+      "tendría",
+      "tengo"
+     ],
+     "answer": 0,
+     "skill": "grammar",
+     "choices_es": true,
+     "stimulus_es": "Si ___ más tiempo, haría un curso de alemán.",
+     "explain_ar": "موقف متخيّل ← si + imperfecto de subjuntivo: tuviera. لا condicional بعد si."
+    },
+    {
+     "type": "fill",
+     "es": "Si fuera el director, ___ el horario.",
+     "answer": "cambiaría",
+     "ar": "لو كنت المدير لغيّرت الدوام.",
+     "options": [
+      "cambiaría",
+      "cambiara",
+      "cambiaré"
+     ],
+     "explain_ar": "نتيجة الافتراض ← condicional: cambiaría."
+    },
+    {
+     "type": "fill",
+     "es": "Si ___ elegir, trabajaría en Madrid.",
+     "answer": "pudiera",
+     "ar": "لو استطعت أن أختار لعملت في مدريد.",
+     "options": [
+      "pudiera",
+      "podría",
+      "puedo"
+     ],
+     "explain_ar": "بعد si الافتراضية ← imperfecto de subjuntivo من poder: pudiera."
+    },
+    {
+     "type": "match",
+     "items": [
+      "si_fuera",
+      "el_punto_debil",
+      "ser_capaz_de",
+      "delegar"
+     ]
+    },
+    {
+     "type": "type_es",
+     "item": "delegar"
+    },
+    {
+     "type": "type_es",
+     "item": "elegir"
+    },
+    {
+     "type": "order",
+     "es": "Si tuviera más experiencia, sería capaz de dirigir el equipo.",
+     "ar": "لو كانت لديّ خبرة أكثر لكنت قادراً على إدارة الفريق."
+    },
+    {
+     "type": "dictation",
+     "es": "Mi punto fuerte es la organización, pero me cuesta delegar.",
+     "ar": "نقطة قوتي هي التنظيم، لكن يصعب عليّ التفويض."
+    },
+    {
+     "type": "choice",
+     "prompt_ar": "ما نقطة ضعف إيلينا؟",
+     "choices": [
+      "التحدث أمام الجمهور",
+      "خدمة العملاء",
+      "تنظيم الوقت"
+     ],
+     "answer": 0,
+     "skill": "reading",
+     "choices_es": false,
+     "prompt_es": "¿Cuál es el punto débil de Elena?",
+     "stimulus_es": "«Mi punto fuerte es la atención al cliente. ¿Mi punto débil? Me cuesta hablar en público, pero estoy haciendo un curso. Si pudiera cambiar una cosa, sería esa.»"
+    },
+    {
+     "type": "choice",
+     "prompt_ar": "استمع: ماذا كان المتكلّم سيفعل؟",
+     "choices": [
+      "يتحدث مع الفريق كله أولاً",
+      "يغيّر الفريق",
+      "يعمل وحده"
+     ],
+     "answer": 0,
+     "skill": "listening",
+     "choices_es": false,
+     "prompt_es": "¿Qué haría la persona que habla?",
+     "audio_es": "Si fuera el jefe, hablaría primero con todo el equipo."
+    },
+    {
+     "type": "respond",
+     "prompt_ar": "أجب: «لو كان لديّ وقت أكثر لتعلّمت الفرنسية».",
+     "accepted": [
+      "Si tuviera más tiempo, aprendería francés.",
+      "Si tuviera más tiempo aprendería francés.",
+      "Aprendería francés si tuviera más tiempo."
+     ],
+     "audio_es": "Si tuviera más tiempo, aprendería francés."
+    },
+    {
+     "type": "speak",
+     "es": "Si tuviera que elegir, diría que mi punto fuerte es escuchar.",
+     "ar": "لو كان عليّ أن أختار لقلت إن نقطة قوتي هي الاستماع."
+    }
+   ]
+  },
+  {
+   "id": "b2_u3_l5",
+   "title_ar": "الراتب والشروط",
+   "title_es": "Sueldo y condiciones",
+   "objectives_ar": [
+    "الحديث عن الراتب بلباقة",
+    "طرح أسئلة ذكية على الشركة",
+    "me gustaría que + imperfecto de subjuntivo"
+   ],
+   "prerequisites": [
+    "b2_u3_l4"
+   ],
+   "minutes": 24,
+   "work_relevance_ar": "المقابلة باتجاهين: أنت أيضاً تختار الشركة.",
+   "source": "original-v1",
+   "grammar": [
+    "g_b2_would_like_that"
+   ],
+   "items": [
+    {
+     "id": "el_sueldo",
+     "es": "el sueldo",
+     "ar": "الراتب",
+     "en": "salary",
+     "pos": "اسم",
+     "examples": [
+      {
+       "es": "El sueldo depende de la experiencia.",
+       "ar": "الراتب يعتمد على الخبرة."
+      }
+     ],
+     "note_ar": "أيضاً: el salario.",
+     "work": true
+    },
+    {
+     "id": "las_expectativas_salariales",
+     "es": "las expectativas salariales",
+     "ar": "توقعات الراتب",
+     "en": "salary expectations",
+     "pos": "تعبير",
+     "examples": [
+      {
+       "es": "¿Cuáles son sus expectativas salariales?",
+       "ar": "ما توقعاتك للراتب؟"
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "la_jornada_completa",
+     "es": "la jornada completa",
+     "ar": "الدوام الكامل",
+     "en": "full time",
+     "pos": "اسم",
+     "examples": [
+      {
+       "es": "Es un contrato de jornada completa.",
+       "ar": "إنه عقد بدوام كامل."
+      }
+     ],
+     "note_ar": "العكس: media jornada.",
+     "work": true
+    },
+    {
+     "id": "incorporarse",
+     "es": "incorporarse",
+     "ar": "يلتحق بالعمل / يباشر",
+     "en": "to start (a job)",
+     "pos": "فعل",
+     "examples": [
+      {
+       "es": "Puedo incorporarme el 1 de marzo.",
+       "ar": "يمكنني مباشرة العمل في ١ مارس."
+      }
+     ],
+     "connections": [
+      {
+       "type": "false_friend",
+       "ar": "ليست incorporate (يدمج) في هذا السياق."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "negociable",
+     "es": "negociable",
+     "ar": "قابل للتفاوض",
+     "en": "negotiable",
+     "pos": "صفة",
+     "examples": [
+      {
+       "es": "El sueldo es negociable.",
+       "ar": "الراتب قابل للتفاوض."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "el_contrato_fijo",
+     "es": "el contrato fijo",
+     "ar": "العقد الدائم",
+     "en": "permanent contract",
+     "pos": "اسم",
+     "examples": [
+      {
+       "es": "Después de un año ofrecen un contrato fijo.",
+       "ar": "بعد سنة يقدّمون عقداً دائماً."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "las_vacaciones",
+     "es": "las vacaciones",
+     "ar": "الإجازة",
+     "en": "holidays",
+     "pos": "اسم",
+     "examples": [
+      {
+       "es": "Tenemos treinta días de vacaciones.",
+       "ar": "لدينا ثلاثون يوم إجازة."
+      }
+     ],
+     "note_ar": "تُستعمل جمعاً دائماً.",
+     "work": true
+    },
+    {
+     "id": "el_teletrabajo",
+     "es": "el teletrabajo",
+     "ar": "العمل عن بُعد",
+     "en": "remote work",
+     "pos": "اسم",
+     "examples": [
+      {
+       "es": "La empresa ofrece dos días de teletrabajo.",
+       "ar": "الشركة تقدّم يومين من العمل عن بُعد."
+      }
+     ],
+     "work": true
+    }
+   ],
+   "activities": [
+    {
+     "type": "teach",
+     "item": "el_sueldo"
+    },
+    {
+     "type": "teach",
+     "item": "las_expectativas_salariales"
+    },
+    {
+     "type": "mcq_meaning",
+     "item": "el_sueldo"
+    },
+    {
+     "type": "listen_choose",
+     "item": "las_expectativas_salariales"
+    },
+    {
+     "type": "note",
+     "title_ar": "أسئلة تترك أثراً",
+     "body_ar": "¿Cómo sería mi primer mes?\n¿Qué espera de la persona que ocupe este puesto?\n¿Cuáles son los siguientes pasos?",
+     "examples": [
+      {
+       "es": "Me gustaría que me hablara del equipo.",
+       "ar": "أودّ أن تحدّثني عن الفريق."
+      },
+      {
+       "es": "¿Cuáles son los siguientes pasos?",
+       "ar": "ما الخطوات التالية؟"
+      },
+      {
+       "es": "¿Tiene alguna pregunta?",
+       "ar": "هل لديك أي سؤال؟"
+      }
+     ]
+    },
+    {
+     "type": "teach",
+     "item": "la_jornada_completa"
+    },
+    {
+     "type": "teach",
+     "item": "incorporarse"
+    },
+    {
+     "type": "teach",
+     "item": "negociable"
+    },
+    {
+     "type": "mcq_reverse",
+     "item": "la_jornada_completa"
+    },
+    {
+     "type": "listen_pick_es",
+     "item": "incorporarse"
+    },
+    {
+     "type": "mcq_meaning",
+     "item": "negociable"
+    },
+    {
+     "type": "teach",
+     "item": "el_contrato_fijo"
+    },
+    {
+     "type": "teach",
+     "item": "las_vacaciones"
+    },
+    {
+     "type": "teach",
+     "item": "el_teletrabajo"
+    },
+    {
+     "type": "mcq_meaning",
+     "item": "el_teletrabajo"
+    },
+    {
+     "type": "listen_choose",
+     "item": "el_contrato_fijo"
+    },
+    {
+     "type": "mcq_reverse",
+     "item": "las_vacaciones"
+    },
+    {
+     "type": "listen_pick_es",
+     "item": "la_jornada_completa"
+    },
+    {
+     "type": "choice",
+     "prompt_ar": "اختر الصيغة الصحيحة:",
+     "choices": [
+      "explicara",
+      "explica",
+      "explicaría"
+     ],
+     "answer": 0,
+     "skill": "grammar",
+     "choices_es": true,
+     "stimulus_es": "Me gustaría que me ___ el horario.",
+     "explain_ar": "me gustaría que ← imperfecto de subjuntivo: explicara."
+    },
+    {
+     "type": "fill",
+     "es": "Me gustaría ___ más sobre el equipo.",
+     "answer": "saber",
+     "ar": "أودّ أن أعرف أكثر عن الفريق.",
+     "options": [
+      "saber",
+      "sepa",
+      "que saber"
+     ],
+     "explain_ar": "الفاعل نفسه ← مصدر بلا que."
+    },
+    {
+     "type": "fill",
+     "es": "Puedo ___ el 1 de marzo.",
+     "answer": "incorporarme",
+     "ar": "يمكنني مباشرة العمل في ١ مارس.",
+     "options": [
+      "incorporarme",
+      "incorporarse",
+      "me incorporar"
+     ],
+     "explain_ar": "الضمير يطابق yo ويلتصق بالمصدر: incorporarme."
+    },
+    {
+     "type": "match",
+     "items": [
+      "las_expectativas_salariales",
+      "incorporarse",
+      "negociable",
+      "las_vacaciones"
+     ]
+    },
+    {
+     "type": "type_es",
+     "item": "incorporarse"
+    },
+    {
+     "type": "type_es",
+     "item": "el_teletrabajo"
+    },
+    {
+     "type": "order",
+     "es": "El sueldo es negociable y depende de la experiencia.",
+     "ar": "الراتب قابل للتفاوض ويعتمد على الخبرة."
+    },
+    {
+     "type": "dictation",
+     "es": "Es un contrato de jornada completa con dos días de teletrabajo.",
+     "ar": "إنه عقد بدوام كامل مع يومين من العمل عن بُعد."
+    },
+    {
+     "type": "choice",
+     "prompt_ar": "ماذا تقدّم الشركة؟",
+     "choices": [
+      "عقداً دائماً ويومين عن بُعد",
+      "عقداً مؤقتاً بنصف دوام",
+      "عملاً عن بُعد بالكامل"
+     ],
+     "answer": 0,
+     "skill": "reading",
+     "choices_es": false,
+     "prompt_es": "¿Qué ofrece la empresa?",
+     "stimulus_es": "«Oferta de empleo: técnico de soporte. Contrato fijo, jornada completa, veintitrés días de vacaciones y dos días de teletrabajo por semana. Sueldo negociable según la experiencia.»"
+    },
+    {
+     "type": "choice",
+     "prompt_ar": "استمع: ماذا يريد المرشّح أن يعرف؟",
+     "choices": [
+      "كيف يكون اليوم العادي في الوظيفة",
+      "كم الراتب",
+      "متى تبدأ الإجازة"
+     ],
+     "answer": 0,
+     "skill": "listening",
+     "choices_es": false,
+     "prompt_es": "¿Qué quiere saber el candidato?",
+     "audio_es": "Me gustaría saber cómo es un día normal en este puesto."
+    },
+    {
+     "type": "respond",
+     "prompt_ar": "اسأل: «ما الخطوات التالية؟»",
+     "accepted": [
+      "¿Cuáles son los siguientes pasos?",
+      "¿Cuáles son los próximos pasos?",
+      "¿Cuál es el siguiente paso?",
+      "¿Cuál es el próximo paso?"
+     ],
+     "audio_es": "¿Cuáles son los siguientes pasos?"
+    },
+    {
+     "type": "speak",
+     "es": "Me gustaría que habláramos del sueldo y del teletrabajo.",
+     "ar": "أودّ أن نتحدث عن الراتب والعمل عن بُعد."
+    }
+   ]
+  },
+  {
+   "id": "b2_u3_l6",
+   "title_ar": "قراءة واستماع: إعلان ومقابلة",
+   "title_es": "Lectura y escucha: una oferta y una entrevista",
+   "objectives_ar": [
+    "فهم إعلان وظيفي ورسالة تقديم",
+    "متابعة مقابلة من ستة عشر دوراً",
+    "ربط الخبرة بالمتطلبات"
+   ],
+   "prerequisites": [
+    "b2_u3_l5"
+   ],
+   "minutes": 30,
+   "work_relevance_ar": "قراءة الإعلان بعين صاحب العمل.",
+   "source": "original-v1",
+   "grammar": [
+    "g_b2_relative_subj"
+   ],
+   "items": [
+    {
+     "id": "el_candidato",
+     "es": "el candidato",
+     "ar": "المرشّح",
+     "en": "candidate",
+     "pos": "اسم",
+     "examples": [
+      {
+       "es": "Hay cinco candidatos para el puesto.",
+       "ar": "هناك خمسة مرشّحين للوظيفة."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "el_requisito",
+     "es": "el requisito",
+     "ar": "الشرط / المتطلّب",
+     "en": "requirement",
+     "pos": "اسم",
+     "examples": [
+      {
+       "es": "Cumplo todos los requisitos.",
+       "ar": "أستوفي كل المتطلبات."
+      }
+     ],
+     "note_ar": "cumplir un requisito: يستوفي شرطاً.",
+     "work": true
+    },
+    {
+     "id": "imprescindible",
+     "es": "imprescindible",
+     "ar": "ضروري / لا غنى عنه",
+     "en": "essential",
+     "pos": "صفة",
+     "examples": [
+      {
+       "es": "Es imprescindible hablar inglés.",
+       "ar": "التحدث بالإنجليزية ضروري."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "se_valorara",
+     "es": "se valorará…",
+     "ar": "يُفضَّل… (ميزة إضافية)",
+     "en": "… will be an asset",
+     "pos": "تعبير",
+     "examples": [
+      {
+       "es": "Se valorará la experiencia en ventas.",
+       "ar": "تُفضَّل الخبرة في المبيعات."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "la_carta_de_presentacion",
+     "es": "la carta de presentación",
+     "ar": "رسالة التقديم",
+     "en": "cover letter",
+     "pos": "اسم",
+     "examples": [
+      {
+       "es": "Envíe su currículum y una carta de presentación.",
+       "ar": "أرسل سيرتك الذاتية ورسالة تقديم."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "encajar",
+     "es": "encajar",
+     "ar": "يناسب / يلائم",
+     "en": "to fit",
+     "pos": "فعل",
+     "examples": [
+      {
+       "es": "Creo que encajo bien en su equipo.",
+       "ar": "أعتقد أنني مناسب لفريقكم."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "el_curriculum",
+     "es": "el currículum",
+     "ar": "السيرة الذاتية",
+     "en": "CV",
+     "pos": "اسم",
+     "examples": [
+      {
+       "es": "He leído su currículum con interés.",
+       "ar": "قرأت سيرتك الذاتية باهتمام."
+      }
+     ],
+     "note_ar": "الجمع: los currículums.",
+     "work": true
+    }
+   ],
+   "activities": [
+    {
+     "type": "teach",
+     "item": "el_candidato"
+    },
+    {
+     "type": "teach",
+     "item": "el_requisito"
+    },
+    {
+     "type": "mcq_meaning",
+     "item": "el_candidato"
+    },
+    {
+     "type": "listen_choose",
+     "item": "el_requisito"
+    },
+    {
+     "type": "note",
+     "title_ar": "اقرأ الإعلان",
+     "body_ar": "imprescindible = بدونه لا تتقدّم\nse valorará = ميزة إضافية\nbuscamos a alguien que + subjuntivo",
+     "examples": [
+      {
+       "es": "Necesitamos a alguien que sepa vender.",
+       "ar": "نحتاج شخصاً يعرف كيف يبيع."
+      }
+     ]
+    },
+    {
+     "type": "teach",
+     "item": "imprescindible"
+    },
+    {
+     "type": "teach",
+     "item": "se_valorara"
+    },
+    {
+     "type": "teach",
+     "item": "la_carta_de_presentacion"
+    },
+    {
+     "type": "mcq_reverse",
+     "item": "imprescindible"
+    },
+    {
+     "type": "listen_pick_es",
+     "item": "se_valorara"
+    },
+    {
+     "type": "mcq_meaning",
+     "item": "la_carta_de_presentacion"
+    },
+    {
+     "type": "teach",
+     "item": "encajar"
+    },
+    {
+     "type": "teach",
+     "item": "el_curriculum"
+    },
+    {
+     "type": "mcq_meaning",
+     "item": "el_curriculum"
+    },
+    {
+     "type": "listen_choose",
+     "item": "encajar"
+    },
+    {
+     "type": "listen_pick_es",
+     "item": "imprescindible"
+    },
+    {
+     "type": "choice",
+     "prompt_ar": "اقرأ الإعلان والرسالة: ما الضروري للوظيفة؟",
+     "choices": [
+      "القدرة على السفر مرة في الشهر",
+      "الخبرة في البرمجيات",
+      "السكن في بلنسية"
+     ],
+     "answer": 0,
+     "skill": "reading",
+     "choices_es": false,
+     "prompt_es": "¿Qué es imprescindible para el puesto?",
+     "stimulus_es": "Oferta de empleo. Empresa tecnológica de Valencia busca un responsable de clientes que hable árabe y español. Requisitos: tres años de experiencia en atención al cliente y buen nivel de inglés. Es imprescindible poder viajar una vez al mes. Se valorará la experiencia en el sector del software. Ofrecemos contrato fijo, jornada completa y tres días de teletrabajo. Envíe su currículum y una carta de presentación antes del 15 de junio. Carta de Omar Saleh: «Estimados señores: les escribo en relación con el puesto de responsable de clientes. Trabajo en atención al cliente desde hace cinco años y actualmente dirijo un equipo de cuatro personas en El Cairo. El año pasado logré reducir las quejas un treinta por ciento. Hablo árabe, inglés y español, y no tengo ningún problema para viajar. Es verdad que nunca he trabajado en el sector del software, pero aprendo rápido. Creo que encajo bien en su equipo y me gustaría que habláramos en una entrevista. Atentamente, Omar Saleh.»"
+    },
+    {
+     "type": "choice",
+     "prompt_ar": "ما الذي لا يملكه عمر من المزايا المطلوبة؟",
+     "choices": [
+      "الخبرة في قطاع البرمجيات",
+      "اللغة العربية",
+      "خبرة ثلاث سنوات"
+     ],
+     "answer": 0,
+     "skill": "reading",
+     "choices_es": false,
+     "prompt_es": "¿Qué requisito NO cumple Omar completamente?",
+     "stimulus_es": "Oferta de empleo. Empresa tecnológica de Valencia busca un responsable de clientes que hable árabe y español. Requisitos: tres años de experiencia en atención al cliente y buen nivel de inglés. Es imprescindible poder viajar una vez al mes. Se valorará la experiencia en el sector del software. Ofrecemos contrato fijo, jornada completa y tres días de teletrabajo. Envíe su currículum y una carta de presentación antes del 15 de junio. Carta de Omar Saleh: «Estimados señores: les escribo en relación con el puesto de responsable de clientes. Trabajo en atención al cliente desde hace cinco años y actualmente dirijo un equipo de cuatro personas en El Cairo. El año pasado logré reducir las quejas un treinta por ciento. Hablo árabe, inglés y español, y no tengo ningún problema para viajar. Es verdad que nunca he trabajado en el sector del software, pero aprendo rápido. Creo que encajo bien en su equipo y me gustaría que habláramos en una entrevista. Atentamente, Omar Saleh.»"
+    },
+    {
+     "type": "choice",
+     "prompt_ar": "ما أهم إنجاز ذكره عمر؟",
+     "choices": [
+      "خفض الشكاوى ثلاثين بالمئة",
+      "كسب ثلاثين عميلاً",
+      "افتتاح مكتب"
+     ],
+     "answer": 0,
+     "skill": "reading",
+     "choices_es": false,
+     "prompt_es": "¿Cuál es el mayor logro de Omar?",
+     "stimulus_es": "Oferta de empleo. Empresa tecnológica de Valencia busca un responsable de clientes que hable árabe y español. Requisitos: tres años de experiencia en atención al cliente y buen nivel de inglés. Es imprescindible poder viajar una vez al mes. Se valorará la experiencia en el sector del software. Ofrecemos contrato fijo, jornada completa y tres días de teletrabajo. Envíe su currículum y una carta de presentación antes del 15 de junio. Carta de Omar Saleh: «Estimados señores: les escribo en relación con el puesto de responsable de clientes. Trabajo en atención al cliente desde hace cinco años y actualmente dirijo un equipo de cuatro personas en El Cairo. El año pasado logré reducir las quejas un treinta por ciento. Hablo árabe, inglés y español, y no tengo ningún problema para viajar. Es verdad que nunca he trabajado en el sector del software, pero aprendo rápido. Creo que encajo bien en su equipo y me gustaría que habláramos en una entrevista. Atentamente, Omar Saleh.»"
+    },
+    {
+     "type": "choice",
+     "prompt_ar": "ماذا تقدّم الشركة؟",
+     "choices": [
+      "عقداً دائماً وثلاثة أيام عن بُعد",
+      "نصف دوام",
+      "سيارة للسفر"
+     ],
+     "answer": 0,
+     "skill": "reading",
+     "choices_es": false,
+     "prompt_es": "¿Qué ofrece la empresa?",
+     "stimulus_es": "Oferta de empleo. Empresa tecnológica de Valencia busca un responsable de clientes que hable árabe y español. Requisitos: tres años de experiencia en atención al cliente y buen nivel de inglés. Es imprescindible poder viajar una vez al mes. Se valorará la experiencia en el sector del software. Ofrecemos contrato fijo, jornada completa y tres días de teletrabajo. Envíe su currículum y una carta de presentación antes del 15 de junio. Carta de Omar Saleh: «Estimados señores: les escribo en relación con el puesto de responsable de clientes. Trabajo en atención al cliente desde hace cinco años y actualmente dirijo un equipo de cuatro personas en El Cairo. El año pasado logré reducir las quejas un treinta por ciento. Hablo árabe, inglés y español, y no tengo ningún problema para viajar. Es verdad que nunca he trabajado en el sector del software, pero aprendo rápido. Creo que encajo bien en su equipo y me gustaría que habláramos en una entrevista. Atentamente, Omar Saleh.»"
+    },
+    {
+     "type": "choice",
+     "prompt_ar": "اختر الصيغة الصحيحة:",
+     "choices": [
+      "hable",
+      "habla",
+      "hablará"
+     ],
+     "answer": 0,
+     "skill": "grammar",
+     "choices_es": true,
+     "stimulus_es": "Buscamos una persona que ___ árabe y español.",
+     "explain_ar": "شخص مطلوب غير محدد ← subjuntivo: hable."
+    },
+    {
+     "type": "fill",
+     "es": "No hay nadie en el equipo que ___ el sistema.",
+     "answer": "conozca",
+     "ar": "لا أحد في الفريق يعرف النظام.",
+     "options": [
+      "conozca",
+      "conoce",
+      "conocer"
+     ],
+     "explain_ar": "nadie que + subjuntivo: conozca."
+    },
+    {
+     "type": "match",
+     "items": [
+      "el_requisito",
+      "se_valorara",
+      "la_carta_de_presentacion",
+      "el_curriculum"
+     ]
+    },
+    {
+     "type": "type_es",
+     "item": "el_requisito"
+    },
+    {
+     "type": "type_es",
+     "item": "encajar"
+    },
+    {
+     "type": "order",
+     "es": "Es imprescindible hablar inglés y poder viajar.",
+     "ar": "التحدث بالإنجليزية والقدرة على السفر أمران ضروريان."
+    },
+    {
+     "type": "dictation",
+     "es": "Cumplo todos los requisitos y creo que encajo bien en su equipo.",
+     "ar": "أستوفي كل المتطلبات وأعتقد أنني مناسب لفريقكم."
+    },
+    {
+     "type": "choice",
+     "prompt_ar": "استمع: ما المستندات المطلوبة؟",
+     "choices": [
+      "السيرة الذاتية ورسالة تقديم",
+      "جواز السفر والعقد",
+      "شهادة وصورة"
+     ],
+     "answer": 0,
+     "skill": "listening",
+     "choices_es": false,
+     "prompt_es": "¿Qué documentos piden?",
+     "audio_es": "Envíe su currículum y una carta de presentación."
+    },
+    {
+     "type": "choice",
+     "prompt_ar": "استمع: عمّن يبحثون؟",
+     "choices": [
+      "فني ذي خبرة يتحدث الفرنسية",
+      "مدير يتحدث الإنجليزية",
+      "بائع بلا خبرة"
+     ],
+     "answer": 0,
+     "skill": "listening",
+     "choices_es": false,
+     "prompt_es": "¿A quién buscan?",
+     "audio_es": "Buscamos un técnico que tenga experiencia y que hable francés."
+    },
+    {
+     "type": "respond",
+     "prompt_ar": "اكتب في رسالتك: «أستوفي كل المتطلبات».",
+     "accepted": [
+      "Cumplo todos los requisitos.",
+      "Cumplo con todos los requisitos."
+     ],
+     "audio_es": "Cumplo todos los requisitos."
+    },
+    {
+     "type": "speak",
+     "es": "Tengo cinco años de experiencia y creo que encajo bien en el puesto.",
+     "ar": "لديّ خمس سنوات من الخبرة وأعتقد أنني مناسب للوظيفة."
+    }
+   ]
+  }
+ ]
+}

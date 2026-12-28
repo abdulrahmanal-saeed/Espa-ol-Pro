@@ -1908,8 +1908,12 @@
     }
    ],
    "items": [
+    "he_recibido",
+    "ha_enviado",
     "he_visto",
+    "el_cambio",
     "ultimamente",
+    "le_enviare",
     "se_lo_enviare",
     "como_maximo"
    ],
@@ -2068,7 +2072,9 @@
     "valido",
     "las_condiciones",
     "el_pago",
-    "en_cuanto"
+    "en_cuanto",
+    "hasta_que",
+    "la_confirmacion"
    ],
    "grammar": [
     "g_b1_para_que",
@@ -2215,7 +2221,9 @@
    "items": [
     "envieme",
     "no_dude_en",
-    "el_justificante"
+    "el_recordatorio",
+    "el_justificante",
+    "vencer"
    ],
    "grammar": [
     "g_b1_imperative_usted"
@@ -2397,6 +2405,8 @@
    "items": [
     "le_agradezco",
     "la_instalacion",
+    "la_firma",
+    "faltar",
     "definitivo"
    ],
    "grammar": [

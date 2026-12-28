@@ -1,5 +1,5 @@
 {
- "version": "1.15.0",
+ "version": "1.19.0",
  "sources": [
   {
    "id": "original-v1",
@@ -13,13 +13,15 @@
   "dialogues/pre_a1.json",
   "dialogues/a1.json",
   "dialogues/a2.json",
-  "dialogues/b1.json"
+  "dialogues/b1.json",
+  "dialogues/b2.json"
  ],
  "assessment_files": [
   "assessments/pre_a1.json",
   "assessments/a1.json",
   "assessments/a2.json",
-  "assessments/b1.json"
+  "assessments/b1.json",
+  "assessments/b2.json"
  ],
  "verb_file": "verbs.json",
  "levels": [
@@ -289,39 +291,46 @@
     {
      "id": "b2_u1",
      "title_ar": "الاجتماعات",
-     "description_ar": "إدارة النقاش، المقاطعة المهذبة، التلخيص.",
+     "description_ar": "إدارة الاجتماع من الافتتاح إلى القرارات: estar + gerundio، المقاطعة المهذبة، نقل كلام الآخرين، والمبني للمجهول بـ se، مع محضر اجتماع واستماع أطول.",
      "objectives_ar": [
-      "المشاركة في اجتماع وإدارته"
+      "المشاركة في اجتماع وإدارته",
+      "نقل ما قاله الآخرون",
+      "تلخيص القرارات وتوزيع المهام"
      ],
-     "status": "planned"
+     "status": "available"
     },
     {
      "id": "b2_u2",
      "title_ar": "العروض التقديمية",
-     "description_ar": "بناء العرض، الانتقالات، شرح الأرقام.",
+     "description_ar": "بناء عرض مهني من الافتتاح إلى الأسئلة: الانتقالات، ووصف الأرقام والاتجاهات، والسبب والنتيجة، والردّ على الأسئلة الصعبة، مع نص وعرض مسموع أطول.",
      "objectives_ar": [
-      "تقديم عرض مهني منظّم"
+      "تقديم عرض مهني منظّم",
+      "شرح الأرقام والاتجاهات",
+      "الردّ على الأسئلة بثقة"
      ],
-     "status": "planned"
+     "status": "available"
     },
     {
      "id": "b2_u3",
      "title_ar": "مقابلات العمل",
-     "description_ar": "عرض الخبرة والإنجازات، الأسئلة السلوكية.",
+     "description_ar": "مقابلة عمل كاملة بالإسبانية: التعريف بالنفس، الإنجازات، الأسئلة السلوكية، نقاط القوة والتطوير بـ si + imperfecto de subjuntivo، والتفاوض على الشروط.",
      "objectives_ar": [
-      "إجراء مقابلة عمل كاملة"
+      "إجراء مقابلة عمل كاملة",
+      "عرض الخبرة والإنجازات بأمثلة",
+      "الإجابة عن الأسئلة السلوكية والافتراضية"
      ],
-     "status": "planned"
+     "status": "available"
     },
     {
      "id": "b2_u4",
      "title_ar": "اكتشاف الاحتياج والتفاوض",
-     "description_ar": "أسئلة الاكتشاف، معالجة الاعتراض، الإغلاق.",
+     "description_ar": "لقاء اكتشاف مع عميل من أول سؤال إلى التوقيع: الأسئلة المفتوحة، الاعتراضات، الشروط بـ siempre que وa menos que، التنازلات المتبادلة، والإغلاق.",
      "objectives_ar": [
       "إدارة لقاء اكتشاف مع عميل",
-      "التفاوض على شروط"
+      "التفاوض على شروط",
+      "معالجة الاعتراضات والإغلاق"
      ],
-     "status": "planned"
+     "status": "available"
     },
     {
      "id": "b2_u5",

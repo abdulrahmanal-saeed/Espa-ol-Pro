@@ -1,0 +1,2144 @@
+{
+ "grammar": [
+  {
+   "id": "g_b2_gerund",
+   "title_ar": "estar + gerundio · llevar + gerundio",
+   "body_ar": "ما يجري الآن أو في هذه الفترة:\nestar + gerundio: Estamos preparando la oferta.\n-ar ← ando · -er / -ir ← iendo · leer → leyendo · seguir → siguiendo\n\nمدة عمل ما زال مستمراً:\nllevar + المدة + gerundio: Llevamos tres meses trabajando en esto.\n(= نعمل على هذا منذ ثلاثة أشهر)\n\nلا تستعمل estar + gerundio للمستقبل القريب كما في الإنجليزية: Mañana viajo (وليس: Mañana estoy viajando).",
+   "examples": [
+    {
+     "es": "Estamos esperando a la directora.",
+     "ar": "نحن بانتظار المديرة."
+    },
+    {
+     "es": "Llevo dos años trabajando con este cliente.",
+     "ar": "أعمل مع هذا العميل منذ سنتين."
+    }
+   ]
+  },
+  {
+   "id": "g_b2_indirect_q",
+   "title_ar": "السؤال غير المباشر",
+   "body_ar": "¿Cuándo empieza? ← ¿Me puede decir cuándo empieza?\nأداة السؤال تحتفظ بعلامة النبر: qué, cuándo, cómo, cuánto.\nسؤال نعم/لا يأخذ si: ¿Sabe si hay reunión mañana?\n\nالأسلوب غير المباشر ألطف من السؤال المباشر في الاجتماعات.",
+   "examples": [
+    {
+     "es": "¿Podría explicar cómo funciona?",
+     "ar": "هل يمكنك أن تشرح كيف يعمل؟"
+    },
+    {
+     "es": "No sé si es posible.",
+     "ar": "لا أعرف إن كان ذلك ممكناً."
+    }
+   ]
+  },
+  {
+   "id": "g_b2_aunque",
+   "title_ar": "aunque + indicativo أم subjuntivo؟",
+   "body_ar": "حقيقة أؤكدها ← indicativo:\nAunque es caro, es la mejor opción. (هو غالٍ فعلاً)\nأمر لا أؤكده أو لا يهمّ ← subjuntivo:\nAunque sea caro, lo compraremos. (حتى لو كان غالياً)\n\nتصحيح فكرة:\nno es que + subjuntivo, sino que + indicativo:\nNo es que no me guste, sino que es tarde.\nno… sino…: No es un problema, sino una oportunidad.",
+   "examples": [
+    {
+     "es": "Aunque tenga problemas, seguiremos.",
+     "ar": "حتى لو كانت هناك مشاكل سنستمر."
+    },
+    {
+     "es": "No es el precio, sino el plazo.",
+     "ar": "ليس السعر، بل المهلة."
+    }
+   ]
+  },
+  {
+   "id": "g_b2_reported",
+   "title_ar": "الكلام المنقول: dijo que + زمن أسبق",
+   "body_ar": "حين يكون فعل القول في الماضي يتراجع الزمن:\n«Quiero…» → Dijo que quería…\n«He enviado…» / «Envié…» → Dijo que había enviado…\n«Llamaré» → Dijo que llamaría.\n«Revise esto» → Me pidió que revisara esto.\n\nالماضي التام (pluscuamperfecto): había + participio:\nhabía · habías · había · habíamos · habíais · habían\nحدث سبق حدثاً ماضياً: Cuando llegué, la reunión ya había terminado.\n\nrevisara = imperfecto de subjuntivo: من revisaron نحذف ron ونضيف ra.",
+   "examples": [
+    {
+     "es": "El cliente dijo que necesitaba más tiempo.",
+     "ar": "قال العميل إنه يحتاج وقتاً أكثر."
+    },
+    {
+     "es": "Me dijo que había hablado con el banco.",
+     "ar": "قال لي إنه كان قد تحدث مع البنك."
+    }
+   ]
+  },
+  {
+   "id": "g_b2_se",
+   "title_ar": "se اللاشخصية والمبني للمجهول",
+   "body_ar": "حين لا يهمّ من الفاعل:\nse + فعل مفرد + اسم مفرد: Se aprobó el presupuesto.\nse + فعل جمع + اسم جمع: Se aprobaron los cambios.\nبلا اسم، الفعل مفرد دائماً: Se decidió esperar.\n\nأسلوب المحاضر والتقارير: se ha acordado, se va a revisar, se necesita(n).",
+   "examples": [
+    {
+     "es": "Se decidió cambiar de proveedor.",
+     "ar": "تقرّر تغيير المورّد."
+    },
+    {
+     "es": "Se necesitan dos técnicos.",
+     "ar": "مطلوب فنيّان."
+    }
+   ]
+  },
+  {
+   "id": "g_b2_acta",
+   "title_ar": "لغة المحاضر",
+   "body_ar": "- الوقائع بـ se: Se trató el retraso. Se acordó…\n- الكلام المنقول: La directora señaló que faltaban datos.\n- المسؤول والموعد: Responsable: Luis. Plazo: 30 de mayo.\n- المعلّق: Queda pendiente…",
+   "examples": [
+    {
+     "es": "El director señaló que faltaban datos.",
+     "ar": "أشار المدير إلى أن بيانات تنقص."
+    },
+    {
+     "es": "Se acordó volver a hablar en mayo.",
+     "ar": "اتُّفق على التحدث مجدداً في مايو."
+    }
+   ]
+  }
+ ],
+ "lessons": [
+  {
+   "id": "b2_u1_l1",
+   "title_ar": "افتتاح الاجتماع",
+   "title_es": "Abrir la reunión",
+   "objectives_ar": [
+    "افتتاح اجتماع وعرض جدول الأعمال",
+    "وصف ما يجري الآن بـ estar + gerundio",
+    "ذكر مدة عمل مستمر بـ llevar + gerundio"
+   ],
+   "prerequisites": [
+    "b1_u4_l6"
+   ],
+   "minutes": 22,
+   "work_relevance_ar": "أول دقيقة في الاجتماع تحدد إيقاعه كله.",
+   "source": "original-v1",
+   "grammar": [
+    "g_b2_gerund"
+   ],
+   "items": [
+    {
+     "id": "el_orden_del_dia",
+     "es": "el orden del día",
+     "ar": "جدول الأعمال",
+     "en": "agenda",
+     "pos": "اسم",
+     "examples": [
+      {
+       "es": "El orden del día tiene cuatro puntos.",
+       "ar": "جدول الأعمال فيه أربع نقاط."
+      }
+     ],
+     "note_ar": "مذكّر حين يعني الجدول: el orden. و la orden = الأمر.",
+     "connections": [
+      {
+       "type": "false_friend",
+       "ar": "agenda بالإسبانية = المفكرة، لا جدول الأعمال."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "estamos_trabajando_en",
+     "es": "estamos trabajando en…",
+     "ar": "نعمل حالياً على…",
+     "en": "we are working on",
+     "pos": "تعبير",
+     "examples": [
+      {
+       "es": "Estamos trabajando en la nueva versión.",
+       "ar": "نعمل حالياً على النسخة الجديدة."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "llevamos_tres_meses",
+     "es": "llevamos tres meses…",
+     "ar": "نحن منذ ثلاثة أشهر…",
+     "en": "we've been … for three months",
+     "pos": "تعبير",
+     "examples": [
+      {
+       "es": "Llevamos tres meses preparando el proyecto.",
+       "ar": "نحن نجهّز المشروع منذ ثلاثة أشهر."
+      }
+     ],
+     "note_ar": "بعدها gerundio.",
+     "work": true
+    },
+    {
+     "id": "asistir_a",
+     "es": "asistir a…",
+     "ar": "يحضر (اجتماعاً)",
+     "en": "to attend",
+     "pos": "فعل",
+     "examples": [
+      {
+       "es": "Hoy no puede asistir a la reunión el director.",
+       "ar": "المدير لا يستطيع حضور الاجتماع اليوم."
+      }
+     ],
+     "connections": [
+      {
+       "type": "false_friend",
+       "ar": "ليست assist (يساعد)؛ يساعد = ayudar."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "tratar",
+     "es": "tratar",
+     "ar": "يتناول / يناقش (موضوعاً)",
+     "en": "to deal with, discuss",
+     "pos": "فعل",
+     "examples": [
+      {
+       "es": "Hoy vamos a tratar tres temas.",
+       "ar": "سنتناول اليوم ثلاثة مواضيع."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "el_tema",
+     "es": "el tema",
+     "ar": "الموضوع",
+     "en": "topic",
+     "pos": "اسم",
+     "examples": [
+      {
+       "es": "El primer tema es el presupuesto.",
+       "ar": "الموضوع الأول هو الميزانية."
+      },
+      {
+       "es": "¿Pasamos al siguiente tema?",
+       "ar": "هل ننتقل إلى الموضوع التالي؟"
+      }
+     ],
+     "note_ar": "مذكّر رغم الألف: el tema, el problema.",
+     "work": true
+    },
+    {
+     "id": "antes_de_empezar",
+     "es": "antes de empezar",
+     "ar": "قبل أن نبدأ",
+     "en": "before we start",
+     "pos": "تعبير",
+     "examples": [
+      {
+       "es": "Antes de empezar, gracias a todos por venir.",
+       "ar": "قبل أن نبدأ، شكراً للجميع على الحضور."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "el_asistente",
+     "es": "el asistente",
+     "ar": "الحاضر / المشارك",
+     "en": "attendee",
+     "pos": "اسم",
+     "examples": [
+      {
+       "es": "Todos los asistentes tienen el documento.",
+       "ar": "كل الحاضرين لديهم المستند."
+      }
+     ],
+     "work": true
+    }
+   ],
+   "activities": [
+    {
+     "type": "teach",
+     "item": "el_orden_del_dia"
+    },
+    {
+     "type": "teach",
+     "item": "estamos_trabajando_en"
+    },
+    {
+     "type": "mcq_meaning",
+     "item": "el_orden_del_dia"
+    },
+    {
+     "type": "listen_choose",
+     "item": "estamos_trabajando_en"
+    },
+    {
+     "type": "note",
+     "title_ar": "افتتاح في ثلاث جمل",
+     "body_ar": "١. Buenos días a todos y gracias por venir.\n٢. El orden del día tiene tres puntos.\n٣. ¿Empezamos con el primer tema?",
+     "examples": [
+      {
+       "es": "Estamos buscando una solución.",
+       "ar": "نحن نبحث عن حلّ."
+      },
+      {
+       "es": "Llevan una hora hablando.",
+       "ar": "يتحدثون منذ ساعة."
+      }
+     ]
+    },
+    {
+     "type": "teach",
+     "item": "llevamos_tres_meses"
+    },
+    {
+     "type": "teach",
+     "item": "asistir_a"
+    },
+    {
+     "type": "teach",
+     "item": "tratar"
+    },
+    {
+     "type": "mcq_reverse",
+     "item": "llevamos_tres_meses"
+    },
+    {
+     "type": "listen_pick_es",
+     "item": "asistir_a"
+    },
+    {
+     "type": "mcq_meaning",
+     "item": "tratar"
+    },
+    {
+     "type": "teach",
+     "item": "el_tema"
+    },
+    {
+     "type": "teach",
+     "item": "antes_de_empezar"
+    },
+    {
+     "type": "teach",
+     "item": "el_asistente"
+    },
+    {
+     "type": "mcq_meaning",
+     "item": "el_asistente"
+    },
+    {
+     "type": "listen_choose",
+     "item": "el_tema"
+    },
+    {
+     "type": "mcq_reverse",
+     "item": "antes_de_empezar"
+    },
+    {
+     "type": "listen_pick_es",
+     "item": "llevamos_tres_meses"
+    },
+    {
+     "type": "choice",
+     "prompt_ar": "اختر الصيغة الصحيحة:",
+     "choices": [
+      "buscando",
+      "buscar",
+      "buscado"
+     ],
+     "answer": 0,
+     "skill": "grammar",
+     "choices_es": true,
+     "stimulus_es": "Llevamos dos semanas ___ la solución.",
+     "explain_ar": "llevar + المدة + gerundio: buscando."
+    },
+    {
+     "type": "fill",
+     "es": "Ahora ___ preparando el informe.",
+     "answer": "estamos",
+     "ar": "نحن نجهّز التقرير الآن.",
+     "options": [
+      "estamos",
+      "somos",
+      "hemos"
+     ],
+     "explain_ar": "الحدث الجاري ← estar + gerundio."
+    },
+    {
+     "type": "fill",
+     "es": "El equipo está ___ el plan del cliente.",
+     "answer": "siguiendo",
+     "ar": "الفريق يتبع خطة العميل.",
+     "options": [
+      "siguiendo",
+      "seguiendo",
+      "seguido"
+     ],
+     "explain_ar": "seguir ← siguiendo (e تتحول إلى i)."
+    },
+    {
+     "type": "match",
+     "items": [
+      "estamos_trabajando_en",
+      "asistir_a",
+      "tratar",
+      "antes_de_empezar"
+     ]
+    },
+    {
+     "type": "type_es",
+     "item": "tratar"
+    },
+    {
+     "type": "type_es",
+     "item": "el_tema"
+    },
+    {
+     "type": "order",
+     "es": "Antes de empezar, vamos a ver el orden del día.",
+     "ar": "قبل أن نبدأ، سنطّلع على جدول الأعمال."
+    },
+    {
+     "type": "dictation",
+     "es": "Llevamos tres meses trabajando en el proyecto.",
+     "ar": "نعمل على المشروع منذ ثلاثة أشهر."
+    },
+    {
+     "type": "choice",
+     "prompt_ar": "ماذا سيتناولون أولاً؟",
+     "choices": [
+      "تأخّر المشروع",
+      "الميزانية",
+      "غياب المديرة"
+     ],
+     "answer": 0,
+     "skill": "reading",
+     "choices_es": false,
+     "prompt_es": "¿Qué van a tratar primero?",
+     "stimulus_es": "«Buenos días a todos. Antes de empezar, la directora no puede asistir hoy. El orden del día tiene dos puntos: primero, el retraso del proyecto; después, el presupuesto.»"
+    },
+    {
+     "type": "choice",
+     "prompt_ar": "استمع: منذ متى يعملون على التطبيق؟",
+     "choices": [
+      "منذ ستة أشهر",
+      "منذ ستة أسابيع",
+      "منذ سنة"
+     ],
+     "answer": 0,
+     "skill": "listening",
+     "choices_es": false,
+     "prompt_es": "¿Desde cuándo trabajan en la aplicación?",
+     "audio_es": "Llevamos seis meses trabajando en la aplicación."
+    },
+    {
+     "type": "respond",
+     "prompt_ar": "افتتح الاجتماع: «سنتناول اليوم ثلاثة مواضيع».",
+     "accepted": [
+      "Hoy vamos a tratar tres temas.",
+      "Hoy trataremos tres temas.",
+      "Vamos a tratar tres temas hoy."
+     ],
+     "audio_es": "Hoy vamos a tratar tres temas."
+    },
+    {
+     "type": "speak",
+     "es": "Gracias a todos por venir. Hoy vamos a tratar tres temas.",
+     "ar": "شكراً للجميع على الحضور. سنتناول اليوم ثلاثة مواضيع."
+    }
+   ]
+  },
+  {
+   "id": "b2_u1_l2",
+   "title_ar": "المقاطعة وطلب التوضيح",
+   "title_es": "Interrumpir y aclarar",
+   "objectives_ar": [
+    "المقاطعة بأدب",
+    "طلب التوضيح أو الإعادة",
+    "التحقق من الفهم"
+   ],
+   "prerequisites": [
+    "b2_u1_l1"
+   ],
+   "minutes": 22,
+   "work_relevance_ar": "أن تقول «لم أفهم» باحتراف بدل أن تصمت.",
+   "source": "original-v1",
+   "grammar": [
+    "g_b2_indirect_q"
+   ],
+   "items": [
+    {
+     "id": "perdone_que_le_interrumpa",
+     "es": "perdone que le interrumpa",
+     "ar": "عذراً على المقاطعة",
+     "en": "sorry to interrupt you",
+     "pos": "تعبير",
+     "examples": [
+      {
+       "es": "Perdone que le interrumpa, tengo una pregunta.",
+       "ar": "عذراً على المقاطعة، لديّ سؤال."
+      }
+     ],
+     "note_ar": "perdone que + subjuntivo: interrumpa.",
+     "work": true
+    },
+    {
+     "id": "aclarar",
+     "es": "aclarar",
+     "ar": "يوضّح",
+     "en": "to clarify",
+     "pos": "فعل",
+     "examples": [
+      {
+       "es": "¿Podría aclarar ese punto?",
+       "ar": "هل يمكنك توضيح هذه النقطة؟"
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "si_no_me_equivoco",
+     "es": "si no me equivoco",
+     "ar": "إن لم أكن مخطئاً",
+     "en": "if I'm not mistaken",
+     "pos": "تعبير",
+     "examples": [
+      {
+       "es": "Si no me equivoco, el plazo termina en junio.",
+       "ar": "إن لم أكن مخطئاً، المهلة تنتهي في يونيو."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "si_le_he_entendido_bien",
+     "es": "si le he entendido bien",
+     "ar": "إن كنت قد فهمتك جيداً",
+     "en": "if I understood you correctly",
+     "pos": "تعبير",
+     "examples": [
+      {
+       "es": "Si le he entendido bien, falta dinero.",
+       "ar": "إن كنت قد فهمتك جيداً، ينقص المال."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "repetir",
+     "es": "repetir",
+     "ar": "يكرّر / يعيد",
+     "en": "to repeat",
+     "pos": "فعل",
+     "examples": [
+      {
+       "es": "¿Puede repetir la última parte?",
+       "ar": "هل يمكنك إعادة الجزء الأخير؟"
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "a_que_se_refiere",
+     "es": "a qué se refiere",
+     "ar": "ماذا تقصد",
+     "en": "what you mean",
+     "pos": "تعبير",
+     "examples": [
+      {
+       "es": "No entiendo a qué se refiere.",
+       "ar": "لا أفهم ماذا تقصد."
+      },
+      {
+       "es": "¿A qué se refiere con eso?",
+       "ar": "ماذا تقصد بذلك؟"
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "me_gustaria_anadir",
+     "es": "me gustaría añadir…",
+     "ar": "أودّ أن أضيف…",
+     "en": "I would like to add",
+     "pos": "تعبير",
+     "examples": [
+      {
+       "es": "Me gustaría añadir una cosa.",
+       "ar": "أودّ أن أضيف شيئاً."
+      }
+     ],
+     "connections": [
+      {
+       "type": "cognate",
+       "ar": "añadir ليست قريبة من add في الشكل؛ احفظها مع ñ."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "la_duda",
+     "es": "la duda",
+     "ar": "الاستفسار / الشك",
+     "en": "doubt, question",
+     "pos": "اسم",
+     "examples": [
+      {
+       "es": "Tengo una duda sobre el precio.",
+       "ar": "لديّ استفسار عن السعر."
+      }
+     ],
+     "note_ar": "تُستعمل كثيراً بمعنى «سؤال».",
+     "work": true
+    }
+   ],
+   "activities": [
+    {
+     "type": "teach",
+     "item": "perdone_que_le_interrumpa"
+    },
+    {
+     "type": "teach",
+     "item": "aclarar"
+    },
+    {
+     "type": "mcq_meaning",
+     "item": "perdone_que_le_interrumpa"
+    },
+    {
+     "type": "listen_choose",
+     "item": "aclarar"
+    },
+    {
+     "type": "note",
+     "title_ar": "المقاطعة بأدب",
+     "body_ar": "Perdone que le interrumpa… (عذراً)\n¿Podría aclarar…? (اطلب)\nSi le he entendido bien… (تحقّق)",
+     "examples": [
+      {
+       "es": "¿Sabe si el cliente ha contestado?",
+       "ar": "هل تعرف إن كان العميل قد ردّ؟"
+      },
+      {
+       "es": "No sé cuándo empieza la reunión.",
+       "ar": "لا أعرف متى يبدأ الاجتماع."
+      }
+     ]
+    },
+    {
+     "type": "teach",
+     "item": "si_no_me_equivoco"
+    },
+    {
+     "type": "teach",
+     "item": "si_le_he_entendido_bien"
+    },
+    {
+     "type": "teach",
+     "item": "repetir"
+    },
+    {
+     "type": "mcq_reverse",
+     "item": "si_no_me_equivoco"
+    },
+    {
+     "type": "listen_pick_es",
+     "item": "si_le_he_entendido_bien"
+    },
+    {
+     "type": "mcq_meaning",
+     "item": "repetir"
+    },
+    {
+     "type": "teach",
+     "item": "a_que_se_refiere"
+    },
+    {
+     "type": "teach",
+     "item": "me_gustaria_anadir"
+    },
+    {
+     "type": "teach",
+     "item": "la_duda"
+    },
+    {
+     "type": "mcq_meaning",
+     "item": "la_duda"
+    },
+    {
+     "type": "listen_choose",
+     "item": "a_que_se_refiere"
+    },
+    {
+     "type": "mcq_reverse",
+     "item": "me_gustaria_anadir"
+    },
+    {
+     "type": "listen_pick_es",
+     "item": "si_no_me_equivoco"
+    },
+    {
+     "type": "choice",
+     "prompt_ar": "اختر الصيغة الصحيحة:",
+     "choices": [
+      "cuándo",
+      "cuando",
+      "que"
+     ],
+     "answer": 0,
+     "skill": "grammar",
+     "choices_es": true,
+     "stimulus_es": "¿Me puede decir ___ termina el plazo?",
+     "explain_ar": "سؤال غير مباشر ← الأداة تحتفظ بالنبر: cuándo."
+    },
+    {
+     "type": "fill",
+     "es": "No sé ___ el cliente ha recibido la oferta.",
+     "answer": "si",
+     "ar": "لا أعرف إن كان العميل قد استلم العرض.",
+     "options": [
+      "si",
+      "que",
+      "sí"
+     ],
+     "explain_ar": "سؤال نعم/لا غير مباشر ← si بلا نبر."
+    },
+    {
+     "type": "fill",
+     "es": "Perdone que le ___, pero tengo una duda.",
+     "answer": "interrumpa",
+     "ar": "عذراً على المقاطعة، لكن لديّ استفسار.",
+     "options": [
+      "interrumpa",
+      "interrumpe",
+      "interrumpir"
+     ],
+     "explain_ar": "perdone que ← subjuntivo: interrumpa."
+    },
+    {
+     "type": "match",
+     "items": [
+      "aclarar",
+      "si_le_he_entendido_bien",
+      "repetir",
+      "me_gustaria_anadir"
+     ]
+    },
+    {
+     "type": "type_es",
+     "item": "repetir"
+    },
+    {
+     "type": "type_es",
+     "item": "la_duda"
+    },
+    {
+     "type": "order",
+     "es": "¿Podría aclarar a qué se refiere?",
+     "ar": "هل يمكنك أن توضّح ماذا تقصد؟"
+    },
+    {
+     "type": "dictation",
+     "es": "Si le he entendido bien, el plazo termina en junio.",
+     "ar": "إن كنت قد فهمتك جيداً، المهلة تنتهي في يونيو."
+    },
+    {
+     "type": "choice",
+     "prompt_ar": "ماذا يريد كريم أن يعرف؟",
+     "choices": [
+      "هل تشمل الميزانية الدعم",
+      "متى تنتهي المهلة",
+      "من سيقدّم الدعم"
+     ],
+     "answer": 0,
+     "skill": "reading",
+     "choices_es": false,
+     "prompt_es": "¿Qué quiere saber Karim?",
+     "stimulus_es": "«Perdone que le interrumpa. Si no me equivoco, el presupuesto es de diez mil euros. ¿Podría aclarar si incluye el soporte? — Karim»"
+    },
+    {
+     "type": "choice",
+     "prompt_ar": "استمع: ماذا يطلب المتكلّم؟",
+     "choices": [
+      "إعادة الجزء الأخير",
+      "إنهاء الاجتماع",
+      "إرسال المستند"
+     ],
+     "answer": 0,
+     "skill": "listening",
+     "choices_es": false,
+     "prompt_es": "¿Qué pide la persona que habla?",
+     "audio_es": "¿Puede repetir la última parte, por favor?"
+    },
+    {
+     "type": "respond",
+     "prompt_ar": "اطلب بأدب (usted) وابدأ بـ ¿Podría: «هل يمكنك توضيح هذه النقطة؟»",
+     "accepted": [
+      "¿Podría aclarar ese punto?",
+      "¿Podría aclarar este punto?",
+      "¿Podría aclararme ese punto?",
+      "¿Podría aclarar ese punto, por favor?"
+     ],
+     "audio_es": "¿Podría aclarar ese punto?"
+    },
+    {
+     "type": "speak",
+     "es": "Perdone que le interrumpa. ¿Podría aclarar ese punto?",
+     "ar": "عذراً على المقاطعة. هل يمكنك توضيح هذه النقطة؟"
+    }
+   ]
+  },
+  {
+   "id": "b2_u1_l3",
+   "title_ar": "أوافق جزئياً",
+   "title_es": "De acuerdo, pero…",
+   "objectives_ar": [
+    "الموافقة الجزئية والاعتراض اللبق",
+    "aunque مع indicativo ومع subjuntivo",
+    "no es que… sino que…"
+   ],
+   "prerequisites": [
+    "b2_u1_l2"
+   ],
+   "minutes": 22,
+   "work_relevance_ar": "الاختلاف في الاجتماع دون إحراج أحد.",
+   "source": "original-v1",
+   "grammar": [
+    "g_b2_aunque"
+   ],
+   "items": [
+    {
+     "id": "hasta_cierto_punto",
+     "es": "hasta cierto punto",
+     "ar": "إلى حدّ ما",
+     "en": "up to a point",
+     "pos": "تعبير",
+     "examples": [
+      {
+       "es": "Estoy de acuerdo hasta cierto punto.",
+       "ar": "أوافق إلى حدّ ما."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "no_lo_veo_claro",
+     "es": "no lo veo claro",
+     "ar": "لست مقتنعاً تماماً",
+     "en": "I'm not convinced",
+     "pos": "تعبير",
+     "examples": [
+      {
+       "es": "El plan es interesante, pero no lo veo claro.",
+       "ar": "الخطة مثيرة للاهتمام، لكني لست مقتنعاً تماماً."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "no_es_que_sino_que",
+     "es": "no es que… sino que…",
+     "ar": "ليس لأن… بل لأن…",
+     "en": "it's not that… but…",
+     "pos": "تعبير",
+     "examples": [
+      {
+       "es": "No es que sea malo, sino que es lento.",
+       "ar": "ليس الأمر أنه سيئ، بل إنه بطيء."
+      },
+      {
+       "es": "No es que no me guste, sino que es caro.",
+       "ar": "ليس الأمر أنه لا يعجبني، بل إنه غالٍ."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "sino",
+     "es": "sino",
+     "ar": "بل",
+     "en": "but rather",
+     "pos": "أداة ربط",
+     "examples": [
+      {
+       "es": "No es un error, sino un cambio.",
+       "ar": "ليس خطأً بل تعديلاً."
+      }
+     ],
+     "note_ar": "تأتي بعد نفي فقط. pero = لكن.",
+     "work": true
+    },
+    {
+     "id": "la_oportunidad",
+     "es": "la oportunidad",
+     "ar": "الفرصة",
+     "en": "opportunity",
+     "pos": "اسم",
+     "examples": [
+      {
+       "es": "Es una buena oportunidad para la empresa.",
+       "ar": "إنها فرصة جيدة للشركة."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "el_riesgo",
+     "es": "el riesgo",
+     "ar": "المخاطرة",
+     "en": "risk",
+     "pos": "اسم",
+     "examples": [
+      {
+       "es": "El riesgo es muy alto.",
+       "ar": "المخاطرة عالية جداً."
+      }
+     ],
+     "connections": [
+      {
+       "type": "arabic_origin",
+       "ar": "أصلها غير مؤكد، ويربطها بعض الباحثين بكلمة «رزق»."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "plantear",
+     "es": "plantear",
+     "ar": "يطرح (فكرة/سؤالاً)",
+     "en": "to raise, put forward",
+     "pos": "فعل",
+     "examples": [
+      {
+       "es": "Vamos a ver todas las opciones.",
+       "ar": "سنطّلع على كل الخيارات."
+      },
+      {
+       "es": "Me gustaría plantear otra opción.",
+       "ar": "أودّ أن أطرح خياراً آخر."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "tener_en_cuenta",
+     "es": "tener en cuenta",
+     "ar": "يأخذ في الاعتبار",
+     "en": "to take into account",
+     "pos": "تعبير",
+     "examples": [
+      {
+       "es": "Hay que tener en cuenta el coste.",
+       "ar": "يجب أخذ التكلفة في الاعتبار."
+      }
+     ],
+     "work": true
+    }
+   ],
+   "activities": [
+    {
+     "type": "teach",
+     "item": "hasta_cierto_punto"
+    },
+    {
+     "type": "teach",
+     "item": "no_lo_veo_claro"
+    },
+    {
+     "type": "mcq_meaning",
+     "item": "hasta_cierto_punto"
+    },
+    {
+     "type": "listen_choose",
+     "item": "no_lo_veo_claro"
+    },
+    {
+     "type": "note",
+     "title_ar": "وافق أولاً ثم اعترض",
+     "body_ar": "Entiendo su punto de vista, pero…\nEstoy de acuerdo hasta cierto punto. Sin embargo,…\nNo es que no me guste, sino que…",
+     "examples": [
+      {
+       "es": "Aunque es difícil, es posible.",
+       "ar": "رغم أنه صعب، فهو ممكن."
+      },
+      {
+       "es": "Aunque sea difícil, lo haremos.",
+       "ar": "حتى لو كان صعباً، سنفعله."
+      }
+     ]
+    },
+    {
+     "type": "teach",
+     "item": "no_es_que_sino_que"
+    },
+    {
+     "type": "teach",
+     "item": "sino"
+    },
+    {
+     "type": "teach",
+     "item": "la_oportunidad"
+    },
+    {
+     "type": "mcq_reverse",
+     "item": "no_es_que_sino_que"
+    },
+    {
+     "type": "listen_pick_es",
+     "item": "sino"
+    },
+    {
+     "type": "mcq_meaning",
+     "item": "la_oportunidad"
+    },
+    {
+     "type": "teach",
+     "item": "el_riesgo"
+    },
+    {
+     "type": "teach",
+     "item": "plantear"
+    },
+    {
+     "type": "teach",
+     "item": "tener_en_cuenta"
+    },
+    {
+     "type": "mcq_meaning",
+     "item": "tener_en_cuenta"
+    },
+    {
+     "type": "listen_choose",
+     "item": "el_riesgo"
+    },
+    {
+     "type": "mcq_reverse",
+     "item": "plantear"
+    },
+    {
+     "type": "listen_pick_es",
+     "item": "no_es_que_sino_que"
+    },
+    {
+     "type": "choice",
+     "prompt_ar": "اختر الصيغة الصحيحة:",
+     "choices": [
+      "sea",
+      "es",
+      "será"
+     ],
+     "answer": 0,
+     "skill": "grammar",
+     "choices_es": true,
+     "stimulus_es": "No es que ___ caro, sino que no lo necesitamos.",
+     "explain_ar": "no es que ← subjuntivo: sea."
+    },
+    {
+     "type": "fill",
+     "es": "No es un gasto, ___ una inversión.",
+     "answer": "sino",
+     "ar": "ليس مصروفاً بل استثمار.",
+     "options": [
+      "sino",
+      "pero",
+      "si no"
+     ],
+     "explain_ar": "بعد النفي للتصحيح ← sino (كلمة واحدة)."
+    },
+    {
+     "type": "fill",
+     "es": "Aunque ayer ___ mucho trabajo, terminamos a tiempo.",
+     "answer": "tuvimos",
+     "ar": "رغم أنه كان لدينا عمل كثير أمس انتهينا في الوقت المحدد.",
+     "options": [
+      "tuvimos",
+      "tengamos",
+      "tendremos"
+     ],
+     "explain_ar": "حقيقة وقعت ← aunque + indicativo."
+    },
+    {
+     "type": "match",
+     "items": [
+      "no_lo_veo_claro",
+      "sino",
+      "la_oportunidad",
+      "plantear"
+     ]
+    },
+    {
+     "type": "type_es",
+     "item": "la_oportunidad"
+    },
+    {
+     "type": "type_es",
+     "item": "el_riesgo"
+    },
+    {
+     "type": "order",
+     "es": "Hay que tener en cuenta el riesgo.",
+     "ar": "يجب أخذ المخاطرة في الاعتبار."
+    },
+    {
+     "type": "dictation",
+     "es": "Estoy de acuerdo hasta cierto punto, pero el riesgo es alto.",
+     "ar": "أوافق إلى حدّ ما، لكن المخاطرة عالية."
+    },
+    {
+     "type": "choice",
+     "prompt_ar": "ما رأي إيلينا في الخطة؟",
+     "choices": [
+      "فرصة لكنها غير مقتنعة بسبب المخاطرة",
+      "خطة سيئة تماماً",
+      "ممتازة وبلا مخاطرة"
+     ],
+     "answer": 0,
+     "skill": "reading",
+     "choices_es": false,
+     "prompt_es": "¿Qué piensa Elena del plan?",
+     "stimulus_es": "«Entiendo su punto de vista y el plan es una oportunidad. Sin embargo, no lo veo claro. No es que sea malo, sino que hay que tener en cuenta el riesgo. — Elena»"
+    },
+    {
+     "type": "choice",
+     "prompt_ar": "استمع: ما المشكلة؟",
+     "choices": [
+      "المهلة",
+      "السعر",
+      "الجودة"
+     ],
+     "answer": 0,
+     "skill": "listening",
+     "choices_es": false,
+     "prompt_es": "¿Cuál es el problema?",
+     "audio_es": "No es el precio, sino el plazo."
+    },
+    {
+     "type": "respond",
+     "prompt_ar": "عبّر عن موافقة جزئية: «أوافق إلى حدّ ما».",
+     "accepted": [
+      "Estoy de acuerdo hasta cierto punto.",
+      "Hasta cierto punto, estoy de acuerdo.",
+      "Hasta cierto punto estoy de acuerdo."
+     ],
+     "audio_es": "Estoy de acuerdo hasta cierto punto."
+    },
+    {
+     "type": "speak",
+     "es": "Entiendo su punto de vista, pero hay que tener en cuenta el riesgo.",
+     "ar": "أتفهّم وجهة نظرك، لكن يجب أخذ المخاطرة في الاعتبار."
+    }
+   ]
+  },
+  {
+   "id": "b2_u1_l4",
+   "title_ar": "قال إن…",
+   "title_es": "Dijo que…",
+   "objectives_ar": [
+    "نقل كلام الآخرين في الماضي",
+    "الماضي التام: había enviado",
+    "نقل سؤال أو طلب"
+   ],
+   "prerequisites": [
+    "b2_u1_l3"
+   ],
+   "minutes": 24,
+   "work_relevance_ar": "أن تنقل لفريقك ما قاله العميل بدقة.",
+   "source": "original-v1",
+   "grammar": [
+    "g_b2_reported"
+   ],
+   "items": [
+    {
+     "id": "dijo_que",
+     "es": "dijo que…",
+     "ar": "قال إن…",
+     "en": "he said that",
+     "pos": "تعبير",
+     "examples": [
+      {
+       "es": "El director dijo que estaba contento.",
+       "ar": "قال المدير إنه مسرور."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "habia_enviado",
+     "es": "había enviado",
+     "ar": "كان قد أرسل",
+     "en": "had sent",
+     "pos": "فعل",
+     "examples": [
+      {
+       "es": "Ana dijo que ya había enviado el contrato.",
+       "ar": "قالت آنا إنها كانت قد أرسلت العقد."
+      }
+     ],
+     "note_ar": "pluscuamperfecto: había + participio.",
+     "work": true
+    },
+    {
+     "id": "me_pregunto_si",
+     "es": "me preguntó si…",
+     "ar": "سألني إن كان…",
+     "en": "he asked me if",
+     "pos": "تعبير",
+     "examples": [
+      {
+       "es": "Me preguntó si teníamos otra oferta.",
+       "ar": "سألني إن كان لدينا عرض آخر."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "me_pidio_que",
+     "es": "me pidió que…",
+     "ar": "طلب مني أن…",
+     "en": "he asked me to",
+     "pos": "تعبير",
+     "examples": [
+      {
+       "es": "Me pidió que revisara las cuentas.",
+       "ar": "طلب مني أن أراجع الحسابات."
+      }
+     ],
+     "note_ar": "بعدها imperfecto de subjuntivo لأن الفعل ماضٍ.",
+     "connections": [
+      {
+       "type": "grammar",
+       "ar": "pedir = يطلب، preguntar = يسأل. لا تخلط بينهما."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "segun",
+     "es": "según",
+     "ar": "وفقاً لـ / بحسب",
+     "en": "according to",
+     "pos": "أداة ربط",
+     "examples": [
+      {
+       "es": "Según el informe, las ventas son buenas.",
+       "ar": "وفقاً للتقرير، المبيعات جيدة."
+      }
+     ],
+     "note_ar": "مع الضمائر: según tú (وليس ti).",
+     "work": true
+    },
+    {
+     "id": "mencionar",
+     "es": "mencionar",
+     "ar": "يذكر / يشير إلى",
+     "en": "to mention",
+     "pos": "فعل",
+     "examples": [
+      {
+       "es": "El cliente mencionó un problema con la factura.",
+       "ar": "ذكر العميل مشكلة في الفاتورة."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "asegurar",
+     "es": "asegurar",
+     "ar": "يؤكّد",
+     "en": "to assure",
+     "pos": "فعل",
+     "examples": [
+      {
+       "es": "Nos aseguró que todo estaba listo.",
+       "ar": "أكّد لنا أن كل شيء كان جاهزاً."
+      },
+      {
+       "es": "El proveedor asegura que llegará a tiempo.",
+       "ar": "المورّد يؤكد أنه سيصل في الوقت المحدد."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "listo",
+     "es": "listo",
+     "ar": "جاهز",
+     "en": "ready",
+     "pos": "صفة",
+     "examples": [
+      {
+       "es": "El documento ya está listo.",
+       "ar": "المستند جاهز الآن."
+      }
+     ],
+     "alt": [
+      "lista"
+     ],
+     "note_ar": "estar listo = جاهز. ser listo = ذكي.",
+     "work": true
+    }
+   ],
+   "activities": [
+    {
+     "type": "teach",
+     "item": "dijo_que"
+    },
+    {
+     "type": "teach",
+     "item": "habia_enviado"
+    },
+    {
+     "type": "mcq_meaning",
+     "item": "dijo_que"
+    },
+    {
+     "type": "listen_choose",
+     "item": "habia_enviado"
+    },
+    {
+     "type": "note",
+     "title_ar": "تراجُع الزمن خطوة",
+     "body_ar": "presente → imperfecto (quiere → quería)\nperfecto / indefinido → había + participio\nfuturo → condicional (vendrá → vendría)\nأمر → que + imperfecto de subjuntivo",
+     "examples": [
+      {
+       "es": "«Vendré el lunes» → Dijo que vendría el lunes.",
+       "ar": "«سآتي الاثنين» ← قال إنه سيأتي الاثنين."
+      },
+      {
+       "es": "Me pidió que llamara al cliente.",
+       "ar": "طلب مني أن أتصل بالعميل."
+      }
+     ]
+    },
+    {
+     "type": "teach",
+     "item": "me_pregunto_si"
+    },
+    {
+     "type": "teach",
+     "item": "me_pidio_que"
+    },
+    {
+     "type": "teach",
+     "item": "segun"
+    },
+    {
+     "type": "mcq_reverse",
+     "item": "me_pregunto_si"
+    },
+    {
+     "type": "listen_pick_es",
+     "item": "me_pidio_que"
+    },
+    {
+     "type": "mcq_meaning",
+     "item": "segun"
+    },
+    {
+     "type": "teach",
+     "item": "mencionar"
+    },
+    {
+     "type": "teach",
+     "item": "asegurar"
+    },
+    {
+     "type": "teach",
+     "item": "listo"
+    },
+    {
+     "type": "mcq_meaning",
+     "item": "listo"
+    },
+    {
+     "type": "listen_choose",
+     "item": "mencionar"
+    },
+    {
+     "type": "mcq_reverse",
+     "item": "asegurar"
+    },
+    {
+     "type": "listen_pick_es",
+     "item": "me_pregunto_si"
+    },
+    {
+     "type": "choice",
+     "prompt_ar": "اختر الصيغة الصحيحة:",
+     "choices": [
+      "firmaría",
+      "firmará",
+      "firmara"
+     ],
+     "answer": 0,
+     "skill": "grammar",
+     "choices_es": true,
+     "stimulus_es": "El cliente dijo que ___ el contrato el lunes. (Él dijo: «Firmaré el lunes».)",
+     "explain_ar": "المستقبل في الكلام المنقول الماضي ← condicional: firmaría."
+    },
+    {
+     "type": "fill",
+     "es": "Cuando llegué, la reunión ya ___ empezado.",
+     "answer": "había",
+     "ar": "حين وصلت كان الاجتماع قد بدأ.",
+     "options": [
+      "había",
+      "ha",
+      "hubo"
+     ],
+     "explain_ar": "حدث سبق حدثاً ماضياً ← había + participio."
+    },
+    {
+     "type": "fill",
+     "es": "Me pidió que ___ el informe otra vez.",
+     "answer": "revisara",
+     "ar": "طلب مني أن أراجع التقرير مرة أخرى.",
+     "options": [
+      "revisara",
+      "revisaba",
+      "revise"
+     ],
+     "explain_ar": "me pidió que (ماضٍ) ← imperfecto de subjuntivo: revisara."
+    },
+    {
+     "type": "match",
+     "items": [
+      "habia_enviado",
+      "me_pidio_que",
+      "segun",
+      "asegurar"
+     ]
+    },
+    {
+     "type": "type_es",
+     "item": "mencionar"
+    },
+    {
+     "type": "type_es",
+     "item": "asegurar"
+    },
+    {
+     "type": "order",
+     "es": "Me preguntó si teníamos otra oferta.",
+     "ar": "سألني إن كان لدينا عرض آخر."
+    },
+    {
+     "type": "dictation",
+     "es": "El cliente dijo que ya había enviado el contrato.",
+     "ar": "قال العميل إنه كان قد أرسل العقد."
+    },
+    {
+     "type": "choice",
+     "prompt_ar": "ماذا طلب العميل من لويس؟",
+     "choices": [
+      "مراجعة الحسابات والاتصال به",
+      "إلغاء الخدمة",
+      "إرسال عرض جديد"
+     ],
+     "answer": 0,
+     "skill": "reading",
+     "choices_es": false,
+     "prompt_es": "¿Qué le pidió el cliente a Luis?",
+     "stimulus_es": "«Ayer hablé con el señor Gil. Me dijo que estaba contento con el servicio, pero mencionó un error en la factura. Me pidió que revisara las cuentas y que lo llamara hoy. — Luis»"
+    },
+    {
+     "type": "choice",
+     "prompt_ar": "استمع: ماذا أراد العميل أن يعرف؟",
+     "choices": [
+      "إن كان الطلب قد خرج",
+      "كم سعر الطلب",
+      "من سيوصل الطلب"
+     ],
+     "answer": 0,
+     "skill": "listening",
+     "choices_es": false,
+     "prompt_es": "¿Qué quería saber el cliente?",
+     "audio_es": "Me preguntó si el pedido ya había salido."
+    },
+    {
+     "type": "respond",
+     "prompt_ar": "انقل كلام العميل وابدأ بـ El cliente dijo que: «أحتاج وقتاً أكثر».",
+     "accepted": [
+      "El cliente dijo que necesitaba más tiempo."
+     ],
+     "audio_es": "El cliente dijo que necesitaba más tiempo."
+    },
+    {
+     "type": "speak",
+     "es": "El cliente dijo que estaba contento, pero me pidió que revisara la factura.",
+     "ar": "قال العميل إنه مسرور، لكنه طلب مني أن أراجع الفاتورة."
+    }
+   ]
+  },
+  {
+   "id": "b2_u1_l5",
+   "title_ar": "القرارات والمهام",
+   "title_es": "Decisiones y tareas",
+   "objectives_ar": [
+    "التعبير غير الشخصي بـ se: se decidió",
+    "توزيع المهام والمواعيد",
+    "اختتام الاجتماع بخلاصة"
+   ],
+   "prerequisites": [
+    "b2_u1_l4"
+   ],
+   "minutes": 22,
+   "work_relevance_ar": "كل اجتماع بلا قرارات ومسؤولين هو وقت ضائع.",
+   "source": "original-v1",
+   "grammar": [
+    "g_b2_se"
+   ],
+   "items": [
+    {
+     "id": "se_decidio",
+     "es": "se decidió…",
+     "ar": "تقرّر…",
+     "en": "it was decided",
+     "pos": "فعل",
+     "examples": [
+      {
+       "es": "Se decidió contratar a otra persona.",
+       "ar": "تقرّر توظيف شخص آخر."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "aprobar",
+     "es": "aprobar",
+     "ar": "يوافق على / يعتمد",
+     "en": "to approve",
+     "pos": "فعل",
+     "examples": [
+      {
+       "es": "Se aprobaron los cambios.",
+       "ar": "اعتُمدت التعديلات."
+      },
+      {
+       "es": "Tenemos que aprobar el presupuesto.",
+       "ar": "علينا اعتماد الميزانية."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "hacerse_cargo_de",
+     "es": "hacerse cargo de…",
+     "ar": "يتولّى مسؤولية…",
+     "en": "to take charge of",
+     "pos": "تعبير",
+     "examples": [
+      {
+       "es": "Marta se hará cargo de la presentación.",
+       "ar": "ستتولى مارتا مسؤولية العرض."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "la_decision",
+     "es": "la decisión",
+     "ar": "القرار",
+     "en": "decision",
+     "pos": "اسم",
+     "examples": [
+      {
+       "es": "Hay que tomar una decisión hoy.",
+       "ar": "يجب اتخاذ قرار اليوم."
+      }
+     ],
+     "note_ar": "tomar una decisión: يتخذ قراراً.",
+     "work": true
+    },
+    {
+     "id": "el_acta",
+     "es": "el acta",
+     "ar": "محضر الاجتماع",
+     "en": "minutes",
+     "pos": "اسم",
+     "examples": [
+      {
+       "es": "¿Quién escribe el acta de la reunión?",
+       "ar": "من يكتب محضر الاجتماع؟"
+      }
+     ],
+     "note_ar": "مؤنث رغم el: el acta, las actas، مثل el agua.",
+     "work": true
+    },
+    {
+     "id": "repartir",
+     "es": "repartir",
+     "ar": "يوزّع",
+     "en": "to divide up, distribute",
+     "pos": "فعل",
+     "examples": [
+      {
+       "es": "Vamos a repartir las tareas.",
+       "ar": "سنوزّع المهام."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "quedar_pendiente",
+     "es": "quedar pendiente",
+     "ar": "يبقى معلّقاً",
+     "en": "to remain pending",
+     "pos": "تعبير",
+     "examples": [
+      {
+       "es": "El tema del precio queda pendiente.",
+       "ar": "موضوع السعر يبقى معلّقاً."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "recapitular",
+     "es": "recapitular",
+     "ar": "يلخّص ما سبق",
+     "en": "to recap",
+     "pos": "فعل",
+     "examples": [
+      {
+       "es": "Antes de terminar, vamos a recapitular.",
+       "ar": "قبل أن ننهي، لنلخّص ما سبق."
+      }
+     ],
+     "work": true
+    }
+   ],
+   "activities": [
+    {
+     "type": "teach",
+     "item": "se_decidio"
+    },
+    {
+     "type": "teach",
+     "item": "aprobar"
+    },
+    {
+     "type": "mcq_meaning",
+     "item": "se_decidio"
+    },
+    {
+     "type": "listen_choose",
+     "item": "aprobar"
+    },
+    {
+     "type": "note",
+     "title_ar": "se + فعل يطابق الاسم",
+     "body_ar": "Se aprobó el plan. (مفرد)\nSe aprobaron los planes. (جمع)\nSe decidió esperar. (بلا اسم ← مفرد)",
+     "examples": [
+      {
+       "es": "Se revisará el contrato mañana.",
+       "ar": "سيُراجَع العقد غداً."
+      },
+      {
+       "es": "Se han repartido las tareas.",
+       "ar": "وُزّعت المهام."
+      }
+     ]
+    },
+    {
+     "type": "teach",
+     "item": "hacerse_cargo_de"
+    },
+    {
+     "type": "teach",
+     "item": "la_decision"
+    },
+    {
+     "type": "teach",
+     "item": "el_acta"
+    },
+    {
+     "type": "mcq_reverse",
+     "item": "hacerse_cargo_de"
+    },
+    {
+     "type": "listen_pick_es",
+     "item": "la_decision"
+    },
+    {
+     "type": "mcq_meaning",
+     "item": "el_acta"
+    },
+    {
+     "type": "teach",
+     "item": "repartir"
+    },
+    {
+     "type": "teach",
+     "item": "quedar_pendiente"
+    },
+    {
+     "type": "teach",
+     "item": "recapitular"
+    },
+    {
+     "type": "mcq_meaning",
+     "item": "recapitular"
+    },
+    {
+     "type": "listen_choose",
+     "item": "repartir"
+    },
+    {
+     "type": "mcq_reverse",
+     "item": "quedar_pendiente"
+    },
+    {
+     "type": "listen_pick_es",
+     "item": "hacerse_cargo_de"
+    },
+    {
+     "type": "choice",
+     "prompt_ar": "اختر الصيغة الصحيحة:",
+     "choices": [
+      "se aprobaron",
+      "se aprobó",
+      "fue aprobado"
+     ],
+     "answer": 0,
+     "skill": "grammar",
+     "choices_es": true,
+     "stimulus_es": "En la reunión ___ los cambios del proyecto.",
+     "explain_ar": "los cambios جمع ← se aprobaron."
+    },
+    {
+     "type": "fill",
+     "es": "Ayer ___ decidió cambiar la fecha.",
+     "answer": "se",
+     "ar": "تقرّر أمس تغيير التاريخ.",
+     "options": [
+      "se",
+      "le",
+      "lo"
+     ],
+     "explain_ar": "الفاعل غير مهم ← se + فعل مفرد."
+    },
+    {
+     "type": "fill",
+     "es": "Karim se ___ cargo del informe la semana que viene.",
+     "answer": "hará",
+     "ar": "سيتولى كريم مسؤولية التقرير الأسبوع القادم.",
+     "options": [
+      "hará",
+      "haré",
+      "hacer"
+     ],
+     "explain_ar": "Karim (él) + مستقبل ← hará."
+    },
+    {
+     "type": "match",
+     "items": [
+      "aprobar",
+      "la_decision",
+      "el_acta",
+      "quedar_pendiente"
+     ]
+    },
+    {
+     "type": "type_es",
+     "item": "la_decision"
+    },
+    {
+     "type": "type_es",
+     "item": "recapitular"
+    },
+    {
+     "type": "order",
+     "es": "Hay que tomar una decisión antes del viernes.",
+     "ar": "يجب اتخاذ قرار قبل الجمعة."
+    },
+    {
+     "type": "dictation",
+     "es": "Se aprobó el presupuesto y Marta se hará cargo del informe.",
+     "ar": "اعتُمدت الميزانية وستتولى مارتا مسؤولية التقرير."
+    },
+    {
+     "type": "choice",
+     "prompt_ar": "ما الذي يبقى معلّقاً؟",
+     "choices": [
+      "موضوع المهلة",
+      "الميزانية",
+      "العرض"
+     ],
+     "answer": 0,
+     "skill": "reading",
+     "choices_es": false,
+     "prompt_es": "¿Qué queda pendiente?",
+     "stimulus_es": "«Vamos a recapitular. Se aprobó el presupuesto y se repartieron las tareas. Marta se hará cargo de la presentación. El tema del plazo queda pendiente hasta el lunes.»"
+    },
+    {
+     "type": "choice",
+     "prompt_ar": "استمع: ماذا تقرّر؟",
+     "choices": [
+      "توظيف فني آخر في يناير",
+      "تغيير الفني في يونيو",
+      "إلغاء المشروع"
+     ],
+     "answer": 0,
+     "skill": "listening",
+     "choices_es": false,
+     "prompt_es": "¿Qué se decidió?",
+     "audio_es": "Se decidió contratar a otro técnico en enero."
+    },
+    {
+     "type": "respond",
+     "prompt_ar": "اختتم: «يجب اتخاذ قرار اليوم».",
+     "accepted": [
+      "Hay que tomar una decisión hoy.",
+      "Hoy hay que tomar una decisión.",
+      "Tenemos que tomar una decisión hoy."
+     ],
+     "audio_es": "Hay que tomar una decisión hoy."
+    },
+    {
+     "type": "speak",
+     "es": "Vamos a recapitular: se aprobó el presupuesto y el plazo queda pendiente.",
+     "ar": "لنلخّص: اعتُمدت الميزانية والمهلة تبقى معلّقة."
+    }
+   ]
+  },
+  {
+   "id": "b2_u1_l6",
+   "title_ar": "قراءة واستماع: محضر اجتماع",
+   "title_es": "Lectura y escucha: el acta de una reunión",
+   "objectives_ar": [
+    "قراءة محضر واستخراج القرارات",
+    "متابعة اجتماع من أربع عشرة جملة",
+    "تمييز ما تقرّر مما بقي معلّقاً"
+   ],
+   "prerequisites": [
+    "b2_u1_l5"
+   ],
+   "minutes": 28,
+   "work_relevance_ar": "قراءة محضر لم تحضر اجتماعه ومعرفة ما عليك فعله.",
+   "source": "original-v1",
+   "grammar": [
+    "g_b2_acta"
+   ],
+   "items": [
+    {
+     "id": "senalar",
+     "es": "señalar",
+     "ar": "يشير إلى / يوضح",
+     "en": "to point out",
+     "pos": "فعل",
+     "examples": [
+      {
+       "es": "La directora señaló que faltaba tiempo.",
+       "ar": "أشارت المديرة إلى أن الوقت ينقص."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "los_datos",
+     "es": "los datos",
+     "ar": "البيانات",
+     "en": "data",
+     "pos": "اسم",
+     "examples": [
+      {
+       "es": "Necesitamos los datos del mes pasado.",
+       "ar": "نحتاج بيانات الشهر الماضي."
+      },
+      {
+       "es": "Todavía faltan datos.",
+       "ar": "ما زالت بيانات تنقص."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "el_departamento",
+     "es": "el departamento",
+     "ar": "القسم",
+     "en": "department",
+     "pos": "اسم",
+     "examples": [
+      {
+       "es": "El departamento de ventas tiene una nueva jefa.",
+       "ar": "لقسم المبيعات مديرة جديدة."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "aumentar",
+     "es": "aumentar",
+     "ar": "يزيد",
+     "en": "to increase",
+     "pos": "فعل",
+     "examples": [
+      {
+       "es": "Hay que aumentar el presupuesto.",
+       "ar": "يجب زيادة الميزانية."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "contratar",
+     "es": "contratar",
+     "ar": "يوظّف / يتعاقد مع",
+     "en": "to hire",
+     "pos": "فعل",
+     "examples": [
+      {
+       "es": "Vamos a contratar a dos personas.",
+       "ar": "سنوظّف شخصين."
+      }
+     ],
+     "note_ar": "مع الأشخاص: contratar a.",
+     "work": true
+    },
+    {
+     "id": "la_medida",
+     "es": "la medida",
+     "ar": "الإجراء",
+     "en": "measure",
+     "pos": "اسم",
+     "examples": [
+      {
+       "es": "Se tomaron tres medidas urgentes.",
+       "ar": "اتُّخذت ثلاثة إجراءات عاجلة."
+      }
+     ],
+     "note_ar": "tomar medidas: يتخذ إجراءات.",
+     "work": true
+    },
+    {
+     "id": "a_favor",
+     "es": "a favor",
+     "ar": "مؤيّد / لصالح",
+     "en": "in favour",
+     "pos": "تعبير",
+     "examples": [
+      {
+       "es": "Cinco personas votaron a favor y una en contra.",
+       "ar": "صوّت خمسة لصالحه وواحد ضده."
+      }
+     ],
+     "note_ar": "العكس: en contra.",
+     "work": true
+    }
+   ],
+   "activities": [
+    {
+     "type": "teach",
+     "item": "senalar"
+    },
+    {
+     "type": "teach",
+     "item": "los_datos"
+    },
+    {
+     "type": "mcq_meaning",
+     "item": "senalar"
+    },
+    {
+     "type": "listen_choose",
+     "item": "los_datos"
+    },
+    {
+     "type": "note",
+     "title_ar": "اقرأ المحضر بثلاثة أسئلة",
+     "body_ar": "ماذا نوقش؟ ← se trató\nماذا تقرّر؟ ← se acordó / se aprobó\nمن ومتى؟ ← responsable, plazo",
+     "examples": [
+      {
+       "es": "Se tomaron medidas urgentes.",
+       "ar": "اتُّخذت إجراءات عاجلة."
+      }
+     ]
+    },
+    {
+     "type": "teach",
+     "item": "el_departamento"
+    },
+    {
+     "type": "teach",
+     "item": "aumentar"
+    },
+    {
+     "type": "teach",
+     "item": "contratar"
+    },
+    {
+     "type": "mcq_reverse",
+     "item": "el_departamento"
+    },
+    {
+     "type": "listen_pick_es",
+     "item": "aumentar"
+    },
+    {
+     "type": "mcq_meaning",
+     "item": "contratar"
+    },
+    {
+     "type": "teach",
+     "item": "la_medida"
+    },
+    {
+     "type": "teach",
+     "item": "a_favor"
+    },
+    {
+     "type": "mcq_meaning",
+     "item": "a_favor"
+    },
+    {
+     "type": "listen_choose",
+     "item": "la_medida"
+    },
+    {
+     "type": "listen_pick_es",
+     "item": "el_departamento"
+    },
+    {
+     "type": "choice",
+     "prompt_ar": "اقرأ المحضر: لماذا تأخّر المشروع؟",
+     "choices": [
+      "نقص فني في الفريق",
+      "زيادة التكاليف",
+      "مشكلة مع المورّد"
+     ],
+     "answer": 0,
+     "skill": "reading",
+     "choices_es": false,
+     "prompt_es": "¿Por qué hay un retraso en el proyecto?",
+     "stimulus_es": "Acta de la reunión del 12 de marzo. Asistentes: Marta Ruiz (dirección), Luis Gil (ventas), Karim Nasser (soporte) y Elena Soto (finanzas). 1. Retraso del proyecto. Karim explicó que el equipo llevaba dos meses trabajando sin un técnico. Señaló que, sin más personal, no sería posible terminar en junio. Se acordó contratar a un técnico lo antes posible. Responsable: Marta. Plazo: 31 de marzo. 2. Presupuesto. Elena mencionó que los costes habían aumentado y pidió que se revisaran los contratos con los proveedores. Luis dijo que estaba de acuerdo hasta cierto punto, pero que no quería perder calidad. Se aprobó la revisión de los contratos, con tres votos a favor y uno en contra. Responsable: Luis. 3. Feria de Madrid. No hubo tiempo para tratar este tema, así que queda pendiente para la próxima reunión, que será el 2 de abril."
+    },
+    {
+     "type": "choice",
+     "prompt_ar": "من عليه توظيف الفني؟",
+     "choices": [
+      "مارتا",
+      "كريم",
+      "إيلينا"
+     ],
+     "answer": 0,
+     "skill": "reading",
+     "choices_es": false,
+     "prompt_es": "¿Quién tiene que contratar al técnico?",
+     "stimulus_es": "Acta de la reunión del 12 de marzo. Asistentes: Marta Ruiz (dirección), Luis Gil (ventas), Karim Nasser (soporte) y Elena Soto (finanzas). 1. Retraso del proyecto. Karim explicó que el equipo llevaba dos meses trabajando sin un técnico. Señaló que, sin más personal, no sería posible terminar en junio. Se acordó contratar a un técnico lo antes posible. Responsable: Marta. Plazo: 31 de marzo. 2. Presupuesto. Elena mencionó que los costes habían aumentado y pidió que se revisaran los contratos con los proveedores. Luis dijo que estaba de acuerdo hasta cierto punto, pero que no quería perder calidad. Se aprobó la revisión de los contratos, con tres votos a favor y uno en contra. Responsable: Luis. 3. Feria de Madrid. No hubo tiempo para tratar este tema, así que queda pendiente para la próxima reunión, que será el 2 de abril."
+    },
+    {
+     "type": "choice",
+     "prompt_ar": "ماذا طلبت إيلينا؟",
+     "choices": [
+      "مراجعة عقود المورّدين",
+      "زيادة الميزانية",
+      "إلغاء المعرض"
+     ],
+     "answer": 0,
+     "skill": "reading",
+     "choices_es": false,
+     "prompt_es": "¿Qué pidió Elena?",
+     "stimulus_es": "Acta de la reunión del 12 de marzo. Asistentes: Marta Ruiz (dirección), Luis Gil (ventas), Karim Nasser (soporte) y Elena Soto (finanzas). 1. Retraso del proyecto. Karim explicó que el equipo llevaba dos meses trabajando sin un técnico. Señaló que, sin más personal, no sería posible terminar en junio. Se acordó contratar a un técnico lo antes posible. Responsable: Marta. Plazo: 31 de marzo. 2. Presupuesto. Elena mencionó que los costes habían aumentado y pidió que se revisaran los contratos con los proveedores. Luis dijo que estaba de acuerdo hasta cierto punto, pero que no quería perder calidad. Se aprobó la revisión de los contratos, con tres votos a favor y uno en contra. Responsable: Luis. 3. Feria de Madrid. No hubo tiempo para tratar este tema, así que queda pendiente para la próxima reunión, que será el 2 de abril."
+    },
+    {
+     "type": "choice",
+     "prompt_ar": "أي موضوع بقي معلّقاً؟",
+     "choices": [
+      "معرض مدريد",
+      "توظيف الفني",
+      "مراجعة العقود"
+     ],
+     "answer": 0,
+     "skill": "reading",
+     "choices_es": false,
+     "prompt_es": "¿Qué tema queda pendiente?",
+     "stimulus_es": "Acta de la reunión del 12 de marzo. Asistentes: Marta Ruiz (dirección), Luis Gil (ventas), Karim Nasser (soporte) y Elena Soto (finanzas). 1. Retraso del proyecto. Karim explicó que el equipo llevaba dos meses trabajando sin un técnico. Señaló que, sin más personal, no sería posible terminar en junio. Se acordó contratar a un técnico lo antes posible. Responsable: Marta. Plazo: 31 de marzo. 2. Presupuesto. Elena mencionó que los costes habían aumentado y pidió que se revisaran los contratos con los proveedores. Luis dijo que estaba de acuerdo hasta cierto punto, pero que no quería perder calidad. Se aprobó la revisión de los contratos, con tres votos a favor y uno en contra. Responsable: Luis. 3. Feria de Madrid. No hubo tiempo para tratar este tema, así que queda pendiente para la próxima reunión, que será el 2 de abril."
+    },
+    {
+     "type": "choice",
+     "prompt_ar": "اختر الصيغة الصحيحة:",
+     "choices": [
+      "se revisaran",
+      "se revisan",
+      "se revisarán"
+     ],
+     "answer": 0,
+     "skill": "grammar",
+     "choices_es": true,
+     "stimulus_es": "Elena pidió que ___ los contratos.",
+     "explain_ar": "pidió que (ماضٍ) ← imperfecto de subjuntivo جمع: se revisaran."
+    },
+    {
+     "type": "fill",
+     "es": "Los costes ___ aumentado antes de la reunión.",
+     "answer": "habían",
+     "ar": "كانت التكاليف قد زادت قبل الاجتماع.",
+     "options": [
+      "habían",
+      "han",
+      "había"
+     ],
+     "explain_ar": "حدث سبق حدثاً ماضياً، والفاعل جمع ← habían."
+    },
+    {
+     "type": "match",
+     "items": [
+      "los_datos",
+      "aumentar",
+      "contratar",
+      "a_favor"
+     ]
+    },
+    {
+     "type": "type_es",
+     "item": "los_datos"
+    },
+    {
+     "type": "type_es",
+     "item": "a_favor"
+    },
+    {
+     "type": "order",
+     "es": "Se acordó contratar a un técnico lo antes posible.",
+     "ar": "اتُّفق على توظيف فني في أسرع وقت ممكن."
+    },
+    {
+     "type": "dictation",
+     "es": "La directora señaló que faltaban datos del departamento de ventas.",
+     "ar": "أشارت المديرة إلى أن بيانات قسم المبيعات تنقص."
+    },
+    {
+     "type": "choice",
+     "prompt_ar": "استمع: ما نتيجة التصويت؟",
+     "choices": [
+      "أربعة مؤيدين واثنان معارضان",
+      "اثنان مؤيدان وأربعة معارضون",
+      "الجميع مؤيد"
+     ],
+     "answer": 0,
+     "skill": "listening",
+     "choices_es": false,
+     "prompt_es": "¿Cuál fue el resultado de la votación?",
+     "audio_es": "Cuatro personas votaron a favor y dos en contra."
+    },
+    {
+     "type": "choice",
+     "prompt_ar": "استمع: ماذا سيفعلون؟",
+     "choices": [
+      "توظيف شخصين لقسم الدعم",
+      "نقل شخصين إلى المبيعات",
+      "إغلاق قسم الدعم"
+     ],
+     "answer": 0,
+     "skill": "listening",
+     "choices_es": false,
+     "prompt_es": "¿Qué van a hacer?",
+     "audio_es": "Vamos a contratar a dos personas para el departamento de soporte."
+    },
+    {
+     "type": "respond",
+     "prompt_ar": "اكتب في المحضر: «اتُّخذت إجراءات عاجلة».",
+     "accepted": [
+      "Se tomaron medidas urgentes.",
+      "Se han tomado medidas urgentes."
+     ],
+     "audio_es": "Se tomaron medidas urgentes."
+    },
+    {
+     "type": "speak",
+     "es": "Se acordó contratar a dos personas y revisar los datos del departamento.",
+     "ar": "اتُّفق على توظيف شخصين ومراجعة بيانات القسم."
+    }
+   ]
+  }
+ ]
+}
