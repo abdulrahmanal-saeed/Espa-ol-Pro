@@ -8,7 +8,7 @@ a human has worked through this list.
 
 Scope at content 1.26.0: 140 lessons (`assets/content/v1/units/`), 148 grammar
 notes, 86 dialogues (`dialogues/`), 34 checkpoints and level tests
-(`assessments/`), 182 verbs (`verbs/`), 17 readings, 8 missions and 12
+(`assessments/`), 182 verbs (`verbs.json`), 17 readings, 8 missions and 12
 interview answers (`skills/`). None has been reviewed by a native teacher.
 Suggested order: Pre-A1 to B1 first (used first), then C1 and C2, where subtle
 register errors are likeliest, then B2.
