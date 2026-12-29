@@ -77,6 +77,8 @@ class Level {
     required this.isPreparatory,
     required this.units,
     this.requiresPass,
+    this.strictAccents = false,
+    this.spanishPrompts = false,
   });
 
   final String id;
@@ -91,6 +93,17 @@ class Level {
   /// lesson of this level opens (`requires_pass`, content ≥ 1.11.0). Null
   /// when the level only needs its lesson prerequisites.
   final String? requiresPass;
+
+  /// From this level on, a typed answer with a missing or wrong written
+  /// accent (á é í ó ú ü) is wrong, not a reminder (`strict_accents`,
+  /// content ≥ 1.12.0; owner decision after PHASE4-001). ñ and accents that
+  /// change the meaning are wrong at every level.
+  final bool strictAccents;
+
+  /// Authored activities of this level may give a Spanish instruction
+  /// (`prompt_es`), shown first with the Arabic one a tap away
+  /// (`spanish_prompts`, content ≥ 1.12.0).
+  final bool spanishPrompts;
 
   Iterable<Lesson> get lessons => units.expand((u) => u.lessons);
 }
@@ -490,11 +503,132 @@ class Verb {
     ),
   ];
 
+  /// Tenses that follow without exception from another tense, so they are
+  /// computed instead of being typed into the content (no room for a typo).
+  static final derivedTenses = <DerivedTense>[
+    DerivedTense(
+      labelAr: 'المستقبل · futuro simple',
+      uiKey: 'verb-future',
+      forms: (v) => v.future,
+    ),
+    DerivedTense(
+      labelAr: 'الالتزامي الماضي · imperfecto de subjuntivo',
+      uiKey: 'verb-imperfect-subjunctive',
+      forms: (v) => v.imperfectSubjunctive,
+    ),
+  ];
+
+  /// Futuro simple. It always shares the stem of the conditional, regular or
+  /// not (hablaría → hablaré, tendría → tendré). Empty without a conditional.
+  Map<String, String> get future {
+    final yo = conditional['yo'];
+    if (yo == null || !yo.endsWith('ía')) return const {};
+    final stem = yo.substring(0, yo.length - 2);
+    const endings = ['é', 'ás', 'á', 'emos', 'éis', 'án'];
+    return {for (var i = 0; i < 6; i++) persons[i]: '$stem${endings[i]}'};
+  }
+
+  /// Imperfecto de subjuntivo, -ra forms. Every verb builds it from the
+  /// ellos form of the past (tuvieron → tuviera). Empty without a past.
+  Map<String, String> get imperfectSubjunctive {
+    final ellos = preterite['ellos'];
+    if (ellos == null || !ellos.endsWith('ron')) return const {};
+    final stem = ellos.substring(0, ellos.length - 3);
+    const accents = {'a': 'á', 'e': 'é'};
+    final last = stem[stem.length - 1];
+    final stressed =
+        '${stem.substring(0, stem.length - 1)}${accents[last] ?? last}';
+    return {
+      'yo': '${stem}ra',
+      'tu': '${stem}ras',
+      'el': '${stem}ra',
+      'nosotros': '${stressed}ramos',
+      'vosotros': '${stem}rais',
+      'ellos': '${stem}ran',
+    };
+  }
+
+  /// Endings of verbs whose participle does not follow the rule. Compounds
+  /// share the ending (devolver → devuelto, proponer → propuesto).
+  static const _irregularParticiples = {
+    'abrir': 'abierto',
+    'cubrir': 'cubierto',
+    'decir': 'dicho',
+    'escribir': 'escrito',
+    'hacer': 'hecho',
+    'imprimir': 'impreso',
+    'morir': 'muerto',
+    'poner': 'puesto',
+    'romper': 'roto',
+    'satisfacer': 'satisfecho',
+    'solver': 'suelto',
+    'ver': 'visto',
+    'volver': 'vuelto',
+  };
+
+  /// Participio: hablado, comido, vivido; abierto, hecho, propuesto…
+  String get participle {
+    if (infinitive == 'ir') return 'ido';
+    if (infinitive == 'ser') return 'sido';
+    // Longest ending first; `ver` only for ver and prever, not for the many
+    // verbs that merely end in -ver (mover → movido).
+    final keys = _irregularParticiples.keys.toList()
+      ..sort((a, b) => b.length.compareTo(a.length));
+    for (final k in keys) {
+      if (k == 'ver' && infinitive != 'ver' && infinitive != 'prever') continue;
+      if (infinitive.endsWith(k)) {
+        return infinitive.substring(0, infinitive.length - k.length) +
+            _irregularParticiples[k]!;
+      }
+    }
+    final stem = infinitive.substring(0, infinitive.length - 2);
+    if (infinitive.endsWith('ar')) return '${stem}ado';
+    return '$stem${RegExp(r'[aeo]$').hasMatch(stem) ? 'í' : 'i'}do';
+  }
+
+  /// Gerundio: hablando, comiendo; siguiendo, prefiriendo, leyendo…
+  String get gerund {
+    const irregular = {
+      'ir': 'yendo',
+      'decir': 'diciendo',
+      'poder': 'pudiendo',
+      'venir': 'viniendo',
+    };
+    final known = irregular[infinitive];
+    if (known != null) return known;
+    final stem = infinitive.substring(0, infinitive.length - 2);
+    if (infinitive.endsWith('ar')) return '${stem}ando';
+    if (RegExp(r'[aeou]$').hasMatch(stem) && !stem.endsWith('gu')) {
+      return '${stem}yendo';
+    }
+    // -ir verbs keep the vowel change of the past: siguieron → siguiendo.
+    final ellos = preterite['ellos'] ?? '';
+    if (infinitive.endsWith('ir') && ellos.endsWith('ieron')) {
+      return '${ellos.substring(0, ellos.length - 5)}iendo';
+    }
+    return '${stem}iendo';
+  }
+
   /// Every written form of this verb, all tenses.
   Iterable<String> get allForms => [
     ...forms.values,
     for (final t in optionalTenses) ...t.forms(this).values,
+    for (final t in derivedTenses) ...t.forms(this).values,
+    participle,
+    gerund,
   ];
+}
+
+/// A tense computed from another one (see [Verb.derivedTenses]).
+class DerivedTense {
+  const DerivedTense({
+    required this.labelAr,
+    required this.uiKey,
+    required this.forms,
+  });
+  final String labelAr;
+  final String uiKey;
+  final Map<String, String> Function(Verb) forms;
 }
 
 /// One optional tense of the verb reference (see [Verb.optionalTenses]).
@@ -533,6 +667,9 @@ class ContentPack {
     this.dialogues = const [],
     this.assessments = const [],
     this.verbs = const [],
+    this.readings = const [],
+    this.missions = const [],
+    this.interview = const [],
   }) {
     for (final v in verbs) {
       _verbs[v.id] = v;
@@ -568,6 +705,12 @@ class ContentPack {
   final List<Dialogue> dialogues;
   final Map<String, Dialogue> _dialogues = {};
   Dialogue? dialogue(String id) => _dialogues[id];
+
+  final List<Reading> readings;
+  final List<Mission> missions;
+  final List<InterviewQuestion> interview;
+  Reading? reading(String id) => readings.where((r) => r.id == id).firstOrNull;
+  Mission? mission(String id) => missions.where((m) => m.id == id).firstOrNull;
 
   /// Verb conjugation reference, in authored order.
   final List<Verb> verbs;
@@ -683,12 +826,16 @@ class DialogueQuestion {
     this.turnId,
     this.choicesEs = true,
     this.explainAr = '',
+    this.promptEs,
   });
 
   final String id;
   final String type;
   final String skill;
   final String promptAr;
+
+  /// Optional Spanish instruction (levels with `spanish_prompts`).
+  final String? promptEs;
   final List<String> choices;
   final int answer;
   final String? turnId;
@@ -791,7 +938,11 @@ class AssessmentQuestion {
     this.accepted = const [],
     this.dialogueTurnId,
     this.explainAr = '',
+    this.promptEs,
   });
+
+  /// Optional Spanish instruction (levels with `spanish_prompts`).
+  final String? promptEs;
 
   final String id;
   final String type;
@@ -890,4 +1041,147 @@ class Assessment {
     }
     return null;
   }
+}
+
+// ---------------------------------------------------------------------------
+// Skills content: graded readings, work missions and the interview coach.
+// ---------------------------------------------------------------------------
+
+/// A sentence or paragraph with its Arabic.
+class BilingualText {
+  const BilingualText(this.es, this.ar);
+  final String es;
+  final String ar;
+}
+
+/// One question or task of a reading or a mission.
+class SkillStep {
+  const SkillStep({
+    required this.id,
+    required this.type,
+    this.promptAr = '',
+    this.textEs,
+    this.choices = const [],
+    this.answer = 0,
+    this.choicesEs = false,
+    this.explainAr = '',
+    this.accepted = const [],
+    this.templateEs,
+    this.words = const [],
+    this.extra = const [],
+    this.es = '',
+    this.ar = '',
+  });
+
+  final String id;
+
+  /// One of [types]. `speak` is self-judged and never measured.
+  final String type;
+  final String promptAr;
+
+  /// Spanish the learner reads before choosing (a message, a reply …).
+  final String? textEs;
+  final List<String> choices;
+  final int answer;
+  final bool choicesEs;
+  final String explainAr;
+
+  /// `write`: accepted answers, the model first.
+  final List<String> accepted;
+  final String? templateEs;
+
+  /// `order`: the sentence in order, plus words that do not belong.
+  final List<String> words;
+  final List<String> extra;
+
+  /// `speak`: the sentence and its meaning.
+  final String es;
+  final String ar;
+
+  static const types = {'choice', 'write', 'order', 'speak'};
+  bool get isMeasured => type != 'speak';
+}
+
+/// A graded reading or a multi-step work mission: both open after their
+/// lessons and end in [steps].
+sealed class SkillActivity {
+  const SkillActivity({
+    required this.id,
+    required this.levelId,
+    required this.unitId,
+    required this.lessonIds,
+    required this.titleEs,
+    required this.titleAr,
+    required this.steps,
+  });
+
+  final String id;
+  final String levelId;
+  final String unitId;
+  final List<String> lessonIds;
+  final String titleEs;
+  final String titleAr;
+  final List<SkillStep> steps;
+}
+
+class Reading extends SkillActivity {
+  const Reading({
+    required super.id,
+    required super.levelId,
+    required super.unitId,
+    required super.lessonIds,
+    required super.titleEs,
+    required super.titleAr,
+    required super.steps,
+    required this.introAr,
+    required this.paragraphs,
+    required this.glossary,
+  });
+  final String introAr;
+  final List<BilingualText> paragraphs;
+
+  /// Words the lessons have not taught.
+  final List<BilingualText> glossary;
+
+  int get wordCount => paragraphs.fold(
+    0,
+    (n, p) => n + p.es.split(RegExp(r'\s+')).where((w) => w.isNotEmpty).length,
+  );
+}
+
+class Mission extends SkillActivity {
+  const Mission({
+    required super.id,
+    required super.levelId,
+    required super.unitId,
+    required super.lessonIds,
+    required super.titleEs,
+    required super.titleAr,
+    required super.steps,
+    required this.scenarioAr,
+    required this.goalsAr,
+  });
+  final String scenarioAr;
+  final List<String> goalsAr;
+}
+
+class InterviewQuestion {
+  const InterviewQuestion({
+    required this.id,
+    required this.levelId,
+    required this.es,
+    required this.ar,
+    required this.tipsAr,
+    required this.frames,
+    required this.model,
+  });
+  final String id;
+  final String levelId;
+  final String es;
+  final String ar;
+  final List<String> tipsAr;
+
+  /// Sentence starters.
+  final List<BilingualText> frames;
+  final BilingualText model;
 }

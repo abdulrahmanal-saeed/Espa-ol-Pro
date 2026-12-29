@@ -14,8 +14,10 @@ import 'package:espanol_pro/core/settings.dart';
 import 'package:espanol_pro/core/srs/review_repository.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:fsrs/fsrs.dart' as fsrs;
+import 'package:http/testing.dart';
 import 'package:material_ui/material_ui.dart';
 
+import '../test/fake_ai.dart';
 import '../test/support.dart';
 import '../test/widget_support.dart';
 
@@ -256,6 +258,105 @@ void main() {
         );
     await app.pump(tester, location: '/assessment/lvl_a2/result/$passed');
     await shot(tester, '25_b1_opened_result');
+
+    // B1-U2 lesson 68: the long reading text with a Spanish-first prompt.
+    for (final l in pack.orderedLessons.where((l) => l.levelId == 'b1')) {
+      if (l.id == 'b1_u2_l6') break;
+      await gateRepo.completeLesson(
+        l,
+        score: 1,
+        seconds: 60,
+        contentVersion: pack.version,
+      );
+    }
+    final l6 = pack.lesson('b1_u2_l6')!;
+    final l6Steps = ExerciseBuilder(pack).buildLesson(l6);
+    await app.pump(tester, location: '/lesson/${l6.id}');
+    await tester.tapKey('start-lesson');
+    var k = 0;
+    while (!(l6Steps[k] is ChoiceExercise &&
+        (l6Steps[k] as ChoiceExercise).promptEs != null)) {
+      await tester.answer(l6Steps[k++]);
+    }
+    await shot(tester, '26_b1_spanish_prompt_reading');
+    await app.dispose(tester);
+  });
+
+  testWidgets('skills, recording and tutor', (tester) async {
+    const ai = AppSettings(aiEnabled: true);
+    final app = TestApp(
+      pack,
+      httpClient: MockClient(
+        (_) async => jsonResponse(
+          openAiReply(
+            tutorJson(
+              es: '¡Mucho gusto, Omar! ¿En qué empresa trabaja?',
+              ar: 'تشرّفت بك يا عمر! في أي شركة تعمل؟',
+              corrections: [
+                {
+                  'wrong': 'Yo es Omar',
+                  'right': 'Yo soy Omar',
+                  'why_ar': 'مع yo نستعمل soy، أما es فمع él / ella / usted.',
+                  'category': 'grammar',
+                },
+              ],
+            ),
+          ),
+        ),
+      ),
+    );
+    final repo = ProgressRepository(
+      app.db,
+      ReviewRepository(app.db, clock: app.clock.call, enableFuzzing: false),
+      clock: app.clock.call,
+    );
+    for (final l in pack.orderedLessons) {
+      await repo.completeLesson(
+        l,
+        score: 1,
+        seconds: 60,
+        contentVersion: pack.version,
+      );
+    }
+    await app.pump(tester, location: '/practice');
+    await tester.scrollUntilVisible(
+      find.byKey(const ValueKey('practice-tutor')),
+      200,
+    );
+    await tester.pumpAndSettle();
+    await shot(tester, '27_practice_skills');
+    await app.pump(tester, location: '/reading');
+    await shot(tester, '28_reading_library');
+    await tester.tapKey('skill-${pack.readings.first.id}');
+    await shot(tester, '29_reading');
+    await app.pump(tester, location: '/missions');
+    await tester.tapKey('skill-${pack.missions.first.id}');
+    await shot(tester, '30_mission');
+    await tester.tapKey('mission-start');
+    await shot(tester, '31_mission_step');
+    await app.pump(tester, location: '/interview');
+    await shot(tester, '32_interview');
+    await tester.tapKey('interview-start');
+    await tester.tapKey('voice-record');
+    await tester.tapKey('voice-stop');
+    await tester.tapKey('interview-show-model');
+    await tester.scrollUntilVisible(
+      find.byKey(const ValueKey('interview-model')),
+      200,
+      scrollable: find.byType(Scrollable).first,
+    );
+    await tester.pumpAndSettle();
+    await shot(tester, '33_interview_answer');
+    await app.pump(tester, location: '/tutor/settings', settings: ai);
+    await shot(tester, '34_tutor_settings');
+    app.secrets.keys['openai'] = 'test-key-not-real-123456';
+    await app.pump(tester, location: '/tutor', settings: ai);
+    await tester.enterText(
+      find.byKey(const ValueKey('tutor-input')),
+      'Yo es Omar',
+    );
+    await tester.tapKey('tutor-send');
+    await shot(tester, '35_tutor_chat');
     await app.dispose(tester);
   });
 }

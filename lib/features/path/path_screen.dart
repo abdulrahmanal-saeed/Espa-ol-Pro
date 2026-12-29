@@ -28,14 +28,21 @@ class PathScreen extends ConsumerWidget {
             progress,
             gates: gates,
           );
-          // With nothing left to do, open the furthest level with lessons:
-          // that is where its level assessment waits.
+          // With no lesson to open, show the level that waits: the first one
+          // still unfinished (its gate card says what opens it), or the
+          // furthest level once everything is done.
+          final withLessons = [
+            for (final l in pack.levels)
+              if (l.lessons.isNotEmpty) l,
+          ];
           final focus =
               next?.levelId ??
-              pack.levels
-                  .lastWhere(
-                    (l) => l.lessons.isNotEmpty,
-                    orElse: () => pack.levels.first,
+              withLessons
+                  .firstWhere(
+                    (l) => !levelCompleted(pack, l.id, progress),
+                    orElse: () => withLessons.isEmpty
+                        ? pack.levels.first
+                        : withLessons.last,
                   )
                   .id;
           // A finished level stays open until its level assessment has been

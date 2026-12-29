@@ -1,0 +1,2098 @@
+{
+ "grammar": [
+  {
+   "id": "g_c1_sounds",
+   "title_ar": "لماذا لا أفهم وأنا أعرف الكلمات؟",
+   "body_ar": "الدمج: ¿Cómo está usted? ← «comostausted»\nseseo: في أمريكا اللاتينية وجنوب إسبانيا c/z تُنطق s: gracias ← «grasias»\nحذف d بين حرفين: cansado ← «cansao» (كلام)\nنفَس s في آخر المقطع (الأندلس، الكاريبي): las casas ← «lah casah»\npara ← «pa» في الكلام العامي\n\nلا تقلّد كل ذلك؛ يكفي أن تتعرّف عليه.\nملاحظة: صوت هاتفك إسباني قياسي ولا يعرض هذه اللهجات؛ استمع إلى متحدثين حقيقيين للتدرّب عليها.",
+   "examples": [
+    {
+     "es": "Para mí, es más de lo mismo.",
+     "ar": "بالنسبة لي، هو المزيد من الشيء نفسه."
+    },
+    {
+     "es": "No me ha dado tiempo.",
+     "ar": "لم يسعفني الوقت."
+    }
+   ]
+  },
+  {
+   "id": "g_c1_variants",
+   "title_ar": "فروق شائعة",
+   "body_ar": "إسبانيا ← أمريكا اللاتينية:\nordenador ← computadora · móvil ← celular\ncoche ← carro/auto · zumo ← jugo\nconducir ← manejar · coger ← tomar/agarrar\n\nلا تستعمل coger في المكسيك والأرجنتين: لها معنى فاحش. قل tomar.\n\nvosotros في إسبانيا فقط؛ في أمريكا ustedes للجميع: ¿Ustedes vienen? (= ¿Vosotros venís?)\n\nفي أمريكا يُفضَّل indefinido: Hoy llegué tarde. (= Hoy he llegado tarde)",
+   "examples": [
+    {
+     "es": "¿Vosotros venís mañana?",
+     "ar": "هل ستأتون غداً؟ (إسبانيا)"
+    },
+    {
+     "es": "¿Ustedes vienen mañana?",
+     "ar": "هل ستأتون غداً؟ (أمريكا)"
+    }
+   ]
+  },
+  {
+   "id": "g_c1_voseo",
+   "title_ar": "vos = tú",
+   "body_ar": "الأرجنتين وأوروغواي وأجزاء من أمريكا الوسطى:\ntú hablas ← vos hablás · tú tienes ← vos tenés\ntú quieres ← vos querés · tú vives ← vos vivís\ntú eres ← vos sos · contigo ← con vos\nالأمر: habla ← hablá · ven ← vení\n\nالقاعدة: من vosotros احذف i: habláis ← hablás، tenéis ← tenés.\nلا يتغيّر الجذر: querés لا quierés.\n\nvos غير رسمي مثل tú؛ والرسمي usted كما هو.",
+   "examples": [
+    {
+     "es": "¿Vos tenés tiempo?",
+     "ar": "هل لديك وقت؟"
+    },
+    {
+     "es": "¿De dónde sos?",
+     "ar": "من أين أنت؟"
+    }
+   ]
+  },
+  {
+   "id": "g_c1_fillers",
+   "title_ar": "أدوات الحديث ووظائفها",
+   "body_ar": "pues: بداية ردّ أو تردّد: Pues… no sé.\na ver: «لنرَ» / لفت انتباه: A ver, ¿qué pasa?\no sea: إعادة صياغة: O sea, que no vienes.\nbueno: تنازل أو انتقال: Bueno, vale.\nes que: تبرير: Es que tengo trabajo.\n¿no? / ¿verdad?: طلب تأكيد\nvenga: تشجيع أو ختام مكالمة (إسبانيا)\n\nلا تُترجم حرفياً، ولا تُكتب في نص رسمي.",
+   "examples": [
+    {
+     "es": "Pues mira, no lo sé.",
+     "ar": "والله لا أعرف."
+    },
+    {
+     "es": "O sea, que no vienes.",
+     "ar": "يعني أنك لن تأتي."
+    }
+   ]
+  },
+  {
+   "id": "g_c1_idioms",
+   "title_ar": "تعابير العمل المجازية",
+   "body_ar": "ir al grano: يدخل في الموضوع مباشرة\ndar largas: يماطل\nestar hasta arriba (de trabajo): غارق في العمل\nechar una mano: يساعد\ntirar la toalla: يستسلم\nponerse las pilas: يشدّ الهمّة\nestar en la misma página: ترجمة عن الإنجليزية؛ الأصح: estar de acuerdo\n\nكلها غير رسمية: مناسبة بين الزملاء لا في عقد أو رسالة أولى.",
+   "examples": [
+    {
+     "es": "Vamos al grano: ¿cuánto cuesta?",
+     "ar": "لندخل في الموضوع: كم يكلف؟"
+    },
+    {
+     "es": "Nos están dando largas.",
+     "ar": "إنهم يماطلوننا."
+    }
+   ]
+  },
+  {
+   "id": "g_c1_multi",
+   "title_ar": "استماع متعدد الأطراف",
+   "body_ar": "١. حدّد عدد الأصوات وأدوارهم في أول دقيقة.\n٢. دوّن اسماً وفكرة، لا جملاً.\n٣. انتبه لإشارات الانتقال: como decía Lucía…, volviendo a lo de Pablo…\n٤. لخّص للتأكد: Entonces, si no me equivoco, …\n\nlo de + اسم = موضوع… : lo del contrato (موضوع العقد)",
+   "examples": [
+    {
+     "es": "¿Cómo va lo del contrato?",
+     "ar": "كيف يسير موضوع العقد؟"
+    },
+    {
+     "es": "Como decía Ana, falta poco.",
+     "ar": "كما كانت آنا تقول، بقي القليل."
+    }
+   ]
+  }
+ ],
+ "lessons": [
+  {
+   "id": "c1_u3_l1",
+   "title_ar": "كيف يُنطق فعلاً؟",
+   "title_es": "Cómo suena de verdad",
+   "objectives_ar": [
+    "معرفة ظواهر النطق: seseo وحذف s وd",
+    "فهم الدمج بين الكلمات",
+    "استراتيجيات حين تفوتك كلمة"
+   ],
+   "prerequisites": [
+    "c1_u2_l6"
+   ],
+   "minutes": 26,
+   "work_relevance_ar": "المشكلة غالباً في النطق لا في معرفة الكلمات.",
+   "source": "original-v1",
+   "grammar": [
+    "g_c1_sounds"
+   ],
+   "items": [
+    {
+     "id": "el_acento",
+     "es": "el acento",
+     "ar": "اللكنة / النبرة",
+     "en": "accent",
+     "pos": "اسم",
+     "examples": [
+      {
+       "es": "Tiene acento mexicano.",
+       "ar": "لديه لكنة مكسيكية."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "no_me_ha_dado_tiempo",
+     "es": "no me ha dado tiempo",
+     "ar": "لم يسعفني الوقت",
+     "en": "I didn't have time",
+     "pos": "تعبير",
+     "examples": [
+      {
+       "es": "Quería llamarte, pero no me ha dado tiempo.",
+       "ar": "كنت أريد الاتصال بك لكن لم يسعفني الوقت."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "me_he_perdido",
+     "es": "me he perdido",
+     "ar": "فاتني (الكلام) / تهت",
+     "en": "I got lost, I missed it",
+     "pos": "تعبير",
+     "examples": [
+      {
+       "es": "Perdona, me he perdido. ¿Qué has dicho?",
+       "ar": "عفواً، فاتني الكلام. ماذا قلت؟"
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "pillar",
+     "es": "pillar",
+     "ar": "يلتقط / يفهم (عامية)",
+     "en": "to catch, get",
+     "pos": "فعل",
+     "examples": [
+      {
+       "es": "No he pillado el nombre.",
+       "ar": "لم ألتقط الاسم."
+      }
+     ],
+     "note_ar": "عامية في إسبانيا؛ في رسمي: entender.",
+     "work": true
+    },
+    {
+     "id": "pronunciar",
+     "es": "pronunciar",
+     "ar": "ينطق",
+     "en": "to pronounce",
+     "pos": "فعل",
+     "examples": [
+      {
+       "es": "¿Cómo se pronuncia esta palabra?",
+       "ar": "كيف تُنطق هذه الكلمة؟"
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "mas_despacio",
+     "es": "más despacio",
+     "ar": "أبطأ",
+     "en": "more slowly",
+     "pos": "تعبير",
+     "examples": [
+      {
+       "es": "¿Puede hablar más despacio?",
+       "ar": "هل يمكنك التحدث أبطأ؟"
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "deducir_por_el_contexto",
+     "es": "deducir por el contexto",
+     "ar": "يستنتج من السياق",
+     "en": "to work out from context",
+     "pos": "تعبير",
+     "examples": [
+      {
+       "es": "Si no conozco una palabra, la deduzco por el contexto.",
+       "ar": "إن لم أعرف كلمة أستنتجها من السياق."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "la_palabra",
+     "es": "la palabra",
+     "ar": "الكلمة",
+     "en": "word",
+     "pos": "اسم",
+     "examples": [
+      {
+       "es": "No entendí la última palabra.",
+       "ar": "لم أفهم الكلمة الأخيرة."
+      },
+      {
+       "es": "Hablamos la misma lengua, pero decimos palabras diferentes.",
+       "ar": "نتحدث اللغة نفسها لكننا نقول كلمات مختلفة."
+      }
+     ],
+     "work": true
+    }
+   ],
+   "activities": [
+    {
+     "type": "teach",
+     "item": "el_acento"
+    },
+    {
+     "type": "teach",
+     "item": "no_me_ha_dado_tiempo"
+    },
+    {
+     "type": "mcq_meaning",
+     "item": "el_acento"
+    },
+    {
+     "type": "listen_choose",
+     "item": "no_me_ha_dado_tiempo"
+    },
+    {
+     "type": "note",
+     "title_ar": "حين تفوتك كلمة",
+     "body_ar": "١. لا تتوقف؛ أكمل الاستماع.\n٢. استنتج من السياق.\n٣. اسأل بدقة: ¿Qué ha dicho después de «precio»?",
+     "examples": [
+      {
+       "es": "No he pillado la última frase.",
+       "ar": "لم ألتقط الجملة الأخيرة."
+      },
+      {
+       "es": "¿Has dicho «sesenta» o «setenta»?",
+       "ar": "هل قلت «ستين» أم «سبعين»؟"
+      }
+     ]
+    },
+    {
+     "type": "teach",
+     "item": "me_he_perdido"
+    },
+    {
+     "type": "teach",
+     "item": "pillar"
+    },
+    {
+     "type": "teach",
+     "item": "pronunciar"
+    },
+    {
+     "type": "mcq_reverse",
+     "item": "me_he_perdido"
+    },
+    {
+     "type": "listen_pick_es",
+     "item": "pillar"
+    },
+    {
+     "type": "mcq_meaning",
+     "item": "pronunciar"
+    },
+    {
+     "type": "teach",
+     "item": "mas_despacio"
+    },
+    {
+     "type": "teach",
+     "item": "deducir_por_el_contexto"
+    },
+    {
+     "type": "teach",
+     "item": "la_palabra"
+    },
+    {
+     "type": "mcq_meaning",
+     "item": "la_palabra"
+    },
+    {
+     "type": "listen_choose",
+     "item": "mas_despacio"
+    },
+    {
+     "type": "mcq_reverse",
+     "item": "deducir_por_el_contexto"
+    },
+    {
+     "type": "listen_pick_es",
+     "item": "me_he_perdido"
+    },
+    {
+     "type": "choice",
+     "prompt_ar": "اختر الصيغة الصحيحة:",
+     "choices": [
+      "dado",
+      "hecho",
+      "tenido"
+     ],
+     "answer": 0,
+     "skill": "grammar",
+     "choices_es": true,
+     "stimulus_es": "No me ha ___ tiempo de leerlo.",
+     "explain_ar": "التعبير الثابت: no me ha dado tiempo."
+    },
+    {
+     "type": "fill",
+     "es": "¿Cómo se ___ esta palabra?",
+     "answer": "pronuncia",
+     "ar": "كيف تُنطق هذه الكلمة؟",
+     "options": [
+      "pronuncia",
+      "pronuncian",
+      "pronunciar"
+     ],
+     "explain_ar": "se + مفرد: esta palabra ← pronuncia."
+    },
+    {
+     "type": "fill",
+     "es": "Si no la conozco, la ___ por el contexto.",
+     "answer": "deduzco",
+     "ar": "إن لم أعرفها أستنتجها من السياق.",
+     "options": [
+      "deduzco",
+      "deduco",
+      "deduce"
+     ],
+     "explain_ar": "deducir مثل reducir: yo deduzco."
+    },
+    {
+     "type": "match",
+     "items": [
+      "no_me_ha_dado_tiempo",
+      "pillar",
+      "pronunciar",
+      "deducir_por_el_contexto"
+     ]
+    },
+    {
+     "type": "type_es",
+     "item": "pronunciar"
+    },
+    {
+     "type": "type_es",
+     "item": "la_palabra"
+    },
+    {
+     "type": "order",
+     "es": "Quería llamarte, pero no me ha dado tiempo.",
+     "ar": "كنت أريد الاتصال بك لكن لم يسعفني الوقت."
+    },
+    {
+     "type": "dictation",
+     "es": "Perdona, me he perdido. ¿Puedes hablar más despacio?",
+     "ar": "عفواً، فاتني الكلام. هل يمكنك التحدث أبطأ؟"
+    },
+    {
+     "type": "choice",
+     "prompt_ar": "ما نصيحة النص؟",
+     "choices": [
+      "تابع الاستماع واستنتج من السياق",
+      "اطلب الكتابة دائماً",
+      "توقّف عند كل كلمة"
+     ],
+     "answer": 0,
+     "skill": "reading",
+     "choices_es": false,
+     "prompt_es": "¿Qué consejo da el texto?",
+     "stimulus_es": "«Cuando escuches a un nativo, no intentes entender cada palabra. Muchas veces une los sonidos o no pronuncia la última letra. Sigue escuchando y deduce por el contexto.»"
+    },
+    {
+     "type": "choice",
+     "prompt_ar": "استمع: ما الذي لم يفهمه؟",
+     "choices": [
+      "اسم الشارع",
+      "السعر",
+      "كل الكلام"
+     ],
+     "answer": 0,
+     "skill": "listening",
+     "choices_es": false,
+     "prompt_es": "¿Qué no entendió?",
+     "audio_es": "He entendido casi todo, pero no he pillado el nombre de la calle."
+    },
+    {
+     "type": "respond",
+     "prompt_ar": "اطلب بأدب (usted): «هل يمكنك التحدث أبطأ؟»",
+     "accepted": [
+      "¿Puede hablar más despacio?",
+      "¿Podría hablar más despacio?",
+      "¿Puede hablar más despacio, por favor?",
+      "¿Podría hablar más despacio, por favor?"
+     ],
+     "audio_es": "¿Puede hablar más despacio?"
+    },
+    {
+     "type": "speak",
+     "es": "Perdone, no he pillado la última palabra.",
+     "ar": "عفواً، لم ألتقط الكلمة الأخيرة."
+    }
+   ]
+  },
+  {
+   "id": "c1_u3_l2",
+   "title_ar": "كلمة هنا وكلمة هناك",
+   "title_es": "España y América",
+   "objectives_ar": [
+    "مفردات مختلفة للشيء نفسه",
+    "ustedes وvosotros",
+    "اختيار كلمة محايدة"
+   ],
+   "prerequisites": [
+    "c1_u3_l1"
+   ],
+   "minutes": 26,
+   "work_relevance_ar": "عميلك من المكسيك يقول computadora وعميلك من مدريد ordenador.",
+   "source": "original-v1",
+   "grammar": [
+    "g_c1_variants"
+   ],
+   "items": [
+    {
+     "id": "la_computadora",
+     "es": "la computadora",
+     "ar": "الحاسوب (أمريكا اللاتينية)",
+     "en": "computer (Latin America)",
+     "pos": "اسم",
+     "examples": [
+      {
+       "es": "Mi computadora es nueva.",
+       "ar": "حاسوبي جديد."
+      }
+     ],
+     "note_ar": "في إسبانيا: el ordenador.",
+     "work": true
+    },
+    {
+     "id": "el_celular",
+     "es": "el celular",
+     "ar": "الهاتف المحمول (أمريكا اللاتينية)",
+     "en": "mobile phone (Latin America)",
+     "pos": "اسم",
+     "examples": [
+      {
+       "es": "Te llamo al celular.",
+       "ar": "أتصل بك على المحمول."
+      }
+     ],
+     "note_ar": "في إسبانيا: el móvil.",
+     "work": true
+    },
+    {
+     "id": "el_coche",
+     "es": "el coche",
+     "ar": "السيارة (إسبانيا)",
+     "en": "car (Spain)",
+     "pos": "اسم",
+     "examples": [
+      {
+       "es": "Voy en coche.",
+       "ar": "أذهب بالسيارة."
+      },
+      {
+       "es": "En México dicen «carro».",
+       "ar": "في المكسيك يقولون «carro»."
+      }
+     ],
+     "note_ar": "carro أو auto في أمريكا.",
+     "work": true
+    },
+    {
+     "id": "manejar",
+     "es": "manejar",
+     "ar": "يقود (أمريكا) / يتعامل مع",
+     "en": "to drive (Latin America); to handle",
+     "pos": "فعل",
+     "examples": [
+      {
+       "es": "En México manejan; en España conducen.",
+       "ar": "في المكسيك يقولون manejar وفي إسبانيا conducir."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "vosotros",
+     "es": "vosotros",
+     "ar": "أنتم (إسبانيا)",
+     "en": "you (plural, Spain)",
+     "pos": "ضمير",
+     "examples": [
+      {
+       "es": "¿Vosotros trabajáis aquí?",
+       "ar": "هل تعملون هنا؟"
+      }
+     ],
+     "note_ar": "غير مستعمل في أمريكا؛ هناك ustedes.",
+     "work": true
+    },
+    {
+     "id": "el_jugo",
+     "es": "el jugo",
+     "ar": "العصير (أمريكا)",
+     "en": "juice (Latin America)",
+     "pos": "اسم",
+     "examples": [
+      {
+       "es": "Quiero un jugo de naranja.",
+       "ar": "أريد عصير برتقال."
+      }
+     ],
+     "note_ar": "في إسبانيا: el zumo.",
+     "work": true
+    },
+    {
+     "id": "depende_del_pais",
+     "es": "depende del país",
+     "ar": "يعتمد على البلد",
+     "en": "it depends on the country",
+     "pos": "تعبير",
+     "examples": [
+      {
+       "es": "La palabra depende del país.",
+       "ar": "الكلمة تعتمد على البلد."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "significar",
+     "es": "significar",
+     "ar": "يعني",
+     "en": "to mean",
+     "pos": "فعل",
+     "examples": [
+      {
+       "es": "La misma palabra significa otra cosa allí.",
+       "ar": "الكلمة نفسها تعني شيئاً آخر هناك."
+      }
+     ],
+     "work": true
+    }
+   ],
+   "activities": [
+    {
+     "type": "teach",
+     "item": "la_computadora"
+    },
+    {
+     "type": "teach",
+     "item": "el_celular"
+    },
+    {
+     "type": "mcq_meaning",
+     "item": "la_computadora"
+    },
+    {
+     "type": "listen_choose",
+     "item": "el_celular"
+    },
+    {
+     "type": "note",
+     "title_ar": "اختر المحايد",
+     "body_ar": "مع جمهور مختلط استعمل المفهوم للجميع:\nusted / ustedes · tomar بدل coger · el teléfono",
+     "examples": [
+      {
+       "es": "¿Tomamos un taxi?",
+       "ar": "هل نأخذ سيارة أجرة؟ (مفهوم للجميع)"
+      }
+     ]
+    },
+    {
+     "type": "teach",
+     "item": "el_coche"
+    },
+    {
+     "type": "teach",
+     "item": "manejar"
+    },
+    {
+     "type": "teach",
+     "item": "vosotros"
+    },
+    {
+     "type": "mcq_reverse",
+     "item": "el_coche"
+    },
+    {
+     "type": "listen_pick_es",
+     "item": "manejar"
+    },
+    {
+     "type": "mcq_meaning",
+     "item": "vosotros"
+    },
+    {
+     "type": "teach",
+     "item": "el_jugo"
+    },
+    {
+     "type": "teach",
+     "item": "depende_del_pais"
+    },
+    {
+     "type": "teach",
+     "item": "significar"
+    },
+    {
+     "type": "mcq_meaning",
+     "item": "significar"
+    },
+    {
+     "type": "listen_choose",
+     "item": "el_jugo"
+    },
+    {
+     "type": "mcq_reverse",
+     "item": "depende_del_pais"
+    },
+    {
+     "type": "listen_pick_es",
+     "item": "el_coche"
+    },
+    {
+     "type": "choice",
+     "prompt_ar": "اختر الصيغة الصحيحة:",
+     "choices": [
+      "vienen",
+      "venís",
+      "vienes"
+     ],
+     "answer": 0,
+     "skill": "grammar",
+     "choices_es": true,
+     "stimulus_es": "¿Ustedes ___ mañana?",
+     "explain_ar": "ustedes ← vienen. وvenís مع vosotros."
+    },
+    {
+     "type": "fill",
+     "es": "En España, vosotros ___ aquí.",
+     "answer": "trabajáis",
+     "ar": "في إسبانيا: أنتم تعملون هنا.",
+     "options": [
+      "trabajáis",
+      "trabajan",
+      "trabajamos"
+     ],
+     "explain_ar": "vosotros ← -áis."
+    },
+    {
+     "type": "fill",
+     "es": "La misma palabra ___ otra cosa en México.",
+     "answer": "significa",
+     "ar": "الكلمة نفسها تعني شيئاً آخر في المكسيك.",
+     "options": [
+      "significa",
+      "significan",
+      "significar"
+     ],
+     "explain_ar": "la palabra مفرد ← significa."
+    },
+    {
+     "type": "match",
+     "items": [
+      "el_celular",
+      "manejar",
+      "vosotros",
+      "depende_del_pais"
+     ]
+    },
+    {
+     "type": "type_es",
+     "item": "el_jugo"
+    },
+    {
+     "type": "type_es",
+     "item": "significar"
+    },
+    {
+     "type": "order",
+     "es": "En España dicen ordenador y en México, computadora.",
+     "ar": "في إسبانيا يقولون ordenador وفي المكسيك computadora."
+    },
+    {
+     "type": "dictation",
+     "es": "¿Vosotros trabajáis aquí o estáis de visita?",
+     "ar": "هل تعملون هنا أم أنتم في زيارة؟"
+    },
+    {
+     "type": "choice",
+     "prompt_ar": "من أين الكاتب على الأرجح؟",
+     "choices": [
+      "من أمريكا اللاتينية",
+      "من إسبانيا",
+      "لا يمكن معرفة شيء"
+     ],
+     "answer": 0,
+     "skill": "reading",
+     "choices_es": false,
+     "prompt_es": "¿De dónde es probablemente la persona que escribe?",
+     "stimulus_es": "«¡Hola! ¿Ustedes ya llegaron? Yo voy manejando y dejé la computadora en la oficina. Mándenme un mensaje al celular.»"
+    },
+    {
+     "type": "choice",
+     "prompt_ar": "استمع: ماذا يريد أن يشرب؟",
+     "choices": [
+      "عصير برتقال",
+      "ماء",
+      "قهوة"
+     ],
+     "answer": 0,
+     "skill": "listening",
+     "choices_es": false,
+     "prompt_es": "¿Qué quiere tomar?",
+     "audio_es": "Para mí, un jugo de naranja, por favor."
+    },
+    {
+     "type": "respond",
+     "prompt_ar": "اكتب: «الكلمة تعتمد على البلد».",
+     "accepted": [
+      "La palabra depende del país.",
+      "Esa palabra depende del país."
+     ],
+     "audio_es": "La palabra depende del país."
+    },
+    {
+     "type": "speak",
+     "es": "En México dicen celular y en España, móvil.",
+     "ar": "في المكسيك يقولون celular وفي إسبانيا móvil."
+    }
+   ]
+  },
+  {
+   "id": "c1_u3_l3",
+   "title_ar": "¿Vos qué querés?",
+   "title_es": "El voseo",
+   "objectives_ar": [
+    "فهم vos في الأرجنتين وأوروغواي",
+    "ربط vos بصيغ tú",
+    "كلمات شائعة هناك"
+   ],
+   "prerequisites": [
+    "c1_u3_l2"
+   ],
+   "minutes": 26,
+   "work_relevance_ar": "يكفي أن تفهم vos، وتردّ بـ tú أو usted.",
+   "source": "original-v1",
+   "grammar": [
+    "g_c1_voseo"
+   ],
+   "items": [
+    {
+     "id": "vos",
+     "es": "vos",
+     "ar": "أنت (الأرجنتين)",
+     "en": "you (Argentina, informal)",
+     "pos": "ضمير",
+     "examples": [
+      {
+       "es": "¿Y vos qué pensás?",
+       "ar": "وأنت ما رأيك؟"
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "vos_sos",
+     "es": "vos sos",
+     "ar": "أنتَ (تكون)",
+     "en": "you are (voseo)",
+     "pos": "تعبير",
+     "examples": [
+      {
+       "es": "Vos sos el nuevo, ¿no?",
+       "ar": "أنت الجديد، أليس كذلك؟"
+      }
+     ],
+     "note_ar": "في غيرها: tú eres.",
+     "work": true
+    },
+    {
+     "id": "vos_tenes",
+     "es": "vos tenés",
+     "ar": "لديك (vos)",
+     "en": "you have (voseo)",
+     "pos": "تعبير",
+     "examples": [
+      {
+       "es": "¿Tenés un minuto?",
+       "ar": "هل لديك دقيقة؟"
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "queres",
+     "es": "querés",
+     "ar": "تريد (vos)",
+     "en": "you want (voseo)",
+     "pos": "فعل",
+     "examples": [
+      {
+       "es": "¿Querés un café?",
+       "ar": "هل تريد قهوة؟"
+      }
+     ],
+     "note_ar": "في غيرها: quieres.",
+     "work": true
+    },
+    {
+     "id": "che",
+     "es": "che",
+     "ar": "يا (نداء أرجنتيني)",
+     "en": "hey (Argentina)",
+     "pos": "تعبير",
+     "examples": [
+      {
+       "es": "Che, ¿venís mañana?",
+       "ar": "يا صاحبي، هل ستأتي غداً؟"
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "aca",
+     "es": "acá",
+     "ar": "هنا (أمريكا)",
+     "en": "here (Latin America)",
+     "pos": "ظرف",
+     "examples": [
+      {
+       "es": "Vení acá.",
+       "ar": "تعال إلى هنا."
+      }
+     ],
+     "note_ar": "في إسبانيا: aquí.",
+     "work": true
+    },
+    {
+     "id": "la_plata",
+     "es": "la plata",
+     "ar": "المال (عامية، أمريكا) / الفضة",
+     "en": "money (colloquial); silver",
+     "pos": "اسم",
+     "examples": [
+      {
+       "es": "No tengo plata.",
+       "ar": "ليس معي مال."
+      },
+      {
+       "es": "La plata es más barata que el oro.",
+       "ar": "الفضة أرخص من الذهب."
+      }
+     ],
+     "note_ar": "المحايد: el dinero.",
+     "work": true
+    },
+    {
+     "id": "mudarse",
+     "es": "mudarse",
+     "ar": "ينتقل إلى سكن آخر",
+     "en": "to move house",
+     "pos": "فعل",
+     "examples": [
+      {
+       "es": "Se mudó a Buenos Aires.",
+       "ar": "انتقل للسكن في بوينس آيرس."
+      }
+     ],
+     "work": true
+    }
+   ],
+   "activities": [
+    {
+     "type": "teach",
+     "item": "vos"
+    },
+    {
+     "type": "teach",
+     "item": "vos_sos"
+    },
+    {
+     "type": "mcq_meaning",
+     "item": "vos"
+    },
+    {
+     "type": "listen_choose",
+     "item": "vos_sos"
+    },
+    {
+     "type": "note",
+     "title_ar": "افهم vos وردّ بشكل طبيعي",
+     "body_ar": "— ¿Vos trabajás acá?\n— Sí, trabajo aquí desde enero.\nلا أحد يتوقع منك أن تستعمل vos.",
+     "examples": [
+      {
+       "es": "¿Qué hacés?",
+       "ar": "ماذا تفعل؟"
+      },
+      {
+       "es": "¿Podés venir el lunes?",
+       "ar": "هل يمكنك المجيء الاثنين؟"
+      }
+     ]
+    },
+    {
+     "type": "teach",
+     "item": "vos_tenes"
+    },
+    {
+     "type": "teach",
+     "item": "queres"
+    },
+    {
+     "type": "teach",
+     "item": "che"
+    },
+    {
+     "type": "mcq_reverse",
+     "item": "vos_tenes"
+    },
+    {
+     "type": "listen_pick_es",
+     "item": "queres"
+    },
+    {
+     "type": "mcq_meaning",
+     "item": "che"
+    },
+    {
+     "type": "teach",
+     "item": "aca"
+    },
+    {
+     "type": "teach",
+     "item": "la_plata"
+    },
+    {
+     "type": "teach",
+     "item": "mudarse"
+    },
+    {
+     "type": "mcq_meaning",
+     "item": "mudarse"
+    },
+    {
+     "type": "listen_choose",
+     "item": "aca"
+    },
+    {
+     "type": "mcq_reverse",
+     "item": "la_plata"
+    },
+    {
+     "type": "listen_pick_es",
+     "item": "vos_tenes"
+    },
+    {
+     "type": "choice",
+     "prompt_ar": "اختر الصيغة الصحيحة:",
+     "choices": [
+      "tienes",
+      "tiene",
+      "tenéis"
+     ],
+     "answer": 0,
+     "skill": "grammar",
+     "choices_es": true,
+     "stimulus_es": "«¿Vos tenés tiempo?» = ¿Tú ___ tiempo?",
+     "explain_ar": "vos tenés = tú tienes."
+    },
+    {
+     "type": "fill",
+     "es": "En Argentina dicen: ¿De dónde ___ vos?",
+     "answer": "sos",
+     "ar": "في الأرجنتين يقولون: من أين أنت؟",
+     "options": [
+      "sos",
+      "eres",
+      "es"
+     ],
+     "explain_ar": "vos ← sos."
+    },
+    {
+     "type": "fill",
+     "es": "¿Vos ___ un café?",
+     "answer": "querés",
+     "ar": "هل تريد قهوة؟ (الأرجنتين)",
+     "options": [
+      "querés",
+      "quieres",
+      "quierés"
+     ],
+     "explain_ar": "مع vos لا يتغيّر الجذر: querés."
+    },
+    {
+     "type": "match",
+     "items": [
+      "vos_sos",
+      "queres",
+      "che",
+      "la_plata"
+     ]
+    },
+    {
+     "type": "type_es",
+     "item": "la_plata"
+    },
+    {
+     "type": "type_es",
+     "item": "mudarse"
+    },
+    {
+     "type": "order",
+     "es": "Che, ¿vos podés venir mañana?",
+     "ar": "يا صاحبي، هل يمكنك المجيء غداً؟"
+    },
+    {
+     "type": "dictation",
+     "es": "¿Querés un café? Tenemos una reunión acá en diez minutos.",
+     "ar": "هل تريد قهوة؟ لدينا اجتماع هنا بعد عشر دقائق."
+    },
+    {
+     "type": "choice",
+     "prompt_ar": "ماذا تريد لوسيا أن تعرف؟",
+     "choices": [
+      "هل يستطيع عمر إرسال العقد اليوم",
+      "متى سينتقل عمر",
+      "من وقّع العقد"
+     ],
+     "answer": 0,
+     "skill": "reading",
+     "choices_es": false,
+     "prompt_es": "¿Qué quiere saber Lucía?",
+     "stimulus_es": "«Che, Omar, ¿vos podés mandarme el contrato hoy? Si no tenés tiempo, decime y lo hago yo. Mañana me mudo de oficina. — Lucía»"
+    },
+    {
+     "type": "choice",
+     "prompt_ar": "استمع: عمّ يسأل؟",
+     "choices": [
+      "هل تعمل هنا أم تأتي من مكتب آخر",
+      "هل تريد قهوة",
+      "متى تنتهي من العمل"
+     ],
+     "answer": 0,
+     "skill": "listening",
+     "choices_es": false,
+     "prompt_es": "¿Qué pregunta?",
+     "audio_es": "¿Vos trabajás acá o venís de otra oficina?"
+    },
+    {
+     "type": "respond",
+     "prompt_ar": "اكتب بصيغة tú المقابلة لـ «¿Vos tenés tiempo?»",
+     "accepted": [
+      "¿Tú tienes tiempo?",
+      "¿Tienes tiempo?",
+      "¿Tienes tiempo tú?"
+     ],
+     "audio_es": "¿Tú tienes tiempo?"
+    },
+    {
+     "type": "speak",
+     "es": "¿Vos sos de acá? Yo me mudé en enero.",
+     "ar": "هل أنت من هنا؟ أنا انتقلت في يناير."
+    }
+   ]
+  },
+  {
+   "id": "c1_u3_l4",
+   "title_ar": "كلمات الحشو",
+   "title_es": "Pues, o sea, a ver…",
+   "objectives_ar": [
+    "فهم وظائف أدوات الحديث: pues, o sea, a ver, bueno, es que",
+    "كسب الوقت بشكل طبيعي",
+    "قراءة ما بين السطور"
+   ],
+   "prerequisites": [
+    "c1_u3_l3"
+   ],
+   "minutes": 26,
+   "work_relevance_ar": "«es que…» غالباً تعني «لا» مهذبة.",
+   "source": "original-v1",
+   "grammar": [
+    "g_c1_fillers"
+   ],
+   "items": [
+    {
+     "id": "pues",
+     "es": "pues",
+     "ar": "طيّب / والله (بداية ردّ)",
+     "en": "well, so",
+     "pos": "تعبير",
+     "examples": [
+      {
+       "es": "Pues… depende.",
+       "ar": "والله… يعتمد."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "a_ver",
+     "es": "a ver",
+     "ar": "لنرَ / دعني أرى",
+     "en": "let's see",
+     "pos": "تعبير",
+     "examples": [
+      {
+       "es": "A ver, ¿qué pasa? ¿Contesta o no contesta?",
+       "ar": "لنرَ، ما الأمر؟ هل يردّ أم لا يردّ؟"
+      }
+     ],
+     "note_ar": "لا تكتبها haber.",
+     "work": true
+    },
+    {
+     "id": "o_sea",
+     "es": "o sea",
+     "ar": "يعني",
+     "en": "I mean, that is",
+     "pos": "تعبير",
+     "examples": [
+      {
+       "es": "O sea, ¿no hay reunión?",
+       "ar": "يعني لا يوجد اجتماع؟"
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "es_que",
+     "es": "es que…",
+     "ar": "المسألة أن… / لأن (تبرير)",
+     "en": "the thing is",
+     "pos": "تعبير",
+     "examples": [
+      {
+       "es": "Es que hoy no puedo.",
+       "ar": "المسألة أنني لا أستطيع اليوم."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "venga",
+     "es": "¡venga!",
+     "ar": "هيّا! / حسناً (إسبانيا)",
+     "en": "come on!; OK then",
+     "pos": "تعبير",
+     "examples": [
+      {
+       "es": "¡Venga, hasta luego!",
+       "ar": "حسناً، إلى اللقاء!"
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "que_va",
+     "es": "¡qué va!",
+     "ar": "لا أبداً!",
+     "en": "no way!, not at all",
+     "pos": "تعبير",
+     "examples": [
+      {
+       "es": "— ¿Estás enfadado? — ¡Qué va!",
+       "ar": "— هل أنت غاضب؟ — لا أبداً!"
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "enfadado",
+     "es": "enfadado",
+     "ar": "غاضب",
+     "en": "angry",
+     "pos": "صفة",
+     "examples": [
+      {
+       "es": "La clienta está muy enfadada.",
+       "ar": "العميلة غاضبة جداً."
+      }
+     ],
+     "alt": [
+      "enfadada"
+     ],
+     "note_ar": "في أمريكا: enojado.",
+     "work": true
+    },
+    {
+     "id": "sonar_a",
+     "es": "sonar a…",
+     "ar": "يبدو كأنه…",
+     "en": "to sound like",
+     "pos": "فعل",
+     "examples": [
+      {
+       "es": "Eso suena a excusa.",
+       "ar": "يبدو ذلك كأنه عذر."
+      },
+      {
+       "es": "Su nombre me suena.",
+       "ar": "اسمه مألوف لي."
+      }
+     ],
+     "work": true
+    }
+   ],
+   "activities": [
+    {
+     "type": "teach",
+     "item": "pues"
+    },
+    {
+     "type": "teach",
+     "item": "a_ver"
+    },
+    {
+     "type": "mcq_meaning",
+     "item": "pues"
+    },
+    {
+     "type": "listen_choose",
+     "item": "a_ver"
+    },
+    {
+     "type": "note",
+     "title_ar": "ما بين السطور",
+     "body_ar": "«Es que tengo mucho lío» = لا أريد/لا أستطيع\n«Ya te digo algo» = غالباً لا\n«Bueno, ya veremos» = لا التزام",
+     "examples": [
+      {
+       "es": "Bueno, ya veremos.",
+       "ar": "حسناً، سنرى."
+      }
+     ]
+    },
+    {
+     "type": "teach",
+     "item": "o_sea"
+    },
+    {
+     "type": "teach",
+     "item": "es_que"
+    },
+    {
+     "type": "teach",
+     "item": "venga"
+    },
+    {
+     "type": "mcq_reverse",
+     "item": "o_sea"
+    },
+    {
+     "type": "listen_pick_es",
+     "item": "es_que"
+    },
+    {
+     "type": "mcq_meaning",
+     "item": "venga"
+    },
+    {
+     "type": "teach",
+     "item": "que_va"
+    },
+    {
+     "type": "teach",
+     "item": "enfadado"
+    },
+    {
+     "type": "teach",
+     "item": "sonar_a"
+    },
+    {
+     "type": "mcq_meaning",
+     "item": "sonar_a"
+    },
+    {
+     "type": "listen_choose",
+     "item": "que_va"
+    },
+    {
+     "type": "mcq_reverse",
+     "item": "enfadado"
+    },
+    {
+     "type": "listen_pick_es",
+     "item": "o_sea"
+    },
+    {
+     "type": "choice",
+     "prompt_ar": "اختر الصيغة الصحيحة:",
+     "choices": [
+      "Es que",
+      "O sea que",
+      "A ver si"
+     ],
+     "answer": 0,
+     "skill": "grammar",
+     "choices_es": true,
+     "stimulus_es": "— ¿Vienes esta noche? — ___ mañana trabajo temprano.",
+     "explain_ar": "تبرير الرفض ← es que…."
+    },
+    {
+     "type": "fill",
+     "es": "___, ¿qué dice el correo?",
+     "answer": "A ver",
+     "ar": "لنرَ، ماذا يقول البريد؟",
+     "options": [
+      "A ver",
+      "Haber",
+      "A haber"
+     ],
+     "explain_ar": "a ver (كلمتان) = لنرَ. وhaber فعل مساعد."
+    },
+    {
+     "type": "fill",
+     "es": "Eso ___ a excusa.",
+     "answer": "suena",
+     "ar": "يبدو ذلك كأنه عذر.",
+     "options": [
+      "suena",
+      "sona",
+      "sueno"
+     ],
+     "explain_ar": "sonar: o ← ue، والفاعل eso ← suena."
+    },
+    {
+     "type": "match",
+     "items": [
+      "a_ver",
+      "es_que",
+      "venga",
+      "enfadado"
+     ]
+    },
+    {
+     "type": "type_es",
+     "item": "enfadado"
+    },
+    {
+     "type": "type_es",
+     "item": "sonar_a"
+    },
+    {
+     "type": "order",
+     "es": "O sea, que la reunión es mañana, ¿no?",
+     "ar": "يعني أن الاجتماع غداً، أليس كذلك؟"
+    },
+    {
+     "type": "dictation",
+     "es": "Pues mira, es que hoy no puedo.",
+     "ar": "والله، المسألة أنني لا أستطيع اليوم."
+    },
+    {
+     "type": "choice",
+     "prompt_ar": "هل سيذهب بابلو إلى العشاء؟",
+     "choices": [
+      "على الأرجح لا",
+      "نعم بالتأكيد",
+      "هو من ينظّمها"
+     ],
+     "answer": 0,
+     "skill": "reading",
+     "choices_es": false,
+     "prompt_es": "¿Va a ir Pablo a la cena?",
+     "stimulus_es": "«— Pablo, ¿vienes a la cena? — Pues… a ver, es que tengo mucho trabajo. Bueno, ya te digo algo. — O sea, que no. — ¡Qué va! Si termino pronto, voy.»"
+    },
+    {
+     "type": "choice",
+     "prompt_ar": "استمع: هل هي غاضبة؟",
+     "choices": [
+      "لا، متعبة فقط",
+      "نعم جداً",
+      "نعم، بسبب العمل"
+     ],
+     "answer": 0,
+     "skill": "listening",
+     "choices_es": false,
+     "prompt_es": "¿Está enfadada?",
+     "audio_es": "¿Enfadada yo? ¡Qué va! Es que estoy cansada."
+    },
+    {
+     "type": "respond",
+     "prompt_ar": "اعتذر بشكل طبيعي وابدأ بـ Es que: «المسألة أنني لا أستطيع اليوم».",
+     "accepted": [
+      "Es que hoy no puedo.",
+      "Es que no puedo hoy."
+     ],
+     "audio_es": "Es que hoy no puedo."
+    },
+    {
+     "type": "speak",
+     "es": "Pues a ver, o sea, que no hay reunión. ¡Venga, hasta luego!",
+     "ar": "طيّب لنرَ، يعني لا يوجد اجتماع. حسناً، إلى اللقاء!"
+    }
+   ]
+  },
+  {
+   "id": "c1_u3_l5",
+   "title_ar": "لغة المكتب اليومية",
+   "title_es": "Expresiones de oficina",
+   "objectives_ar": [
+    "تعابير مهنية شائعة",
+    "تمييز المعنى المجازي",
+    "متى تستعملها"
+   ],
+   "prerequisites": [
+    "c1_u3_l4"
+   ],
+   "minutes": 26,
+   "work_relevance_ar": "تسمعها كل يوم ولا تجدها في الكتب.",
+   "source": "original-v1",
+   "grammar": [
+    "g_c1_idioms"
+   ],
+   "items": [
+    {
+     "id": "ir_al_grano",
+     "es": "ir al grano",
+     "ar": "يدخل في الموضوع مباشرة",
+     "en": "to get to the point",
+     "pos": "تعبير",
+     "examples": [
+      {
+       "es": "No tengo tiempo, vaya al grano.",
+       "ar": "ليس لديّ وقت، ادخل في الموضوع."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "dar_largas",
+     "es": "dar largas",
+     "ar": "يماطل",
+     "en": "to stall, put off",
+     "pos": "تعبير",
+     "examples": [
+      {
+       "es": "El proveedor nos da largas.",
+       "ar": "المورّد يماطلنا."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "estar_hasta_arriba",
+     "es": "estar hasta arriba",
+     "ar": "غارق في العمل",
+     "en": "to be swamped",
+     "pos": "تعبير",
+     "examples": [
+      {
+       "es": "Esta semana estoy hasta arriba.",
+       "ar": "أنا غارق في العمل هذا الأسبوع."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "echar_una_mano",
+     "es": "echar una mano",
+     "ar": "يمدّ يد المساعدة",
+     "en": "to lend a hand",
+     "pos": "تعبير",
+     "examples": [
+      {
+       "es": "¿Me echas una mano con esto?",
+       "ar": "هل تساعدني في هذا؟"
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "tirar_la_toalla",
+     "es": "tirar la toalla",
+     "ar": "يستسلم",
+     "en": "to throw in the towel",
+     "pos": "تعبير",
+     "examples": [
+      {
+       "es": "¡No tiremos la toalla!",
+       "ar": "لا نستسلم!"
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "ponerse_las_pilas",
+     "es": "ponerse las pilas",
+     "ar": "يشدّ الهمّة",
+     "en": "to get one's act together",
+     "pos": "تعبير",
+     "examples": [
+      {
+       "es": "Hay que ponerse las pilas.",
+       "ar": "يجب أن نشدّ الهمّة."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "el_marron",
+     "es": "el marrón",
+     "ar": "مهمة ثقيلة (عامية) / البنّي",
+     "en": "tricky job (slang); brown",
+     "pos": "اسم",
+     "examples": [
+      {
+       "es": "¡Vaya marrón!",
+       "ar": "يا لها من ورطة!"
+      },
+      {
+       "es": "Me ha tocado a mí el marrón.",
+       "ar": "وقعت الورطة عليّ أنا."
+      }
+     ],
+     "note_ar": "عامية إسبانية؛ بين الزملاء فقط.",
+     "work": true
+    },
+    {
+     "id": "echar_de_menos",
+     "es": "echar de menos",
+     "ar": "يشتاق إلى",
+     "en": "to miss",
+     "pos": "تعبير",
+     "examples": [
+      {
+       "es": "Echo de menos a mi equipo.",
+       "ar": "أشتاق إلى فريقي."
+      }
+     ],
+     "note_ar": "في أمريكا: extrañar.",
+     "work": true
+    }
+   ],
+   "activities": [
+    {
+     "type": "teach",
+     "item": "ir_al_grano"
+    },
+    {
+     "type": "teach",
+     "item": "dar_largas"
+    },
+    {
+     "type": "mcq_meaning",
+     "item": "ir_al_grano"
+    },
+    {
+     "type": "listen_choose",
+     "item": "dar_largas"
+    },
+    {
+     "type": "note",
+     "title_ar": "رسمي أم بين زملاء؟",
+     "body_ar": "بين زملاء: Estoy hasta arriba.\nرسمي: Tengo mucha carga de trabajo.\nبين زملاء: Nos dan largas. / رسمي: No hemos recibido respuesta.",
+     "examples": [
+      {
+       "es": "¿Necesitas que te eche una mano?",
+       "ar": "هل تحتاج أن أساعدك؟"
+      }
+     ]
+    },
+    {
+     "type": "teach",
+     "item": "estar_hasta_arriba"
+    },
+    {
+     "type": "teach",
+     "item": "echar_una_mano"
+    },
+    {
+     "type": "teach",
+     "item": "tirar_la_toalla"
+    },
+    {
+     "type": "mcq_reverse",
+     "item": "estar_hasta_arriba"
+    },
+    {
+     "type": "listen_pick_es",
+     "item": "echar_una_mano"
+    },
+    {
+     "type": "mcq_meaning",
+     "item": "tirar_la_toalla"
+    },
+    {
+     "type": "teach",
+     "item": "ponerse_las_pilas"
+    },
+    {
+     "type": "teach",
+     "item": "el_marron"
+    },
+    {
+     "type": "teach",
+     "item": "echar_de_menos"
+    },
+    {
+     "type": "mcq_meaning",
+     "item": "echar_de_menos"
+    },
+    {
+     "type": "listen_choose",
+     "item": "ponerse_las_pilas"
+    },
+    {
+     "type": "mcq_reverse",
+     "item": "el_marron"
+    },
+    {
+     "type": "listen_pick_es",
+     "item": "estar_hasta_arriba"
+    },
+    {
+     "type": "choice",
+     "prompt_ar": "اختر الصيغة الصحيحة:",
+     "choices": [
+      "dando",
+      "haciendo",
+      "echando"
+     ],
+     "answer": 0,
+     "skill": "grammar",
+     "choices_es": true,
+     "stimulus_es": "El cliente no contesta: nos está ___ largas.",
+     "explain_ar": "التعبير الثابت: dar largas."
+    },
+    {
+     "type": "fill",
+     "es": "¿Me ___ una mano con la presentación?",
+     "answer": "echas",
+     "ar": "هل تساعدني في العرض؟",
+     "options": [
+      "echas",
+      "das de",
+      "tiras"
+     ],
+     "explain_ar": "echar una mano = يساعد."
+    },
+    {
+     "type": "fill",
+     "es": "No vamos a ___ la toalla.",
+     "answer": "tirar",
+     "ar": "لن نستسلم.",
+     "options": [
+      "tirar",
+      "echar",
+      "poner"
+     ],
+     "explain_ar": "التعبير الثابت: tirar la toalla."
+    },
+    {
+     "type": "match",
+     "items": [
+      "dar_largas",
+      "echar_una_mano",
+      "tirar_la_toalla",
+      "el_marron"
+     ]
+    },
+    {
+     "type": "type_es",
+     "item": "el_marron"
+    },
+    {
+     "type": "type_es",
+     "item": "echar_de_menos"
+    },
+    {
+     "type": "order",
+     "es": "Estoy hasta arriba, ¿me echas una mano?",
+     "ar": "أنا غارق في العمل، هل تساعدني؟"
+    },
+    {
+     "type": "dictation",
+     "es": "Vamos al grano: el proveedor nos da largas.",
+     "ar": "لندخل في الموضوع: المورّد يماطلنا."
+    },
+    {
+     "type": "choice",
+     "prompt_ar": "ما حال نادية؟",
+     "choices": [
+      "لديها عمل كثير وتطلب المساعدة",
+      "تريد ترك العمل",
+      "في إجازة"
+     ],
+     "answer": 0,
+     "skill": "reading",
+     "choices_es": false,
+     "prompt_es": "¿Qué le pasa a Nadia?",
+     "stimulus_es": "«Oye, estoy hasta arriba y encima me ha tocado el marrón de la feria. ¿Me echas una mano mañana? No quiero tirar la toalla, pero sola no puedo. — Nadia»"
+    },
+    {
+     "type": "choice",
+     "prompt_ar": "استمع: ما المطلوب؟",
+     "choices": [
+      "العمل بهمّة أكبر",
+      "شراء بطاريات",
+      "أخذ إجازة"
+     ],
+     "answer": 0,
+     "skill": "listening",
+     "choices_es": false,
+     "prompt_es": "¿Qué hay que hacer?",
+     "audio_es": "Quedan tres días; hay que ponerse las pilas."
+    },
+    {
+     "type": "respond",
+     "prompt_ar": "اكتب لزميلك (tú): «هل تساعدني في هذا؟»",
+     "accepted": [
+      "¿Me echas una mano con esto?",
+      "¿Me puedes echar una mano con esto?",
+      "¿Me ayudas con esto?",
+      "¿Puedes echarme una mano con esto?"
+     ],
+     "audio_es": "¿Me echas una mano con esto?"
+    },
+    {
+     "type": "speak",
+     "es": "No vamos a tirar la toalla; hay que ponerse las pilas.",
+     "ar": "لن نستسلم؛ يجب أن نشدّ الهمّة."
+    }
+   ]
+  },
+  {
+   "id": "c1_u3_l6",
+   "title_ar": "قراءة واستماع: مكالمة بخمسة أصوات",
+   "title_es": "Lectura y escucha: una llamada a varias voces",
+   "objectives_ar": [
+    "قراءة نص عن لهجات الإسبانية",
+    "متابعة مكالمة بين إسبانيا والمكسيك والأرجنتين",
+    "نسب كل فكرة إلى صاحبها"
+   ],
+   "prerequisites": [
+    "c1_u3_l5"
+   ],
+   "minutes": 32,
+   "work_relevance_ar": "المكالمات الجماعية أصعب اختبار حقيقي للاستماع.",
+   "source": "original-v1",
+   "grammar": [
+    "g_c1_multi"
+   ],
+   "items": [
+    {
+     "id": "lo_de",
+     "es": "lo de…",
+     "ar": "موضوع…",
+     "en": "the matter of",
+     "pos": "تعبير",
+     "examples": [
+      {
+       "es": "¿Sabes algo de lo de Madrid?",
+       "ar": "هل تعرف شيئاً عن موضوع مدريد؟"
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "se_corta",
+     "es": "se corta",
+     "ar": "الصوت يتقطّع",
+     "en": "you're breaking up",
+     "pos": "تعبير",
+     "examples": [
+      {
+       "es": "Perdona, se corta. ¿Me oyes?",
+       "ar": "عفواً، الصوت يتقطّع. هل تسمعني؟"
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "activar_el_microfono",
+     "es": "activar el micrófono",
+     "ar": "يفتح الميكروفون",
+     "en": "to unmute",
+     "pos": "تعبير",
+     "examples": [
+      {
+       "es": "Tienes que activar el micrófono.",
+       "ar": "عليك أن تفتح الميكروفون."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "el_hablante",
+     "es": "el hablante",
+     "ar": "المتحدث (بلغة)",
+     "en": "speaker (of a language)",
+     "pos": "اسم",
+     "examples": [
+      {
+       "es": "Hay casi quinientos millones de hablantes nativos.",
+       "ar": "هناك نحو خمسمئة مليون متحدث أصلي."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "la_variedad",
+     "es": "la variedad",
+     "ar": "التنوّع / اللهجة",
+     "en": "variety",
+     "pos": "اسم",
+     "examples": [
+      {
+       "es": "Cada variedad es correcta.",
+       "ar": "كل لهجة صحيحة."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "entenderse",
+     "es": "entenderse",
+     "ar": "يتفاهم",
+     "en": "to understand each other",
+     "pos": "فعل",
+     "examples": [
+      {
+       "es": "Todos nos entendemos bien.",
+       "ar": "كلنا نتفاهم جيداً."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "el_malentendido",
+     "es": "el malentendido",
+     "ar": "سوء الفهم",
+     "en": "misunderstanding",
+     "pos": "اسم",
+     "examples": [
+      {
+       "es": "Hubo un malentendido con la hora.",
+       "ar": "حدث سوء فهم حول الساعة."
+      },
+      {
+       "es": "Así se evitan los malentendidos.",
+       "ar": "هكذا نتجنّب سوء الفهم."
+      }
+     ],
+     "work": true
+    }
+   ],
+   "activities": [
+    {
+     "type": "teach",
+     "item": "lo_de"
+    },
+    {
+     "type": "teach",
+     "item": "se_corta"
+    },
+    {
+     "type": "mcq_meaning",
+     "item": "lo_de"
+    },
+    {
+     "type": "listen_choose",
+     "item": "se_corta"
+    },
+    {
+     "type": "note",
+     "title_ar": "أكّد الأوقات دائماً",
+     "body_ar": "¿A las tres de Madrid o de México?\nOs/Les confirmo por escrito.",
+     "examples": [
+      {
+       "es": "Perdonad, tenía el micrófono apagado.",
+       "ar": "عفواً، كان الميكروفون مغلقاً."
+      }
+     ]
+    },
+    {
+     "type": "teach",
+     "item": "activar_el_microfono"
+    },
+    {
+     "type": "teach",
+     "item": "el_hablante"
+    },
+    {
+     "type": "teach",
+     "item": "la_variedad"
+    },
+    {
+     "type": "mcq_reverse",
+     "item": "activar_el_microfono"
+    },
+    {
+     "type": "listen_pick_es",
+     "item": "el_hablante"
+    },
+    {
+     "type": "mcq_meaning",
+     "item": "la_variedad"
+    },
+    {
+     "type": "teach",
+     "item": "entenderse"
+    },
+    {
+     "type": "teach",
+     "item": "el_malentendido"
+    },
+    {
+     "type": "mcq_meaning",
+     "item": "el_malentendido"
+    },
+    {
+     "type": "listen_choose",
+     "item": "entenderse"
+    },
+    {
+     "type": "listen_pick_es",
+     "item": "activar_el_microfono"
+    },
+    {
+     "type": "choice",
+     "prompt_ar": "اقرأ النص: لماذا كان زملاؤه يبتسمون؟",
+     "choices": [
+      "لأنه يتكلم بلهجة أرجنتينية",
+      "لأنهم لا يفهمونه",
+      "لأنه يتكلم ببطء"
+     ],
+     "answer": 0,
+     "skill": "reading",
+     "choices_es": false,
+     "prompt_es": "¿Por qué sonreían sus compañeros?",
+     "stimulus_es": "¿Un español o muchos? Cuando Samir llegó a Madrid, creía que hablaba bien español. Había aprendido con una profesora argentina y decía «vos» y «acá». Sus compañeros lo entendían, pero sonreían. Un año después lo trasladaron a México y descubrió que allí nadie decía «ordenador» ni «vale», y que «ahorita» podía significar «ahora», «luego» o «nunca». El español tiene casi quinientos millones de hablantes nativos y se habla en más de veinte países. Por eso, no existe un acento «correcto»: cada variedad tiene sus reglas, y un andaluz que no pronuncia la última letra no habla peor que un colombiano. Si bien es cierto que algunas palabras dan lugar a malentendidos, las diferencias son menores de lo que parecen: en una reunión con gente de cinco países, todos se entienden. ¿Qué debería hacer un estudiante? Elegir una variedad para hablar y acostumbrarse a escuchar muchas. Lo de sonar como un nativo, dice Samir, es lo de menos; lo que de verdad importa es que te entiendan y entender a los demás."
+    },
+    {
+     "type": "choice",
+     "prompt_ar": "ماذا اكتشف سمير في المكسيك؟",
+     "choices": [
+      "أن ahorita لها أكثر من معنى",
+      "أن الجميع يقول ordenador",
+      "أن لا أحد يفهمه"
+     ],
+     "answer": 0,
+     "skill": "reading",
+     "choices_es": false,
+     "prompt_es": "¿Qué descubrió Samir en México?",
+     "stimulus_es": "¿Un español o muchos? Cuando Samir llegó a Madrid, creía que hablaba bien español. Había aprendido con una profesora argentina y decía «vos» y «acá». Sus compañeros lo entendían, pero sonreían. Un año después lo trasladaron a México y descubrió que allí nadie decía «ordenador» ni «vale», y que «ahorita» podía significar «ahora», «luego» o «nunca». El español tiene casi quinientos millones de hablantes nativos y se habla en más de veinte países. Por eso, no existe un acento «correcto»: cada variedad tiene sus reglas, y un andaluz que no pronuncia la última letra no habla peor que un colombiano. Si bien es cierto que algunas palabras dan lugar a malentendidos, las diferencias son menores de lo que parecen: en una reunión con gente de cinco países, todos se entienden. ¿Qué debería hacer un estudiante? Elegir una variedad para hablar y acostumbrarse a escuchar muchas. Lo de sonar como un nativo, dice Samir, es lo de menos; lo que de verdad importa es que te entiendan y entender a los demás."
+    },
+    {
+     "type": "choice",
+     "prompt_ar": "ماذا يقول النص عن اللكنة «الصحيحة»؟",
+     "choices": [
+      "غير موجودة، فلكل لهجة قواعدها",
+      "هي لكنة مدريد",
+      "هي لكنة كولومبيا"
+     ],
+     "answer": 0,
+     "skill": "reading",
+     "choices_es": false,
+     "prompt_es": "¿Qué dice el texto del acento «correcto»?",
+     "stimulus_es": "¿Un español o muchos? Cuando Samir llegó a Madrid, creía que hablaba bien español. Había aprendido con una profesora argentina y decía «vos» y «acá». Sus compañeros lo entendían, pero sonreían. Un año después lo trasladaron a México y descubrió que allí nadie decía «ordenador» ni «vale», y que «ahorita» podía significar «ahora», «luego» o «nunca». El español tiene casi quinientos millones de hablantes nativos y se habla en más de veinte países. Por eso, no existe un acento «correcto»: cada variedad tiene sus reglas, y un andaluz que no pronuncia la última letra no habla peor que un colombiano. Si bien es cierto que algunas palabras dan lugar a malentendidos, las diferencias son menores de lo que parecen: en una reunión con gente de cinco países, todos se entienden. ¿Qué debería hacer un estudiante? Elegir una variedad para hablar y acostumbrarse a escuchar muchas. Lo de sonar como un nativo, dice Samir, es lo de menos; lo que de verdad importa es que te entiendan y entender a los demás."
+    },
+    {
+     "type": "choice",
+     "prompt_ar": "بماذا ينصح الطالب؟",
+     "choices": [
+      "لهجة للكلام والاستماع إلى لهجات كثيرة",
+      "تقليد كل اللهجات",
+      "تجنّب أمريكا اللاتينية"
+     ],
+     "answer": 0,
+     "skill": "reading",
+     "choices_es": false,
+     "prompt_es": "¿Qué recomienda a un estudiante?",
+     "stimulus_es": "¿Un español o muchos? Cuando Samir llegó a Madrid, creía que hablaba bien español. Había aprendido con una profesora argentina y decía «vos» y «acá». Sus compañeros lo entendían, pero sonreían. Un año después lo trasladaron a México y descubrió que allí nadie decía «ordenador» ni «vale», y que «ahorita» podía significar «ahora», «luego» o «nunca». El español tiene casi quinientos millones de hablantes nativos y se habla en más de veinte países. Por eso, no existe un acento «correcto»: cada variedad tiene sus reglas, y un andaluz que no pronuncia la última letra no habla peor que un colombiano. Si bien es cierto que algunas palabras dan lugar a malentendidos, las diferencias son menores de lo que parecen: en una reunión con gente de cinco países, todos se entienden. ¿Qué debería hacer un estudiante? Elegir una variedad para hablar y acostumbrarse a escuchar muchas. Lo de sonar como un nativo, dice Samir, es lo de menos; lo que de verdad importa es que te entiendan y entender a los demás."
+    },
+    {
+     "type": "choice",
+     "prompt_ar": "اختر الصيغة الصحيحة:",
+     "choices": [
+      "lo del",
+      "el del",
+      "lo que el"
+     ],
+     "answer": 0,
+     "skill": "grammar",
+     "choices_es": true,
+     "stimulus_es": "¿Cómo va ___ contrato?",
+     "explain_ar": "«موضوع العقد» ← lo de + el = lo del."
+    },
+    {
+     "type": "fill",
+     "es": "Perdona, ___ corta. ¿Me oyes?",
+     "answer": "se",
+     "ar": "عفواً، الصوت يتقطّع. هل تسمعني؟",
+     "options": [
+      "se",
+      "te",
+      "me"
+     ],
+     "explain_ar": "التعبير: se corta."
+    },
+    {
+     "type": "match",
+     "items": [
+      "se_corta",
+      "el_hablante",
+      "la_variedad",
+      "el_malentendido"
+     ]
+    },
+    {
+     "type": "type_es",
+     "item": "el_hablante"
+    },
+    {
+     "type": "type_es",
+     "item": "el_malentendido"
+    },
+    {
+     "type": "order",
+     "es": "Cada variedad del español tiene sus propias reglas.",
+     "ar": "لكل لهجة من الإسبانية قواعدها."
+    },
+    {
+     "type": "dictation",
+     "es": "Hubo un malentendido con la hora de la reunión.",
+     "ar": "حدث سوء فهم حول ساعة الاجتماع."
+    },
+    {
+     "type": "choice",
+     "prompt_ar": "استمع: ما المشكلة التقنية؟",
+     "choices": [
+      "الميكروفون مغلق",
+      "الكاميرا لا تعمل",
+      "الاتصال بطيء"
+     ],
+     "answer": 0,
+     "skill": "listening",
+     "choices_es": false,
+     "prompt_es": "¿Qué problema técnico hay?",
+     "audio_es": "No te oímos. Creo que tienes el micrófono apagado."
+    },
+    {
+     "type": "choice",
+     "prompt_ar": "استمع: ماذا يؤكّد؟",
+     "choices": [
+      "الموعد بتوقيت البلدين",
+      "مكان الاجتماع",
+      "إلغاء المكالمة"
+     ],
+     "answer": 0,
+     "skill": "listening",
+     "choices_es": false,
+     "prompt_es": "¿Qué confirma?",
+     "audio_es": "Entonces, a las cinco de Madrid, que son las diez de la mañana en México."
+    },
+    {
+     "type": "respond",
+     "prompt_ar": "اسأل: «كيف يسير موضوع العقد؟»",
+     "accepted": [
+      "¿Cómo va lo del contrato?",
+      "¿Qué tal va lo del contrato?"
+     ],
+     "audio_es": "¿Cómo va lo del contrato?"
+    },
+    {
+     "type": "speak",
+     "es": "Perdona, se corta. ¿Puedes repetir lo de la fecha?",
+     "ar": "عفواً، الصوت يتقطّع. هل يمكنك إعادة موضوع الموعد؟"
+    }
+   ]
+  }
+ ]
+}

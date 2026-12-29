@@ -1,0 +1,1487 @@
+{
+ "assessments": [
+  {
+   "id": "chk_b2_u1",
+   "version": 1,
+   "kind": "unit",
+   "level": "b2",
+   "unit": "b2_u1",
+   "title_ar": "نقطة تحقق: الاجتماعات",
+   "intro_ar": "نقطة تحقق قصيرة. لا تلميحات ولا إظهار للإجابات قبل النهاية، ولا إعادة للأسئلة. من مستوى B1 تُحسب علامات النبر في الإجابات المكتوبة. النتيجة دليل على ما تستطيعه الآن، وليست شهادة مستوى.",
+   "can_do": [
+    {
+     "id": "cd_b2_u1_open",
+     "ar": "أفتتح اجتماعاً وأقاطع بأدب وأطلب توضيحاً",
+     "lessons": [
+      "b2_u1_l1",
+      "b2_u1_l2"
+     ]
+    },
+    {
+     "id": "cd_b2_u1_discuss",
+     "ar": "أناقش وأعترض بلباقة وأنقل كلام الآخرين",
+     "lessons": [
+      "b2_u1_l3",
+      "b2_u1_l4"
+     ]
+    },
+    {
+     "id": "cd_b2_u1_decide",
+     "ar": "أسجّل القرارات وأوزّع المهام وأفهم محضراً",
+     "lessons": [
+      "b2_u1_l5",
+      "b2_u1_l6"
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "id": "chk_b2_u1.q1",
+     "type": "choice",
+     "skill": "grammar",
+     "can_do": "cd_b2_u1_open",
+     "prompt_ar": "اختر الصيغة الصحيحة:",
+     "stimulus_es": "Llevamos un año ___ con este cliente.",
+     "choices": [
+      "trabajando",
+      "trabajar",
+      "trabajado"
+     ],
+     "answer": 0,
+     "choices_es": true,
+     "explain_ar": "llevar + مدة + gerundio."
+    },
+    {
+     "id": "chk_b2_u1.q2",
+     "type": "choice",
+     "skill": "listening",
+     "can_do": "cd_b2_u1_open",
+     "prompt_ar": "استمع إلى جملة من حوار «نبدأ الاجتماع»: منذ متى يعملون بلا فني؟",
+     "dialogue_turn": "dlg_b2_apertura.t7",
+     "choices": [
+      "منذ شهرين",
+      "منذ أسبوعين",
+      "منذ سنة"
+     ],
+     "answer": 0,
+     "choices_es": false
+    },
+    {
+     "id": "chk_b2_u1.q3",
+     "type": "type",
+     "skill": "writing",
+     "can_do": "cd_b2_u1_open",
+     "prompt_ar": "اكتب بالإسبانية (انتبه لعلامات النبر)",
+     "stimulus_ar": "هل يمكنك (حضرتك) توضيح هذه النقطة؟ (¿Podría…?)",
+     "accepted": [
+      "¿podría aclarar ese punto?",
+      "¿podría aclarar este punto?",
+      "¿podría aclararme ese punto?"
+     ]
+    },
+    {
+     "id": "chk_b2_u1.q4",
+     "type": "choice",
+     "skill": "vocabulary",
+     "can_do": "cd_b2_u1_open",
+     "prompt_ar": "ما معنى العبارة؟",
+     "stimulus_es": "el orden del día",
+     "choices": [
+      "جدول الأعمال",
+      "ترتيب الأيام",
+      "محضر الاجتماع"
+     ],
+     "answer": 0,
+     "choices_es": false
+    },
+    {
+     "id": "chk_b2_u1.q5",
+     "type": "choice",
+     "skill": "grammar",
+     "can_do": "cd_b2_u1_discuss",
+     "prompt_ar": "اختر الصيغة الصحيحة:",
+     "stimulus_es": "Me pidió que ___ las cuentas.",
+     "choices": [
+      "revisara",
+      "reviso",
+      "revisaré"
+     ],
+     "answer": 0,
+     "choices_es": true,
+     "explain_ar": "me pidió que (ماضٍ) ← imperfecto de subjuntivo."
+    },
+    {
+     "id": "chk_b2_u1.q6",
+     "type": "choice",
+     "skill": "listening",
+     "can_do": "cd_b2_u1_discuss",
+     "prompt_ar": "استمع إلى جملة من حوار «ليس السعر بل المهلة»: ما المشكلة الحقيقية؟",
+     "dialogue_turn": "dlg_b2_debate.t6",
+     "choices": [
+      "المهلة",
+      "السعر",
+      "المورّد"
+     ],
+     "answer": 0,
+     "choices_es": false
+    },
+    {
+     "id": "chk_b2_u1.q7",
+     "type": "choice",
+     "skill": "reading",
+     "can_do": "cd_b2_u1_discuss",
+     "prompt_ar": "ماذا قال المورّد؟",
+     "prompt_es": "¿Qué dijo el proveedor?",
+     "stimulus_es": "«He hablado con el proveedor. Dijo que había enviado el pedido el lunes, pero que no estaba seguro de la fecha de entrega.»",
+     "choices": [
+      "أرسل الطلب لكنه غير متأكد من موعد التسليم",
+      "لم يرسل الطلب بعد",
+      "سيرسله الاثنين القادم"
+     ],
+     "answer": 0,
+     "choices_es": false
+    },
+    {
+     "id": "chk_b2_u1.q8",
+     "type": "type",
+     "skill": "writing",
+     "can_do": "cd_b2_u1_discuss",
+     "prompt_ar": "اكتب بالإسبانية (انتبه لعلامات النبر)",
+     "stimulus_ar": "أوافق إلى حدّ ما.",
+     "accepted": [
+      "estoy de acuerdo hasta cierto punto",
+      "hasta cierto punto estoy de acuerdo"
+     ]
+    },
+    {
+     "id": "chk_b2_u1.q9",
+     "type": "choice",
+     "skill": "grammar",
+     "can_do": "cd_b2_u1_decide",
+     "prompt_ar": "اختر الصيغة الصحيحة:",
+     "stimulus_es": "En la reunión ___ tres medidas.",
+     "choices": [
+      "se tomaron",
+      "se tomó",
+      "tomaron se"
+     ],
+     "answer": 0,
+     "choices_es": true,
+     "explain_ar": "tres medidas جمع ← se tomaron."
+    },
+    {
+     "id": "chk_b2_u1.q10",
+     "type": "choice",
+     "skill": "listening",
+     "can_do": "cd_b2_u1_decide",
+     "prompt_ar": "استمع إلى جملة من حوار «اجتماع مارس»: ما القرار؟",
+     "dialogue_turn": "dlg_b2_reunion_larga.t12",
+     "choices": [
+      "توظيف شخص واحد",
+      "توظيف شخصين",
+      "تأجيل القرار"
+     ],
+     "answer": 0,
+     "choices_es": false
+    },
+    {
+     "id": "chk_b2_u1.q11",
+     "type": "choice",
+     "skill": "reading",
+     "can_do": "cd_b2_u1_decide",
+     "prompt_ar": "من سيكتب التقرير؟",
+     "prompt_es": "¿Quién escribirá el informe?",
+     "stimulus_es": "«Se acordó revisar los contratos. Luis se hará cargo de la revisión y Elena, del informe. El tema de la feria queda pendiente.»",
+     "choices": [
+      "إيلينا",
+      "لويس",
+      "لا أحد بعد"
+     ],
+     "answer": 0,
+     "choices_es": false
+    },
+    {
+     "id": "chk_b2_u1.q12",
+     "type": "type",
+     "skill": "writing",
+     "can_do": "cd_b2_u1_decide",
+     "prompt_ar": "اكتب بالإسبانية (انتبه لعلامات النبر)",
+     "stimulus_ar": "يجب اتخاذ قرار اليوم.",
+     "accepted": [
+      "hay que tomar una decisión hoy",
+      "hoy hay que tomar una decisión",
+      "tenemos que tomar una decisión hoy"
+     ]
+    }
+   ],
+   "source": "original-v1"
+  },
+  {
+   "id": "chk_b2_u2",
+   "version": 1,
+   "kind": "unit",
+   "level": "b2",
+   "unit": "b2_u2",
+   "title_ar": "نقطة تحقق: العروض التقديمية",
+   "intro_ar": "نقطة تحقق قصيرة. لا تلميحات ولا إظهار للإجابات قبل النهاية، ولا إعادة للأسئلة. من مستوى B1 تُحسب علامات النبر في الإجابات المكتوبة. النتيجة دليل على ما تستطيعه الآن، وليست شهادة مستوى.",
+   "can_do": [
+    {
+     "id": "cd_b2_u2_structure",
+     "ar": "أفتتح عرضاً وأنتقل بين أقسامه",
+     "lessons": [
+      "b2_u2_l1",
+      "b2_u2_l2"
+     ]
+    },
+    {
+     "id": "cd_b2_u2_figures",
+     "ar": "أصف الأرقام والاتجاهات وأشرح أسبابها",
+     "lessons": [
+      "b2_u2_l3",
+      "b2_u2_l4"
+     ]
+    },
+    {
+     "id": "cd_b2_u2_answer",
+     "ar": "أجيب عن الأسئلة وأفهم عرض نتائج كاملاً",
+     "lessons": [
+      "b2_u2_l5",
+      "b2_u2_l6"
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "id": "chk_b2_u2.q1",
+     "type": "choice",
+     "skill": "grammar",
+     "can_do": "cd_b2_u2_structure",
+     "prompt_ar": "اختر الصيغة الصحيحة:",
+     "stimulus_es": "El objetivo es que el cliente ___ el producto.",
+     "choices": [
+      "conozca",
+      "conoce",
+      "conocer"
+     ],
+     "answer": 0,
+     "choices_es": true,
+     "explain_ar": "el objetivo es que + فاعل آخر ← subjuntivo."
+    },
+    {
+     "id": "chk_b2_u2.q2",
+     "type": "choice",
+     "skill": "listening",
+     "can_do": "cd_b2_u2_structure",
+     "prompt_ar": "استمع إلى جملة من حوار «بروفة العرض»: متى يمكن طرح الأسئلة؟",
+     "dialogue_turn": "dlg_b2_ensayo.t5",
+     "choices": [
+      "في النهاية",
+      "في البداية",
+      "في أي وقت"
+     ],
+     "answer": 0,
+     "choices_es": false
+    },
+    {
+     "id": "chk_b2_u2.q3",
+     "type": "type",
+     "skill": "writing",
+     "can_do": "cd_b2_u2_structure",
+     "prompt_ar": "اكتب بالإسبانية (انتبه لعلامات النبر)",
+     "stimulus_ar": "لننتقل إلى الجزء الثاني.",
+     "accepted": [
+      "pasemos a la segunda parte",
+      "vamos a pasar a la segunda parte",
+      "pasamos a la segunda parte"
+     ]
+    },
+    {
+     "id": "chk_b2_u2.q4",
+     "type": "choice",
+     "skill": "vocabulary",
+     "can_do": "cd_b2_u2_structure",
+     "prompt_ar": "ما معنى العبارة؟",
+     "stimulus_es": "la diapositiva",
+     "choices": [
+      "الشريحة",
+      "الجمهور",
+      "الجهاز"
+     ],
+     "answer": 0,
+     "choices_es": false
+    },
+    {
+     "id": "chk_b2_u2.q5",
+     "type": "choice",
+     "skill": "grammar",
+     "can_do": "cd_b2_u2_figures",
+     "prompt_ar": "اختر الصيغة الصحيحة:",
+     "stimulus_es": "Las facturas fueron ___ ayer.",
+     "choices": [
+      "enviadas",
+      "enviado",
+      "enviando"
+     ],
+     "answer": 0,
+     "choices_es": true,
+     "explain_ar": "مع ser يطابق participio الاسم."
+    },
+    {
+     "id": "chk_b2_u2.q6",
+     "type": "choice",
+     "skill": "listening",
+     "can_do": "cd_b2_u2_figures",
+     "prompt_ar": "استمع إلى جملة من حوار «أرقام الشهر»: كم ارتفعت المبيعات؟",
+     "dialogue_turn": "dlg_b2_cifras.t2",
+     "choices": [
+      "عشرة بالمئة",
+      "الضعف",
+      "ثلاثة بالمئة"
+     ],
+     "answer": 0,
+     "choices_es": false
+    },
+    {
+     "id": "chk_b2_u2.q7",
+     "type": "choice",
+     "skill": "reading",
+     "can_do": "cd_b2_u2_figures",
+     "prompt_ar": "لماذا انخفضت الشكاوى؟",
+     "prompt_es": "¿Por qué bajaron las quejas?",
+     "stimulus_es": "«Las quejas han bajado un treinta por ciento gracias al nuevo equipo de soporte. En cambio, los gastos han subido debido al transporte.»",
+     "choices": [
+      "بفضل فريق الدعم الجديد",
+      "بسبب النقل",
+      "بفضل خفض الأسعار"
+     ],
+     "answer": 0,
+     "choices_es": false
+    },
+    {
+     "id": "chk_b2_u2.q8",
+     "type": "type",
+     "skill": "writing",
+     "can_do": "cd_b2_u2_figures",
+     "prompt_ar": "اكتب بالإسبانية (انتبه لعلامات النبر)",
+     "stimulus_ar": "ارتفعت المبيعات بنسبة عشرين بالمئة.",
+     "accepted": [
+      "las ventas han subido un veinte por ciento",
+      "las ventas subieron un veinte por ciento",
+      "las ventas han aumentado un veinte por ciento",
+      "las ventas aumentaron un veinte por ciento"
+     ]
+    },
+    {
+     "id": "chk_b2_u2.q9",
+     "type": "choice",
+     "skill": "grammar",
+     "can_do": "cd_b2_u2_answer",
+     "prompt_ar": "اختر الصيغة الصحيحة:",
+     "stimulus_es": "No sé ___ quiere el cliente.",
+     "choices": [
+      "lo que",
+      "que",
+      "el que"
+     ],
+     "answer": 0,
+     "choices_es": true,
+     "explain_ar": "«ما / الشيء الذي» ← lo que."
+    },
+    {
+     "id": "chk_b2_u2.q10",
+     "type": "choice",
+     "skill": "listening",
+     "can_do": "cd_b2_u2_answer",
+     "prompt_ar": "استمع إلى جملة من حوار «سؤال جيد»: ماذا ستفعل المتكلّمة؟",
+     "dialogue_turn": "dlg_b2_preguntas.t7",
+     "choices": [
+      "تتحقق وترسل البيانات غداً",
+      "تلغي العرض",
+      "تسأل المدير الآن"
+     ],
+     "answer": 0,
+     "choices_es": false
+    },
+    {
+     "id": "chk_b2_u2.q11",
+     "type": "choice",
+     "skill": "reading",
+     "can_do": "cd_b2_u2_answer",
+     "prompt_ar": "إلى ماذا يعود التأخير؟",
+     "prompt_es": "¿A qué se debe el retraso?",
+     "stimulus_es": "«Hemos alcanzado casi todos los objetivos. Solo la última entrega llegó tarde. Esto se debe a un error del proveedor, no de nuestro equipo.»",
+     "choices": [
+      "خطأ من المورّد",
+      "خطأ من الفريق",
+      "نقص الميزانية"
+     ],
+     "answer": 0,
+     "choices_es": false
+    },
+    {
+     "id": "chk_b2_u2.q12",
+     "type": "type",
+     "skill": "writing",
+     "can_do": "cd_b2_u2_answer",
+     "prompt_ar": "اكتب بالإسبانية (انتبه لعلامات النبر)",
+     "stimulus_ar": "إنه سؤال جيد.",
+     "accepted": [
+      "es una buena pregunta",
+      "es una muy buena pregunta"
+     ]
+    }
+   ],
+   "source": "original-v1"
+  },
+  {
+   "id": "chk_b2_u3",
+   "version": 1,
+   "kind": "unit",
+   "level": "b2",
+   "unit": "b2_u3",
+   "title_ar": "نقطة تحقق: مقابلات العمل",
+   "intro_ar": "نقطة تحقق قصيرة. لا تلميحات ولا إظهار للإجابات قبل النهاية، ولا إعادة للأسئلة. من مستوى B1 تُحسب علامات النبر في الإجابات المكتوبة. النتيجة دليل على ما تستطيعه الآن، وليست شهادة مستوى.",
+   "can_do": [
+    {
+     "id": "cd_b2_u3_present",
+     "ar": "أقدّم مساري المهني وإنجازاتي",
+     "lessons": [
+      "b2_u3_l1",
+      "b2_u3_l2"
+     ]
+    },
+    {
+     "id": "cd_b2_u3_behave",
+     "ar": "أجيب عن أسئلة سلوكية وافتراضية",
+     "lessons": [
+      "b2_u3_l3",
+      "b2_u3_l4"
+     ]
+    },
+    {
+     "id": "cd_b2_u3_conditions",
+     "ar": "أناقش الشروط وأفهم إعلاناً ومقابلة",
+     "lessons": [
+      "b2_u3_l5",
+      "b2_u3_l6"
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "id": "chk_b2_u3.q1",
+     "type": "choice",
+     "skill": "grammar",
+     "can_do": "cd_b2_u3_present",
+     "prompt_ar": "اختر الصيغة الصحيحة:",
+     "stimulus_es": "Trabajo aquí ___ tres años.",
+     "choices": [
+      "desde hace",
+      "desde",
+      "hace que"
+     ],
+     "answer": 0,
+     "choices_es": true,
+     "explain_ar": "مدة مستمرة ← desde hace."
+    },
+    {
+     "id": "chk_b2_u3.q2",
+     "type": "choice",
+     "skill": "listening",
+     "can_do": "cd_b2_u3_present",
+     "prompt_ar": "استمع إلى جملة من حوار «حدّثني عن نفسك»: ماذا يفعل عمر الآن؟",
+     "dialogue_turn": "dlg_b2_presentese.t4",
+     "choices": [
+      "يدير فريقاً",
+      "يبحث عن عمل",
+      "يدرس"
+     ],
+     "answer": 0,
+     "choices_es": false
+    },
+    {
+     "id": "chk_b2_u3.q3",
+     "type": "type",
+     "skill": "writing",
+     "can_do": "cd_b2_u3_present",
+     "prompt_ar": "اكتب بالإسبانية (انتبه لعلامات النبر)",
+     "stimulus_ar": "نجحت في تقليل المصاريف.",
+     "accepted": [
+      "logré reducir los gastos",
+      "conseguí reducir los gastos",
+      "logré reducir los costes",
+      "conseguí reducir los costes"
+     ]
+    },
+    {
+     "id": "chk_b2_u3.q4",
+     "type": "choice",
+     "skill": "reading",
+     "can_do": "cd_b2_u3_present",
+     "prompt_ar": "ما إنجاز مارتا؟",
+     "prompt_es": "¿Cuál es el logro de Marta?",
+     "stimulus_es": "«Trabajo en ventas desde 2019. Al llegar, el departamento había perdido muchos clientes. Creé un plan y en un año logramos el doble de ventas.»",
+     "choices": [
+      "مضاعفة المبيعات في سنة",
+      "توظيف فريق جديد",
+      "خفض المصاريف"
+     ],
+     "answer": 0,
+     "choices_es": false
+    },
+    {
+     "id": "chk_b2_u3.q5",
+     "type": "choice",
+     "skill": "grammar",
+     "can_do": "cd_b2_u3_behave",
+     "prompt_ar": "اختر الصيغة الصحيحة:",
+     "stimulus_es": "Si ___ más tiempo, aprendería francés.",
+     "choices": [
+      "tuviera",
+      "tendría",
+      "tengo"
+     ],
+     "answer": 0,
+     "choices_es": true,
+     "explain_ar": "افتراض ← si + imperfecto de subjuntivo."
+    },
+    {
+     "id": "chk_b2_u3.q6",
+     "type": "choice",
+     "skill": "listening",
+     "can_do": "cd_b2_u3_behave",
+     "prompt_ar": "استمع إلى جملة من حوار «نقاط القوة والشروط»: ما نقطة ضعف المتكلّم؟",
+     "dialogue_turn": "dlg_b2_puntos.t2",
+     "choices": [
+      "التفويض",
+      "اللغات",
+      "الالتزام بالوقت"
+     ],
+     "answer": 0,
+     "choices_es": false
+    },
+    {
+     "id": "chk_b2_u3.q7",
+     "type": "choice",
+     "skill": "vocabulary",
+     "can_do": "cd_b2_u3_behave",
+     "prompt_ar": "ما معنى العبارة؟",
+     "stimulus_es": "llegar a un acuerdo",
+     "choices": [
+      "يتوصّل إلى اتفاق",
+      "يصل متأخراً",
+      "يوقّع عقداً"
+     ],
+     "answer": 0,
+     "choices_es": false
+    },
+    {
+     "id": "chk_b2_u3.q8",
+     "type": "type",
+     "skill": "writing",
+     "can_do": "cd_b2_u3_behave",
+     "prompt_ar": "اكتب بالإسبانية (انتبه لعلامات النبر)",
+     "stimulus_ar": "أعمل جيداً تحت الضغط.",
+     "accepted": [
+      "trabajo bien bajo presión",
+      "yo trabajo bien bajo presión"
+     ]
+    },
+    {
+     "id": "chk_b2_u3.q9",
+     "type": "choice",
+     "skill": "grammar",
+     "can_do": "cd_b2_u3_conditions",
+     "prompt_ar": "اختر الصيغة الصحيحة:",
+     "stimulus_es": "Buscamos a alguien que ___ árabe.",
+     "choices": [
+      "hable",
+      "habla",
+      "hablar"
+     ],
+     "answer": 0,
+     "choices_es": true,
+     "explain_ar": "شخص غير محدد ← subjuntivo."
+    },
+    {
+     "id": "chk_b2_u3.q10",
+     "type": "choice",
+     "skill": "listening",
+     "can_do": "cd_b2_u3_conditions",
+     "prompt_ar": "استمع إلى جملة من حوار «المقابلة الكاملة»: ماذا سيحدث الأسبوع القادم؟",
+     "dialogue_turn": "dlg_b2_entrevista_larga.t15",
+     "choices": [
+      "ستتصل بالمرشّح",
+      "ستبدأ الوظيفة",
+      "ستُجرى مقابلة ثانية"
+     ],
+     "answer": 0,
+     "choices_es": false
+    },
+    {
+     "id": "chk_b2_u3.q11",
+     "type": "choice",
+     "skill": "reading",
+     "can_do": "cd_b2_u3_conditions",
+     "prompt_ar": "ما الشروط المعروضة؟",
+     "prompt_es": "¿Qué condiciones ofrecen?",
+     "stimulus_es": "«Ofrecemos media jornada durante los primeros seis meses y, después, un contrato fijo de jornada completa. El sueldo es negociable.»",
+     "choices": [
+      "نصف دوام ثم عقد دائم بدوام كامل",
+      "دوام كامل من البداية",
+      "عمل عن بُعد فقط"
+     ],
+     "answer": 0,
+     "choices_es": false
+    },
+    {
+     "id": "chk_b2_u3.q12",
+     "type": "type",
+     "skill": "writing",
+     "can_do": "cd_b2_u3_conditions",
+     "prompt_ar": "اكتب بالإسبانية (انتبه لعلامات النبر)",
+     "stimulus_ar": "أستوفي كل المتطلبات.",
+     "accepted": [
+      "cumplo todos los requisitos",
+      "cumplo con todos los requisitos"
+     ]
+    }
+   ],
+   "source": "original-v1"
+  },
+  {
+   "id": "chk_b2_u4",
+   "version": 1,
+   "kind": "unit",
+   "level": "b2",
+   "unit": "b2_u4",
+   "title_ar": "نقطة تحقق: اكتشاف الاحتياج والتفاوض",
+   "intro_ar": "نقطة تحقق قصيرة. لا تلميحات ولا إظهار للإجابات قبل النهاية، ولا إعادة للأسئلة. من مستوى B1 تُحسب علامات النبر في الإجابات المكتوبة. النتيجة دليل على ما تستطيعه الآن، وليست شهادة مستوى.",
+   "can_do": [
+    {
+     "id": "cd_b2_u4_discover",
+     "ar": "أكتشف احتياج العميل وأردّ على اعتراضه",
+     "lessons": [
+      "b2_u4_l1",
+      "b2_u4_l2"
+     ]
+    },
+    {
+     "id": "cd_b2_u4_bargain",
+     "ar": "أضع شروطاً وأتبادل التنازلات",
+     "lessons": [
+      "b2_u4_l3",
+      "b2_u4_l4"
+     ]
+    },
+    {
+     "id": "cd_b2_u4_close",
+     "ar": "أُغلق الصفقة وأفهم ملخص مفاوضات",
+     "lessons": [
+      "b2_u4_l5",
+      "b2_u4_l6"
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "id": "chk_b2_u4.q1",
+     "type": "choice",
+     "skill": "grammar",
+     "can_do": "cd_b2_u4_discover",
+     "prompt_ar": "اختر الصيغة الصحيحة:",
+     "stimulus_es": "Es más rápido ___ parece.",
+     "choices": [
+      "de lo que",
+      "que",
+      "de que"
+     ],
+     "answer": 0,
+     "choices_es": true,
+     "explain_ar": "مقارنة بجملة ← de lo que."
+    },
+    {
+     "id": "chk_b2_u4.q2",
+     "type": "choice",
+     "skill": "listening",
+     "can_do": "cd_b2_u4_discover",
+     "prompt_ar": "استمع إلى جملة من حوار «ما أكثر ما يقلقك؟»: ما الذي يقلق العميلة؟",
+     "dialogue_turn": "dlg_b2_descubrir.t4",
+     "choices": [
+      "الأخطاء",
+      "السعر",
+      "الوقت"
+     ],
+     "answer": 0,
+     "choices_es": false
+    },
+    {
+     "id": "chk_b2_u4.q3",
+     "type": "choice",
+     "skill": "reading",
+     "can_do": "cd_b2_u4_discover",
+     "prompt_ar": "كيف تردّ الشركة على الاعتراض؟",
+     "prompt_es": "¿Cómo responde la empresa a la objeción?",
+     "stimulus_es": "«Entendemos que el precio se sale de su presupuesto. Precisamente por eso le ofrecemos una prueba gratuita de un mes, sin compromiso.»",
+     "choices": [
+      "بتجربة مجانية بلا التزام",
+      "بخصم كبير",
+      "بإلغاء العرض"
+     ],
+     "answer": 0,
+     "choices_es": false
+    },
+    {
+     "id": "chk_b2_u4.q4",
+     "type": "type",
+     "skill": "writing",
+     "can_do": "cd_b2_u4_discover",
+     "prompt_ar": "اكتب بالإسبانية (انتبه لعلامات النبر)",
+     "stimulus_ar": "أولويتنا هي توفير الوقت.",
+     "accepted": [
+      "nuestra prioridad es ahorrar tiempo",
+      "nuestra prioridad es ahorrar el tiempo"
+     ]
+    },
+    {
+     "id": "chk_b2_u4.q5",
+     "type": "choice",
+     "skill": "grammar",
+     "can_do": "cd_b2_u4_bargain",
+     "prompt_ar": "اختر الصيغة الصحيحة:",
+     "stimulus_es": "Bajamos el precio siempre que ___ hoy.",
+     "choices": [
+      "firmen",
+      "firman",
+      "firmarán"
+     ],
+     "answer": 0,
+     "choices_es": true,
+     "explain_ar": "siempre que (شرط) ← subjuntivo."
+    },
+    {
+     "id": "chk_b2_u4.q6",
+     "type": "choice",
+     "skill": "listening",
+     "can_do": "cd_b2_u4_bargain",
+     "prompt_ar": "استمع إلى جملة من حوار «حلّ وسط»: ما شرط العميلة؟",
+     "dialogue_turn": "dlg_b2_condiciones_trato.t5",
+     "choices": [
+      "أن يشمل الدعم",
+      "أن ينخفض السعر",
+      "أن يبدأ اليوم"
+     ],
+     "answer": 0,
+     "choices_es": false
+    },
+    {
+     "id": "chk_b2_u4.q7",
+     "type": "choice",
+     "skill": "vocabulary",
+     "can_do": "cd_b2_u4_bargain",
+     "prompt_ar": "ما معنى العبارة؟",
+     "stimulus_es": "a menos que",
+     "choices": [
+      "إلا إذا",
+      "على الأقل",
+      "بما أن"
+     ],
+     "answer": 0,
+     "choices_es": false
+    },
+    {
+     "id": "chk_b2_u4.q8",
+     "type": "type",
+     "skill": "writing",
+     "can_do": "cd_b2_u4_bargain",
+     "prompt_ar": "اكتب بالإسبانية (انتبه لعلامات النبر)",
+     "stimulus_ar": "لنبحث عن حلّ وسط.",
+     "accepted": [
+      "busquemos un término medio",
+      "vamos a buscar un término medio",
+      "busquemos un punto medio"
+     ]
+    },
+    {
+     "id": "chk_b2_u4.q9",
+     "type": "choice",
+     "skill": "grammar",
+     "can_do": "cd_b2_u4_close",
+     "prompt_ar": "اختر الصيغة الصحيحة:",
+     "stimulus_es": "Espero que ya ___ recibido el contrato.",
+     "choices": [
+      "hayan",
+      "han",
+      "habían"
+     ],
+     "answer": 0,
+     "choices_es": true,
+     "explain_ar": "espero que + حدث انتهى ← hayan + participio."
+    },
+    {
+     "id": "chk_b2_u4.q10",
+     "type": "choice",
+     "skill": "listening",
+     "can_do": "cd_b2_u4_close",
+     "prompt_ar": "استمع إلى جملة من حوار «المفاوضة الكاملة»: ماذا ينقص؟",
+     "dialogue_turn": "dlg_b2_negociacion_larga.t14",
+     "choices": [
+      "موافقة المديرة",
+      "توقيع العميل",
+      "التجربة"
+     ],
+     "answer": 0,
+     "choices_es": false
+    },
+    {
+     "id": "chk_b2_u4.q11",
+     "type": "choice",
+     "skill": "reading",
+     "can_do": "cd_b2_u4_close",
+     "prompt_ar": "بماذا تنازل كل طرف؟",
+     "prompt_es": "¿Qué cedió cada parte?",
+     "stimulus_es": "«El cliente aceptó un contrato de dos años. A cambio, nosotros ampliamos la prueba gratuita. Ambas partes salen ganando.»",
+     "choices": [
+      "العميل بمدة العقد والشركة بمدة التجربة",
+      "العميل بالسعر والشركة بالدعم",
+      "لم يتنازل أحد"
+     ],
+     "answer": 0,
+     "choices_es": false
+    },
+    {
+     "id": "chk_b2_u4.q12",
+     "type": "type",
+     "skill": "writing",
+     "can_do": "cd_b2_u4_close",
+     "prompt_ar": "اكتب بالإسبانية (انتبه لعلامات النبر)",
+     "stimulus_ar": "مبدئياً نحن موافقون.",
+     "accepted": [
+      "en principio estamos de acuerdo"
+     ]
+    }
+   ],
+   "source": "original-v1"
+  },
+  {
+   "id": "chk_b2_u5",
+   "version": 1,
+   "kind": "unit",
+   "level": "b2",
+   "unit": "b2_u5",
+   "title_ar": "نقطة تحقق: شرح الخدمات التقنية",
+   "intro_ar": "نقطة تحقق قصيرة. لا تلميحات ولا إظهار للإجابات قبل النهاية، ولا إعادة للأسئلة. من مستوى B1 تُحسب علامات النبر في الإجابات المكتوبة. النتيجة دليل على ما تستطيعه الآن، وليست شهادة مستوى.",
+   "can_do": [
+    {
+     "id": "cd_b2_u5_explain",
+     "ar": "أشرح خدمة تقنية بلغة بسيطة وتشبيه",
+     "lessons": [
+      "b2_u5_l1",
+      "b2_u5_l2"
+     ]
+    },
+    {
+     "id": "cd_b2_u5_process",
+     "ar": "أربط الأفكار وأصف عملية بخطواتها",
+     "lessons": [
+      "b2_u5_l3",
+      "b2_u5_l4"
+     ]
+    },
+    {
+     "id": "cd_b2_u5_incident",
+     "ar": "أشرح عطلاً وأطمئن العميل وأفهم خطة تشغيل",
+     "lessons": [
+      "b2_u5_l5",
+      "b2_u5_l6"
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "id": "chk_b2_u5.q1",
+     "type": "choice",
+     "skill": "grammar",
+     "can_do": "cd_b2_u5_explain",
+     "prompt_ar": "اختر الصيغة الصحيحة:",
+     "stimulus_es": "Es como si ___ una oficina en el móvil.",
+     "choices": [
+      "tuviera",
+      "tiene",
+      "tendrá"
+     ],
+     "answer": 0,
+     "choices_es": true,
+     "explain_ar": "como si ← imperfecto de subjuntivo."
+    },
+    {
+     "id": "chk_b2_u5.q2",
+     "type": "choice",
+     "skill": "listening",
+     "can_do": "cd_b2_u5_explain",
+     "prompt_ar": "استمع إلى جملة من حوار «ما هي السحابة؟»: بماذا تشبّه السحابة؟",
+     "dialogue_turn": "dlg_b2_que_es_nube.t4",
+     "choices": [
+      "ببنك",
+      "ببيت",
+      "بمفتاح"
+     ],
+     "answer": 0,
+     "choices_es": false
+    },
+    {
+     "id": "chk_b2_u5.q3",
+     "type": "choice",
+     "skill": "reading",
+     "can_do": "cd_b2_u5_explain",
+     "prompt_ar": "ماذا يتيح البرنامج؟",
+     "prompt_es": "¿Qué permite el programa?",
+     "stimulus_es": "«El programa consiste en una lista de tareas en la nube. Permite que todo el equipo vea los cambios a la vez, desde cualquier lugar.»",
+     "choices": [
+      "أن يرى الفريق التغييرات معاً",
+      "حفظ الصور",
+      "الاتصال بالعملاء"
+     ],
+     "answer": 0,
+     "choices_es": false
+    },
+    {
+     "id": "chk_b2_u5.q4",
+     "type": "type",
+     "skill": "writing",
+     "can_do": "cd_b2_u5_explain",
+     "prompt_ar": "اكتب بالإسبانية (انتبه لعلامات النبر)",
+     "stimulus_ar": "نعمل نسخة احتياطية كل ليلة.",
+     "accepted": [
+      "hacemos una copia de seguridad cada noche",
+      "hacemos una copia de seguridad todas las noches",
+      "cada noche hacemos una copia de seguridad"
+     ]
+    },
+    {
+     "id": "chk_b2_u5.q5",
+     "type": "choice",
+     "skill": "grammar",
+     "can_do": "cd_b2_u5_process",
+     "prompt_ar": "اختر الصيغة الصحيحة:",
+     "stimulus_es": "Es la empresa para ___ trabajo.",
+     "choices": [
+      "la que",
+      "que",
+      "quien que"
+     ],
+     "answer": 0,
+     "choices_es": true,
+     "explain_ar": "حرف جر + la empresa ← para la que."
+    },
+    {
+     "id": "chk_b2_u5.q6",
+     "type": "choice",
+     "skill": "listening",
+     "can_do": "cd_b2_u5_process",
+     "prompt_ar": "استمع إلى جملة من حوار «رسالة على الشاشة»: ما الحلّ؟",
+     "dialogue_turn": "dlg_b2_pantalla.t6",
+     "choices": [
+      "ضبط الحساب",
+      "تغيير الشاشة",
+      "شراء برنامج"
+     ],
+     "answer": 0,
+     "choices_es": false
+    },
+    {
+     "id": "chk_b2_u5.q7",
+     "type": "choice",
+     "skill": "vocabulary",
+     "can_do": "cd_b2_u5_process",
+     "prompt_ar": "ما معنى العبارة؟",
+     "stimulus_es": "en cuanto",
+     "choices": [
+      "فور أن",
+      "بخصوص",
+      "على الأقل"
+     ],
+     "answer": 0,
+     "choices_es": false
+    },
+    {
+     "id": "chk_b2_u5.q8",
+     "type": "type",
+     "skill": "writing",
+     "can_do": "cd_b2_u5_process",
+     "prompt_ar": "اكتب بالإسبانية (انتبه لعلامات النبر)",
+     "stimulus_ar": "إنها أداة مفيدة جداً.",
+     "accepted": [
+      "es una herramienta muy útil",
+      "esta es una herramienta muy útil"
+     ]
+    },
+    {
+     "id": "chk_b2_u5.q9",
+     "type": "choice",
+     "skill": "grammar",
+     "can_do": "cd_b2_u5_incident",
+     "prompt_ar": "اختر الصيغة الصحيحة:",
+     "stimulus_es": "Para evitar que ___ a pasar, cambiamos el servidor.",
+     "choices": [
+      "vuelva",
+      "vuelve",
+      "volverá"
+     ],
+     "answer": 0,
+     "choices_es": true,
+     "explain_ar": "evitar que ← subjuntivo."
+    },
+    {
+     "id": "chk_b2_u5.q10",
+     "type": "choice",
+     "skill": "listening",
+     "can_do": "cd_b2_u5_incident",
+     "prompt_ar": "استمع إلى جملة من حوار «تعطّل النظام»: كيف سيمنعون تكرار العطل؟",
+     "dialogue_turn": "dlg_b2_incidencia.t8",
+     "choices": [
+      "بخادم آخر",
+      "بكلمة مرور جديدة",
+      "بنسخة احتياطية"
+     ],
+     "answer": 0,
+     "choices_es": false
+    },
+    {
+     "id": "chk_b2_u5.q11",
+     "type": "choice",
+     "skill": "reading",
+     "can_do": "cd_b2_u5_incident",
+     "prompt_ar": "هل فُقد شيء؟",
+     "prompt_es": "¿Se perdió algo?",
+     "stimulus_es": "«Hubo un fallo a las tres. El sistema ha vuelto a funcionar y, gracias a la copia de seguridad, no se ha perdido ningún dato.»",
+     "choices": [
+      "لا، بفضل النسخة الاحتياطية",
+      "نعم، كل البيانات",
+      "نعم، بيانات اليوم"
+     ],
+     "answer": 0,
+     "choices_es": false
+    },
+    {
+     "id": "chk_b2_u5.q12",
+     "type": "type",
+     "skill": "writing",
+     "can_do": "cd_b2_u5_incident",
+     "prompt_ar": "اكتب بالإسبانية (انتبه لعلامات النبر)",
+     "stimulus_ar": "لن يكون هناك أي انقطاع.",
+     "accepted": [
+      "no habrá ninguna interrupción",
+      "no va a haber ninguna interrupción",
+      "no habrá interrupciones"
+     ]
+    }
+   ],
+   "source": "original-v1"
+  },
+  {
+   "id": "lvl_b2",
+   "version": 1,
+   "kind": "level",
+   "level": "b2",
+   "title_ar": "اختبار مستوى B2",
+   "intro_ar": "اختبار مستوى B2 داخل التطبيق: أسئلة من كل وحدات المستوى، بلا تلميحات ولا إظهار للإجابات قبل النهاية، وعلامات النبر محسوبة. النتيجة دليل تدريبي على ما تستطيعه الآن، وليست شهادة CEFR ولا امتحان DELE.",
+   "can_do": [
+    {
+     "id": "cd_lvl_b2_l_meetings",
+     "ar": "أدير اجتماعاً وأنقل ما قيل فيه",
+     "lessons": [
+      "b2_u1_l1",
+      "b2_u1_l2",
+      "b2_u1_l3",
+      "b2_u1_l4",
+      "b2_u1_l5",
+      "b2_u1_l6"
+     ]
+    },
+    {
+     "id": "cd_lvl_b2_l_present",
+     "ar": "أقدّم عرضاً وأشرح أرقامه وأسبابها",
+     "lessons": [
+      "b2_u2_l1",
+      "b2_u2_l2",
+      "b2_u2_l3",
+      "b2_u2_l4",
+      "b2_u2_l5",
+      "b2_u2_l6"
+     ]
+    },
+    {
+     "id": "cd_lvl_b2_l_interview",
+     "ar": "أجري مقابلة عمل كاملة",
+     "lessons": [
+      "b2_u3_l1",
+      "b2_u3_l2",
+      "b2_u3_l3",
+      "b2_u3_l4",
+      "b2_u3_l5",
+      "b2_u3_l6"
+     ]
+    },
+    {
+     "id": "cd_lvl_b2_l_negotiate",
+     "ar": "أتفاوض على الشروط وأُغلق صفقة",
+     "lessons": [
+      "b2_u4_l1",
+      "b2_u4_l2",
+      "b2_u4_l3",
+      "b2_u4_l4",
+      "b2_u4_l5",
+      "b2_u4_l6"
+     ]
+    },
+    {
+     "id": "cd_lvl_b2_l_explain",
+     "ar": "أشرح خدمة تقنية وأتعامل مع عطل",
+     "lessons": [
+      "b2_u5_l1",
+      "b2_u5_l2",
+      "b2_u5_l3",
+      "b2_u5_l4",
+      "b2_u5_l5",
+      "b2_u5_l6"
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "id": "lvl_b2.q1",
+     "type": "choice",
+     "skill": "grammar",
+     "can_do": "cd_lvl_b2_l_meetings",
+     "prompt_ar": "اختر الصيغة الصحيحة:",
+     "stimulus_es": "Dijo que ___ el contrato la semana anterior.",
+     "choices": [
+      "había firmado",
+      "ha firmado",
+      "firme"
+     ],
+     "answer": 0,
+     "choices_es": true,
+     "explain_ar": "حدث سبق dijo ← pluscuamperfecto."
+    },
+    {
+     "id": "lvl_b2.q2",
+     "type": "choice",
+     "skill": "grammar",
+     "can_do": "cd_lvl_b2_l_meetings",
+     "prompt_ar": "اختر الصيغة الصحيحة:",
+     "stimulus_es": "___ los cambios en la última reunión.",
+     "choices": [
+      "Se aprobaron",
+      "Se aprobó",
+      "Aprobaron se"
+     ],
+     "answer": 0,
+     "choices_es": true,
+     "explain_ar": "los cambios جمع ← se aprobaron."
+    },
+    {
+     "id": "lvl_b2.q3",
+     "type": "choice",
+     "skill": "listening",
+     "can_do": "cd_lvl_b2_l_meetings",
+     "prompt_ar": "استمع إلى جملة من حوار «اجتماع مارس»: ماذا يقترح المتكلّم؟",
+     "dialogue_turn": "dlg_b2_reunion_larga.t8",
+     "choices": [
+      "توظيف شخص واحد",
+      "توظيف شخصين",
+      "تأجيل القرار"
+     ],
+     "answer": 0,
+     "choices_es": false
+    },
+    {
+     "id": "lvl_b2.q4",
+     "type": "type",
+     "skill": "writing",
+     "can_do": "cd_lvl_b2_l_meetings",
+     "prompt_ar": "اكتب بالإسبانية (انتبه لعلامات النبر)",
+     "stimulus_ar": "يجب أخذ المخاطرة في الاعتبار.",
+     "accepted": [
+      "hay que tener en cuenta el riesgo",
+      "hay que tener el riesgo en cuenta",
+      "tenemos que tener en cuenta el riesgo"
+     ]
+    },
+    {
+     "id": "lvl_b2.q5",
+     "type": "choice",
+     "skill": "reading",
+     "can_do": "cd_lvl_b2_l_meetings",
+     "prompt_ar": "ماذا على لويس أن يفعل؟",
+     "prompt_es": "¿Qué tiene que hacer Luis?",
+     "stimulus_es": "«Se acordó pedir tres ofertas. Marta se hará cargo de los proveedores nuevos y Luis revisará el contrato actual. La fecha de la feria queda pendiente.»",
+     "choices": [
+      "مراجعة العقد الحالي",
+      "طلب ثلاثة عروض",
+      "تحديد موعد المعرض"
+     ],
+     "answer": 0,
+     "choices_es": false
+    },
+    {
+     "id": "lvl_b2.q6",
+     "type": "choice",
+     "skill": "grammar",
+     "can_do": "cd_lvl_b2_l_present",
+     "prompt_ar": "اختر الصيغة الصحيحة:",
+     "stimulus_es": "El plan ___ por la directora en mayo.",
+     "choices": [
+      "fue aprobado",
+      "se aprobó",
+      "aprobó"
+     ],
+     "answer": 0,
+     "choices_es": true,
+     "explain_ar": "الفاعل بـ por ← ser + participio."
+    },
+    {
+     "id": "lvl_b2.q7",
+     "type": "choice",
+     "skill": "listening",
+     "can_do": "cd_lvl_b2_l_present",
+     "prompt_ar": "استمع إلى جملة من حوار «نتائج العام»: كم ارتفعت المصاريف؟",
+     "dialogue_turn": "dlg_b2_resultados.t10",
+     "choices": [
+      "عشرين بالمئة",
+      "اثني عشر بالمئة",
+      "عشرة بالمئة"
+     ],
+     "answer": 0,
+     "choices_es": false
+    },
+    {
+     "id": "lvl_b2.q8",
+     "type": "choice",
+     "skill": "reading",
+     "can_do": "cd_lvl_b2_l_present",
+     "prompt_ar": "لماذا ارتفعت الطلبات؟",
+     "prompt_es": "¿Por qué subieron los pedidos?",
+     "stimulus_es": "«Los pedidos pasaron de cien a ciento ochenta. Este crecimiento se debe tanto a la nueva página web como a la feria de octubre. En cambio, los gastos se han mantenido estables.»",
+     "choices": [
+      "بسبب الموقع الجديد والمعرض",
+      "بسبب خفض الأسعار",
+      "بسبب استقرار المصاريف"
+     ],
+     "answer": 0,
+     "choices_es": false
+    },
+    {
+     "id": "lvl_b2.q9",
+     "type": "type",
+     "skill": "writing",
+     "can_do": "cd_lvl_b2_l_present",
+     "prompt_ar": "اكتب بالإسبانية (انتبه لعلامات النبر)",
+     "stimulus_ar": "لا يتوفر لديّ هذا البيان.",
+     "accepted": [
+      "no dispongo de ese dato",
+      "no dispongo de este dato"
+     ]
+    },
+    {
+     "id": "lvl_b2.q10",
+     "type": "choice",
+     "skill": "grammar",
+     "can_do": "cd_lvl_b2_l_interview",
+     "prompt_ar": "اختر الصيغة الصحيحة:",
+     "stimulus_es": "Si ___ el jefe, cambiaría el horario.",
+     "choices": [
+      "fuera",
+      "sería",
+      "soy"
+     ],
+     "answer": 0,
+     "choices_es": true,
+     "explain_ar": "افتراض ← si + imperfecto de subjuntivo."
+    },
+    {
+     "id": "lvl_b2.q11",
+     "type": "choice",
+     "skill": "grammar",
+     "can_do": "cd_lvl_b2_l_interview",
+     "prompt_ar": "اختر الصيغة الصحيحة:",
+     "stimulus_es": "No hay nadie que ___ el sistema.",
+     "choices": [
+      "conozca",
+      "conoce",
+      "conocerá"
+     ],
+     "answer": 0,
+     "choices_es": true,
+     "explain_ar": "nadie que ← subjuntivo."
+    },
+    {
+     "id": "lvl_b2.q12",
+     "type": "choice",
+     "skill": "listening",
+     "can_do": "cd_lvl_b2_l_interview",
+     "prompt_ar": "استمع إلى جملة من حوار «المقابلة الكاملة»: ما إنجاز المرشّح؟",
+     "dialogue_turn": "dlg_b2_entrevista_larga.t12",
+     "choices": [
+      "خفّض الشكاوى إلى النصف",
+      "ضاعف المبيعات",
+      "أدار مشروعاً دولياً"
+     ],
+     "answer": 0,
+     "choices_es": false
+    },
+    {
+     "id": "lvl_b2.q13",
+     "type": "type",
+     "skill": "writing",
+     "can_do": "cd_lvl_b2_l_interview",
+     "prompt_ar": "اكتب بالإسبانية (انتبه لعلامات النبر)",
+     "stimulus_ar": "أعمل في المبيعات منذ ثلاث سنوات.",
+     "accepted": [
+      "trabajo en ventas desde hace tres años",
+      "hace tres años que trabajo en ventas",
+      "llevo tres años trabajando en ventas"
+     ]
+    },
+    {
+     "id": "lvl_b2.q14",
+     "type": "choice",
+     "skill": "grammar",
+     "can_do": "cd_lvl_b2_l_negotiate",
+     "prompt_ar": "اختر الصيغة الصحيحة:",
+     "stimulus_es": "No firmaremos a menos que ___ el plazo.",
+     "choices": [
+      "cambien",
+      "cambian",
+      "cambiarán"
+     ],
+     "answer": 0,
+     "choices_es": true,
+     "explain_ar": "a menos que ← subjuntivo."
+    },
+    {
+     "id": "lvl_b2.q15",
+     "type": "choice",
+     "skill": "listening",
+     "can_do": "cd_lvl_b2_l_negotiate",
+     "prompt_ar": "استمع إلى جملة من حوار «المفاوضة الكاملة»: ما الشرط؟",
+     "dialogue_turn": "dlg_b2_negociacion_larga.t7",
+     "choices": [
+      "عقد لسنتين",
+      "الدفع نقداً",
+      "التوقيع اليوم"
+     ],
+     "answer": 0,
+     "choices_es": false
+    },
+    {
+     "id": "lvl_b2.q16",
+     "type": "choice",
+     "skill": "reading",
+     "can_do": "cd_lvl_b2_l_negotiate",
+     "prompt_ar": "علامَ اتفقوا؟",
+     "prompt_es": "¿En qué han quedado?",
+     "stimulus_es": "«Hemos quedado en que el pago será a plazos, siempre que el contrato sea de tres años. El cliente quería una penalización, pero no la aceptamos.»",
+     "choices": [
+      "تقسيط مقابل عقد لثلاث سنوات",
+      "غرامة عن التأخير",
+      "خصم للدفع النقدي"
+     ],
+     "answer": 0,
+     "choices_es": false
+    },
+    {
+     "id": "lvl_b2.q17",
+     "type": "type",
+     "skill": "writing",
+     "can_do": "cd_lvl_b2_l_negotiate",
+     "prompt_ar": "اكتب بالإسبانية (انتبه لعلامات النبر)",
+     "stimulus_ar": "إنه أبسط مما يبدو.",
+     "accepted": [
+      "es más sencillo de lo que parece",
+      "es más fácil de lo que parece",
+      "es más simple de lo que parece"
+     ]
+    },
+    {
+     "id": "lvl_b2.q18",
+     "type": "choice",
+     "skill": "vocabulary",
+     "can_do": "cd_lvl_b2_l_negotiate",
+     "prompt_ar": "ما معنى العبارة؟",
+     "stimulus_es": "ceder",
+     "choices": [
+      "يتنازل",
+      "يطلب",
+      "يغلق"
+     ],
+     "answer": 0,
+     "choices_es": false
+    },
+    {
+     "id": "lvl_b2.q19",
+     "type": "choice",
+     "skill": "grammar",
+     "can_do": "cd_lvl_b2_l_explain",
+     "prompt_ar": "اختر الصيغة الصحيحة:",
+     "stimulus_es": "Una vez que ___ instalado, lo probamos.",
+     "choices": [
+      "esté",
+      "está",
+      "estará"
+     ],
+     "answer": 0,
+     "choices_es": true,
+     "explain_ar": "مستقبل بعد una vez que ← subjuntivo."
+    },
+    {
+     "id": "lvl_b2.q20",
+     "type": "choice",
+     "skill": "listening",
+     "can_do": "cd_lvl_b2_l_explain",
+     "prompt_ar": "استمع إلى جملة من حوار «التشغيل»: لماذا تستمر المرحلة أسبوعين؟",
+     "dialogue_turn": "dlg_b2_puesta_en_marcha.t7",
+     "choices": [
+      "لتجنّب الانقطاع",
+      "لتوفير المال",
+      "لتدريب الأطباء"
+     ],
+     "answer": 0,
+     "choices_es": false
+    },
+    {
+     "id": "lvl_b2.q21",
+     "type": "choice",
+     "skill": "reading",
+     "can_do": "cd_lvl_b2_l_explain",
+     "prompt_ar": "ماذا حدث وكيف حُلّ؟",
+     "prompt_es": "¿Qué pasó y cómo se solucionó?",
+     "stimulus_es": "«A las nueve se cayó la página web por un fallo del proveedor. A las diez ya había vuelto a funcionar. Para evitar que se repita, trabajaremos con dos proveedores a la vez.»",
+     "choices": [
+      "تعطّل الموقع ساعة وسيعملون مع مورّدين",
+      "فُقدت بيانات العملاء",
+      "تغيّر الموقع بالكامل"
+     ],
+     "answer": 0,
+     "choices_es": false
+    },
+    {
+     "id": "lvl_b2.q22",
+     "type": "type",
+     "skill": "writing",
+     "can_do": "cd_lvl_b2_l_explain",
+     "prompt_ar": "اكتب بالإسبانية (انتبه لعلامات النبر)",
+     "stimulus_ar": "لن تحدث المشكلة مرة أخرى.",
+     "accepted": [
+      "el problema no volverá a pasar",
+      "el problema no volverá a ocurrir",
+      "el problema no va a volver a pasar",
+      "el problema no va a volver a ocurrir"
+     ]
+    }
+   ],
+   "source": "original-v1"
+  }
+ ]
+}

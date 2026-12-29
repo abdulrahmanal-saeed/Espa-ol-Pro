@@ -1,0 +1,2106 @@
+{
+ "dialogues": [
+  {
+   "id": "dlg_c1_decision",
+   "level": "c1",
+   "unit": "c1_u1",
+   "lessons": [
+    "c1_u1_l1",
+    "c1_u1_l2"
+   ],
+   "title_es": "La ocasión perdida",
+   "title_ar": "الفرصة الضائعة",
+   "scenario_ar": "شريكان يراجعان قراراً سابقاً ويناقشان الخطوة القادمة.",
+   "objectives_ar": [
+    "فهم شرط لم يتحقق",
+    "فهم تنازل بلاغي"
+   ],
+   "speakers": [
+    {
+     "id": "irene",
+     "name": "Irene",
+     "role_ar": "شريكة"
+    },
+    {
+     "id": "omar",
+     "name": "Omar",
+     "role_ar": "شريك"
+    }
+   ],
+   "turns": [
+    {
+     "id": "dlg_c1_decision.t1",
+     "speaker": "irene",
+     "es": "Si hubiéramos firmado en mayo, habríamos ahorrado mucho dinero.",
+     "ar": "لو وقّعنا في مايو لوفّرنا مالاً كثيراً.",
+     "en": "If we had signed in May, we would have saved a lot of money."
+    },
+    {
+     "id": "dlg_c1_decision.t2",
+     "speaker": "omar",
+     "es": "Es cierto. Ahora bien, en mayo nadie previó la crisis.",
+     "ar": "صحيح. غير أن أحداً في مايو لم يتوقّع الأزمة.",
+     "en": "True. That said, in May nobody foresaw the crisis."
+    },
+    {
+     "id": "dlg_c1_decision.t3",
+     "speaker": "irene",
+     "es": "De haberlo sabido, no habríamos esperado.",
+     "ar": "لو كنا نعلم ذلك لما انتظرنا.",
+     "en": "Had we known, we wouldn't have waited."
+    },
+    {
+     "id": "dlg_c1_decision.t4",
+     "speaker": "omar",
+     "es": "Aun así, estamos a tiempo de negociar.",
+     "ar": "ومع ذلك، ما زال لدينا وقت للتفاوض.",
+     "en": "Even so, we're still in time to negotiate."
+    },
+    {
+     "id": "dlg_c1_decision.t5",
+     "speaker": "irene",
+     "es": "¿Vale la pena? Por más que negociemos, el precio será más alto.",
+     "ar": "هل يستحق الأمر؟ مهما تفاوضنا فسيكون السعر أعلى.",
+     "en": "Is it worth it? However much we negotiate, the price will be higher."
+    },
+    {
+     "id": "dlg_c1_decision.t6",
+     "speaker": "omar",
+     "es": "Si bien es cierto que cuesta más, el servicio es mejor.",
+     "ar": "صحيح أنه يكلف أكثر، لكن الخدمة أفضل.",
+     "en": "While it's true that it costs more, the service is better."
+    },
+    {
+     "id": "dlg_c1_decision.t7",
+     "speaker": "irene",
+     "es": "Ese argumento me convence.",
+     "ar": "هذه الحجة تقنعني.",
+     "en": "That argument convinces me."
+    },
+    {
+     "id": "dlg_c1_decision.t8",
+     "speaker": "omar",
+     "es": "Entonces no desaprovechemos otra ocasión.",
+     "ar": "إذن لا نضيّع مناسبة أخرى.",
+     "en": "Then let's not waste another opportunity."
+    }
+   ],
+   "items": [
+    "si_bien_es_cierto_que",
+    "por_mas_que",
+    "aun_asi",
+    "ahora_bien",
+    "valer_la_pena",
+    "de_haberlo_sabido",
+    "desaprovechar",
+    "a_tiempo_de",
+    "prever"
+   ],
+   "grammar": [
+    "g_c1_concession",
+    "g_c1_si_past"
+   ],
+   "questions": [
+    {
+     "type": "choice",
+     "turn": "dlg_c1_decision.t1",
+     "id": "dlg_c1_decision.q1",
+     "skill": "listening",
+     "prompt_es": "¿Firmaron en mayo?",
+     "prompt_ar": "هل وقّعوا في مايو؟",
+     "choices": [
+      "لا",
+      "نعم",
+      "لا يُعرف"
+     ],
+     "answer": 0,
+     "choices_es": false
+    },
+    {
+     "type": "choice",
+     "turn": "dlg_c1_decision.t2",
+     "id": "dlg_c1_decision.q2",
+     "skill": "listening",
+     "prompt_es": "¿Por qué no lo hicieron?",
+     "prompt_ar": "ما المبرّر الذي يذكره عمر؟",
+     "choices": [
+      "لم يتوقّع أحد الأزمة",
+      "لم يكن لديهم مال",
+      "رفض العميل"
+     ],
+     "answer": 0,
+     "choices_es": false
+    },
+    {
+     "type": "choice",
+     "turn": "dlg_c1_decision.t6",
+     "id": "dlg_c1_decision.q3",
+     "skill": "listening",
+     "prompt_es": "¿Qué argumento da Omar?",
+     "prompt_ar": "ما حجة عمر؟",
+     "choices": [
+      "الخدمة أفضل رغم التكلفة",
+      "السعر أقل",
+      "المهلة أطول"
+     ],
+     "answer": 0,
+     "choices_es": false
+    },
+    {
+     "type": "speaker",
+     "turn": "dlg_c1_decision.t4",
+     "id": "dlg_c1_decision.q4",
+     "skill": "listening"
+    },
+    {
+     "type": "dictation",
+     "turn": "dlg_c1_decision.t8",
+     "id": "dlg_c1_decision.q5",
+     "skill": "listening"
+    }
+   ],
+   "source": "original-v1"
+  },
+  {
+   "id": "dlg_c1_reunion_estrategia",
+   "level": "c1",
+   "unit": "c1_u1",
+   "lessons": [
+    "c1_u1_l3",
+    "c1_u1_l4"
+   ],
+   "title_es": "El quid de la cuestión",
+   "title_ar": "لبّ المسألة",
+   "scenario_ar": "زميلان يختلفان على سبب خسارة العملاء.",
+   "objectives_ar": [
+    "تمييز الفكرة المُبرَزة",
+    "فهم تفنيد مهذّب"
+   ],
+   "speakers": [
+    {
+     "id": "irene",
+     "name": "Irene",
+     "role_ar": "مديرة"
+    },
+    {
+     "id": "luis",
+     "name": "Luis",
+     "role_ar": "قسم المبيعات"
+    }
+   ],
+   "turns": [
+    {
+     "id": "dlg_c1_reunion_estrategia.t1",
+     "speaker": "luis",
+     "es": "Perdemos clientes por el precio.",
+     "ar": "نخسر العملاء بسبب السعر.",
+     "en": "We're losing clients because of the price."
+    },
+    {
+     "id": "dlg_c1_reunion_estrategia.t2",
+     "speaker": "irene",
+     "es": "Das por sentado que el precio es la causa.",
+     "ar": "أنت تفترض أن السعر هو السبب.",
+     "en": "You're taking for granted that price is the cause."
+    },
+    {
+     "id": "dlg_c1_reunion_estrategia.t3",
+     "speaker": "luis",
+     "es": "¿No lo es?",
+     "ar": "أليس كذلك؟",
+     "en": "Isn't it?"
+    },
+    {
+     "id": "dlg_c1_reunion_estrategia.t4",
+     "speaker": "irene",
+     "es": "No hay ninguna prueba. Los datos demuestran otra cosa.",
+     "ar": "لا يوجد أي دليل. البيانات تثبت شيئاً آخر.",
+     "en": "There's no proof. The data show something else."
+    },
+    {
+     "id": "dlg_c1_reunion_estrategia.t5",
+     "speaker": "luis",
+     "es": "¿Qué demuestran?",
+     "ar": "ماذا تثبت؟",
+     "en": "What do they show?"
+    },
+    {
+     "id": "dlg_c1_reunion_estrategia.t6",
+     "speaker": "irene",
+     "es": "Lo que preocupa a los clientes es el tiempo de respuesta.",
+     "ar": "ما يقلق العملاء هو زمن الردّ.",
+     "en": "What worries clients is the response time."
+    },
+    {
+     "id": "dlg_c1_reunion_estrategia.t7",
+     "speaker": "luis",
+     "es": "Entonces ese es el quid de la cuestión.",
+     "ar": "إذن هذا هو لبّ المسألة.",
+     "en": "Then that's the crux of the matter."
+    },
+    {
+     "id": "dlg_c1_reunion_estrategia.t8",
+     "speaker": "irene",
+     "es": "Exacto. El hecho de que pregunten por el precio no significa que decidan por él.",
+     "ar": "بالضبط. كونهم يسألون عن السعر لا يعني أنهم يقرّرون على أساسه.",
+     "en": "Exactly. The fact that they ask about price doesn't mean they decide on it."
+    }
+   ],
+   "items": [
+    "el_quid_de_la_cuestion",
+    "dar_por_sentado",
+    "el_hecho_de_que",
+    "la_prueba"
+   ],
+   "grammar": [
+    "g_c1_cleft",
+    "g_c1_refute"
+   ],
+   "questions": [
+    {
+     "type": "choice",
+     "turn": "dlg_c1_reunion_estrategia.t2",
+     "id": "dlg_c1_reunion_estrategia.q1",
+     "skill": "listening",
+     "prompt_es": "¿Qué critica Irene?",
+     "prompt_ar": "ماذا تنتقد إيرينه؟",
+     "choices": [
+      "أن لويس يفترض السبب بلا دليل",
+      "أن السعر مرتفع",
+      "أن العملاء كثيرو الشكوى"
+     ],
+     "answer": 0,
+     "choices_es": false
+    },
+    {
+     "type": "choice",
+     "turn": "dlg_c1_reunion_estrategia.t6",
+     "id": "dlg_c1_reunion_estrategia.q2",
+     "skill": "listening",
+     "prompt_es": "¿Qué preocupa a los clientes?",
+     "prompt_ar": "ما الذي يقلق العملاء؟",
+     "choices": [
+      "زمن الردّ",
+      "السعر",
+      "الجودة"
+     ],
+     "answer": 0,
+     "choices_es": false
+    },
+    {
+     "type": "choice",
+     "turn": "dlg_c1_reunion_estrategia.t8",
+     "id": "dlg_c1_reunion_estrategia.q3",
+     "skill": "listening",
+     "prompt_es": "¿Qué concluye Irene?",
+     "prompt_ar": "ماذا تستنتج إيرينه؟",
+     "choices": [
+      "السؤال عن السعر لا يعني القرار على أساسه",
+      "يجب خفض السعر",
+      "العملاء غير مهتمين بالسعر أبداً"
+     ],
+     "answer": 0,
+     "choices_es": false
+    },
+    {
+     "type": "speaker",
+     "turn": "dlg_c1_reunion_estrategia.t7",
+     "id": "dlg_c1_reunion_estrategia.q4",
+     "skill": "listening"
+    },
+    {
+     "type": "dictation",
+     "turn": "dlg_c1_reunion_estrategia.t4",
+     "id": "dlg_c1_reunion_estrategia.q5",
+     "skill": "listening"
+    }
+   ],
+   "source": "original-v1"
+  },
+  {
+   "id": "dlg_c1_matices",
+   "level": "c1",
+   "unit": "c1_u1",
+   "lessons": [
+    "c1_u1_l5"
+   ],
+   "title_es": "Habrá que matizarlo",
+   "title_ar": "يحتاج إلى تدقيق",
+   "scenario_ar": "باحثة وصحفي يراجعان عنواناً مبالغاً فيه.",
+   "objectives_ar": [
+    "تمييز درجات اليقين",
+    "فهم التخفيف"
+   ],
+   "speakers": [
+    {
+     "id": "rosa",
+     "name": "Rosa",
+     "role_ar": "باحثة"
+    },
+    {
+     "id": "diego",
+     "name": "Diego",
+     "role_ar": "صحفي"
+    }
+   ],
+   "turns": [
+    {
+     "id": "dlg_c1_matices.t1",
+     "speaker": "diego",
+     "es": "Mi titular: «Todos los jóvenes odian el teléfono».",
+     "ar": "عنواني: «كل الشباب يكرهون الهاتف».",
+     "en": "My headline: \"All young people hate the phone\"."
+    },
+    {
+     "id": "dlg_c1_matices.t2",
+     "speaker": "rosa",
+     "es": "Habría que matizarlo. No son todos.",
+     "ar": "يجب تدقيقه. ليسوا جميعاً.",
+     "en": "It should be qualified. It's not all of them."
+    },
+    {
+     "id": "dlg_c1_matices.t3",
+     "speaker": "diego",
+     "es": "¿Entonces?",
+     "ar": "إذن؟",
+     "en": "So?"
+    },
+    {
+     "id": "dlg_c1_matices.t4",
+     "speaker": "rosa",
+     "es": "Por lo general, los jóvenes tienden a preferir los mensajes.",
+     "ar": "بوجه عام يميل الشباب إلى تفضيل الرسائل.",
+     "en": "In general, young people tend to prefer messages."
+    },
+    {
+     "id": "dlg_c1_matices.t5",
+     "speaker": "diego",
+     "es": "¿Y es así en todos los países?",
+     "ar": "وهل الأمر كذلك في كل البلدان؟",
+     "en": "And is it like that in every country?"
+    },
+    {
+     "id": "dlg_c1_matices.t6",
+     "speaker": "rosa",
+     "es": "Es probable, pero cabe señalar que el estudio es pequeño.",
+     "ar": "هذا محتمل، لكن تجدر الإشارة إلى أن الدراسة صغيرة.",
+     "en": "It's likely, but it should be noted that the study is small."
+    },
+    {
+     "id": "dlg_c1_matices.t7",
+     "speaker": "diego",
+     "es": "Puede que tengas razón. Voy a cambiarlo.",
+     "ar": "ربما أنتِ محقة. سأغيّره.",
+     "en": "You may be right. I'll change it."
+    },
+    {
+     "id": "dlg_c1_matices.t8",
+     "speaker": "rosa",
+     "es": "Gracias. En cierta medida, la culpa también es mía.",
+     "ar": "شكراً. إلى حدّ معيّن الخطأ خطئي أيضاً.",
+     "en": "Thanks. To some extent it's my fault too."
+    }
+   ],
+   "items": [
+    "cabe_senalar_que",
+    "puede_que",
+    "en_cierta_medida",
+    "matizar",
+    "probable",
+    "por_lo_general"
+   ],
+   "grammar": [
+    "g_c1_nuance"
+   ],
+   "questions": [
+    {
+     "type": "choice",
+     "turn": "dlg_c1_matices.t2",
+     "id": "dlg_c1_matices.q1",
+     "skill": "listening",
+     "prompt_es": "¿Qué problema tiene el titular?",
+     "prompt_ar": "ما مشكلة العنوان؟",
+     "choices": [
+      "يعمّم على الجميع",
+      "طويل جداً",
+      "غير واضح"
+     ],
+     "answer": 0,
+     "choices_es": false
+    },
+    {
+     "type": "choice",
+     "turn": "dlg_c1_matices.t4",
+     "id": "dlg_c1_matices.q2",
+     "skill": "listening",
+     "prompt_es": "¿Qué prefieren los jóvenes en general?",
+     "prompt_ar": "ماذا يفضّل الشباب عموماً؟",
+     "choices": [
+      "الرسائل",
+      "المكالمات",
+      "اللقاءات"
+     ],
+     "answer": 0,
+     "choices_es": false
+    },
+    {
+     "type": "choice",
+     "turn": "dlg_c1_matices.t6",
+     "id": "dlg_c1_matices.q3",
+     "skill": "listening",
+     "prompt_es": "¿Por qué no está segura Rosa?",
+     "prompt_ar": "لماذا روسا غير متأكدة؟",
+     "choices": [
+      "الدراسة صغيرة",
+      "البيانات قديمة",
+      "البلد مختلف"
+     ],
+     "answer": 0,
+     "choices_es": false
+    },
+    {
+     "type": "speaker",
+     "turn": "dlg_c1_matices.t7",
+     "id": "dlg_c1_matices.q4",
+     "skill": "listening"
+    },
+    {
+     "type": "dictation",
+     "turn": "dlg_c1_matices.t6",
+     "id": "dlg_c1_matices.q5",
+     "skill": "listening"
+    }
+   ],
+   "source": "original-v1"
+  },
+  {
+   "id": "dlg_c1_debate_jornada",
+   "level": "c1",
+   "unit": "c1_u1",
+   "lessons": [
+    "c1_u1_l6"
+   ],
+   "title_es": "Debate: ¿cuatro días bastan?",
+   "title_ar": "مناظرة: هل تكفي أربعة أيام؟",
+   "scenario_ar": "استماع أطول: مناظرة إذاعية من ستة عشر دوراً عن أسبوع العمل.",
+   "objectives_ar": [
+    "متابعة مناظرة",
+    "تمييز الحقيقة والرأي والتنازل"
+   ],
+   "speakers": [
+    {
+     "id": "mod",
+     "name": "Moderadora",
+     "role_ar": "مديرة الحوار"
+    },
+    {
+     "id": "irene",
+     "name": "Irene",
+     "role_ar": "مؤيّدة"
+    },
+    {
+     "id": "ramon",
+     "name": "Ramón",
+     "role_ar": "معارض"
+    }
+   ],
+   "turns": [
+    {
+     "id": "dlg_c1_debate_jornada.t1",
+     "speaker": "mod",
+     "es": "Hoy debatimos la jornada laboral de cuatro días. Irene, empiece usted.",
+     "ar": "نناقش اليوم أسبوع العمل من أربعة أيام. إيرينه، ابدئي أنتِ.",
+     "en": "Today we debate the four-day week. Irene, you start."
+    },
+    {
+     "id": "dlg_c1_debate_jornada.t2",
+     "speaker": "irene",
+     "es": "Gracias. Sostengo que con cuatro días el rendimiento se mantiene.",
+     "ar": "شكراً. أرى أن الأداء يبقى كما هو مع أربعة أيام.",
+     "en": "Thank you. I maintain that with four days performance holds up."
+    },
+    {
+     "id": "dlg_c1_debate_jornada.t3",
+     "speaker": "ramon",
+     "es": "¿Tiene alguna prueba?",
+     "ar": "هل لديك أي دليل؟",
+     "en": "Do you have any proof?"
+    },
+    {
+     "id": "dlg_c1_debate_jornada.t4",
+     "speaker": "irene",
+     "es": "Sí. Según un estudio, las bajas han caído un tercio.",
+     "ar": "نعم. وفقاً لدراسة، انخفضت الإجازات المرضية بمقدار الثلث.",
+     "en": "Yes. According to a study, sick leave has fallen by a third."
+    },
+    {
+     "id": "dlg_c1_debate_jornada.t5",
+     "speaker": "ramon",
+     "es": "Es un estudio pequeño. Carece de datos de otros sectores.",
+     "ar": "إنها دراسة صغيرة. تفتقر إلى بيانات من قطاعات أخرى.",
+     "en": "It's a small study. It lacks data from other sectors."
+    },
+    {
+     "id": "dlg_c1_debate_jornada.t6",
+     "speaker": "irene",
+     "es": "Si bien es cierto que es pequeño, los datos son creíbles.",
+     "ar": "صحيح أنها صغيرة، لكن البيانات موثوقة.",
+     "en": "While it's true that it's small, the data are credible."
+    },
+    {
+     "id": "dlg_c1_debate_jornada.t7",
+     "speaker": "mod",
+     "es": "Ramón, ¿qué es lo que más le preocupa?",
+     "ar": "رامون، ما أكثر ما يقلقك؟",
+     "en": "Ramón, what worries you most?"
+    },
+    {
+     "id": "dlg_c1_debate_jornada.t8",
+     "speaker": "ramon",
+     "es": "Lo que me preocupa son los hospitales. No pueden cerrar los viernes.",
+     "ar": "ما يقلقني هو المستشفيات. لا يمكنها الإغلاق أيام الجمعة.",
+     "en": "What worries me is hospitals. They can't close on Fridays."
+    },
+    {
+     "id": "dlg_c1_debate_jornada.t9",
+     "speaker": "irene",
+     "es": "Tiene razón en parte. Ahora bien, nadie propone cerrar hospitales.",
+     "ar": "أنت محق جزئياً. غير أن أحداً لا يقترح إغلاق المستشفيات.",
+     "en": "You're partly right. But nobody is proposing to close hospitals."
+    },
+    {
+     "id": "dlg_c1_debate_jornada.t10",
+     "speaker": "ramon",
+     "es": "Entonces no es para todos.",
+     "ar": "إذن ليس الأمر للجميع.",
+     "en": "Then it's not for everyone."
+    },
+    {
+     "id": "dlg_c1_debate_jornada.t11",
+     "speaker": "irene",
+     "es": "Exacto. El hecho de que sea difícil no significa que sea imposible.",
+     "ar": "بالضبط. كونه صعباً لا يعني أنه مستحيل.",
+     "en": "Exactly. The fact that it's difficult doesn't mean it's impossible."
+    },
+    {
+     "id": "dlg_c1_debate_jornada.t12",
+     "speaker": "ramon",
+     "es": "Puede que funcione en una oficina.",
+     "ar": "ربما ينجح في مكتب.",
+     "en": "It may work in an office."
+    },
+    {
+     "id": "dlg_c1_debate_jornada.t13",
+     "speaker": "mod",
+     "es": "¿Entonces están de acuerdo?",
+     "ar": "إذن أنتما متفقان؟",
+     "en": "So do you agree?"
+    },
+    {
+     "id": "dlg_c1_debate_jornada.t14",
+     "speaker": "ramon",
+     "es": "En cierta medida. Pero conviene hacer más pruebas.",
+     "ar": "إلى حدّ معيّن. لكن يحسن إجراء اختبارات أكثر.",
+     "en": "To some extent. But more trials are advisable."
+    },
+    {
+     "id": "dlg_c1_debate_jornada.t15",
+     "speaker": "irene",
+     "es": "Me parece razonable.",
+     "ar": "يبدو لي ذلك معقولاً.",
+     "en": "That seems reasonable to me."
+    },
+    {
+     "id": "dlg_c1_debate_jornada.t16",
+     "speaker": "mod",
+     "es": "En definitiva, los dos quieren más datos. Gracias.",
+     "ar": "خلاصة القول، كلاكما يريد بيانات أكثر. شكراً.",
+     "en": "In short, you both want more data. Thank you."
+    }
+   ],
+   "items": [
+    "sostener_que",
+    "en_definitiva",
+    "la_jornada_laboral",
+    "el_rendimiento"
+   ],
+   "grammar": [
+    "g_c1_opinion"
+   ],
+   "questions": [
+    {
+     "type": "choice",
+     "turn": "dlg_c1_debate_jornada.t2",
+     "id": "dlg_c1_debate_jornada.q1",
+     "skill": "listening",
+     "prompt_es": "¿Qué sostiene Irene?",
+     "prompt_ar": "ماذا ترى إيرينه؟",
+     "choices": [
+      "أن الأداء يبقى كما هو",
+      "أن الرواتب ترتفع",
+      "أن الناس تعمل أقل"
+     ],
+     "answer": 0,
+     "choices_es": false
+    },
+    {
+     "type": "choice",
+     "turn": "dlg_c1_debate_jornada.t5",
+     "id": "dlg_c1_debate_jornada.q2",
+     "skill": "listening",
+     "prompt_es": "¿Cómo critica Ramón el estudio?",
+     "prompt_ar": "كيف ينتقد رامون الدراسة؟",
+     "choices": [
+      "صغيرة وتنقصها قطاعات أخرى",
+      "قديمة",
+      "أجرتها إيرينه"
+     ],
+     "answer": 0,
+     "choices_es": false
+    },
+    {
+     "type": "choice",
+     "turn": "dlg_c1_debate_jornada.t9",
+     "id": "dlg_c1_debate_jornada.q3",
+     "skill": "listening",
+     "prompt_es": "¿Qué concede Irene?",
+     "prompt_ar": "بماذا تعترف إيرينه؟",
+     "choices": [
+      "أن رامون محق جزئياً",
+      "أن الفكرة فاشلة",
+      "أن المستشفيات ستغلق"
+     ],
+     "answer": 0,
+     "choices_es": false
+    },
+    {
+     "type": "choice",
+     "turn": "dlg_c1_debate_jornada.t16",
+     "id": "dlg_c1_debate_jornada.q4",
+     "skill": "listening",
+     "prompt_es": "¿En qué coinciden los dos?",
+     "prompt_ar": "علامَ يتفق الاثنان؟",
+     "choices": [
+      "الحاجة إلى بيانات أكثر",
+      "رفض الفكرة",
+      "تطبيقها فوراً"
+     ],
+     "answer": 0,
+     "choices_es": false
+    },
+    {
+     "type": "speaker",
+     "turn": "dlg_c1_debate_jornada.t11",
+     "id": "dlg_c1_debate_jornada.q5",
+     "skill": "listening"
+    },
+    {
+     "type": "dictation",
+     "turn": "dlg_c1_debate_jornada.t9",
+     "id": "dlg_c1_debate_jornada.q6",
+     "skill": "listening"
+    }
+   ],
+   "source": "original-v1"
+  },
+  {
+   "id": "dlg_c1_nominal_revision",
+   "level": "c1",
+   "unit": "c1_u2",
+   "lessons": [
+    "c1_u2_l1",
+    "c1_u2_l2"
+   ],
+   "title_es": "Suena demasiado oral",
+   "title_ar": "يبدو كلاماً شفهياً",
+   "scenario_ar": "زميلة تساعد على جعل نص أكثر رسمية.",
+   "objectives_ar": [
+    "فهم ملاحظات أسلوبية",
+    "فهم الروابط الرسمية"
+   ],
+   "speakers": [
+    {
+     "id": "nadia",
+     "name": "Nadia",
+     "role_ar": "محرّرة"
+    },
+    {
+     "id": "omar",
+     "name": "Omar",
+     "role_ar": "كاتب التقرير"
+    }
+   ],
+   "turns": [
+    {
+     "id": "dlg_c1_nominal_revision.t1",
+     "speaker": "omar",
+     "es": "¿Has leído mi informe?",
+     "ar": "هل قرأتِ تقريري؟",
+     "en": "Have you read my report?"
+    },
+    {
+     "id": "dlg_c1_nominal_revision.t2",
+     "speaker": "nadia",
+     "es": "Sí. El desarrollo es bueno; no obstante, el estilo es muy oral.",
+     "ar": "نعم. التطوير جيد، غير أن الأسلوب شفهي جداً.",
+     "en": "Yes. The development is good; however, the style is very oral."
+    },
+    {
+     "id": "dlg_c1_nominal_revision.t3",
+     "speaker": "omar",
+     "es": "¿Por ejemplo?",
+     "ar": "مثلاً؟",
+     "en": "For example?"
+    },
+    {
+     "id": "dlg_c1_nominal_revision.t4",
+     "speaker": "nadia",
+     "es": "Escribes «después de que firmamos». Mejor «tras la firma».",
+     "ar": "تكتب «بعد أن وقّعنا». الأفضل «عقب التوقيع».",
+     "en": "You write \"after we signed\". \"Following the signing\" is better."
+    },
+    {
+     "id": "dlg_c1_nominal_revision.t5",
+     "speaker": "omar",
+     "es": "Entiendo. ¿Y en lugar de «porque»?",
+     "ar": "أفهم. وبدلاً من «لأن»؟",
+     "en": "I see. And instead of \"because\"?"
+    },
+    {
+     "id": "dlg_c1_nominal_revision.t6",
+     "speaker": "nadia",
+     "es": "«Dado que». Asimismo, puedes usar «por consiguiente».",
+     "ar": "«بما أن». كذلك يمكنك استعمال «وبالتالي».",
+     "en": "\"Given that\". Likewise, you can use \"consequently\"."
+    },
+    {
+     "id": "dlg_c1_nominal_revision.t7",
+     "speaker": "omar",
+     "es": "Voy a poner en práctica tus consejos.",
+     "ar": "سأطبّق نصائحك.",
+     "en": "I'm going to put your advice into practice."
+    },
+    {
+     "id": "dlg_c1_nominal_revision.t8",
+     "speaker": "nadia",
+     "es": "Perfecto. El aprendizaje es poco a poco.",
+     "ar": "ممتاز. التعلّم شيئاً فشيئاً.",
+     "en": "Perfect. Learning happens little by little."
+    }
+   ],
+   "items": [
+    "el_desarrollo",
+    "la_mejora",
+    "dar_lugar_a",
+    "tras",
+    "poner_en_practica",
+    "el_aprendizaje",
+    "asimismo",
+    "no_obstante",
+    "por_consiguiente",
+    "dado_que"
+   ],
+   "grammar": [
+    "g_c1_nominal",
+    "g_c1_connectors"
+   ],
+   "questions": [
+    {
+     "type": "choice",
+     "turn": "dlg_c1_nominal_revision.t2",
+     "id": "dlg_c1_nominal_revision.q1",
+     "skill": "listening",
+     "prompt_es": "¿Qué problema tiene el informe?",
+     "prompt_ar": "ما مشكلة التقرير؟",
+     "choices": [
+      "أسلوبه شفهي",
+      "محتواه ضعيف",
+      "طويل جداً"
+     ],
+     "answer": 0,
+     "choices_es": false
+    },
+    {
+     "type": "choice",
+     "turn": "dlg_c1_nominal_revision.t4",
+     "id": "dlg_c1_nominal_revision.q2",
+     "skill": "listening",
+     "prompt_es": "¿Qué propone Nadia?",
+     "prompt_ar": "ماذا تقترح نادية؟",
+     "choices": [
+      "«tras la firma»",
+      "«después de que»",
+      "حذف الجملة"
+     ],
+     "answer": 0,
+     "choices_es": false
+    },
+    {
+     "type": "choice",
+     "turn": "dlg_c1_nominal_revision.t6",
+     "id": "dlg_c1_nominal_revision.q3",
+     "skill": "listening",
+     "prompt_es": "¿Qué conector recomienda para la causa?",
+     "prompt_ar": "أي رابط توصي به للسبب؟",
+     "choices": [
+      "dado que",
+      "no obstante",
+      "asimismo"
+     ],
+     "answer": 0,
+     "choices_es": false
+    },
+    {
+     "type": "speaker",
+     "turn": "dlg_c1_nominal_revision.t7",
+     "id": "dlg_c1_nominal_revision.q4",
+     "skill": "listening"
+    },
+    {
+     "type": "dictation",
+     "turn": "dlg_c1_nominal_revision.t8",
+     "id": "dlg_c1_nominal_revision.q5",
+     "skill": "listening"
+    }
+   ],
+   "source": "original-v1"
+  },
+  {
+   "id": "dlg_c1_fuentes",
+   "level": "c1",
+   "unit": "c1_u2",
+   "lessons": [
+    "c1_u2_l3"
+   ],
+   "title_es": "¿Está confirmado?",
+   "title_ar": "هل هو مؤكد؟",
+   "scenario_ar": "رئيسة تحرير تراجع خبراً مع صحفي.",
+   "objectives_ar": [
+    "تمييز المؤكد من المتوقّع",
+    "فهم أهمية المصدر"
+   ],
+   "speakers": [
+    {
+     "id": "jefa",
+     "name": "Marina",
+     "role_ar": "رئيسة التحرير"
+    },
+    {
+     "id": "diego",
+     "name": "Diego",
+     "role_ar": "صحفي"
+    }
+   ],
+   "turns": [
+    {
+     "id": "dlg_c1_fuentes.t1",
+     "speaker": "diego",
+     "es": "Al parecer, la empresa cerraría dos oficinas.",
+     "ar": "على ما يبدو قد تغلق الشركة مكتبين.",
+     "en": "Apparently the company would close two offices."
+    },
+    {
+     "id": "dlg_c1_fuentes.t2",
+     "speaker": "jefa",
+     "es": "¿Está confirmado?",
+     "ar": "هل هو مؤكد؟",
+     "en": "Is it confirmed?"
+    },
+    {
+     "id": "dlg_c1_fuentes.t3",
+     "speaker": "diego",
+     "es": "No. Se estima que afectaría a cien personas.",
+     "ar": "لا. يُقدَّر أنه سيؤثّر على مئة شخص.",
+     "en": "No. It's estimated that it would affect a hundred people."
+    },
+    {
+     "id": "dlg_c1_fuentes.t4",
+     "speaker": "jefa",
+     "es": "¿Cuál es la fuente?",
+     "ar": "ما المصدر؟",
+     "en": "What's the source?"
+    },
+    {
+     "id": "dlg_c1_fuentes.t5",
+     "speaker": "diego",
+     "es": "Un empleado de la empresa.",
+     "ar": "موظف في الشركة.",
+     "en": "A company employee."
+    },
+    {
+     "id": "dlg_c1_fuentes.t6",
+     "speaker": "jefa",
+     "es": "Hay que citar siempre la fuente. ¿Qué sugieren los datos?",
+     "ar": "يجب ذكر المصدر دائماً. بماذا توحي البيانات؟",
+     "en": "You must always cite the source. What do the data suggest?"
+    },
+    {
+     "id": "dlg_c1_fuentes.t7",
+     "speaker": "diego",
+     "es": "Apuntan a un problema de ventas.",
+     "ar": "تشير إلى مشكلة في المبيعات.",
+     "en": "They point to a sales problem."
+    },
+    {
+     "id": "dlg_c1_fuentes.t8",
+     "speaker": "jefa",
+     "es": "Entonces escribe con cautela. No está confirmado.",
+     "ar": "إذن اكتب بحذر. فهو غير مؤكد.",
+     "en": "Then write with caution. It's not confirmed."
+    }
+   ],
+   "items": [
+    "se_estima_que",
+    "al_parecer",
+    "apuntar_a",
+    "la_fuente",
+    "citar"
+   ],
+   "grammar": [
+    "g_c1_hedge"
+   ],
+   "questions": [
+    {
+     "type": "choice",
+     "turn": "dlg_c1_fuentes.t1",
+     "id": "dlg_c1_fuentes.q1",
+     "skill": "listening",
+     "prompt_es": "¿Qué noticia tiene Diego?",
+     "prompt_ar": "ما خبر دييغو؟",
+     "choices": [
+      "احتمال إغلاق مكتبين",
+      "افتتاح مكتبين",
+      "تعيين مدير"
+     ],
+     "answer": 0,
+     "choices_es": false
+    },
+    {
+     "type": "choice",
+     "turn": "dlg_c1_fuentes.t5",
+     "id": "dlg_c1_fuentes.q2",
+     "skill": "listening",
+     "prompt_es": "¿Quién es la fuente?",
+     "prompt_ar": "من المصدر؟",
+     "choices": [
+      "موظف في الشركة",
+      "المدير",
+      "عميل"
+     ],
+     "answer": 0,
+     "choices_es": false
+    },
+    {
+     "type": "choice",
+     "turn": "dlg_c1_fuentes.t8",
+     "id": "dlg_c1_fuentes.q3",
+     "skill": "listening",
+     "prompt_es": "¿Qué pide la jefa?",
+     "prompt_ar": "ماذا تطلب المديرة؟",
+     "choices": [
+      "الكتابة بحذر",
+      "عدم النشر أبداً",
+      "حذف المصدر"
+     ],
+     "answer": 0,
+     "choices_es": false
+    },
+    {
+     "type": "speaker",
+     "turn": "dlg_c1_fuentes.t4",
+     "id": "dlg_c1_fuentes.q4",
+     "skill": "listening"
+    },
+    {
+     "type": "dictation",
+     "turn": "dlg_c1_fuentes.t6",
+     "id": "dlg_c1_fuentes.q5",
+     "skill": "listening"
+    }
+   ],
+   "source": "original-v1"
+  },
+  {
+   "id": "dlg_c1_alcance",
+   "level": "c1",
+   "unit": "c1_u2",
+   "lessons": [
+    "c1_u2_l4",
+    "c1_u2_l5"
+   ],
+   "title_es": "¿Qué queda fuera?",
+   "title_ar": "ما الذي لا يشمله؟",
+   "scenario_ar": "عميل يناقش مقترحاً مكتوباً مع المستشارة.",
+   "objectives_ar": [
+    "فهم نطاق مقترح",
+    "فهم الاستثناءات"
+   ],
+   "speakers": [
+    {
+     "id": "nadia",
+     "name": "Nadia",
+     "role_ar": "مستشارة"
+    },
+    {
+     "id": "gil",
+     "name": "Sr. Gil",
+     "role_ar": "عميل"
+    }
+   ],
+   "turns": [
+    {
+     "id": "dlg_c1_alcance.t1",
+     "speaker": "gil",
+     "es": "He leído la propuesta. ¿Qué incluye el alcance?",
+     "ar": "قرأت المقترح. ماذا يشمل النطاق؟",
+     "en": "I've read the proposal. What does the scope include?"
+    },
+    {
+     "id": "dlg_c1_alcance.t2",
+     "speaker": "nadia",
+     "es": "Diseño, instalación y dos días de formación.",
+     "ar": "التصميم والتركيب ويومين من التدريب.",
+     "en": "Design, installation and two days of training."
+    },
+    {
+     "id": "dlg_c1_alcance.t3",
+     "speaker": "gil",
+     "es": "¿Y el mantenimiento?",
+     "ar": "والصيانة؟",
+     "en": "And maintenance?"
+    },
+    {
+     "id": "dlg_c1_alcance.t4",
+     "speaker": "nadia",
+     "es": "Queda fuera del alcance.",
+     "ar": "خارج النطاق.",
+     "en": "It's outside the scope."
+    },
+    {
+     "id": "dlg_c1_alcance.t5",
+     "speaker": "gil",
+     "es": "¿Podría desglosar los costes?",
+     "ar": "هل يمكنك تفصيل التكاليف؟",
+     "en": "Could you break down the costs?"
+    },
+    {
+     "id": "dlg_c1_alcance.t6",
+     "speaker": "nadia",
+     "es": "Por supuesto. Están en la página tres.",
+     "ar": "بالطبع. إنها في الصفحة الثالثة.",
+     "en": "Of course. They're on page three."
+    },
+    {
+     "id": "dlg_c1_alcance.t7",
+     "speaker": "gil",
+     "es": "¿Cuándo tendremos los entregables?",
+     "ar": "متى سنحصل على المخرجات؟",
+     "en": "When will we have the deliverables?"
+    },
+    {
+     "id": "dlg_c1_alcance.t8",
+     "speaker": "nadia",
+     "es": "En junio habremos terminado el diseño. Es un proyecto cuya duración es de tres meses.",
+     "ar": "في يونيو سنكون قد أنهينا التصميم. إنه مشروع مدته ثلاثة أشهر.",
+     "en": "In June we'll have finished the design. It's a three-month project."
+    }
+   ],
+   "items": [
+    "el_alcance",
+    "los_entregables",
+    "el_diseno",
+    "quedar_fuera_de",
+    "desglosar",
+    "la_formacion",
+    "cuyo",
+    "una_vez_terminado",
+    "la_duracion"
+   ],
+   "grammar": [
+    "g_c1_proposal",
+    "g_c1_participle"
+   ],
+   "questions": [
+    {
+     "type": "choice",
+     "turn": "dlg_c1_alcance.t2",
+     "id": "dlg_c1_alcance.q1",
+     "skill": "listening",
+     "prompt_es": "¿Qué incluye el alcance?",
+     "prompt_ar": "ماذا يشمل النطاق؟",
+     "choices": [
+      "التصميم والتركيب والتدريب",
+      "التصميم فقط",
+      "الصيانة أيضاً"
+     ],
+     "answer": 0,
+     "choices_es": false
+    },
+    {
+     "type": "choice",
+     "turn": "dlg_c1_alcance.t4",
+     "id": "dlg_c1_alcance.q2",
+     "skill": "listening",
+     "prompt_es": "¿Qué queda fuera?",
+     "prompt_ar": "ما الذي لا يشمله؟",
+     "choices": [
+      "الصيانة",
+      "التدريب",
+      "التصميم"
+     ],
+     "answer": 0,
+     "choices_es": false
+    },
+    {
+     "type": "choice",
+     "turn": "dlg_c1_alcance.t8",
+     "id": "dlg_c1_alcance.q3",
+     "skill": "listening",
+     "prompt_es": "¿Cuánto dura el proyecto?",
+     "prompt_ar": "كم مدة المشروع؟",
+     "choices": [
+      "ثلاثة أشهر",
+      "ثلاثة أيام",
+      "سنة"
+     ],
+     "answer": 0,
+     "choices_es": false
+    },
+    {
+     "type": "speaker",
+     "turn": "dlg_c1_alcance.t6",
+     "id": "dlg_c1_alcance.q4",
+     "skill": "listening"
+    },
+    {
+     "type": "dictation",
+     "turn": "dlg_c1_alcance.t5",
+     "id": "dlg_c1_alcance.q5",
+     "skill": "listening"
+    }
+   ],
+   "source": "original-v1"
+  },
+  {
+   "id": "dlg_c1_revision_texto",
+   "level": "c1",
+   "unit": "c1_u2",
+   "lessons": [
+    "c1_u2_l6"
+   ],
+   "title_es": "Revisamos el resumen",
+   "title_ar": "نراجع الملخص",
+   "scenario_ar": "استماع أطول: مراجعة ملخص تنفيذي بين محرّرة وكاتب، أربعة عشر دوراً.",
+   "objectives_ar": [
+    "متابعة ملاحظات تفصيلية",
+    "فهم النقد اللبق"
+   ],
+   "speakers": [
+    {
+     "id": "nadia",
+     "name": "Nadia",
+     "role_ar": "محرّرة"
+    },
+    {
+     "id": "omar",
+     "name": "Omar",
+     "role_ar": "كاتب"
+    }
+   ],
+   "turns": [
+    {
+     "id": "dlg_c1_revision_texto.t1",
+     "speaker": "nadia",
+     "es": "He leído el resumen ejecutivo. El texto es claro.",
+     "ar": "قرأت الملخص التنفيذي. النص واضح.",
+     "en": "I've read the executive summary. The text is clear."
+    },
+    {
+     "id": "dlg_c1_revision_texto.t2",
+     "speaker": "omar",
+     "es": "Gracias. ¿Pero…?",
+     "ar": "شكراً. لكن…؟",
+     "en": "Thank you. But…?"
+    },
+    {
+     "id": "dlg_c1_revision_texto.t3",
+     "speaker": "nadia",
+     "es": "Quizá convendría acortar el segundo párrafo.",
+     "ar": "ربما يحسن اختصار الفقرة الثانية.",
+     "en": "It might be advisable to shorten the second paragraph."
+    },
+    {
+     "id": "dlg_c1_revision_texto.t4",
+     "speaker": "omar",
+     "es": "¿Es demasiado largo?",
+     "ar": "هل هي طويلة أكثر من اللازم؟",
+     "en": "Is it too long?"
+    },
+    {
+     "id": "dlg_c1_revision_texto.t5",
+     "speaker": "nadia",
+     "es": "Sí, sobran datos. Un resumen tiene que ser conciso.",
+     "ar": "نعم، فيها بيانات زائدة. يجب أن يكون الملخص موجزاً.",
+     "en": "Yes, there's too much data. A summary has to be concise."
+    },
+    {
+     "id": "dlg_c1_revision_texto.t6",
+     "speaker": "omar",
+     "es": "De acuerdo. ¿Y el primero?",
+     "ar": "موافق. والأولى؟",
+     "en": "Agreed. And the first?"
+    },
+    {
+     "id": "dlg_c1_revision_texto.t7",
+     "speaker": "nadia",
+     "es": "Falta la fuente. ¿De dónde sale esa cifra?",
+     "ar": "ينقص المصدر. من أين جاء هذا الرقم؟",
+     "en": "The source is missing. Where does that figure come from?"
+    },
+    {
+     "id": "dlg_c1_revision_texto.t8",
+     "speaker": "omar",
+     "es": "Del estudio que se llevó a cabo en abril.",
+     "ar": "من الدراسة التي أُجريت في أبريل.",
+     "en": "From the study carried out in April."
+    },
+    {
+     "id": "dlg_c1_revision_texto.t9",
+     "speaker": "nadia",
+     "es": "Entonces hay que citarlo.",
+     "ar": "إذن يجب ذكرها.",
+     "en": "Then it has to be cited."
+    },
+    {
+     "id": "dlg_c1_revision_texto.t10",
+     "speaker": "omar",
+     "es": "¿Y la conclusión?",
+     "ar": "والخاتمة؟",
+     "en": "And the conclusion?"
+    },
+    {
+     "id": "dlg_c1_revision_texto.t11",
+     "speaker": "nadia",
+     "es": "Yo la reformularía. Le falta coherencia con el resto.",
+     "ar": "لو كنت مكانك لأعدت صياغتها. ينقصها الترابط مع الباقي.",
+     "en": "I would rephrase it. It lacks coherence with the rest."
+    },
+    {
+     "id": "dlg_c1_revision_texto.t12",
+     "speaker": "omar",
+     "es": "¿Qué propones?",
+     "ar": "ماذا تقترحين؟",
+     "en": "What do you suggest?"
+    },
+    {
+     "id": "dlg_c1_revision_texto.t13",
+     "speaker": "nadia",
+     "es": "Empieza así: «En vista de los resultados…».",
+     "ar": "ابدأ هكذا: «في ضوء النتائج…».",
+     "en": "Start like this: \"In view of the results…\"."
+    },
+    {
+     "id": "dlg_c1_revision_texto.t14",
+     "speaker": "omar",
+     "es": "Perfecto. Una vez terminado, te lo envío.",
+     "ar": "ممتاز. بمجرد انتهائه أرسله لك.",
+     "en": "Perfect. Once it's finished, I'll send it to you."
+    }
+   ],
+   "items": [
+    "el_resumen_ejecutivo",
+    "el_parrafo",
+    "reformular",
+    "sobrar",
+    "convendria",
+    "conciso",
+    "la_coherencia"
+   ],
+   "grammar": [
+    "g_c1_edit"
+   ],
+   "questions": [
+    {
+     "type": "choice",
+     "turn": "dlg_c1_revision_texto.t5",
+     "id": "dlg_c1_revision_texto.q1",
+     "skill": "listening",
+     "prompt_es": "¿Qué problema tiene el segundo párrafo?",
+     "prompt_ar": "ما مشكلة الفقرة الثانية؟",
+     "choices": [
+      "بيانات زائدة",
+      "مصدر ناقص",
+      "خطأ في الأرقام"
+     ],
+     "answer": 0,
+     "choices_es": false
+    },
+    {
+     "type": "choice",
+     "turn": "dlg_c1_revision_texto.t7",
+     "id": "dlg_c1_revision_texto.q2",
+     "skill": "listening",
+     "prompt_es": "¿Qué falta en el primero?",
+     "prompt_ar": "ماذا ينقص الأولى؟",
+     "choices": [
+      "المصدر",
+      "الخاتمة",
+      "التاريخ"
+     ],
+     "answer": 0,
+     "choices_es": false
+    },
+    {
+     "type": "choice",
+     "turn": "dlg_c1_revision_texto.t11",
+     "id": "dlg_c1_revision_texto.q3",
+     "skill": "listening",
+     "prompt_es": "¿Qué haría Nadia con la conclusión?",
+     "prompt_ar": "ماذا كانت نادية ستفعل بالخاتمة؟",
+     "choices": [
+      "تعيد صياغتها",
+      "تحذفها",
+      "تتركها كما هي"
+     ],
+     "answer": 0,
+     "choices_es": false
+    },
+    {
+     "type": "choice",
+     "turn": "dlg_c1_revision_texto.t13",
+     "id": "dlg_c1_revision_texto.q4",
+     "skill": "listening",
+     "prompt_es": "¿Cómo propone empezar?",
+     "prompt_ar": "كيف تقترح البدء؟",
+     "choices": [
+      "«في ضوء النتائج»",
+      "«خلاصة القول»",
+      "«بما أن»"
+     ],
+     "answer": 0,
+     "choices_es": false
+    },
+    {
+     "type": "speaker",
+     "turn": "dlg_c1_revision_texto.t14",
+     "id": "dlg_c1_revision_texto.q5",
+     "skill": "listening"
+    },
+    {
+     "type": "dictation",
+     "turn": "dlg_c1_revision_texto.t5",
+     "id": "dlg_c1_revision_texto.q6",
+     "skill": "listening"
+    }
+   ],
+   "source": "original-v1"
+  },
+  {
+   "id": "dlg_c1_rapido",
+   "level": "c1",
+   "unit": "c1_u3",
+   "lessons": [
+    "c1_u3_l1",
+    "c1_u3_l2"
+   ],
+   "title_es": "¿Qué has dicho?",
+   "title_ar": "ماذا قلت؟",
+   "scenario_ar": "زميل جديد يطلب الإعادة من زميلة سريعة الكلام.",
+   "objectives_ar": [
+    "فهم طلبات الإعادة",
+    "فهم فروق المفردات"
+   ],
+   "speakers": [
+    {
+     "id": "carmen",
+     "name": "Carmen",
+     "role_ar": "من إشبيلية"
+    },
+    {
+     "id": "luisa",
+     "name": "Luisa",
+     "role_ar": "من المكسيك"
+    }
+   ],
+   "turns": [
+    {
+     "id": "dlg_c1_rapido.t1",
+     "speaker": "luisa",
+     "es": "Perdona, me he perdido. ¿Puedes hablar más despacio?",
+     "ar": "عفواً، فاتني الكلام. هل يمكنك التحدث أبطأ؟",
+     "en": "Sorry, I got lost. Can you speak more slowly?"
+    },
+    {
+     "id": "dlg_c1_rapido.t2",
+     "speaker": "carmen",
+     "es": "Claro. Es que hablo muy rápido. ¿Qué palabra no has entendido?",
+     "ar": "طبعاً. المسألة أنني أتحدث بسرعة كبيرة. أي كلمة لم تفهميها؟",
+     "en": "Of course. It's just that I speak very fast. Which word didn't you understand?"
+    },
+    {
+     "id": "dlg_c1_rapido.t3",
+     "speaker": "luisa",
+     "es": "No he pillado la última.",
+     "ar": "لم ألتقط الأخيرة.",
+     "en": "I didn't catch the last one."
+    },
+    {
+     "id": "dlg_c1_rapido.t4",
+     "speaker": "carmen",
+     "es": "He dicho «ordenador».",
+     "ar": "قلت «حاسوب».",
+     "en": "I said \"ordenador\"."
+    },
+    {
+     "id": "dlg_c1_rapido.t5",
+     "speaker": "luisa",
+     "es": "¡Ah! En México es «computadora».",
+     "ar": "آه! في المكسيك هي «computadora».",
+     "en": "Ah! In Mexico it's \"computadora\"."
+    },
+    {
+     "id": "dlg_c1_rapido.t6",
+     "speaker": "carmen",
+     "es": "¿Y el móvil?",
+     "ar": "والمحمول؟",
+     "en": "And the mobile?"
+    },
+    {
+     "id": "dlg_c1_rapido.t7",
+     "speaker": "luisa",
+     "es": "«Celular». Y decimos carro, no coche.",
+     "ar": "«Celular». ونقول carro لا coche.",
+     "en": "\"Celular\". And we say carro, not coche."
+    },
+    {
+     "id": "dlg_c1_rapido.t8",
+     "speaker": "carmen",
+     "es": "Depende del país. ¡La misma lengua, pero con otro acento!",
+     "ar": "يعتمد على البلد. اللغة نفسها لكن بلكنة أخرى!",
+     "en": "It depends on the country. The same language, but with another accent!"
+    }
+   ],
+   "items": [
+    "el_acento",
+    "me_he_perdido",
+    "pillar",
+    "mas_despacio",
+    "la_palabra",
+    "la_computadora",
+    "el_celular",
+    "el_coche",
+    "depende_del_pais"
+   ],
+   "grammar": [
+    "g_c1_sounds",
+    "g_c1_variants"
+   ],
+   "questions": [
+    {
+     "type": "choice",
+     "turn": "dlg_c1_rapido.t1",
+     "id": "dlg_c1_rapido.q1",
+     "skill": "listening",
+     "prompt_es": "¿Qué pide Luisa?",
+     "prompt_ar": "ماذا تطلب لويسا؟",
+     "choices": [
+      "التحدث أبطأ",
+      "ترجمة النص",
+      "كتابة رسالة"
+     ],
+     "answer": 0,
+     "choices_es": false
+    },
+    {
+     "type": "choice",
+     "turn": "dlg_c1_rapido.t3",
+     "id": "dlg_c1_rapido.q2",
+     "skill": "listening",
+     "prompt_es": "¿Qué no ha entendido?",
+     "prompt_ar": "ما الذي لم تفهمه؟",
+     "choices": [
+      "الكلمة الأخيرة",
+      "الجملة كلها",
+      "الاسم"
+     ],
+     "answer": 0,
+     "choices_es": false
+    },
+    {
+     "type": "choice",
+     "turn": "dlg_c1_rapido.t7",
+     "id": "dlg_c1_rapido.q3",
+     "skill": "listening",
+     "prompt_es": "¿Cómo se dice «coche» en México?",
+     "prompt_ar": "كيف تُقال coche في المكسيك؟",
+     "choices": [
+      "carro",
+      "celular",
+      "ordenador"
+     ],
+     "answer": 0,
+     "choices_es": false
+    },
+    {
+     "type": "speaker",
+     "turn": "dlg_c1_rapido.t2",
+     "id": "dlg_c1_rapido.q4",
+     "skill": "listening"
+    },
+    {
+     "type": "dictation",
+     "turn": "dlg_c1_rapido.t1",
+     "id": "dlg_c1_rapido.q5",
+     "skill": "listening"
+    }
+   ],
+   "source": "original-v1"
+  },
+  {
+   "id": "dlg_c1_buenos_aires",
+   "level": "c1",
+   "unit": "c1_u3",
+   "lessons": [
+    "c1_u3_l3"
+   ],
+   "title_es": "¿Vos sos el nuevo?",
+   "title_ar": "هل أنت الجديد؟",
+   "scenario_ar": "أول يوم في مكتب بوينس آيرس.",
+   "objectives_ar": [
+    "فهم صيغ vos",
+    "فهم مفردات أرجنتينية"
+   ],
+   "speakers": [
+    {
+     "id": "lucia",
+     "name": "Lucía",
+     "role_ar": "من الأرجنتين"
+    },
+    {
+     "id": "samir",
+     "name": "Samir",
+     "role_ar": "موظف جديد"
+    }
+   ],
+   "turns": [
+    {
+     "id": "dlg_c1_buenos_aires.t1",
+     "speaker": "lucia",
+     "es": "Che, ¿vos sos el nuevo?",
+     "ar": "يا صاحبي، هل أنت الجديد؟",
+     "en": "Hey, are you the new one?"
+    },
+    {
+     "id": "dlg_c1_buenos_aires.t2",
+     "speaker": "samir",
+     "es": "Sí, soy Samir. Me mudé a Buenos Aires en enero.",
+     "ar": "نعم، أنا سمير. انتقلت إلى بوينس آيرس في يناير.",
+     "en": "Yes, I'm Samir. I moved to Buenos Aires in January."
+    },
+    {
+     "id": "dlg_c1_buenos_aires.t3",
+     "speaker": "lucia",
+     "es": "¡Bienvenido! ¿Querés un café?",
+     "ar": "أهلاً بك! هل تريد قهوة؟",
+     "en": "Welcome! Do you want a coffee?"
+    },
+    {
+     "id": "dlg_c1_buenos_aires.t4",
+     "speaker": "samir",
+     "es": "Sí, gracias. ¿Usted trabaja aquí?",
+     "ar": "نعم، شكراً. هل تعملين هنا؟",
+     "en": "Yes, thanks. Do you work here?"
+    },
+    {
+     "id": "dlg_c1_buenos_aires.t5",
+     "speaker": "lucia",
+     "es": "Sí, pero acá todos decimos «vos».",
+     "ar": "نعم، لكننا هنا جميعاً نقول «vos».",
+     "en": "Yes, but here we all say \"vos\"."
+    },
+    {
+     "id": "dlg_c1_buenos_aires.t6",
+     "speaker": "samir",
+     "es": "Perfecto. ¿Y tú… vos tenés un minuto?",
+     "ar": "ممتاز. وأنتِ… هل لديك دقيقة؟",
+     "en": "Perfect. And do you have a minute?"
+    },
+    {
+     "id": "dlg_c1_buenos_aires.t7",
+     "speaker": "lucia",
+     "es": "¡Muy bien! Claro. ¿Qué necesitás?",
+     "ar": "جيد جداً! طبعاً. ماذا تحتاج؟",
+     "en": "Very good! Of course. What do you need?"
+    },
+    {
+     "id": "dlg_c1_buenos_aires.t8",
+     "speaker": "samir",
+     "es": "Tengo una duda con el contrato.",
+     "ar": "لديّ استفسار عن العقد.",
+     "en": "I have a question about the contract."
+    }
+   ],
+   "items": [
+    "vos",
+    "vos_sos",
+    "vos_tenes",
+    "queres",
+    "che",
+    "aca"
+   ],
+   "grammar": [
+    "g_c1_voseo"
+   ],
+   "questions": [
+    {
+     "type": "choice",
+     "turn": "dlg_c1_buenos_aires.t2",
+     "id": "dlg_c1_buenos_aires.q1",
+     "skill": "listening",
+     "prompt_es": "¿Cuándo se mudó Samir?",
+     "prompt_ar": "متى انتقل سمير؟",
+     "choices": [
+      "في يناير",
+      "أمس",
+      "في يونيو"
+     ],
+     "answer": 0,
+     "choices_es": false
+    },
+    {
+     "type": "choice",
+     "turn": "dlg_c1_buenos_aires.t5",
+     "id": "dlg_c1_buenos_aires.q2",
+     "skill": "listening",
+     "prompt_es": "¿Cómo se hablan en la oficina?",
+     "prompt_ar": "كيف يخاطب بعضهم بعضاً في المكتب؟",
+     "choices": [
+      "بـ vos",
+      "بـ usted",
+      "بـ vosotros"
+     ],
+     "answer": 0,
+     "choices_es": false
+    },
+    {
+     "type": "choice",
+     "turn": "dlg_c1_buenos_aires.t8",
+     "id": "dlg_c1_buenos_aires.q3",
+     "skill": "listening",
+     "prompt_es": "¿Qué necesita Samir?",
+     "prompt_ar": "ماذا يحتاج سمير؟",
+     "choices": [
+      "توضيحاً عن العقد",
+      "قهوة",
+      "مكتباً"
+     ],
+     "answer": 0,
+     "choices_es": false
+    },
+    {
+     "type": "speaker",
+     "turn": "dlg_c1_buenos_aires.t7",
+     "id": "dlg_c1_buenos_aires.q4",
+     "skill": "listening"
+    },
+    {
+     "type": "dictation",
+     "turn": "dlg_c1_buenos_aires.t3",
+     "id": "dlg_c1_buenos_aires.q5",
+     "skill": "listening"
+    }
+   ],
+   "source": "original-v1"
+  },
+  {
+   "id": "dlg_c1_oficina_jerga",
+   "level": "c1",
+   "unit": "c1_u3",
+   "lessons": [
+    "c1_u3_l4",
+    "c1_u3_l5"
+   ],
+   "title_es": "Estoy hasta arriba",
+   "title_ar": "غارق في العمل",
+   "scenario_ar": "زميلان يتحدثان بشكل طبيعي عن مورّد يماطل.",
+   "objectives_ar": [
+    "فهم أدوات الحديث",
+    "فهم تعابير المكتب"
+   ],
+   "speakers": [
+    {
+     "id": "pablo",
+     "name": "Pablo",
+     "role_ar": "زميل"
+    },
+    {
+     "id": "nadia",
+     "name": "Nadia",
+     "role_ar": "زميلة"
+    }
+   ],
+   "turns": [
+    {
+     "id": "dlg_c1_oficina_jerga.t1",
+     "speaker": "pablo",
+     "es": "A ver, ¿qué te pasa? ¿Estás enfadada?",
+     "ar": "لنرَ، ما بكِ؟ هل أنتِ غاضبة؟",
+     "en": "Let's see, what's wrong? Are you angry?"
+    },
+    {
+     "id": "dlg_c1_oficina_jerga.t2",
+     "speaker": "nadia",
+     "es": "¡Qué va! Es que estoy hasta arriba.",
+     "ar": "لا أبداً! المسألة أنني غارقة في العمل.",
+     "en": "Not at all! It's just that I'm swamped."
+    },
+    {
+     "id": "dlg_c1_oficina_jerga.t3",
+     "speaker": "pablo",
+     "es": "¿Te echo una mano?",
+     "ar": "هل أساعدك؟",
+     "en": "Shall I give you a hand?"
+    },
+    {
+     "id": "dlg_c1_oficina_jerga.t4",
+     "speaker": "nadia",
+     "es": "Pues sí. El proveedor nos da largas.",
+     "ar": "والله نعم. المورّد يماطلنا.",
+     "en": "Well, yes. The supplier is stalling."
+    },
+    {
+     "id": "dlg_c1_oficina_jerga.t5",
+     "speaker": "pablo",
+     "es": "O sea, que no contesta.",
+     "ar": "يعني أنه لا يردّ.",
+     "en": "So he's not answering."
+    },
+    {
+     "id": "dlg_c1_oficina_jerga.t6",
+     "speaker": "nadia",
+     "es": "Contesta, pero no va al grano.",
+     "ar": "يردّ، لكنه لا يدخل في الموضوع.",
+     "en": "He answers, but doesn't get to the point."
+    },
+    {
+     "id": "dlg_c1_oficina_jerga.t7",
+     "speaker": "pablo",
+     "es": "Eso suena a excusa. ¿Buscamos otro proveedor?",
+     "ar": "يبدو ذلك كأنه عذر. هل نبحث عن مورّد آخر؟",
+     "en": "That sounds like an excuse. Shall we look for another supplier?"
+    },
+    {
+     "id": "dlg_c1_oficina_jerga.t8",
+     "speaker": "nadia",
+     "es": "Bueno, no tiremos la toalla. Lo llamo mañana.",
+     "ar": "حسناً، لا نستسلم. سأتصل به غداً.",
+     "en": "Well, let's not throw in the towel. I'll call him tomorrow."
+    }
+   ],
+   "items": [
+    "pues",
+    "a_ver",
+    "o_sea",
+    "es_que",
+    "que_va",
+    "enfadado",
+    "ir_al_grano",
+    "dar_largas"
+   ],
+   "grammar": [
+    "g_c1_fillers",
+    "g_c1_idioms"
+   ],
+   "questions": [
+    {
+     "type": "choice",
+     "turn": "dlg_c1_oficina_jerga.t2",
+     "id": "dlg_c1_oficina_jerga.q1",
+     "skill": "listening",
+     "prompt_es": "¿Qué le pasa a Nadia?",
+     "prompt_ar": "ما حال نادية؟",
+     "choices": [
+      "لديها عمل كثير",
+      "غاضبة من بابلو",
+      "مريضة"
+     ],
+     "answer": 0,
+     "choices_es": false
+    },
+    {
+     "type": "choice",
+     "turn": "dlg_c1_oficina_jerga.t4",
+     "id": "dlg_c1_oficina_jerga.q2",
+     "skill": "listening",
+     "prompt_es": "¿Qué problema hay con el proveedor?",
+     "prompt_ar": "ما المشكلة مع المورّد؟",
+     "choices": [
+      "يماطل",
+      "رفع السعر",
+      "ألغى العقد"
+     ],
+     "answer": 0,
+     "choices_es": false
+    },
+    {
+     "type": "choice",
+     "turn": "dlg_c1_oficina_jerga.t8",
+     "id": "dlg_c1_oficina_jerga.q3",
+     "skill": "listening",
+     "prompt_es": "¿Qué decide Nadia?",
+     "prompt_ar": "ماذا تقرّر نادية؟",
+     "choices": [
+      "الاتصال به غداً",
+      "البحث عن مورّد آخر",
+      "إلغاء الطلب"
+     ],
+     "answer": 0,
+     "choices_es": false
+    },
+    {
+     "type": "speaker",
+     "turn": "dlg_c1_oficina_jerga.t7",
+     "id": "dlg_c1_oficina_jerga.q4",
+     "skill": "listening"
+    },
+    {
+     "type": "dictation",
+     "turn": "dlg_c1_oficina_jerga.t5",
+     "id": "dlg_c1_oficina_jerga.q5",
+     "skill": "listening"
+    }
+   ],
+   "source": "original-v1"
+  },
+  {
+   "id": "dlg_c1_llamada_varias_voces",
+   "level": "c1",
+   "unit": "c1_u3",
+   "lessons": [
+    "c1_u3_l6"
+   ],
+   "title_es": "Una llamada con tres países",
+   "title_ar": "مكالمة بين ثلاثة بلدان",
+   "scenario_ar": "استماع أطول: مكالمة جماعية من ستة عشر دوراً بين مدريد والمكسيك وبوينس آيرس.",
+   "objectives_ar": [
+    "متابعة أكثر من متحدثين",
+    "نسب كل فكرة إلى صاحبها"
+   ],
+   "speakers": [
+    {
+     "id": "carmen",
+     "name": "Carmen",
+     "role_ar": "مدريد"
+    },
+    {
+     "id": "luisa",
+     "name": "Luisa",
+     "role_ar": "المكسيك"
+    },
+    {
+     "id": "lucia",
+     "name": "Lucía",
+     "role_ar": "بوينس آيرس"
+    }
+   ],
+   "turns": [
+    {
+     "id": "dlg_c1_llamada_varias_voces.t1",
+     "speaker": "carmen",
+     "es": "Hola a todas. ¿Me oís bien?",
+     "ar": "مرحباً بالجميع. هل تسمعنني جيداً؟",
+     "en": "Hello everyone. Can you hear me well?"
+    },
+    {
+     "id": "dlg_c1_llamada_varias_voces.t2",
+     "speaker": "luisa",
+     "es": "Se corta un poco, pero sí.",
+     "ar": "الصوت يتقطّع قليلاً، لكن نعم.",
+     "en": "You're breaking up a little, but yes."
+    },
+    {
+     "id": "dlg_c1_llamada_varias_voces.t3",
+     "speaker": "carmen",
+     "es": "¿Y Lucía? No la oigo.",
+     "ar": "ولوسيا؟ لا أسمعها.",
+     "en": "And Lucía? I can't hear her."
+    },
+    {
+     "id": "dlg_c1_llamada_varias_voces.t4",
+     "speaker": "luisa",
+     "es": "Lucía, tienes que activar el micrófono.",
+     "ar": "لوسيا، عليكِ أن تفتحي الميكروفون.",
+     "en": "Lucía, you have to unmute."
+    },
+    {
+     "id": "dlg_c1_llamada_varias_voces.t5",
+     "speaker": "lucia",
+     "es": "¡Perdón! Ya está. ¿Cómo va lo del contrato?",
+     "ar": "عفواً! تمّ. كيف يسير موضوع العقد؟",
+     "en": "Sorry! Done. How's the contract going?"
+    },
+    {
+     "id": "dlg_c1_llamada_varias_voces.t6",
+     "speaker": "carmen",
+     "es": "El cliente nos da largas. Quiere otro descuento.",
+     "ar": "العميل يماطلنا. يريد خصماً آخر.",
+     "en": "The client is stalling. He wants another discount."
+    },
+    {
+     "id": "dlg_c1_llamada_varias_voces.t7",
+     "speaker": "luisa",
+     "es": "En México tenemos poco margen.",
+     "ar": "في المكسيك لدينا هامش ضيّق.",
+     "en": "In Mexico we have little leeway."
+    },
+    {
+     "id": "dlg_c1_llamada_varias_voces.t8",
+     "speaker": "lucia",
+     "es": "Acá podemos bajar un tres por ciento.",
+     "ar": "هنا يمكننا الخفض ثلاثة بالمئة.",
+     "en": "Here we can go down three per cent."
+    },
+    {
+     "id": "dlg_c1_llamada_varias_voces.t9",
+     "speaker": "carmen",
+     "es": "¿Tres o trece? No lo he pillado.",
+     "ar": "ثلاثة أم ثلاثة عشر؟ لم ألتقطها.",
+     "en": "Three or thirteen? I didn't catch it."
+    },
+    {
+     "id": "dlg_c1_llamada_varias_voces.t10",
+     "speaker": "lucia",
+     "es": "Tres. Trece no, ¡qué va!",
+     "ar": "ثلاثة. ثلاثة عشر لا، مستحيل!",
+     "en": "Three. Not thirteen, no way!"
+    },
+    {
+     "id": "dlg_c1_llamada_varias_voces.t11",
+     "speaker": "luisa",
+     "es": "Como decía Lucía, un tres por ciento es posible, pero solo con un contrato de dos años.",
+     "ar": "كما كانت لوسيا تقول، ثلاثة بالمئة ممكن، لكن بعقد لسنتين فقط.",
+     "en": "As Lucía said, three per cent is possible, but only with a two-year contract."
+    },
+    {
+     "id": "dlg_c1_llamada_varias_voces.t12",
+     "speaker": "carmen",
+     "es": "Me parece bien. ¿Cuándo hablamos otra vez?",
+     "ar": "يناسبني. متى نتحدث مجدداً؟",
+     "en": "Sounds good. When do we talk again?"
+    },
+    {
+     "id": "dlg_c1_llamada_varias_voces.t13",
+     "speaker": "luisa",
+     "es": "El jueves a las nueve.",
+     "ar": "الخميس في التاسعة.",
+     "en": "Thursday at nine."
+    },
+    {
+     "id": "dlg_c1_llamada_varias_voces.t14",
+     "speaker": "lucia",
+     "es": "¿A las nueve de México o de Madrid?",
+     "ar": "التاسعة بتوقيت المكسيك أم مدريد؟",
+     "en": "Nine in Mexico or Madrid?"
+    },
+    {
+     "id": "dlg_c1_llamada_varias_voces.t15",
+     "speaker": "luisa",
+     "es": "De México. Así evitamos malentendidos.",
+     "ar": "المكسيك. هكذا نتجنّب سوء الفهم.",
+     "en": "Mexico. That way we avoid misunderstandings."
+    },
+    {
+     "id": "dlg_c1_llamada_varias_voces.t16",
+     "speaker": "carmen",
+     "es": "Perfecto. ¡Venga, hasta el jueves!",
+     "ar": "ممتاز. حسناً، إلى الخميس!",
+     "en": "Perfect. OK then, until Thursday!"
+    }
+   ],
+   "items": [
+    "se_corta",
+    "activar_el_microfono",
+    "el_hablante",
+    "el_malentendido"
+   ],
+   "grammar": [
+    "g_c1_multi"
+   ],
+   "questions": [
+    {
+     "type": "choice",
+     "turn": "dlg_c1_llamada_varias_voces.t6",
+     "id": "dlg_c1_llamada_varias_voces.q1",
+     "skill": "listening",
+     "prompt_es": "¿Qué quiere el cliente?",
+     "prompt_ar": "ماذا يريد العميل؟",
+     "choices": [
+      "خصماً آخر",
+      "إلغاء العقد",
+      "عقداً أطول"
+     ],
+     "answer": 0,
+     "choices_es": false
+    },
+    {
+     "type": "choice",
+     "turn": "dlg_c1_llamada_varias_voces.t8",
+     "id": "dlg_c1_llamada_varias_voces.q2",
+     "skill": "listening",
+     "prompt_es": "¿Quién puede bajar el precio un tres por ciento?",
+     "prompt_ar": "من يستطيع خفض السعر ثلاثة بالمئة؟",
+     "choices": [
+      "لوسيا",
+      "كارمن",
+      "لا أحد"
+     ],
+     "answer": 0,
+     "choices_es": false
+    },
+    {
+     "type": "choice",
+     "turn": "dlg_c1_llamada_varias_voces.t11",
+     "id": "dlg_c1_llamada_varias_voces.q3",
+     "skill": "listening",
+     "prompt_es": "¿Con qué condición?",
+     "prompt_ar": "بأي شرط؟",
+     "choices": [
+      "عقد لسنتين",
+      "الدفع نقداً",
+      "التوقيع الخميس"
+     ],
+     "answer": 0,
+     "choices_es": false
+    },
+    {
+     "type": "choice",
+     "turn": "dlg_c1_llamada_varias_voces.t15",
+     "id": "dlg_c1_llamada_varias_voces.q4",
+     "skill": "listening",
+     "prompt_es": "¿Cuándo es la próxima llamada?",
+     "prompt_ar": "متى المكالمة القادمة؟",
+     "choices": [
+      "الخميس التاسعة بتوقيت المكسيك",
+      "الخميس التاسعة بتوقيت مدريد",
+      "الجمعة"
+     ],
+     "answer": 0,
+     "choices_es": false
+    },
+    {
+     "type": "speaker",
+     "turn": "dlg_c1_llamada_varias_voces.t5",
+     "id": "dlg_c1_llamada_varias_voces.q5",
+     "skill": "listening"
+    },
+    {
+     "type": "dictation",
+     "turn": "dlg_c1_llamada_varias_voces.t2",
+     "id": "dlg_c1_llamada_varias_voces.q6",
+     "skill": "listening"
+    }
+   ],
+   "source": "original-v1"
+  }
+ ]
+}

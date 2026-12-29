@@ -127,6 +127,27 @@ class PracticeScreen extends ConsumerWidget {
             subtitle: 'حوارات قصيرة مع نص وترجمة اختيارية وأسئلة فهم',
             onTap: () => context.push('/listening'),
           ),
+          tile(
+            key: const ValueKey('practice-reading'),
+            icon: Icons.menu_book_rounded,
+            title: 'مكتبة القراءة',
+            subtitle: 'نصوص متدرّجة مع ترجمة اختيارية وأسئلة فهم',
+            onTap: () => context.push('/reading'),
+          ),
+          tile(
+            key: const ValueKey('practice-missions'),
+            icon: Icons.work_outline_rounded,
+            title: 'مهام العمل',
+            subtitle: 'مواقف كاملة: استقبال، شكوى، تأخير، تفاوض',
+            onTap: () => context.push('/missions'),
+          ),
+          tile(
+            key: const ValueKey('practice-interview'),
+            icon: Icons.badge_outlined,
+            title: 'مدرّب المقابلات',
+            subtitle: 'أسئلة شائعة مع نصائح وإجابة نموذجية وتسجيل',
+            onTap: () => context.push('/interview'),
+          ),
           if (learned == 0)
             Padding(
               padding: const EdgeInsets.symmetric(vertical: 8, horizontal: 4),
@@ -148,15 +169,19 @@ class PracticeScreen extends ConsumerWidget {
                         ? 'لا أخطاء مفتوحة في دفترك'
                         : '$openErrors خطأ بحاجة إلى تثبيت')
                   : m.subtitle,
-              onTap: learned == 0 || (m.id == 'errors' && openErrors == 0)
+              // Mistakes kept from the tutor need no completed lesson.
+              onTap: (m.id == 'errors' ? openErrors == 0 : learned == 0)
                   ? null
                   : () => context.push('/practice/${m.id}'),
             ),
           const SectionTitle('المعلّم الذكي'),
           tile(
             icon: Icons.smart_toy_outlined,
+            key: const ValueKey('practice-tutor'),
             title: 'المعلّم الذكي (AI Tutor)',
-            subtitle: 'غير مفعّل بعد — مخطط للمرحلة الثانية',
+            subtitle: ref.watch(settingsProvider.select((s) => s.aiEnabled))
+                ? 'محادثة وتمثيل أدوار وتصحيح كتابة'
+                : 'محادثة وتصحيح بمفتاحك الخاص — متوقف حالياً',
             onTap: () => context.push('/tutor'),
           ),
         ],
@@ -193,17 +218,22 @@ class _PracticeRunScreenState extends ConsumerState<PracticeRunScreen> {
       for (final l in pack.orderedLessons)
         if (ProgressRepository.isCompleted(progress[l.id])) ...l.items,
     ];
+    var fromTutor = const <Exercise>[];
     if (widget.mode == 'errors') {
       final open = await ref.read(progressRepositoryProvider).openErrors();
       final ids = open.map((e) => e.itemId).whereType<String>().toSet();
       items = items.where((i) => ids.contains(i.id)).toList();
+      fromTutor = ProgressRepository.tutorErrorExercises(open).take(5).toList();
     }
     final salt = ref.read(clockProvider)().toIso8601String();
     if (!mounted) return;
     setState(() {
-      _exercises = ref
-          .read(exerciseBuilderProvider)
-          .buildPractice(mode: widget.mode, items: items, salt: salt);
+      _exercises = [
+        ...fromTutor,
+        ...ref
+            .read(exerciseBuilderProvider)
+            .buildPractice(mode: widget.mode, items: items, salt: salt),
+      ];
     });
   }
 

@@ -176,6 +176,9 @@ class ProgressRepository {
     // A caller may downgrade an attempt to unmeasured (e.g. its audio was
     // never heard); it can never upgrade self-assessed practice.
     final isMeasured = ex.isMeasured && (measured ?? true);
+    // The model answer came from the AI tutor, so it updates the notebook
+    // but is never evidence of ability.
+    final fromTutor = ex.type == tutorErrorType;
     final now = _nowMs;
     await db.transaction(() async {
       await db
@@ -189,7 +192,7 @@ class ProgressRepository {
               exerciseType: ex.type,
               context: context,
               isCorrect: isCorrect,
-              isMeasured: Value(isMeasured),
+              isMeasured: Value(isMeasured && !fromTutor),
               attemptNumber: Value(attemptNumber),
               userAnswer: Value(userAnswer),
               expected: Value(ex.expected),
@@ -243,6 +246,69 @@ class ProgressRepository {
     });
   }
 
+  /// Exercise type and signature prefix of mistakes added from the tutor.
+  static const tutorErrorType = 'ai_fix';
+
+  /// Adds a correction the learner chose to keep to the error notebook.
+  /// Only this, never the AI service itself, writes to learner data.
+  Future<void> addTutorCorrection({
+    required String wrong,
+    required String right,
+    required String whyAr,
+    required String category,
+  }) => db.transaction(() async {
+    final now = _nowMs;
+    final signature = '$tutorErrorType|${normalizeAnswer(right)}';
+    final existing = await (db.select(
+      db.errorRecords,
+    )..where((t) => t.signature.equals(signature))).getSingleOrNull();
+    if (existing == null) {
+      await db
+          .into(db.errorRecords)
+          .insert(
+            ErrorRecordsCompanion.insert(
+              signature: signature,
+              incorrect: wrong,
+              correct: right,
+              category: category,
+              promptAr: Value(whyAr),
+              firstSeen: now,
+              lastSeen: now,
+            ),
+          );
+    } else {
+      await (db.update(
+        db.errorRecords,
+      )..where((t) => t.id.equals(existing.id))).write(
+        ErrorRecordsCompanion(
+          incorrect: Value(wrong),
+          count: Value(existing.count + 1),
+          correctSince: const Value(0),
+          lastSeen: Value(now),
+        ),
+      );
+    }
+  });
+
+  /// Rewrite exercises for open mistakes that came from the tutor.
+  static List<Exercise> tutorErrorExercises(Iterable<ErrorRecord> open) => [
+    for (final e in open)
+      if (e.signature.startsWith('$tutorErrorType|'))
+        TypeExercise(
+          'tutor_error_${e.id}',
+          type: tutorErrorType,
+          skill: 'writing',
+          promptAr: 'أعد كتابة العبارة بشكل صحيح',
+          expected: e.correct,
+          accepted: [e.correct],
+          // A missing accent can be the very mistake being practised.
+          strictAccents: true,
+          stimulusAr:
+              '\u2066${e.incorrect}\u2069'
+              '${e.promptAr.isEmpty ? '' : '\n${e.promptAr}'}',
+        ),
+  ];
+
   static String _promptFor(Exercise ex) => switch (ex) {
     TypeExercise e => e.stimulusAr ?? e.promptAr,
     OrderExercise e => e.targetAr,
@@ -257,7 +323,11 @@ class ProgressRepository {
     if (userAnswer != null &&
         ex is TypeExercise &&
         (ex.type == 'type_es' || ex.type == 'respond')) {
-      final issue = evaluateAnswer(userAnswer, ex.accepted).issue;
+      final issue = evaluateAnswer(
+        userAnswer,
+        ex.accepted,
+        strictAccents: ex.strictAccents,
+      ).issue;
       switch (issue) {
         case AnswerIssue.accents ||
             AnswerIssue.accentMeaning ||
@@ -284,6 +354,7 @@ class ProgressRepository {
     'type_es' => 'spelling',
     'respond' => 'communication',
     'choice' => ex.skill == 'grammar' ? 'grammar' : 'meaning',
+    'reading_choice' || 'mission_choice' => 'meaning',
     'dialogue_speaker' => 'listening',
     'dialogue_choice' => switch (ex.skill) {
       'grammar' => 'grammar',

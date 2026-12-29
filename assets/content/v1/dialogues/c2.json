@@ -1,0 +1,1407 @@
+{
+ "dialogues": [
+  {
+   "id": "dlg_c2_palabra_justa",
+   "level": "c2",
+   "unit": "c2_u1",
+   "lessons": [
+    "c2_u1_l1",
+    "c2_u1_l2"
+   ],
+   "title_es": "La palabra justa",
+   "title_ar": "الكلمة الدقيقة",
+   "scenario_ar": "محرّرة تناقش عنواناً مع زميل ساخر.",
+   "objectives_ar": [
+    "فهم الفوارق الدقيقة",
+    "التقاط السخرية"
+   ],
+   "speakers": [
+    {
+     "id": "vera",
+     "name": "Vera",
+     "role_ar": "محرّرة"
+    },
+    {
+     "id": "hugo",
+     "name": "Hugo",
+     "role_ar": "صحفي"
+    }
+   ],
+   "turns": [
+    {
+     "id": "dlg_c2_palabra_justa.t1",
+     "speaker": "hugo",
+     "es": "¿Qué tal mi titular? «El ministro dijo que no».",
+     "ar": "ما رأيك في عنواني؟ «قال الوزير لا».",
+     "en": "How's my headline? \"The minister said no\"."
+    },
+    {
+     "id": "dlg_c2_palabra_justa.t2",
+     "speaker": "vera",
+     "es": "No está nada mal, pero falta un matiz.",
+     "ar": "لا بأس به إطلاقاً، لكن ينقصه فارق دقيق.",
+     "en": "Not bad at all, but it lacks a nuance."
+    },
+    {
+     "id": "dlg_c2_palabra_justa.t3",
+     "speaker": "hugo",
+     "es": "¿Cuál?",
+     "ar": "ما هو؟",
+     "en": "Which one?"
+    },
+    {
+     "id": "dlg_c2_palabra_justa.t4",
+     "speaker": "vera",
+     "es": "Si niega una noticia, la desmiente.",
+     "ar": "إن أنكر خبراً فهو «ينفيه».",
+     "en": "If he denies a news story, he refutes it."
+    },
+    {
+     "id": "dlg_c2_palabra_justa.t5",
+     "speaker": "hugo",
+     "es": "¡Menudo lío! ¿Y si fue un no rotundo?",
+     "ar": "يا لها من فوضى! وإن كان رفضاً قاطعاً؟",
+     "en": "What a mess! And if it was an emphatic no?"
+    },
+    {
+     "id": "dlg_c2_palabra_justa.t6",
+     "speaker": "vera",
+     "es": "Entonces: «El ministro desmiente el rumor de forma rotunda».",
+     "ar": "إذن: «الوزير ينفي الشائعة نفياً قاطعاً».",
+     "en": "Then: \"The minister emphatically denies the rumour\"."
+    },
+    {
+     "id": "dlg_c2_palabra_justa.t7",
+     "speaker": "hugo",
+     "es": "Genial, una hora más de trabajo. Lo que me faltaba.",
+     "ar": "رائع، ساعة عمل إضافية. هذا ما كان ينقصني.",
+     "en": "Great, another hour of work. Just what I needed."
+    },
+    {
+     "id": "dlg_c2_palabra_justa.t8",
+     "speaker": "vera",
+     "es": "Capto la ironía. Todos cometemos errores, Hugo.",
+     "ar": "فهمت السخرية. كلنا نرتكب أخطاء يا هوغو.",
+     "en": "I get the irony. We all make mistakes, Hugo."
+    }
+   ],
+   "items": [
+    "cometer_un_error",
+    "el_matiz",
+    "rotundo",
+    "menudo_lio",
+    "lo_que_me_faltaba",
+    "no_esta_nada_mal",
+    "captar",
+    "la_ironia"
+   ],
+   "grammar": [
+    "g_c2_precise_verbs",
+    "g_c2_irony"
+   ],
+   "questions": [
+    {
+     "type": "choice",
+     "turn": "dlg_c2_palabra_justa.t2",
+     "id": "dlg_c2_palabra_justa.q1",
+     "skill": "listening",
+     "prompt_es": "¿Qué opina Vera del titular?",
+     "prompt_ar": "ما رأي بيرا في العنوان؟",
+     "choices": [
+      "جيد لكن ينقصه فارق دقيق",
+      "سيئ جداً",
+      "ممتاز بلا تعديل"
+     ],
+     "answer": 0,
+     "choices_es": false
+    },
+    {
+     "type": "choice",
+     "turn": "dlg_c2_palabra_justa.t4",
+     "id": "dlg_c2_palabra_justa.q2",
+     "skill": "listening",
+     "prompt_es": "¿Qué verbo recomienda Vera?",
+     "prompt_ar": "أي فعل توصي به بيرا؟",
+     "choices": [
+      "desmentir",
+      "decir",
+      "alegar"
+     ],
+     "answer": 0,
+     "choices_es": false
+    },
+    {
+     "type": "choice",
+     "turn": "dlg_c2_palabra_justa.t7",
+     "id": "dlg_c2_palabra_justa.q3",
+     "skill": "listening",
+     "prompt_es": "¿Está contento Hugo de verdad?",
+     "prompt_ar": "هل هوغو سعيد فعلاً؟",
+     "choices": [
+      "لا، إنه يسخر",
+      "نعم جداً",
+      "لا يهتم"
+     ],
+     "answer": 0,
+     "choices_es": false
+    },
+    {
+     "type": "speaker",
+     "turn": "dlg_c2_palabra_justa.t8",
+     "id": "dlg_c2_palabra_justa.q4",
+     "skill": "listening"
+    },
+    {
+     "type": "dictation",
+     "turn": "dlg_c2_palabra_justa.t2",
+     "id": "dlg_c2_palabra_justa.q5",
+     "skill": "listening"
+    }
+   ],
+   "source": "original-v1"
+  },
+  {
+   "id": "dlg_c2_refranes",
+   "level": "c2",
+   "unit": "c2_u1",
+   "lessons": [
+    "c2_u1_l3"
+   ],
+   "title_es": "Metí la pata",
+   "title_ar": "ارتكبت حماقة",
+   "scenario_ar": "زميلة تواسي زميلها بالأمثال.",
+   "objectives_ar": [
+    "فهم الأمثال والتعابير",
+    "فهم المعنى المجازي"
+   ],
+   "speakers": [
+    {
+     "id": "hugo",
+     "name": "Hugo",
+     "role_ar": "زميل"
+    },
+    {
+     "id": "vera",
+     "name": "Vera",
+     "role_ar": "زميلة"
+    }
+   ],
+   "turns": [
+    {
+     "id": "dlg_c2_refranes.t1",
+     "speaker": "hugo",
+     "es": "Hoy metí la pata con la directora.",
+     "ar": "ارتكبت اليوم حماقة مع المديرة.",
+     "en": "I put my foot in it with the director today."
+    },
+    {
+     "id": "dlg_c2_refranes.t2",
+     "speaker": "vera",
+     "es": "¿Qué hiciste?",
+     "ar": "ماذا فعلت؟",
+     "en": "What did you do?"
+    },
+    {
+     "id": "dlg_c2_refranes.t3",
+     "speaker": "hugo",
+     "es": "Le dije que su coche era feo. Le costó un ojo de la cara.",
+     "ar": "قلت لها إن سيارتها قبيحة. وقد كلّفتها ثمناً باهظاً.",
+     "en": "I told her that her car was ugly. It cost her an arm and a leg."
+    },
+    {
+     "id": "dlg_c2_refranes.t4",
+     "speaker": "vera",
+     "es": "¿Me estás tomando el pelo?",
+     "ar": "هل تمازحني؟",
+     "en": "Are you pulling my leg?"
+    },
+    {
+     "id": "dlg_c2_refranes.t5",
+     "speaker": "hugo",
+     "es": "No. Ya sabes que no tengo pelos en la lengua.",
+     "ar": "لا. تعرفين أنني صريح بلا تحفّظ.",
+     "en": "No. You know I don't mince my words."
+    },
+    {
+     "id": "dlg_c2_refranes.t6",
+     "speaker": "vera",
+     "es": "¿Y ella?",
+     "ar": "وهي؟",
+     "en": "And her?"
+    },
+    {
+     "id": "dlg_c2_refranes.t7",
+     "speaker": "hugo",
+     "es": "Se rió y me invitó a comer.",
+     "ar": "ضحكت ودعتني إلى الغداء.",
+     "en": "She laughed and invited me to lunch."
+    },
+    {
+     "id": "dlg_c2_refranes.t8",
+     "speaker": "vera",
+     "es": "¿Ves? No hay mal que por bien no venga.",
+     "ar": "أرأيت؟ رُبّ ضارة نافعة.",
+     "en": "See? Every cloud has a silver lining."
+    }
+   ],
+   "items": [
+    "tomar_el_pelo",
+    "no_hay_mal_que_por_bien_no_venga",
+    "costar_un_ojo_de_la_cara",
+    "no_tener_pelos_en_la_lengua"
+   ],
+   "grammar": [
+    "g_c2_idioms"
+   ],
+   "questions": [
+    {
+     "type": "choice",
+     "turn": "dlg_c2_refranes.t3",
+     "id": "dlg_c2_refranes.q1",
+     "skill": "listening",
+     "prompt_es": "¿Qué dijo Hugo del coche?",
+     "prompt_ar": "ماذا قال هوغو عن السيارة؟",
+     "choices": [
+      "إنها قبيحة",
+      "إنها رخيصة",
+      "إنها سريعة"
+     ],
+     "answer": 0,
+     "choices_es": false
+    },
+    {
+     "type": "choice",
+     "turn": "dlg_c2_refranes.t5",
+     "id": "dlg_c2_refranes.q2",
+     "skill": "listening",
+     "prompt_es": "¿Cómo es Hugo?",
+     "prompt_ar": "كيف هو هوغو؟",
+     "choices": [
+      "صريح جداً",
+      "خجول",
+      "كاذب"
+     ],
+     "answer": 0,
+     "choices_es": false
+    },
+    {
+     "type": "choice",
+     "turn": "dlg_c2_refranes.t7",
+     "id": "dlg_c2_refranes.q3",
+     "skill": "listening",
+     "prompt_es": "¿Cómo reaccionó la directora?",
+     "prompt_ar": "كيف كان ردّ فعل المديرة؟",
+     "choices": [
+      "ضحكت ودعته",
+      "غضبت",
+      "طردته"
+     ],
+     "answer": 0,
+     "choices_es": false
+    },
+    {
+     "type": "speaker",
+     "turn": "dlg_c2_refranes.t6",
+     "id": "dlg_c2_refranes.q4",
+     "skill": "listening"
+    },
+    {
+     "type": "dictation",
+     "turn": "dlg_c2_refranes.t1",
+     "id": "dlg_c2_refranes.q5",
+     "skill": "listening"
+    }
+   ],
+   "source": "original-v1"
+  },
+  {
+   "id": "dlg_c2_registro",
+   "level": "c2",
+   "unit": "c2_u1",
+   "lessons": [
+    "c2_u1_l4",
+    "c2_u1_l5"
+   ],
+   "title_es": "¿Tú o usted?",
+   "title_ar": "أنت أم حضرتك؟",
+   "scenario_ar": "مراجعة رسالة اعتذار إلى عميل.",
+   "objectives_ar": [
+    "تمييز السجل",
+    "فهم فروق المعنى"
+   ],
+   "speakers": [
+    {
+     "id": "vera",
+     "name": "Vera",
+     "role_ar": "محرّرة"
+    },
+    {
+     "id": "leo",
+     "name": "Leo",
+     "role_ar": "متدرّب"
+    }
+   ],
+   "turns": [
+    {
+     "id": "dlg_c2_registro.t1",
+     "speaker": "leo",
+     "es": "He escrito al cliente: «Lo siento, se me olvidó tu petición».",
+     "ar": "كتبت للعميل: «آسف، نسيت طلبك».",
+     "en": "I wrote to the client: \"Sorry, I forgot your request\"."
+    },
+    {
+     "id": "dlg_c2_registro.t2",
+     "speaker": "vera",
+     "es": "¿Lo conoces?",
+     "ar": "هل تعرفه؟",
+     "en": "Do you know him?"
+    },
+    {
+     "id": "dlg_c2_registro.t3",
+     "speaker": "leo",
+     "es": "No, es nuevo.",
+     "ar": "لا، إنه جديد.",
+     "en": "No, he's new."
+    },
+    {
+     "id": "dlg_c2_registro.t4",
+     "speaker": "vera",
+     "es": "Entonces el trato tiene que ser de usted.",
+     "ar": "إذن يجب أن تكون المخاطبة بـ usted.",
+     "en": "Then you have to address him as usted."
+    },
+    {
+     "id": "dlg_c2_registro.t5",
+     "speaker": "leo",
+     "es": "¿«Le ruego que me disculpe»?",
+     "ar": "«أرجو أن تعذرني»؟",
+     "en": "\"I beg your pardon\"?"
+    },
+    {
+     "id": "dlg_c2_registro.t6",
+     "speaker": "vera",
+     "es": "Perfecto. Y añade: «Responderemos a la mayor brevedad».",
+     "ar": "ممتاز. وأضف: «سنردّ في أقرب وقت ممكن».",
+     "en": "Perfect. And add: \"We will reply at our earliest convenience\"."
+    },
+    {
+     "id": "dlg_c2_registro.t7",
+     "speaker": "leo",
+     "es": "¿Y si se niega a esperar?",
+     "ar": "وإن رفض الانتظار؟",
+     "en": "And if he refuses to wait?"
+    },
+    {
+     "id": "dlg_c2_registro.t8",
+     "speaker": "vera",
+     "es": "Somos conscientes del retraso. Hay que estar atento a su respuesta.",
+     "ar": "نحن مدركون للتأخير. يجب الانتباه إلى ردّه.",
+     "en": "We're aware of the delay. We must be attentive to his reply."
+    }
+   ],
+   "items": [
+    "le_ruego_que",
+    "a_la_mayor_brevedad",
+    "la_peticion",
+    "el_trato",
+    "se_me_olvido",
+    "ser_consciente_de",
+    "estar_atento_a"
+   ],
+   "grammar": [
+    "g_c2_registers",
+    "g_c2_ser_estar_se"
+   ],
+   "questions": [
+    {
+     "type": "choice",
+     "turn": "dlg_c2_registro.t1",
+     "id": "dlg_c2_registro.q1",
+     "skill": "listening",
+     "prompt_es": "¿Qué se le olvidó a Leo?",
+     "prompt_ar": "ماذا نسي ليو؟",
+     "choices": [
+      "طلب العميل",
+      "اسم العميل",
+      "الاجتماع"
+     ],
+     "answer": 0,
+     "choices_es": false
+    },
+    {
+     "type": "choice",
+     "turn": "dlg_c2_registro.t4",
+     "id": "dlg_c2_registro.q2",
+     "skill": "listening",
+     "prompt_es": "¿Por qué hay que usar «usted»?",
+     "prompt_ar": "لماذا يجب استعمال usted؟",
+     "choices": [
+      "العميل جديد",
+      "العميل صديق",
+      "العميل غاضب"
+     ],
+     "answer": 0,
+     "choices_es": false
+    },
+    {
+     "type": "choice",
+     "turn": "dlg_c2_registro.t6",
+     "id": "dlg_c2_registro.q3",
+     "skill": "listening",
+     "prompt_es": "¿Qué hay que añadir?",
+     "prompt_ar": "ماذا يجب أن يضيف؟",
+     "choices": [
+      "أنهم سيردّون قريباً",
+      "خصماً",
+      "توقيع المديرة"
+     ],
+     "answer": 0,
+     "choices_es": false
+    },
+    {
+     "type": "speaker",
+     "turn": "dlg_c2_registro.t5",
+     "id": "dlg_c2_registro.q4",
+     "skill": "listening"
+    },
+    {
+     "type": "dictation",
+     "turn": "dlg_c2_registro.t4",
+     "id": "dlg_c2_registro.q5",
+     "skill": "listening"
+    }
+   ],
+   "source": "original-v1"
+  },
+  {
+   "id": "dlg_c2_entre_lineas",
+   "level": "c2",
+   "unit": "c2_u1",
+   "lessons": [
+    "c2_u1_l6"
+   ],
+   "title_es": "Una comida muy cortés",
+   "title_ar": "غداء مهذّب جداً",
+   "scenario_ar": "استماع أطول: حوار من أربعة عشر دوراً يلمّح فيه الطرفان أكثر مما يصرّحان.",
+   "objectives_ar": [
+    "استخراج المعنى الضمني",
+    "فهم رفض غير مباشر"
+   ],
+   "speakers": [
+    {
+     "id": "prado",
+     "name": "Sr. Prado",
+     "role_ar": "مورّد"
+    },
+    {
+     "id": "vera",
+     "name": "Vera",
+     "role_ar": "مديرة مشتريات"
+    }
+   ],
+   "turns": [
+    {
+     "id": "dlg_c2_entre_lineas.t1",
+     "speaker": "prado",
+     "es": "¿Ha leído nuestra propuesta?",
+     "ar": "هل قرأتِ مقترحنا؟",
+     "en": "Have you read our proposal?"
+    },
+    {
+     "id": "dlg_c2_entre_lineas.t2",
+     "speaker": "vera",
+     "es": "Sí. El diseño del documento es muy bonito.",
+     "ar": "نعم. تصميم المستند جميل جداً.",
+     "en": "Yes. The design of the document is very nice."
+    },
+    {
+     "id": "dlg_c2_entre_lineas.t3",
+     "speaker": "prado",
+     "es": "¿Y el contenido?",
+     "ar": "والمحتوى؟",
+     "en": "And the content?"
+    },
+    {
+     "id": "dlg_c2_entre_lineas.t4",
+     "speaker": "vera",
+     "es": "Bueno… son muchas páginas.",
+     "ar": "حسناً… صفحات كثيرة.",
+     "en": "Well… it's a lot of pages."
+    },
+    {
+     "id": "dlg_c2_entre_lineas.t5",
+     "speaker": "prado",
+     "es": "Da usted a entender que no le gusta.",
+     "ar": "تُفهمينني أنه لا يعجبك.",
+     "en": "You're implying that you don't like it."
+    },
+    {
+     "id": "dlg_c2_entre_lineas.t6",
+     "speaker": "vera",
+     "es": "No he dicho eso. He dicho que es largo.",
+     "ar": "لم أقل ذلك. قلت إنه طويل.",
+     "en": "I didn't say that. I said it's long."
+    },
+    {
+     "id": "dlg_c2_entre_lineas.t7",
+     "speaker": "prado",
+     "es": "¿Y el precio?",
+     "ar": "والسعر؟",
+     "en": "And the price?"
+    },
+    {
+     "id": "dlg_c2_entre_lineas.t8",
+     "speaker": "vera",
+     "es": "No es precisamente barato.",
+     "ar": "ليس رخيصاً تماماً.",
+     "en": "It's not exactly cheap."
+    },
+    {
+     "id": "dlg_c2_entre_lineas.t9",
+     "speaker": "prado",
+     "es": "Su silencio dice más que sus palabras.",
+     "ar": "صمتك يقول أكثر من كلماتك.",
+     "en": "Your silence says more than your words."
+    },
+    {
+     "id": "dlg_c2_entre_lineas.t10",
+     "speaker": "vera",
+     "es": "Usted sabe leer entre líneas, señor Prado.",
+     "ar": "أنت تعرف كيف تقرأ ما بين السطور يا سيد برادو.",
+     "en": "You know how to read between the lines, Mr Prado."
+    },
+    {
+     "id": "dlg_c2_entre_lineas.t11",
+     "speaker": "prado",
+     "es": "¿Y si bajamos un diez por ciento?",
+     "ar": "وماذا لو خفّضنا عشرة بالمئة؟",
+     "en": "And if we go down ten per cent?"
+    },
+    {
+     "id": "dlg_c2_entre_lineas.t12",
+     "speaker": "vera",
+     "es": "Ni siquiera así puedo prometerle nada.",
+     "ar": "حتى بذلك لا أستطيع أن أعدك بشيء.",
+     "en": "Not even then can I promise you anything."
+    },
+    {
+     "id": "dlg_c2_entre_lineas.t13",
+     "speaker": "prado",
+     "es": "Es usted muy cortés.",
+     "ar": "أنتِ مهذّبة جداً.",
+     "en": "You are very courteous."
+    },
+    {
+     "id": "dlg_c2_entre_lineas.t14",
+     "speaker": "vera",
+     "es": "Gracias. El café, por cierto, está muy rico.",
+     "ar": "شكراً. القهوة بالمناسبة لذيذة جداً.",
+     "en": "Thank you. The coffee, by the way, is delicious."
+    }
+   ],
+   "items": [
+    "ni_siquiera",
+    "leer_entre_lineas",
+    "el_silencio",
+    "dar_a_entender",
+    "cortes"
+   ],
+   "grammar": [
+    "g_c2_implicit"
+   ],
+   "questions": [
+    {
+     "type": "choice",
+     "turn": "dlg_c2_entre_lineas.t2",
+     "id": "dlg_c2_entre_lineas.q1",
+     "skill": "listening",
+     "prompt_es": "¿Qué da a entender Vera al hablar del diseño?",
+     "prompt_ar": "بمَ تلمّح بيرا حين تذكر التصميم؟",
+     "choices": [
+      "أن المحتوى لا يعجبها",
+      "أن المقترح ممتاز",
+      "أنها لم تقرأه"
+     ],
+     "answer": 0,
+     "choices_es": false
+    },
+    {
+     "type": "choice",
+     "turn": "dlg_c2_entre_lineas.t8",
+     "id": "dlg_c2_entre_lineas.q2",
+     "skill": "listening",
+     "prompt_es": "¿Qué opina del precio?",
+     "prompt_ar": "ما رأيها في السعر؟",
+     "choices": [
+      "غالٍ",
+      "رخيص",
+      "مناسب"
+     ],
+     "answer": 0,
+     "choices_es": false
+    },
+    {
+     "type": "choice",
+     "turn": "dlg_c2_entre_lineas.t12",
+     "id": "dlg_c2_entre_lineas.q3",
+     "skill": "listening",
+     "prompt_es": "¿Acepta la oferta con descuento?",
+     "prompt_ar": "هل تقبل العرض مع الخصم؟",
+     "choices": [
+      "لا تعد بشيء",
+      "نعم",
+      "تطلب خصماً أكبر"
+     ],
+     "answer": 0,
+     "choices_es": false
+    },
+    {
+     "type": "choice",
+     "turn": "dlg_c2_entre_lineas.t14",
+     "id": "dlg_c2_entre_lineas.q4",
+     "skill": "listening",
+     "prompt_es": "¿Por qué habla del café?",
+     "prompt_ar": "لماذا تتحدث عن القهوة؟",
+     "choices": [
+      "لتغيير الموضوع بلباقة",
+      "لأنها تريد المزيد",
+      "لأن القهوة سيئة"
+     ],
+     "answer": 0,
+     "choices_es": false
+    },
+    {
+     "type": "speaker",
+     "turn": "dlg_c2_entre_lineas.t9",
+     "id": "dlg_c2_entre_lineas.q5",
+     "skill": "listening"
+    },
+    {
+     "type": "dictation",
+     "turn": "dlg_c2_entre_lineas.t10",
+     "id": "dlg_c2_entre_lineas.q6",
+     "skill": "listening"
+    }
+   ],
+   "source": "original-v1"
+  },
+  {
+   "id": "dlg_c2_tesis",
+   "level": "c2",
+   "unit": "c2_u2",
+   "lessons": [
+    "c2_u2_l1",
+    "c2_u2_l2"
+   ],
+   "title_es": "La tesis de Nur",
+   "title_ar": "أطروحة نور",
+   "scenario_ar": "باحثة تناقش ملخصها مع مشرفها.",
+   "objectives_ar": [
+    "فهم ملاحظات أكاديمية",
+    "فهم حدود البحث"
+   ],
+   "speakers": [
+    {
+     "id": "nur",
+     "name": "Nur",
+     "role_ar": "باحثة"
+    },
+    {
+     "id": "prof",
+     "name": "Prof. Salas",
+     "role_ar": "المشرف"
+    }
+   ],
+   "turns": [
+    {
+     "id": "dlg_c2_tesis.t1",
+     "speaker": "prof",
+     "es": "¿Cuál es la tesis del presente trabajo?",
+     "ar": "ما أطروحة هذا البحث؟",
+     "en": "What is the thesis of this paper?"
+    },
+    {
+     "id": "dlg_c2_tesis.t2",
+     "speaker": "nur",
+     "es": "Sostengo que la gente deja los idiomas por falta de contacto con hablantes.",
+     "ar": "أرى أن الناس يتركون اللغات لقلة التواصل مع متحدثيها.",
+     "en": "I maintain that people give up languages for lack of contact with speakers."
+    },
+    {
+     "id": "dlg_c2_tesis.t3",
+     "speaker": "prof",
+     "es": "¿Y la muestra?",
+     "ar": "والعيّنة؟",
+     "en": "And the sample?"
+    },
+    {
+     "id": "dlg_c2_tesis.t4",
+     "speaker": "nur",
+     "es": "Entrevistamos a doscientas personas.",
+     "ar": "أجرينا مقابلات مع مئتي شخص.",
+     "en": "We interviewed two hundred people."
+    },
+    {
+     "id": "dlg_c2_tesis.t5",
+     "speaker": "prof",
+     "es": "Es un hallazgo interesante. Pese a ello, hay que leerlo con prudencia.",
+     "ar": "إنها نتيجة مهمة. ورغم ذلك يجب قراءتها بتحفّظ.",
+     "en": "It's an interesting finding. Even so, it must be read with caution."
+    },
+    {
+     "id": "dlg_c2_tesis.t6",
+     "speaker": "nur",
+     "es": "¿Por qué?",
+     "ar": "لماذا؟",
+     "en": "Why?"
+    },
+    {
+     "id": "dlg_c2_tesis.t7",
+     "speaker": "prof",
+     "es": "Porque apenas hay datos de otros países.",
+     "ar": "لأن البيانات من بلدان أخرى تكاد تكون معدومة.",
+     "en": "Because there are hardly any data from other countries."
+    },
+    {
+     "id": "dlg_c2_tesis.t8",
+     "speaker": "nur",
+     "es": "Tiene razón. Lo añado al resumen, con las palabras clave.",
+     "ar": "أنت محق. سأضيف ذلك إلى الملخص مع الكلمات المفتاحية.",
+     "en": "You're right. I'll add it to the abstract, with the keywords."
+    }
+   ],
+   "items": [
+    "pese_a",
+    "la_muestra",
+    "el_presente_trabajo",
+    "con_prudencia",
+    "apenas",
+    "para_ello",
+    "entrevistar",
+    "el_interes",
+    "las_palabras_clave",
+    "el_hallazgo"
+   ],
+   "grammar": [
+    "g_c2_academic",
+    "g_c2_abstract"
+   ],
+   "questions": [
+    {
+     "type": "choice",
+     "turn": "dlg_c2_tesis.t2",
+     "id": "dlg_c2_tesis.q1",
+     "skill": "listening",
+     "prompt_es": "¿Qué sostiene Nur?",
+     "prompt_ar": "ماذا ترى نور؟",
+     "choices": [
+      "السبب قلة التواصل مع المتحدثين",
+      "السبب صعوبة القواعد",
+      "السبب ضيق الوقت"
+     ],
+     "answer": 0,
+     "choices_es": false
+    },
+    {
+     "type": "choice",
+     "turn": "dlg_c2_tesis.t4",
+     "id": "dlg_c2_tesis.q2",
+     "skill": "listening",
+     "prompt_es": "¿Cómo hizo el estudio?",
+     "prompt_ar": "كيف أجرت الدراسة؟",
+     "choices": [
+      "مقابلات مع مئتي شخص",
+      "تحليل نصوص",
+      "تجربة في صف"
+     ],
+     "answer": 0,
+     "choices_es": false
+    },
+    {
+     "type": "choice",
+     "turn": "dlg_c2_tesis.t7",
+     "id": "dlg_c2_tesis.q3",
+     "skill": "listening",
+     "prompt_es": "¿Qué límite señala el profesor?",
+     "prompt_ar": "أي حدّ يشير إليه المشرف؟",
+     "choices": [
+      "قلة البيانات من بلدان أخرى",
+      "صغر الملخص",
+      "قدم المراجع"
+     ],
+     "answer": 0,
+     "choices_es": false
+    },
+    {
+     "type": "speaker",
+     "turn": "dlg_c2_tesis.t5",
+     "id": "dlg_c2_tesis.q4",
+     "skill": "listening"
+    },
+    {
+     "type": "dictation",
+     "turn": "dlg_c2_tesis.t8",
+     "id": "dlg_c2_tesis.q5",
+     "skill": "listening"
+    }
+   ],
+   "source": "original-v1"
+  },
+  {
+   "id": "dlg_c2_moderar",
+   "level": "c2",
+   "unit": "c2_u2",
+   "lessons": [
+    "c2_u2_l3"
+   ],
+   "title_es": "Tiene la palabra",
+   "title_ar": "الكلمة لك",
+   "scenario_ar": "مناظرة قصيرة عن الترجمة الآلية.",
+   "objectives_ar": [
+    "متابعة إدارة حوار",
+    "فهم ردّ محكم"
+   ],
+   "speakers": [
+    {
+     "id": "mod",
+     "name": "Moderador",
+     "role_ar": "مدير الحوار"
+    },
+    {
+     "id": "ruiz",
+     "name": "Sra. Ruiz",
+     "role_ar": "مترجمة"
+    },
+    {
+     "id": "vega",
+     "name": "Sr. Vega",
+     "role_ar": "مهندس"
+    }
+   ],
+   "turns": [
+    {
+     "id": "dlg_c2_moderar.t1",
+     "speaker": "mod",
+     "es": "Tiene la palabra el señor Vega.",
+     "ar": "الكلمة للسيد بيغا.",
+     "en": "Mr Vega has the floor."
+    },
+    {
+     "id": "dlg_c2_moderar.t2",
+     "speaker": "vega",
+     "es": "Las máquinas ya traducen muy bien. No necesitamos traductores.",
+     "ar": "الآلات تترجم جيداً جداً. لا نحتاج مترجمين.",
+     "en": "Machines already translate very well. We don't need translators."
+    },
+    {
+     "id": "dlg_c2_moderar.t3",
+     "speaker": "mod",
+     "es": "Señora Ruiz, tiene un minuto para la réplica.",
+     "ar": "سيدة رويث، لديك دقيقة للردّ.",
+     "en": "Mrs Ruiz, you have a minute for your reply."
+    },
+    {
+     "id": "dlg_c2_moderar.t4",
+     "speaker": "ruiz",
+     "es": "Permítame discrepar. Aun admitiendo que traducen bien, no entienden la ironía.",
+     "ar": "اسمح لي أن أخالفك. حتى مع التسليم بأنها تترجم جيداً، فهي لا تفهم السخرية.",
+     "en": "Allow me to disagree. Even granting that they translate well, they don't understand irony."
+    },
+    {
+     "id": "dlg_c2_moderar.t5",
+     "speaker": "vega",
+     "es": "Una matización: hablo solo de textos técnicos.",
+     "ar": "تدقيق واحد: أتحدث عن النصوص التقنية فقط.",
+     "en": "One qualification: I'm only talking about technical texts."
+    },
+    {
+     "id": "dlg_c2_moderar.t6",
+     "speaker": "ruiz",
+     "es": "Entonces su argumento se vuelve en su contra: un error técnico cuesta mucho.",
+     "ar": "إذن حجتك تنقلب ضدّك: خطأ تقني واحد يكلف كثيراً.",
+     "en": "Then your argument backfires: a technical error costs a lot."
+    },
+    {
+     "id": "dlg_c2_moderar.t7",
+     "speaker": "mod",
+     "es": "Ciñámonos al tema. ¿Compensa el riesgo?",
+     "ar": "لنلتزم بالموضوع. هل تستحق المخاطرة؟",
+     "en": "Let's stick to the subject. Is the risk worth it?"
+    },
+    {
+     "id": "dlg_c2_moderar.t8",
+     "speaker": "ruiz",
+     "es": "En un menú, sí. En un contrato, no.",
+     "ar": "في قائمة طعام نعم. في عقد لا.",
+     "en": "On a menu, yes. In a contract, no."
+    }
+   ],
+   "items": [
+    "tener_la_palabra",
+    "discrepar_de",
+    "aun_admitiendo_que",
+    "compensar",
+    "la_replica",
+    "la_matizacion"
+   ],
+   "grammar": [
+    "g_c2_debate"
+   ],
+   "questions": [
+    {
+     "type": "choice",
+     "turn": "dlg_c2_moderar.t2",
+     "id": "dlg_c2_moderar.q1",
+     "skill": "listening",
+     "prompt_es": "¿Qué sostiene el señor Vega?",
+     "prompt_ar": "ماذا يرى السيد بيغا؟",
+     "choices": [
+      "لا حاجة إلى المترجمين",
+      "الآلات تترجم بشكل سيئ",
+      "يجب منع الآلات"
+     ],
+     "answer": 0,
+     "choices_es": false
+    },
+    {
+     "type": "choice",
+     "turn": "dlg_c2_moderar.t6",
+     "id": "dlg_c2_moderar.q2",
+     "skill": "listening",
+     "prompt_es": "¿Cómo usa Ruiz el argumento de Vega?",
+     "prompt_ar": "كيف تستعمل رويث حجة بيغا؟",
+     "choices": [
+      "تقلبها ضدّه",
+      "توافق عليها",
+      "تتجاهلها"
+     ],
+     "answer": 0,
+     "choices_es": false
+    },
+    {
+     "type": "choice",
+     "turn": "dlg_c2_moderar.t8",
+     "id": "dlg_c2_moderar.q3",
+     "skill": "listening",
+     "prompt_es": "¿Cuándo compensa el riesgo, según Ruiz?",
+     "prompt_ar": "متى تستحق المخاطرة في رأي رويث؟",
+     "choices": [
+      "في قائمة طعام",
+      "في عقد",
+      "دائماً"
+     ],
+     "answer": 0,
+     "choices_es": false
+    },
+    {
+     "type": "speaker",
+     "turn": "dlg_c2_moderar.t4",
+     "id": "dlg_c2_moderar.q4",
+     "skill": "listening"
+    },
+    {
+     "type": "dictation",
+     "turn": "dlg_c2_moderar.t5",
+     "id": "dlg_c2_moderar.q5",
+     "skill": "listening"
+    }
+   ],
+   "source": "original-v1"
+  },
+  {
+   "id": "dlg_c2_mediacion",
+   "level": "c2",
+   "unit": "c2_u2",
+   "lessons": [
+    "c2_u2_l4",
+    "c2_u2_l5"
+   ],
+   "title_es": "Explícaselo al cliente",
+   "title_ar": "اشرحها للعميل",
+   "scenario_ar": "نقل محتوى تقريرين إلى رسالة بسيطة ضد الساعة.",
+   "objectives_ar": [
+    "فهم الفروق بين مصدرين",
+    "فهم تكييف النص"
+   ],
+   "speakers": [
+    {
+     "id": "nur",
+     "name": "Nur",
+     "role_ar": "مترجمة"
+    },
+    {
+     "id": "leo",
+     "name": "Leo",
+     "role_ar": "مدير حساب"
+    }
+   ],
+   "turns": [
+    {
+     "id": "dlg_c2_mediacion.t1",
+     "speaker": "leo",
+     "es": "Tengo dos informes y un lector que no conoce el tema.",
+     "ar": "لديّ تقريران وقارئ لا يعرف الموضوع.",
+     "en": "I have two reports and a reader who doesn't know the subject."
+    },
+    {
+     "id": "dlg_c2_mediacion.t2",
+     "speaker": "nur",
+     "es": "¿En qué coinciden?",
+     "ar": "علامَ يتفقان؟",
+     "en": "What do they agree on?"
+    },
+    {
+     "id": "dlg_c2_mediacion.t3",
+     "speaker": "leo",
+     "es": "A grandes rasgos, los dos dicen que faltan técnicos.",
+     "ar": "بخطوط عريضة، كلاهما يقول إن فنيين ينقصون.",
+     "en": "Broadly speaking, both say there's a lack of technicians."
+    },
+    {
+     "id": "dlg_c2_mediacion.t4",
+     "speaker": "nur",
+     "es": "¿Y en qué difieren?",
+     "ar": "وفيمَ يختلفان؟",
+     "en": "And where do they differ?"
+    },
+    {
+     "id": "dlg_c2_mediacion.t5",
+     "speaker": "leo",
+     "es": "El primero propone subir los sueldos y el segundo, la formación.",
+     "ar": "الأول يقترح رفع الرواتب والثاني التدريب.",
+     "en": "The first proposes raising salaries and the second, training."
+    },
+    {
+     "id": "dlg_c2_mediacion.t6",
+     "speaker": "nur",
+     "es": "Entonces resume las dos ideas en tres frases. No las traduzcas al pie de la letra.",
+     "ar": "إذن لخّص الفكرتين في ثلاث جمل. لا تترجمهما حرفياً.",
+     "en": "Then summarise the two ideas in three sentences. Don't translate them literally."
+    },
+    {
+     "id": "dlg_c2_mediacion.t7",
+     "speaker": "leo",
+     "es": "Tengo un borrador, pero trabajo contra reloj.",
+     "ar": "لديّ مسوّدة، لكني أعمل ضد الساعة.",
+     "en": "I have a draft, but I'm working against the clock."
+    },
+    {
+     "id": "dlg_c2_mediacion.t8",
+     "speaker": "nur",
+     "es": "Sea como sea, repasa el texto antes de enviarlo.",
+     "ar": "مهما يكن الأمر، راجع النص قبل إرساله.",
+     "en": "Be that as it may, go over the text before sending it."
+    }
+   ],
+   "items": [
+    "coincidir_en",
+    "resumir",
+    "a_grandes_rasgos",
+    "traducir",
+    "al_pie_de_la_letra",
+    "el_lector",
+    "sea_como_sea",
+    "el_borrador",
+    "repasar",
+    "contra_reloj"
+   ],
+   "grammar": [
+    "g_c2_mediation",
+    "g_c2_tasks"
+   ],
+   "questions": [
+    {
+     "type": "choice",
+     "turn": "dlg_c2_mediacion.t3",
+     "id": "dlg_c2_mediacion.q1",
+     "skill": "listening",
+     "prompt_es": "¿En qué coinciden los informes?",
+     "prompt_ar": "علامَ يتفق التقريران؟",
+     "choices": [
+      "نقص الفنيين",
+      "ارتفاع الرواتب",
+      "جودة التدريب"
+     ],
+     "answer": 0,
+     "choices_es": false
+    },
+    {
+     "type": "choice",
+     "turn": "dlg_c2_mediacion.t6",
+     "id": "dlg_c2_mediacion.q2",
+     "skill": "listening",
+     "prompt_es": "¿Qué recomienda Nur?",
+     "prompt_ar": "بماذا توصي نور؟",
+     "choices": [
+      "تلخيص الفكرتين لا ترجمتهما حرفياً",
+      "ترجمة كل شيء",
+      "إرسال التقريرين"
+     ],
+     "answer": 0,
+     "choices_es": false
+    },
+    {
+     "type": "choice",
+     "turn": "dlg_c2_mediacion.t8",
+     "id": "dlg_c2_mediacion.q3",
+     "skill": "listening",
+     "prompt_es": "¿Qué hay que hacer antes de enviar?",
+     "prompt_ar": "ماذا يجب قبل الإرسال؟",
+     "choices": [
+      "مراجعة النص",
+      "الاتصال بالعميل",
+      "رفع السعر"
+     ],
+     "answer": 0,
+     "choices_es": false
+    },
+    {
+     "type": "speaker",
+     "turn": "dlg_c2_mediacion.t7",
+     "id": "dlg_c2_mediacion.q4",
+     "skill": "listening"
+    },
+    {
+     "type": "dictation",
+     "turn": "dlg_c2_mediacion.t2",
+     "id": "dlg_c2_mediacion.q5",
+     "skill": "listening"
+    }
+   ],
+   "source": "original-v1"
+  },
+  {
+   "id": "dlg_c2_mesa_redonda",
+   "level": "c2",
+   "unit": "c2_u2",
+   "lessons": [
+    "c2_u2_l6"
+   ],
+   "title_es": "La lengua que habitamos",
+   "title_ar": "اللغة التي نسكنها",
+   "scenario_ar": "استماع أطول: ندوة من ستة عشر دوراً عن العيش بين لغتين.",
+   "objectives_ar": [
+    "متابعة ندوة فكرية",
+    "تمييز المواقف وصياغة رأي"
+   ],
+   "speakers": [
+    {
+     "id": "mod",
+     "name": "Moderadora",
+     "role_ar": "مديرة الندوة"
+    },
+    {
+     "id": "nur",
+     "name": "Nur",
+     "role_ar": "كاتبة"
+    },
+    {
+     "id": "salas",
+     "name": "Prof. Salas",
+     "role_ar": "لغوي"
+    }
+   ],
+   "turns": [
+    {
+     "id": "dlg_c2_mesa_redonda.t1",
+     "speaker": "mod",
+     "es": "Hoy hablamos de vivir entre dos lenguas. Nur, tiene la palabra.",
+     "ar": "نتحدث اليوم عن العيش بين لغتين. نور، الكلمة لك.",
+     "en": "Today we're talking about living between two languages. Nur, you have the floor."
+    },
+    {
+     "id": "dlg_c2_mesa_redonda.t2",
+     "speaker": "nur",
+     "es": "Gracias. Mi lengua materna es el árabe, pero escribo en español.",
+     "ar": "شكراً. لغتي الأم هي العربية، لكني أكتب بالإسبانية.",
+     "en": "Thank you. My mother tongue is Arabic, but I write in Spanish."
+    },
+    {
+     "id": "dlg_c2_mesa_redonda.t3",
+     "speaker": "mod",
+     "es": "¿Y el español es una lengua ajena para usted?",
+     "ar": "وهل الإسبانية لغة غريبة عليك؟",
+     "en": "And is Spanish a foreign language to you?"
+    },
+    {
+     "id": "dlg_c2_mesa_redonda.t4",
+     "speaker": "nur",
+     "es": "Al principio, sí. Ahora la habito como una casa.",
+     "ar": "في البداية نعم. الآن أسكنها كما أسكن بيتاً.",
+     "en": "At first, yes. Now I inhabit it like a house."
+    },
+    {
+     "id": "dlg_c2_mesa_redonda.t5",
+     "speaker": "salas",
+     "es": "Es una idea interesante. Permítame una matización.",
+     "ar": "فكرة مثيرة للاهتمام. اسمحي لي بتدقيق.",
+     "en": "It's an interesting idea. Allow me a qualification."
+    },
+    {
+     "id": "dlg_c2_mesa_redonda.t6",
+     "speaker": "mod",
+     "es": "Adelante, profesor.",
+     "ar": "تفضّل يا أستاذ.",
+     "en": "Go ahead, professor."
+    },
+    {
+     "id": "dlg_c2_mesa_redonda.t7",
+     "speaker": "salas",
+     "es": "Esa casa tiene muchas puertas árabes. El árabe dejó una huella profunda.",
+     "ar": "في ذلك البيت أبواب عربية كثيرة. تركت العربية أثراً عميقاً.",
+     "en": "That house has many Arabic doors. Arabic left a deep mark."
+    },
+    {
+     "id": "dlg_c2_mesa_redonda.t8",
+     "speaker": "nur",
+     "es": "Es verdad. «Azúcar», «ojalá»… De algún modo, yo ya conocía la casa.",
+     "ar": "صحيح. «السكر»، «ليت»… بشكل ما كنت أعرف البيت من قبل.",
+     "en": "That's true. \"Azúcar\", \"ojalá\"… In a way, I already knew the house."
+    },
+    {
+     "id": "dlg_c2_mesa_redonda.t9",
+     "speaker": "mod",
+     "es": "¿Y el acento? ¿Le preocupa?",
+     "ar": "واللكنة؟ هل تقلقك؟",
+     "en": "And the accent? Does it worry you?"
+    },
+    {
+     "id": "dlg_c2_mesa_redonda.t10",
+     "speaker": "nur",
+     "es": "No. Las palabras no pertenecen a nadie.",
+     "ar": "لا. الكلمات لا تنتمي إلى أحد.",
+     "en": "No. Words don't belong to anyone."
+    },
+    {
+     "id": "dlg_c2_mesa_redonda.t11",
+     "speaker": "salas",
+     "es": "Coincido con usted. El acento es una huella, no un error.",
+     "ar": "أتفق معك. اللكنة أثر لا خطأ.",
+     "en": "I agree with you. An accent is a trace, not a mistake."
+    },
+    {
+     "id": "dlg_c2_mesa_redonda.t12",
+     "speaker": "mod",
+     "es": "¿Qué significa entonces dominar una lengua?",
+     "ar": "ماذا يعني إذن إتقان لغة؟",
+     "en": "What does it mean, then, to master a language?"
+    },
+    {
+     "id": "dlg_c2_mesa_redonda.t13",
+     "speaker": "salas",
+     "es": "Entender lo que no se dice.",
+     "ar": "أن تفهم ما لا يُقال.",
+     "en": "Understanding what isn't said."
+    },
+    {
+     "id": "dlg_c2_mesa_redonda.t14",
+     "speaker": "nur",
+     "es": "Y decir algo que nadie más diría.",
+     "ar": "وأن تقول شيئاً لا يقوله أحد غيرك.",
+     "en": "And saying something nobody else would say."
+    },
+    {
+     "id": "dlg_c2_mesa_redonda.t15",
+     "speaker": "mod",
+     "es": "Digan lo que digan, cada lengua ofrece otra mirada.",
+     "ar": "ليقولوا ما يشاؤون، كل لغة تقدّم نظرة أخرى.",
+     "en": "Whatever people say, each language offers another outlook."
+    },
+    {
+     "id": "dlg_c2_mesa_redonda.t16",
+     "speaker": "nur",
+     "es": "Quien aprende otra, gana un mundo.",
+     "ar": "من يتعلّم أخرى يكسب عالماً.",
+     "en": "Whoever learns another gains a world."
+    }
+   ],
+   "items": [
+    "la_lengua_materna",
+    "habitar",
+    "la_mirada",
+    "pertenecer_a",
+    "ajeno",
+    "de_algun_modo",
+    "la_huella"
+   ],
+   "grammar": [
+    "g_c2_essay"
+   ],
+   "questions": [
+    {
+     "type": "choice",
+     "turn": "dlg_c2_mesa_redonda.t4",
+     "id": "dlg_c2_mesa_redonda.q1",
+     "skill": "listening",
+     "prompt_es": "¿Cómo ve Nur el español ahora?",
+     "prompt_ar": "كيف ترى نور الإسبانية الآن؟",
+     "choices": [
+      "كبيت تسكنه",
+      "كلغة غريبة",
+      "كواجب صعب"
+     ],
+     "answer": 0,
+     "choices_es": false
+    },
+    {
+     "type": "choice",
+     "turn": "dlg_c2_mesa_redonda.t7",
+     "id": "dlg_c2_mesa_redonda.q2",
+     "skill": "listening",
+     "prompt_es": "¿Qué añade el profesor Salas?",
+     "prompt_ar": "ماذا يضيف الأستاذ سالاس؟",
+     "choices": [
+      "أثر العربية في الإسبانية",
+      "صعوبة القواعد",
+      "أهمية الترجمة"
+     ],
+     "answer": 0,
+     "choices_es": false
+    },
+    {
+     "type": "choice",
+     "turn": "dlg_c2_mesa_redonda.t11",
+     "id": "dlg_c2_mesa_redonda.q3",
+     "skill": "listening",
+     "prompt_es": "¿Qué piensan los dos del acento?",
+     "prompt_ar": "ما رأي الاثنين في اللكنة؟",
+     "choices": [
+      "أثر وليست خطأ",
+      "عيب يجب محوه",
+      "لا يفهمها أحد"
+     ],
+     "answer": 0,
+     "choices_es": false
+    },
+    {
+     "type": "choice",
+     "turn": "dlg_c2_mesa_redonda.t14",
+     "id": "dlg_c2_mesa_redonda.q4",
+     "skill": "listening",
+     "prompt_es": "¿Qué es dominar una lengua, según Nur?",
+     "prompt_ar": "ما إتقان اللغة عند نور؟",
+     "choices": [
+      "قول ما لا يقوله أحد غيرك",
+      "معرفة كل الكلمات",
+      "الكلام بلا لكنة"
+     ],
+     "answer": 0,
+     "choices_es": false
+    },
+    {
+     "type": "speaker",
+     "turn": "dlg_c2_mesa_redonda.t10",
+     "id": "dlg_c2_mesa_redonda.q5",
+     "skill": "listening"
+    },
+    {
+     "type": "dictation",
+     "turn": "dlg_c2_mesa_redonda.t2",
+     "id": "dlg_c2_mesa_redonda.q6",
+     "skill": "listening"
+    }
+   ],
+   "source": "original-v1"
+  }
+ ]
+}

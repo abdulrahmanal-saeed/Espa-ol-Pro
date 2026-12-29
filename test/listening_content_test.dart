@@ -37,19 +37,20 @@ void main() {
       expect(issues, isEmpty, reason: issues.join('\n'));
     });
 
-    test('cover Pre-A1, A1, A2 and B1 and are reachable from real lessons', () {
-      expect(pack.dialogues.map((d) => d.levelId).toSet(), {
-        'pre_a1',
-        'a1',
-        'a2',
-        'b1',
-      });
-      for (final d in pack.dialogues) {
-        for (final id in d.lessonIds) {
-          expect(pack.lesson(id), isNotNull, reason: '${d.id} → $id');
+    test(
+      'cover every level with lessons and are reachable from real lessons',
+      () {
+        expect(pack.dialogues.map((d) => d.levelId).toSet(), {
+          for (final l in pack.levels)
+            if (l.lessons.isNotEmpty) l.id,
+        });
+        for (final d in pack.dialogues) {
+          for (final id in d.lessonIds) {
+            expect(pack.lesson(id), isNotNull, reason: '${d.id} → $id');
+          }
         }
-      }
-    });
+      },
+    );
 
     test('only Spanish text can reach the voice', () {
       final arabic = RegExp(r'[؀-ۿ]');

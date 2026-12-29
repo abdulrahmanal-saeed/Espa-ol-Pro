@@ -3,7 +3,16 @@
          Boot permission lets the daily reminder survive a phone restart.
          No exact-alarm permission: the reminder is deliberately inexact. -->
     <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
+    <!-- Used only by the AI tutor, which is off until the learner turns it on. -->
+    <uses-permission android:name="android.permission.INTERNET" />
+    <!-- Optional: the learner records a sentence to compare by ear. -->
+    <uses-permission android:name="android.permission.RECORD_AUDIO" />
+    <uses-feature
+        android:name="android.hardware.microphone"
+        android:required="false" />
     <application
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
         android:label="Español Pro"
         android:name="${applicationName}"
         android:icon="@mipmap/ic_launcher">

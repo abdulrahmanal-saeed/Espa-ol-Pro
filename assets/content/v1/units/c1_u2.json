@@ -1,0 +1,2101 @@
+{
+ "grammar": [
+  {
+   "id": "g_c1_nominal",
+   "title_ar": "التسمية: من فعل إلى اسم",
+   "body_ar": "الكلام: Cuando revisamos el informe, vimos dos errores.\nالكتابة: Tras la revisión del informe, se detectaron dos errores.\n\nنهايات شائعة:\n-ción: instalar ← la instalación · -miento: crecer ← el crecimiento\n-aje: aprender ← el aprendizaje · -o/-a: desarrollar ← el desarrollo, mejorar ← la mejora\n\nفعل عام + اسم: llevar a cabo (ينفّذ), poner en práctica (يطبّق), dar lugar a (يؤدي إلى).\nلا تبالغ: كثرة الأسماء تُثقل النص.",
+   "examples": [
+    {
+     "es": "Tras la firma, comenzará el desarrollo.",
+     "ar": "بعد التوقيع سيبدأ التطوير."
+    },
+    {
+     "es": "La mejora del servicio llevó un año.",
+     "ar": "استغرق تحسين الخدمة سنة."
+    }
+   ]
+  },
+  {
+   "id": "g_c1_connectors",
+   "title_ar": "خريطة الروابط الرسمية",
+   "body_ar": "الإضافة: asimismo · además · cabe añadir\nالتباين: no obstante · por el contrario · mientras que\nالسبب: dado que · puesto que · a raíz de (بسبب حدث)\nالنتيجة: por consiguiente · de modo que · por ende\nالإحالة: en cuanto a · con respecto a\nالخاتمة: en suma\n\nبعد no obstante وasimismo وpor consiguiente نضع فاصلة.\ndado que + indicativo.",
+   "examples": [
+    {
+     "es": "Dado que el plazo es corto, empezaremos hoy.",
+     "ar": "بما أن المهلة قصيرة سنبدأ اليوم."
+    },
+    {
+     "es": "En cuanto al precio, no hay cambios.",
+     "ar": "بخصوص السعر، لا تغييرات."
+    }
+   ]
+  },
+  {
+   "id": "g_c1_hedge",
+   "title_ar": "صيغ الحذر في الكتابة",
+   "body_ar": "غير شخصي: se estima que · se prevé que · se considera que + indicativo\nخبر غير مؤكد ← condicional: La empresa cerraría dos oficinas. (بحسب ما يُقال)\nمصدر: según fuentes de la empresa · al parecer\n\nالتخفيف بالظروف: aproximadamente · posiblemente · supuestamente (= يُزعم)\n\nفي الأكاديمي: los resultados sugieren / apuntan a que…",
+   "examples": [
+    {
+     "es": "Se estima que el coste será de un millón.",
+     "ar": "يُقدَّر أن التكلفة ستكون مليوناً."
+    },
+    {
+     "es": "Al parecer, el director dejaría el puesto.",
+     "ar": "على ما يبدو قد يترك المدير منصبه."
+    }
+   ]
+  },
+  {
+   "id": "g_c1_proposal",
+   "title_ar": "بنية المقترح",
+   "body_ar": "١. Objetivo · ٢. Alcance · ٣. Entregables · ٤. Calendario · ٥. Presupuesto · ٦. Condiciones\n\nالالتزام بالمستقبل: El proveedor entregará… · El cliente facilitará…\nالاستثناء: Queda fuera del alcance… · No se incluye…\nالصلاحية: Esta propuesta tiene una validez de treinta días.\n\nمستقبل تام: habrá + participio: En junio habremos terminado la primera parte.",
+   "examples": [
+    {
+     "es": "El cliente facilitará el acceso a los datos.",
+     "ar": "سيوفّر العميل الوصول إلى البيانات."
+    },
+    {
+     "es": "En mayo ya habremos entregado el diseño.",
+     "ar": "في مايو سنكون قد سلّمنا التصميم."
+    }
+   ]
+  },
+  {
+   "id": "g_c1_participle",
+   "title_ar": "participio وcuyo وgerundio",
+   "body_ar": "participio مطلق (بعد أن اكتمل)، يطابق الاسم:\nTerminada la reunión, enviamos el acta.\nFirmados los contratos, empezó la obra.\n\ncuyo/a/os/as = الذي… ـه، يطابق ما بعده لا ما قبله:\nuna empresa cuyos clientes son hoteles\nun proyecto cuya duración es de un año\n\ngerundio: لفعل مصاحب أو طريقة: Aprendió escuchando.\nخطأ شائع: للنتيجة اللاحقة أو كصفة: ✗ una caja conteniendo libros ← una caja que contiene libros.",
+   "examples": [
+    {
+     "es": "Leído el informe, tomamos una decisión.",
+     "ar": "بعد قراءة التقرير اتخذنا قراراً."
+    },
+    {
+     "es": "Es un método cuya eficacia está demostrada.",
+     "ar": "إنها طريقة ثبتت فعاليتها."
+    }
+   ]
+  },
+  {
+   "id": "g_c1_edit",
+   "title_ar": "مراجعة النص",
+   "body_ar": "الترتيب: الفكرة ← البنية ← الجملة ← الإملاء\n\nعلامات الترقيم المهمة:\n· لا فاصلة بين الفاعل والفعل: ✗ El equipo, terminó.\n· ¿…? و¡…! تفتحان وتُغلقان.\n· فاصلة عشرية في إسبانيا: 3,5 millones\n\nملاحظات لبقة: Quizá convendría… · Yo reformularía esta frase. · Sobra este párrafo.",
+   "examples": [
+    {
+     "es": "Quizá convendría acortar el texto.",
+     "ar": "ربما يحسن اختصار النص."
+    },
+    {
+     "es": "Aquí sobra una coma.",
+     "ar": "هنا فاصلة زائدة."
+    }
+   ]
+  }
+ ],
+ "lessons": [
+  {
+   "id": "c1_u2_l1",
+   "title_ar": "من الفعل إلى الاسم",
+   "title_es": "Nominalizar",
+   "objectives_ar": [
+    "تحويل الأفعال إلى أسماء في النص الرسمي",
+    "عبارات الفعل + الاسم",
+    "تكثيف الجملة"
+   ],
+   "prerequisites": [
+    "c1_u1_l6"
+   ],
+   "minutes": 26,
+   "work_relevance_ar": "النص المهني المكثّف يُقرأ أسرع ويبدو أوثق.",
+   "source": "original-v1",
+   "grammar": [
+    "g_c1_nominal"
+   ],
+   "items": [
+    {
+     "id": "llevar_a_cabo",
+     "es": "llevar a cabo",
+     "ar": "ينفّذ / يُجري",
+     "en": "to carry out",
+     "pos": "تعبير",
+     "examples": [
+      {
+       "es": "Se llevó a cabo una revisión completa.",
+       "ar": "أُجريت مراجعة كاملة."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "el_desarrollo",
+     "es": "el desarrollo",
+     "ar": "التطوير / النمو",
+     "en": "development",
+     "pos": "اسم",
+     "examples": [
+      {
+       "es": "El desarrollo del producto dura seis meses.",
+       "ar": "يستغرق تطوير المنتج ستة أشهر."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "la_mejora",
+     "es": "la mejora",
+     "ar": "التحسين",
+     "en": "improvement",
+     "pos": "اسم",
+     "examples": [
+      {
+       "es": "Proponemos tres mejoras.",
+       "ar": "نقترح ثلاثة تحسينات."
+      },
+      {
+       "es": "El estilo oral es diferente del escrito.",
+       "ar": "الأسلوب الشفهي مختلف عن المكتوب."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "dar_lugar_a",
+     "es": "dar lugar a…",
+     "ar": "يؤدي إلى… / يتسبب في…",
+     "en": "to give rise to",
+     "pos": "تعبير",
+     "examples": [
+      {
+       "es": "El cambio dio lugar a muchas dudas.",
+       "ar": "تسبّب التغيير في استفسارات كثيرة."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "tras",
+     "es": "tras",
+     "ar": "بعد / عقب",
+     "en": "after, following",
+     "pos": "أداة ربط",
+     "examples": [
+      {
+       "es": "Tras la reunión, enviaremos el acta.",
+       "ar": "عقب الاجتماع سنرسل المحضر."
+      }
+     ],
+     "note_ar": "أرسمي من después de.",
+     "work": true
+    },
+    {
+     "id": "la_puesta_al_dia",
+     "es": "la puesta al día",
+     "ar": "التحديث",
+     "en": "update, catching up",
+     "pos": "اسم",
+     "examples": [
+      {
+       "es": "Hace falta una puesta al día de los datos.",
+       "ar": "يلزم تحديث البيانات."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "poner_en_practica",
+     "es": "poner en práctica",
+     "ar": "يطبّق عملياً",
+     "en": "to put into practice",
+     "pos": "تعبير",
+     "examples": [
+      {
+       "es": "Es hora de poner en práctica el plan.",
+       "ar": "حان وقت تطبيق الخطة."
+      },
+      {
+       "es": "Escribes bien y sabes usar mis consejos y tus ideas.",
+       "ar": "تكتب جيداً وتعرف كيف تستعمل نصائحي وأفكارك."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "el_aprendizaje",
+     "es": "el aprendizaje",
+     "ar": "التعلّم",
+     "en": "learning",
+     "pos": "اسم",
+     "examples": [
+      {
+       "es": "El aprendizaje continuo es parte del trabajo.",
+       "ar": "التعلّم المستمر جزء من العمل."
+      },
+      {
+       "es": "Aprender es fácil; el aprendizaje es largo.",
+       "ar": "أن تتعلم سهل، لكن التعلّم طويل."
+      }
+     ],
+     "work": true
+    }
+   ],
+   "activities": [
+    {
+     "type": "teach",
+     "item": "llevar_a_cabo"
+    },
+    {
+     "type": "teach",
+     "item": "el_desarrollo"
+    },
+    {
+     "type": "mcq_meaning",
+     "item": "llevar_a_cabo"
+    },
+    {
+     "type": "listen_choose",
+     "item": "el_desarrollo"
+    },
+    {
+     "type": "note",
+     "title_ar": "قبل وبعد",
+     "body_ar": "Vamos a instalar… ← La instalación se llevará a cabo…\nPorque los costes crecieron… ← Debido al crecimiento de los costes…",
+     "examples": [
+      {
+       "es": "La reducción de los gastos dio lugar a más quejas.",
+       "ar": "أدّى تقليل المصاريف إلى شكاوى أكثر."
+      }
+     ]
+    },
+    {
+     "type": "teach",
+     "item": "la_mejora"
+    },
+    {
+     "type": "teach",
+     "item": "dar_lugar_a"
+    },
+    {
+     "type": "teach",
+     "item": "tras"
+    },
+    {
+     "type": "mcq_reverse",
+     "item": "la_mejora"
+    },
+    {
+     "type": "listen_pick_es",
+     "item": "dar_lugar_a"
+    },
+    {
+     "type": "mcq_meaning",
+     "item": "tras"
+    },
+    {
+     "type": "teach",
+     "item": "la_puesta_al_dia"
+    },
+    {
+     "type": "teach",
+     "item": "poner_en_practica"
+    },
+    {
+     "type": "teach",
+     "item": "el_aprendizaje"
+    },
+    {
+     "type": "mcq_meaning",
+     "item": "el_aprendizaje"
+    },
+    {
+     "type": "listen_choose",
+     "item": "la_puesta_al_dia"
+    },
+    {
+     "type": "mcq_reverse",
+     "item": "poner_en_practica"
+    },
+    {
+     "type": "listen_pick_es",
+     "item": "la_mejora"
+    },
+    {
+     "type": "choice",
+     "prompt_ar": "اختر الصيغة الصحيحة:",
+     "choices": [
+      "la firma",
+      "firmar de",
+      "firmando"
+     ],
+     "answer": 0,
+     "skill": "grammar",
+     "choices_es": true,
+     "stimulus_es": "Tras ___ del contrato, empezará el proyecto.",
+     "explain_ar": "بعد tras في أسلوب رسمي ← اسم: la firma."
+    },
+    {
+     "type": "fill",
+     "es": "El cambio de horario dio lugar ___ muchas quejas.",
+     "answer": "a",
+     "ar": "تسبّب تغيير الدوام في شكاوى كثيرة.",
+     "options": [
+      "a",
+      "de",
+      "en"
+     ],
+     "explain_ar": "dar lugar a."
+    },
+    {
+     "type": "fill",
+     "es": "El ___ de la aplicación duró un año.",
+     "answer": "desarrollo",
+     "ar": "استغرق تطوير التطبيق سنة.",
+     "options": [
+      "desarrollo",
+      "desarrollar",
+      "desarrollado"
+     ],
+     "explain_ar": "بعد el نحتاج اسماً: desarrollo."
+    },
+    {
+     "type": "match",
+     "items": [
+      "el_desarrollo",
+      "dar_lugar_a",
+      "tras",
+      "poner_en_practica"
+     ]
+    },
+    {
+     "type": "type_es",
+     "item": "la_mejora"
+    },
+    {
+     "type": "type_es",
+     "item": "tras"
+    },
+    {
+     "type": "order",
+     "es": "Tras la reunión se llevó a cabo una revisión completa.",
+     "ar": "عقب الاجتماع أُجريت مراجعة كاملة."
+    },
+    {
+     "type": "dictation",
+     "es": "El aprendizaje continuo es parte del trabajo.",
+     "ar": "التعلّم المستمر جزء من العمل."
+    },
+    {
+     "type": "choice",
+     "prompt_ar": "ما الذي تسبّب في الشكاوى؟",
+     "choices": [
+      "زيادة مدة التسليم",
+      "مراجعة العملية",
+      "ارتفاع الأسعار"
+     ],
+     "answer": 0,
+     "skill": "reading",
+     "choices_es": false,
+     "prompt_es": "¿Qué dio lugar a las quejas?",
+     "stimulus_es": "«Tras el cambio de proveedor, los tiempos de entrega aumentaron, lo cual dio lugar a numerosas quejas. Se ha llevado a cabo una revisión del proceso y se pondrán en práctica dos mejoras.»"
+    },
+    {
+     "type": "choice",
+     "prompt_ar": "استمع: متى سيُرسل التقرير؟",
+     "choices": [
+      "بعد مراجعة البيانات",
+      "قبل المراجعة",
+      "أُرسل بالفعل"
+     ],
+     "answer": 0,
+     "skill": "listening",
+     "choices_es": false,
+     "prompt_es": "¿Cuándo se enviará el informe?",
+     "audio_es": "Tras la revisión de los datos, se enviará el informe definitivo."
+    },
+    {
+     "type": "respond",
+     "prompt_ar": "اكتب: «نقترح ثلاثة تحسينات».",
+     "accepted": [
+      "Proponemos tres mejoras.",
+      "Nosotros proponemos tres mejoras."
+     ],
+     "audio_es": "Proponemos tres mejoras."
+    },
+    {
+     "type": "speak",
+     "es": "La puesta al día de los datos se llevará a cabo en marzo.",
+     "ar": "سيُجرى تحديث البيانات في مارس."
+    }
+   ]
+  },
+  {
+   "id": "c1_u2_l2",
+   "title_ar": "روابط النص الرسمي",
+   "title_es": "Conectores formales",
+   "objectives_ar": [
+    "ربط الفقرات بروابط رسمية",
+    "الإضافة والتباين والاستنتاج",
+    "تنويع الروابط"
+   ],
+   "prerequisites": [
+    "c1_u2_l1"
+   ],
+   "minutes": 26,
+   "work_relevance_ar": "الرابط الدقيق يُظهر منطقك دون شرح.",
+   "source": "original-v1",
+   "grammar": [
+    "g_c1_connectors"
+   ],
+   "items": [
+    {
+     "id": "asimismo",
+     "es": "asimismo",
+     "ar": "كذلك / وبالمثل",
+     "en": "likewise, also",
+     "pos": "ظرف",
+     "examples": [
+      {
+       "es": "Asimismo, le enviamos el catálogo.",
+       "ar": "كذلك نرسل لك الكتالوج."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "no_obstante",
+     "es": "no obstante",
+     "ar": "ومع ذلك / غير أن",
+     "en": "nevertheless",
+     "pos": "أداة ربط",
+     "examples": [
+      {
+       "es": "El plazo es corto; no obstante, es posible.",
+       "ar": "المهلة قصيرة؛ ومع ذلك فالأمر ممكن."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "por_consiguiente",
+     "es": "por consiguiente",
+     "ar": "وبالتالي",
+     "en": "consequently",
+     "pos": "تعبير",
+     "examples": [
+      {
+       "es": "No hay datos; por consiguiente, no podemos decidir.",
+       "ar": "لا توجد بيانات؛ وبالتالي لا نستطيع القرار."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "dado_que",
+     "es": "dado que",
+     "ar": "بما أن / نظراً لأن",
+     "en": "given that",
+     "pos": "أداة ربط",
+     "examples": [
+      {
+       "es": "Dado que no contestan, llamaremos mañana.",
+       "ar": "بما أنهم لا يردّون سنتصل غداً."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "a_raiz_de",
+     "es": "a raíz de…",
+     "ar": "على إثر / بسبب (حدث)",
+     "en": "as a result of",
+     "pos": "تعبير",
+     "examples": [
+      {
+       "es": "A raíz de las quejas, cambiamos el horario.",
+       "ar": "على إثر الشكاوى غيّرنا الدوام."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "con_respecto_a",
+     "es": "con respecto a…",
+     "ar": "فيما يتعلق بـ…",
+     "en": "with regard to",
+     "pos": "تعبير",
+     "examples": [
+      {
+       "es": "Con respecto a su pregunta, la respuesta es sí.",
+       "ar": "فيما يتعلق بسؤالك، الإجابة نعم."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "mientras_que",
+     "es": "mientras que",
+     "ar": "في حين أن",
+     "en": "whereas",
+     "pos": "أداة ربط",
+     "examples": [
+      {
+       "es": "Luis vende, mientras que Ana compra.",
+       "ar": "لويس يبيع في حين أن آنا تشتري."
+      },
+      {
+       "es": "Por el contrario, los costes suben.",
+       "ar": "وعلى العكس، التكاليف ترتفع."
+      }
+     ],
+     "note_ar": "للتباين؛ أما mientras وحدها فللزمن.",
+     "work": true
+    },
+    {
+     "id": "en_suma",
+     "es": "en suma",
+     "ar": "إجمالاً / باختصار",
+     "en": "in sum",
+     "pos": "تعبير",
+     "examples": [
+      {
+       "es": "En suma, el balance es positivo.",
+       "ar": "إجمالاً، الحصيلة إيجابية."
+      }
+     ],
+     "work": true
+    }
+   ],
+   "activities": [
+    {
+     "type": "teach",
+     "item": "asimismo"
+    },
+    {
+     "type": "teach",
+     "item": "no_obstante"
+    },
+    {
+     "type": "mcq_meaning",
+     "item": "asimismo"
+    },
+    {
+     "type": "listen_choose",
+     "item": "no_obstante"
+    },
+    {
+     "type": "note",
+     "title_ar": "نوّع ولا تكرّر",
+     "body_ar": "pero ← no obstante\nporque ← dado que\ny también ← asimismo\npor eso ← por consiguiente",
+     "examples": [
+      {
+       "es": "A raíz del cambio, las ventas subieron.",
+       "ar": "على إثر التغيير ارتفعت المبيعات."
+      }
+     ]
+    },
+    {
+     "type": "teach",
+     "item": "por_consiguiente"
+    },
+    {
+     "type": "teach",
+     "item": "dado_que"
+    },
+    {
+     "type": "teach",
+     "item": "a_raiz_de"
+    },
+    {
+     "type": "mcq_reverse",
+     "item": "por_consiguiente"
+    },
+    {
+     "type": "listen_pick_es",
+     "item": "dado_que"
+    },
+    {
+     "type": "mcq_meaning",
+     "item": "a_raiz_de"
+    },
+    {
+     "type": "teach",
+     "item": "con_respecto_a"
+    },
+    {
+     "type": "teach",
+     "item": "mientras_que"
+    },
+    {
+     "type": "teach",
+     "item": "en_suma"
+    },
+    {
+     "type": "mcq_meaning",
+     "item": "en_suma"
+    },
+    {
+     "type": "listen_choose",
+     "item": "con_respecto_a"
+    },
+    {
+     "type": "mcq_reverse",
+     "item": "mientras_que"
+    },
+    {
+     "type": "listen_pick_es",
+     "item": "por_consiguiente"
+    },
+    {
+     "type": "choice",
+     "prompt_ar": "اختر الصيغة الصحيحة:",
+     "choices": [
+      "Dado que",
+      "Debido a",
+      "A raíz de"
+     ],
+     "answer": 0,
+     "skill": "grammar",
+     "choices_es": true,
+     "stimulus_es": "___ el plazo es corto, empezaremos hoy.",
+     "explain_ar": "قبل جملة بفعل ← dado que. وdebido a وa raíz de قبلهما اسم."
+    },
+    {
+     "type": "fill",
+     "es": "A raíz ___ las quejas, cambiamos el horario.",
+     "answer": "de",
+     "ar": "على إثر الشكاوى غيّرنا الدوام.",
+     "options": [
+      "de",
+      "a",
+      "con"
+     ],
+     "explain_ar": "a raíz de."
+    },
+    {
+     "type": "fill",
+     "es": "Luis trabaja en ventas, ___ Ana trabaja en soporte.",
+     "answer": "mientras que",
+     "ar": "لويس يعمل في المبيعات في حين أن آنا في الدعم.",
+     "options": [
+      "mientras que",
+      "mientras tanto",
+      "sino que"
+     ],
+     "explain_ar": "مقارنة بين طرفين ← mientras que."
+    },
+    {
+     "type": "match",
+     "items": [
+      "no_obstante",
+      "dado_que",
+      "a_raiz_de",
+      "mientras_que"
+     ]
+    },
+    {
+     "type": "type_es",
+     "item": "mientras_que"
+    },
+    {
+     "type": "type_es",
+     "item": "en_suma"
+    },
+    {
+     "type": "order",
+     "es": "No hay datos; por consiguiente, no podemos decidir.",
+     "ar": "لا توجد بيانات؛ وبالتالي لا نستطيع القرار."
+    },
+    {
+     "type": "dictation",
+     "es": "El plazo es corto; no obstante, es posible terminar a tiempo.",
+     "ar": "المهلة قصيرة؛ ومع ذلك يمكن الانتهاء في الوقت المحدد."
+    },
+    {
+     "type": "choice",
+     "prompt_ar": "لماذا يُمدَّد الموعد؟",
+     "choices": [
+      "مورّدان لم يردّا",
+      "تغيّرت الشروط",
+      "نقص المستندات"
+     ],
+     "answer": 0,
+     "skill": "reading",
+     "choices_es": false,
+     "prompt_es": "¿Por qué se amplía el plazo?",
+     "stimulus_es": "«Dado que dos proveedores no han contestado, se amplía el plazo hasta el 20 de mayo. Asimismo, se acepta el envío de documentos por correo. No obstante, las condiciones no cambian.»"
+    },
+    {
+     "type": "choice",
+     "prompt_ar": "استمع: ماذا حدث على إثر العطل؟",
+     "choices": [
+      "وظّفت الشركة فنيَّين",
+      "غيّرت الشركة المورّد",
+      "خسرت الشركة عميلاً"
+     ],
+     "answer": 0,
+     "skill": "listening",
+     "choices_es": false,
+     "prompt_es": "¿Qué pasó a raíz del fallo?",
+     "audio_es": "A raíz del fallo, la empresa contrató a dos técnicos."
+    },
+    {
+     "type": "respond",
+     "prompt_ar": "ابدأ بـ Dado que: «بما أن المهلة قصيرة، سنبدأ اليوم».",
+     "accepted": [
+      "Dado que el plazo es corto, empezaremos hoy.",
+      "Dado que el plazo es corto, empezamos hoy.",
+      "Dado que el plazo es corto, vamos a empezar hoy."
+     ],
+     "audio_es": "Dado que el plazo es corto, empezaremos hoy."
+    },
+    {
+     "type": "speak",
+     "es": "Con respecto al precio, no hay cambios; asimismo, el plazo se mantiene.",
+     "ar": "فيما يتعلق بالسعر لا تغييرات؛ وكذلك المهلة تبقى كما هي."
+    }
+   ]
+  },
+  {
+   "id": "c1_u2_l3",
+   "title_ar": "التحفّظ والموضوعية",
+   "title_es": "Escribir con cautela",
+   "objectives_ar": [
+    "الصيغ غير الشخصية: se estima, se prevé",
+    "condicional للأخبار غير المؤكدة",
+    "تمييز المصدر"
+   ],
+   "prerequisites": [
+    "c1_u2_l2"
+   ],
+   "minutes": 26,
+   "work_relevance_ar": "تقرير دقيق يفصل بين المؤكد والمتوقّع.",
+   "source": "original-v1",
+   "grammar": [
+    "g_c1_hedge"
+   ],
+   "items": [
+    {
+     "id": "se_estima_que",
+     "es": "se estima que…",
+     "ar": "يُقدَّر أن…",
+     "en": "it is estimated that",
+     "pos": "تعبير",
+     "examples": [
+      {
+       "es": "Se estima que habrá mil visitantes.",
+       "ar": "يُقدَّر أن يكون هناك ألف زائر."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "se_preve_que",
+     "es": "se prevé que…",
+     "ar": "يُتوقَّع أن…",
+     "en": "it is expected that",
+     "pos": "تعبير",
+     "examples": [
+      {
+       "es": "Se prevé que la obra termine en mayo.",
+       "ar": "يُتوقَّع أن ينتهي العمل في مايو."
+      }
+     ],
+     "note_ar": "غالباً + subjuntivo.",
+     "work": true
+    },
+    {
+     "id": "al_parecer",
+     "es": "al parecer",
+     "ar": "على ما يبدو",
+     "en": "apparently",
+     "pos": "تعبير",
+     "examples": [
+      {
+       "es": "Al parecer, cerraría la oficina y afectaría a todos.",
+       "ar": "على ما يبدو قد يُغلق المكتب ويؤثّر على الجميع."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "apuntar_a",
+     "es": "apuntar a…",
+     "ar": "يشير إلى…",
+     "en": "to point to",
+     "pos": "فعل",
+     "examples": [
+      {
+       "es": "Los datos apuntan a un error humano.",
+       "ar": "تشير البيانات إلى خطأ بشري."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "aproximadamente",
+     "es": "aproximadamente",
+     "ar": "تقريباً",
+     "en": "approximately",
+     "pos": "ظرف",
+     "examples": [
+      {
+       "es": "Asistieron aproximadamente cien personas.",
+       "ar": "حضر مئة شخص تقريباً."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "la_fuente",
+     "es": "la fuente",
+     "ar": "المصدر / النافورة",
+     "en": "source; fountain",
+     "pos": "اسم",
+     "examples": [
+      {
+       "es": "Hay que citar siempre la fuente.",
+       "ar": "يجب ذكر المصدر دائماً."
+      },
+      {
+       "es": "Si no está confirmado, escriba con cautela.",
+       "ar": "إن لم يكن مؤكداً فاكتب بحذر."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "sugerir",
+     "es": "sugerir",
+     "ar": "يقترح / يوحي بـ",
+     "en": "to suggest",
+     "pos": "فعل",
+     "examples": [
+      {
+       "es": "Los resultados sugieren que el método funciona.",
+       "ar": "توحي النتائج بأن الطريقة تنجح."
+      }
+     ],
+     "note_ar": "e ← ie ثم i: sugiero, sugirió.",
+     "work": true
+    },
+    {
+     "id": "citar",
+     "es": "citar",
+     "ar": "يستشهد بـ / يقتبس",
+     "en": "to cite, quote",
+     "pos": "فعل",
+     "examples": [
+      {
+       "es": "El informe cita tres estudios.",
+       "ar": "يستشهد التقرير بثلاث دراسات."
+      },
+      {
+       "es": "La fuente citada es fiable.",
+       "ar": "المصدر المذكور موثوق."
+      }
+     ],
+     "work": true
+    }
+   ],
+   "activities": [
+    {
+     "type": "teach",
+     "item": "se_estima_que"
+    },
+    {
+     "type": "teach",
+     "item": "se_preve_que"
+    },
+    {
+     "type": "mcq_meaning",
+     "item": "se_estima_que"
+    },
+    {
+     "type": "listen_choose",
+     "item": "se_preve_que"
+    },
+    {
+     "type": "note",
+     "title_ar": "ثلاث درجات",
+     "body_ar": "مؤكد: Los costes han subido.\nمقدَّر: Se estima que han subido un 5 %.\nغير مؤكد: Los costes habrían subido.",
+     "examples": [
+      {
+       "es": "La fusión habría costado dos millones.",
+       "ar": "يُقال إن الاندماج كلّف مليونين."
+      }
+     ]
+    },
+    {
+     "type": "teach",
+     "item": "al_parecer"
+    },
+    {
+     "type": "teach",
+     "item": "apuntar_a"
+    },
+    {
+     "type": "teach",
+     "item": "aproximadamente"
+    },
+    {
+     "type": "mcq_reverse",
+     "item": "al_parecer"
+    },
+    {
+     "type": "listen_pick_es",
+     "item": "apuntar_a"
+    },
+    {
+     "type": "mcq_meaning",
+     "item": "aproximadamente"
+    },
+    {
+     "type": "teach",
+     "item": "la_fuente"
+    },
+    {
+     "type": "teach",
+     "item": "sugerir"
+    },
+    {
+     "type": "teach",
+     "item": "citar"
+    },
+    {
+     "type": "mcq_meaning",
+     "item": "citar"
+    },
+    {
+     "type": "listen_choose",
+     "item": "la_fuente"
+    },
+    {
+     "type": "mcq_reverse",
+     "item": "sugerir"
+    },
+    {
+     "type": "listen_pick_es",
+     "item": "al_parecer"
+    },
+    {
+     "type": "choice",
+     "prompt_ar": "اختر الصيغة الصحيحة:",
+     "choices": [
+      "cerraría",
+      "cierra ya",
+      "cierre"
+     ],
+     "answer": 0,
+     "skill": "grammar",
+     "choices_es": true,
+     "stimulus_es": "Según algunas fuentes, la empresa ___ dos oficinas. (sin confirmar)",
+     "explain_ar": "خبر غير مؤكد ← condicional: cerraría."
+    },
+    {
+     "type": "fill",
+     "es": "Los datos apuntan ___ un error humano.",
+     "answer": "a",
+     "ar": "تشير البيانات إلى خطأ بشري.",
+     "options": [
+      "a",
+      "de",
+      "en"
+     ],
+     "explain_ar": "apuntar a."
+    },
+    {
+     "type": "fill",
+     "es": "Los resultados ___ que el método funciona.",
+     "answer": "sugieren",
+     "ar": "توحي النتائج بأن الطريقة تنجح.",
+     "options": [
+      "sugieren",
+      "sugeren",
+      "sugieran"
+     ],
+     "explain_ar": "sugerir: e ← ie، وهنا إخبار ← indicativo."
+    },
+    {
+     "type": "match",
+     "items": [
+      "se_preve_que",
+      "apuntar_a",
+      "aproximadamente",
+      "sugerir"
+     ]
+    },
+    {
+     "type": "type_es",
+     "item": "sugerir"
+    },
+    {
+     "type": "type_es",
+     "item": "citar"
+    },
+    {
+     "type": "order",
+     "es": "Se estima que el proyecto costará un millón de euros.",
+     "ar": "يُقدَّر أن يكلف المشروع مليون يورو."
+    },
+    {
+     "type": "dictation",
+     "es": "Al parecer, asistieron aproximadamente cien personas.",
+     "ar": "على ما يبدو حضر مئة شخص تقريباً."
+    },
+    {
+     "type": "choice",
+     "prompt_ar": "ما المؤكّد في الخبر؟",
+     "choices": [
+      "انخفاض المبيعات ثلاثة بالمئة",
+      "إغلاق المكتب",
+      "تأثّر عشرين شخصاً"
+     ],
+     "answer": 0,
+     "skill": "reading",
+     "choices_es": false,
+     "prompt_es": "¿Qué está confirmado?",
+     "stimulus_es": "«La empresa presentó ayer sus resultados: las ventas han bajado un tres por ciento. Según algunas fuentes, cerraría una oficina en otoño, y se estima que el cambio afectaría a veinte personas.»"
+    },
+    {
+     "type": "choice",
+     "prompt_ar": "استمع: ما درجة التأكيد؟",
+     "choices": [
+      "غير مؤكد",
+      "مؤكد رسمياً",
+      "أُلغي"
+     ],
+     "answer": 0,
+     "skill": "listening",
+     "choices_es": false,
+     "prompt_es": "¿Es seguro?",
+     "audio_es": "Al parecer, la feria se celebraría en Valencia."
+    },
+    {
+     "type": "respond",
+     "prompt_ar": "اكتب: «يجب ذكر المصدر دائماً».",
+     "accepted": [
+      "Hay que citar siempre la fuente.",
+      "Siempre hay que citar la fuente.",
+      "Hay que citar la fuente siempre."
+     ],
+     "audio_es": "Hay que citar siempre la fuente."
+    },
+    {
+     "type": "speak",
+     "es": "Se prevé que la obra termine en mayo, según fuentes de la empresa.",
+     "ar": "يُتوقَّع أن ينتهي العمل في مايو وفقاً لمصادر الشركة."
+    }
+   ]
+  },
+  {
+   "id": "c1_u2_l4",
+   "title_ar": "مقترح عمل",
+   "title_es": "Una propuesta de trabajo",
+   "objectives_ar": [
+    "أقسام المقترح: الهدف، النطاق، المخرجات",
+    "المستقبل الرسمي والالتزامات",
+    "ما لا يشمله المقترح"
+   ],
+   "prerequisites": [
+    "c1_u2_l3"
+   ],
+   "minutes": 28,
+   "work_relevance_ar": "مقترح واضح النطاق يمنع خلافات لاحقة.",
+   "source": "original-v1",
+   "grammar": [
+    "g_c1_proposal"
+   ],
+   "items": [
+    {
+     "id": "el_alcance",
+     "es": "el alcance",
+     "ar": "النطاق",
+     "en": "scope",
+     "pos": "اسم",
+     "examples": [
+      {
+       "es": "El alcance incluye diseño y formación.",
+       "ar": "يشمل النطاق التصميم والتدريب."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "los_entregables",
+     "es": "los entregables",
+     "ar": "المخرجات (التسليمات)",
+     "en": "deliverables",
+     "pos": "اسم",
+     "examples": [
+      {
+       "es": "Los entregables son un informe y un curso.",
+       "ar": "المخرجات هي تقرير ودورة."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "facilitar",
+     "es": "facilitar",
+     "ar": "يوفّر / يسهّل",
+     "en": "to provide; to make easier",
+     "pos": "فعل",
+     "examples": [
+      {
+       "es": "El cliente facilitará los documentos.",
+       "ar": "سيوفّر العميل المستندات."
+      }
+     ],
+     "connections": [
+      {
+       "type": "false_friend",
+       "ar": "في الأعمال تعني غالباً «يزوّد بـ»، لا «يدير جلسة»."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "el_diseno",
+     "es": "el diseño",
+     "ar": "التصميم",
+     "en": "design",
+     "pos": "اسم",
+     "examples": [
+      {
+       "es": "El diseño estará listo en abril.",
+       "ar": "سيكون التصميم جاهزاً في أبريل."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "quedar_fuera_de",
+     "es": "quedar fuera de…",
+     "ar": "يبقى خارج…",
+     "en": "to be outside, excluded from",
+     "pos": "تعبير",
+     "examples": [
+      {
+       "es": "El transporte queda fuera del presupuesto.",
+       "ar": "النقل خارج الميزانية."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "la_validez",
+     "es": "la validez",
+     "ar": "الصلاحية (المدة)",
+     "en": "validity",
+     "pos": "اسم",
+     "examples": [
+      {
+       "es": "La oferta tiene una validez de treinta días.",
+       "ar": "العرض صالح لثلاثين يوماً."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "desglosar",
+     "es": "desglosar",
+     "ar": "يفصّل (التكاليف)",
+     "en": "to break down",
+     "pos": "فعل",
+     "examples": [
+      {
+       "es": "¿Puede desglosar el precio?",
+       "ar": "هل يمكنك تفصيل السعر؟"
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "la_formacion",
+     "es": "la formación",
+     "ar": "التدريب",
+     "en": "training",
+     "pos": "اسم",
+     "examples": [
+      {
+       "es": "La formación dura dos días.",
+       "ar": "يستغرق التدريب يومين."
+      }
+     ],
+     "connections": [
+      {
+       "type": "false_friend",
+       "ar": "ليست formation؛ في العمل = تدريب."
+      }
+     ],
+     "work": true
+    }
+   ],
+   "activities": [
+    {
+     "type": "teach",
+     "item": "el_alcance"
+    },
+    {
+     "type": "teach",
+     "item": "los_entregables"
+    },
+    {
+     "type": "mcq_meaning",
+     "item": "el_alcance"
+    },
+    {
+     "type": "listen_choose",
+     "item": "los_entregables"
+    },
+    {
+     "type": "note",
+     "title_ar": "جملة لكل قسم",
+     "body_ar": "Objetivo: Mejorar el tiempo de respuesta.\nAlcance: Diseño, instalación y formación.\nQueda fuera: el mantenimiento a partir del segundo año.",
+     "examples": [
+      {
+       "es": "Los costes se desglosan en la página tres.",
+       "ar": "التكاليف مفصّلة في الصفحة الثالثة."
+      }
+     ]
+    },
+    {
+     "type": "teach",
+     "item": "facilitar"
+    },
+    {
+     "type": "teach",
+     "item": "el_diseno"
+    },
+    {
+     "type": "teach",
+     "item": "quedar_fuera_de"
+    },
+    {
+     "type": "mcq_reverse",
+     "item": "facilitar"
+    },
+    {
+     "type": "listen_pick_es",
+     "item": "el_diseno"
+    },
+    {
+     "type": "mcq_meaning",
+     "item": "quedar_fuera_de"
+    },
+    {
+     "type": "teach",
+     "item": "la_validez"
+    },
+    {
+     "type": "teach",
+     "item": "desglosar"
+    },
+    {
+     "type": "teach",
+     "item": "la_formacion"
+    },
+    {
+     "type": "mcq_meaning",
+     "item": "la_formacion"
+    },
+    {
+     "type": "listen_choose",
+     "item": "la_validez"
+    },
+    {
+     "type": "mcq_reverse",
+     "item": "desglosar"
+    },
+    {
+     "type": "listen_pick_es",
+     "item": "facilitar"
+    },
+    {
+     "type": "choice",
+     "prompt_ar": "اختر الصيغة الصحيحة:",
+     "choices": [
+      "habremos terminado",
+      "terminaremos ya de",
+      "hemos terminado"
+     ],
+     "answer": 0,
+     "skill": "grammar",
+     "choices_es": true,
+     "stimulus_es": "En junio ya ___ la primera parte.",
+     "explain_ar": "عمل يكتمل قبل نقطة مستقبلية ← habremos + participio."
+    },
+    {
+     "type": "fill",
+     "es": "El mantenimiento queda ___ del alcance.",
+     "answer": "fuera",
+     "ar": "الصيانة خارج النطاق.",
+     "options": [
+      "fuera",
+      "afuera",
+      "fueras"
+     ],
+     "explain_ar": "التعبير: quedar fuera de."
+    },
+    {
+     "type": "fill",
+     "es": "El cliente ___ el acceso a los datos.",
+     "answer": "facilitará",
+     "ar": "سيوفّر العميل الوصول إلى البيانات.",
+     "options": [
+      "facilitará",
+      "facilitaría a",
+      "facilitar"
+     ],
+     "explain_ar": "التزام في مقترح ← مستقبل."
+    },
+    {
+     "type": "match",
+     "items": [
+      "los_entregables",
+      "el_diseno",
+      "quedar_fuera_de",
+      "desglosar"
+     ]
+    },
+    {
+     "type": "type_es",
+     "item": "el_diseno"
+    },
+    {
+     "type": "type_es",
+     "item": "la_formacion"
+    },
+    {
+     "type": "order",
+     "es": "Los entregables son un diseño, un informe y dos días de formación.",
+     "ar": "المخرجات هي تصميم وتقرير ويومان من التدريب."
+    },
+    {
+     "type": "dictation",
+     "es": "Esta propuesta tiene una validez de treinta días.",
+     "ar": "هذا المقترح صالح لثلاثين يوماً."
+    },
+    {
+     "type": "choice",
+     "prompt_ar": "ما الذي لا يشمله المقترح؟",
+     "choices": [
+      "الصور والترجمة",
+      "التركيب",
+      "التدريب"
+     ],
+     "answer": 0,
+     "skill": "reading",
+     "choices_es": false,
+     "prompt_es": "¿Qué NO está incluido?",
+     "stimulus_es": "«Alcance: diseño de la página web, instalación y un día de formación. Quedan fuera las fotografías y la traducción. Entrega: ocho semanas tras la firma. Validez: treinta días.»"
+    },
+    {
+     "type": "choice",
+     "prompt_ar": "استمع: ماذا يطلب العميل؟",
+     "choices": [
+      "تفصيل تكاليف التدريب",
+      "إلغاء التدريب",
+      "خصماً على التصميم"
+     ],
+     "answer": 0,
+     "skill": "listening",
+     "choices_es": false,
+     "prompt_es": "¿Qué pide el cliente?",
+     "audio_es": "¿Podría desglosar los costes de la formación?"
+    },
+    {
+     "type": "respond",
+     "prompt_ar": "اكتب: «النقل خارج الميزانية».",
+     "accepted": [
+      "El transporte queda fuera del presupuesto.",
+      "El transporte está fuera del presupuesto."
+     ],
+     "audio_es": "El transporte queda fuera del presupuesto."
+    },
+    {
+     "type": "speak",
+     "es": "El alcance incluye diseño, instalación y formación.",
+     "ar": "يشمل النطاق التصميم والتركيب والتدريب."
+    }
+   ]
+  },
+  {
+   "id": "c1_u2_l5",
+   "title_ar": "جمل مكثّفة",
+   "title_es": "Frases densas",
+   "objectives_ar": [
+    "المصدر المشترك: una vez terminado…",
+    "cuyo / cuya",
+    "gerundio الصحيح والخاطئ"
+   ],
+   "prerequisites": [
+    "c1_u2_l4"
+   ],
+   "minutes": 28,
+   "work_relevance_ar": "جملة واحدة متقنة بدل ثلاث.",
+   "source": "original-v1",
+   "grammar": [
+    "g_c1_participle"
+   ],
+   "items": [
+    {
+     "id": "cuyo",
+     "es": "cuyo",
+     "ar": "الذي… ـه / الذي له",
+     "en": "whose",
+     "pos": "أداة ربط",
+     "examples": [
+      {
+       "es": "Es una ciudad cuyo aeropuerto es muy grande.",
+       "ar": "إنها مدينة مطارها كبير جداً."
+      }
+     ],
+     "alt": [
+      "cuya"
+     ],
+     "note_ar": "يطابق الاسم الذي بعده.",
+     "work": true
+    },
+    {
+     "id": "una_vez_terminado",
+     "es": "una vez terminado",
+     "ar": "بمجرد انتهائه",
+     "en": "once finished",
+     "pos": "تعبير",
+     "examples": [
+      {
+       "es": "Una vez terminado el curso, harán un examen.",
+       "ar": "بمجرد انتهاء الدورة سيجرون امتحاناً."
+      }
+     ],
+     "note_ar": "يطابق: una vez terminada la obra.",
+     "work": true
+    },
+    {
+     "id": "la_eficacia",
+     "es": "la eficacia",
+     "ar": "الفعالية",
+     "en": "effectiveness",
+     "pos": "اسم",
+     "examples": [
+      {
+       "es": "La eficacia del método es alta.",
+       "ar": "فعالية الطريقة عالية."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "la_duracion",
+     "es": "la duración",
+     "ar": "المدة",
+     "en": "duration",
+     "pos": "اسم",
+     "examples": [
+      {
+       "es": "La duración del contrato es de un año.",
+       "ar": "مدة العقد سنة."
+      },
+      {
+       "es": "Es un curso cuya duración es corta.",
+       "ar": "إنها دورة مدتها قصيرة."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "contener",
+     "es": "contener",
+     "ar": "يحتوي على",
+     "en": "to contain",
+     "pos": "فعل",
+     "examples": [
+      {
+       "es": "El documento contiene tres partes.",
+       "ar": "يحتوي المستند على ثلاثة أجزاء."
+      }
+     ],
+     "note_ar": "مثل tener: contengo, contuvo.",
+     "work": true
+    },
+    {
+     "id": "en_vista_de",
+     "es": "en vista de…",
+     "ar": "في ضوء… / نظراً لـ…",
+     "en": "in view of",
+     "pos": "تعبير",
+     "examples": [
+      {
+       "es": "En vista de los resultados, seguimos adelante.",
+       "ar": "في ضوء النتائج نواصل."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "redactar",
+     "es": "redactar",
+     "ar": "يصوغ / يكتب (نصاً)",
+     "en": "to write, draft",
+     "pos": "فعل",
+     "examples": [
+      {
+       "es": "Ella redacta los informes del equipo.",
+       "ar": "هي تصوغ تقارير الفريق."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "la_redaccion",
+     "es": "la redacción",
+     "ar": "الصياغة / التحرير",
+     "en": "writing, drafting",
+     "pos": "اسم",
+     "examples": [
+      {
+       "es": "La redacción del texto es muy clara.",
+       "ar": "صياغة النص واضحة جداً."
+      }
+     ],
+     "work": true
+    }
+   ],
+   "activities": [
+    {
+     "type": "teach",
+     "item": "cuyo"
+    },
+    {
+     "type": "teach",
+     "item": "una_vez_terminado"
+    },
+    {
+     "type": "mcq_meaning",
+     "item": "cuyo"
+    },
+    {
+     "type": "listen_choose",
+     "item": "una_vez_terminado"
+    },
+    {
+     "type": "note",
+     "title_ar": "اختصر ثلاث جمل",
+     "body_ar": "La empresa es pequeña. Sus clientes son hoteles. Terminó el proyecto y contrató a dos personas.\n← Terminado el proyecto, la empresa, cuyos clientes son hoteles, contrató a dos personas.",
+     "examples": [
+      {
+       "es": "Aprendió español hablando con sus clientes.",
+       "ar": "تعلّم الإسبانية بالتحدث مع عملائه."
+      }
+     ]
+    },
+    {
+     "type": "teach",
+     "item": "la_eficacia"
+    },
+    {
+     "type": "teach",
+     "item": "la_duracion"
+    },
+    {
+     "type": "teach",
+     "item": "contener"
+    },
+    {
+     "type": "mcq_reverse",
+     "item": "la_eficacia"
+    },
+    {
+     "type": "listen_pick_es",
+     "item": "la_duracion"
+    },
+    {
+     "type": "mcq_meaning",
+     "item": "contener"
+    },
+    {
+     "type": "teach",
+     "item": "en_vista_de"
+    },
+    {
+     "type": "teach",
+     "item": "redactar"
+    },
+    {
+     "type": "teach",
+     "item": "la_redaccion"
+    },
+    {
+     "type": "mcq_meaning",
+     "item": "la_redaccion"
+    },
+    {
+     "type": "listen_choose",
+     "item": "en_vista_de"
+    },
+    {
+     "type": "mcq_reverse",
+     "item": "redactar"
+    },
+    {
+     "type": "listen_pick_es",
+     "item": "la_eficacia"
+    },
+    {
+     "type": "choice",
+     "prompt_ar": "اختر الصيغة الصحيحة:",
+     "choices": [
+      "cuyos",
+      "cuya",
+      "que sus"
+     ],
+     "answer": 0,
+     "skill": "grammar",
+     "choices_es": true,
+     "stimulus_es": "Es una empresa ___ clientes son hoteles.",
+     "explain_ar": "cuyo يطابق ما بعده: clientes جمع مذكر ← cuyos."
+    },
+    {
+     "type": "fill",
+     "es": "___ la reunión, enviamos el acta.",
+     "answer": "Terminada",
+     "ar": "بعد انتهاء الاجتماع أرسلنا المحضر.",
+     "options": [
+      "Terminada",
+      "Terminado",
+      "Terminando"
+     ],
+     "explain_ar": "يطابق la reunión ← terminada."
+    },
+    {
+     "type": "fill",
+     "es": "Es un proyecto ___ duración es de un año.",
+     "answer": "cuya",
+     "ar": "إنه مشروع مدته سنة.",
+     "options": [
+      "cuya",
+      "cuyo",
+      "que su"
+     ],
+     "explain_ar": "duración مؤنث ← cuya."
+    },
+    {
+     "type": "match",
+     "items": [
+      "una_vez_terminado",
+      "la_duracion",
+      "contener",
+      "redactar"
+     ]
+    },
+    {
+     "type": "type_es",
+     "item": "la_eficacia"
+    },
+    {
+     "type": "type_es",
+     "item": "la_duracion"
+    },
+    {
+     "type": "order",
+     "es": "En vista de los resultados, seguimos adelante con el proyecto.",
+     "ar": "في ضوء النتائج نواصل المشروع."
+    },
+    {
+     "type": "dictation",
+     "es": "Una vez terminado el curso, redactaron un informe.",
+     "ar": "بمجرد انتهاء الدورة صاغوا تقريراً."
+    },
+    {
+     "type": "choice",
+     "prompt_ar": "من صاغ المستند؟",
+     "choices": [
+      "المحامية",
+      "المدير",
+      "العميل"
+     ],
+     "answer": 0,
+     "skill": "reading",
+     "choices_es": false,
+     "prompt_es": "¿Quién redactó el documento?",
+     "stimulus_es": "«Firmado el acuerdo, la abogada, cuya experiencia en contratos es muy amplia, redactó el documento definitivo. Contiene doce cláusulas y su redacción es muy clara.»"
+    },
+    {
+     "type": "choice",
+     "prompt_ar": "استمع: كيف الشركة؟",
+     "choices": [
+      "موظفوها يعملون من المنزل",
+      "مكاتبها كثيرة",
+      "عملاؤها قليلون"
+     ],
+     "answer": 0,
+     "skill": "listening",
+     "choices_es": false,
+     "prompt_es": "¿Cómo es la empresa?",
+     "audio_es": "Es una empresa cuyos empleados trabajan desde casa."
+    },
+    {
+     "type": "respond",
+     "prompt_ar": "اكتب مستخدماً cuya: «إنه مشروع مدته سنة».",
+     "accepted": [
+      "Es un proyecto cuya duración es de un año."
+     ],
+     "audio_es": "Es un proyecto cuya duración es de un año."
+    },
+    {
+     "type": "speak",
+     "es": "Leído el informe y en vista de los datos, tomamos una decisión.",
+     "ar": "بعد قراءة التقرير وفي ضوء البيانات اتخذنا قراراً."
+    }
+   ]
+  },
+  {
+   "id": "c1_u2_l6",
+   "title_ar": "قراءة واستماع: ملخص تنفيذي",
+   "title_es": "Lectura y escucha: un resumen ejecutivo",
+   "objectives_ar": [
+    "تحليل ملخص تنفيذي",
+    "متابعة مراجعة نص من أربعة عشر دوراً",
+    "تقييم وضوح النص"
+   ],
+   "prerequisites": [
+    "c1_u2_l5"
+   ],
+   "minutes": 32,
+   "work_relevance_ar": "مراجعة نص زميل بملاحظات دقيقة ولبقة.",
+   "source": "original-v1",
+   "grammar": [
+    "g_c1_edit"
+   ],
+   "items": [
+    {
+     "id": "el_resumen_ejecutivo",
+     "es": "el resumen ejecutivo",
+     "ar": "الملخص التنفيذي",
+     "en": "executive summary",
+     "pos": "تعبير",
+     "examples": [
+      {
+       "es": "El resumen ejecutivo ocupa una página.",
+       "ar": "الملخص التنفيذي في صفحة واحدة."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "el_parrafo",
+     "es": "el párrafo",
+     "ar": "الفقرة",
+     "en": "paragraph",
+     "pos": "اسم",
+     "examples": [
+      {
+       "es": "El primer párrafo es demasiado largo.",
+       "ar": "الفقرة الأولى أطول من اللازم."
+      },
+      {
+       "es": "Los párrafos largos cansan.",
+       "ar": "الفقرات الطويلة مرهقة."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "reformular",
+     "es": "reformular",
+     "ar": "يعيد الصياغة",
+     "en": "to rephrase",
+     "pos": "فعل",
+     "examples": [
+      {
+       "es": "Yo reformularía esta frase.",
+       "ar": "لو كنت مكانك لأعدت صياغة هذه الجملة."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "sobrar",
+     "es": "sobrar",
+     "ar": "يزيد عن الحاجة",
+     "en": "to be superfluous, left over",
+     "pos": "فعل",
+     "examples": [
+      {
+       "es": "En este texto sobran palabras.",
+       "ar": "في هذا النص كلمات زائدة."
+      }
+     ],
+     "note_ar": "العكس: faltar. يُصرَّف مثل gustar.",
+     "work": true
+    },
+    {
+     "id": "convendria",
+     "es": "convendría…",
+     "ar": "يحسن أن…",
+     "en": "it would be advisable to",
+     "pos": "تعبير",
+     "examples": [
+      {
+       "es": "Convendría añadir un ejemplo.",
+       "ar": "يحسن إضافة مثال."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "conciso",
+     "es": "conciso",
+     "ar": "موجز",
+     "en": "concise",
+     "pos": "صفة",
+     "examples": [
+      {
+       "es": "Es un texto claro y conciso.",
+       "ar": "إنه نص واضح وموجز."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "la_coherencia",
+     "es": "la coherencia",
+     "ar": "الترابط / الاتساق",
+     "en": "coherence",
+     "pos": "اسم",
+     "examples": [
+      {
+       "es": "Al texto le falta coherencia.",
+       "ar": "النص ينقصه الترابط."
+      }
+     ],
+     "work": true
+    }
+   ],
+   "activities": [
+    {
+     "type": "teach",
+     "item": "el_resumen_ejecutivo"
+    },
+    {
+     "type": "teach",
+     "item": "el_parrafo"
+    },
+    {
+     "type": "mcq_meaning",
+     "item": "el_resumen_ejecutivo"
+    },
+    {
+     "type": "listen_choose",
+     "item": "el_parrafo"
+    },
+    {
+     "type": "note",
+     "title_ar": "ملاحظة لبقة = إيجابي + اقتراح",
+     "body_ar": "El texto es claro. Quizá convendría acortar el segundo párrafo.",
+     "examples": [
+      {
+       "es": "Aquí falta una fuente y allí sobra un dato.",
+       "ar": "هنا ينقص مصدر وهناك معلومة زائدة."
+      }
+     ]
+    },
+    {
+     "type": "teach",
+     "item": "reformular"
+    },
+    {
+     "type": "teach",
+     "item": "sobrar"
+    },
+    {
+     "type": "teach",
+     "item": "convendria"
+    },
+    {
+     "type": "mcq_reverse",
+     "item": "reformular"
+    },
+    {
+     "type": "listen_pick_es",
+     "item": "sobrar"
+    },
+    {
+     "type": "mcq_meaning",
+     "item": "convendria"
+    },
+    {
+     "type": "teach",
+     "item": "conciso"
+    },
+    {
+     "type": "teach",
+     "item": "la_coherencia"
+    },
+    {
+     "type": "mcq_meaning",
+     "item": "la_coherencia"
+    },
+    {
+     "type": "listen_choose",
+     "item": "conciso"
+    },
+    {
+     "type": "listen_pick_es",
+     "item": "reformular"
+    },
+    {
+     "type": "choice",
+     "prompt_ar": "اقرأ الملخص: ما المشكلتان؟",
+     "choices": [
+      "بطء الردّ وتكرار البيانات",
+      "ارتفاع الأسعار وقلة الغرف",
+      "ضعف الموقع وقلة الموظفين"
+     ],
+     "answer": 0,
+     "skill": "reading",
+     "choices_es": false,
+     "prompt_es": "¿Qué dos problemas detecta el estudio?",
+     "stimulus_es": "Resumen ejecutivo. La cadena Hoteles Mar, cuyos seis establecimientos reciben cada año a unos noventa mil clientes, encargó en enero un estudio sobre su servicio de reservas. Llevado a cabo entre febrero y abril, el estudio analiza cuatro mil llamadas y mil doscientos correos. Los resultados apuntan a dos problemas principales. En primer lugar, el tiempo medio de respuesta es de nueve horas, mientras que el de la competencia es de aproximadamente dos. En segundo lugar, uno de cada cinco clientes tiene que repetir sus datos, lo cual da lugar a errores y quejas. Dado que ambos problemas se deben a la falta de un sistema común, se propone su puesta en marcha en tres fases, cuya duración total sería de cinco meses. Se estima que la inversión inicial, desglosada en la página ocho, se recuperaría en menos de dos años. Queda fuera del alcance de este informe la renovación de la página web. En vista de lo anterior, convendría tomar una decisión antes del verano, dado que la temporada alta ofrece una ocasión única para comprobar la eficacia de las mejoras."
+    },
+    {
+     "type": "choice",
+     "prompt_ar": "إلى ماذا تعود المشكلتان؟",
+     "choices": [
+      "غياب نظام مشترك",
+      "نقص الموظفين",
+      "المنافسة"
+     ],
+     "answer": 0,
+     "skill": "reading",
+     "choices_es": false,
+     "prompt_es": "¿A qué se deben los problemas?",
+     "stimulus_es": "Resumen ejecutivo. La cadena Hoteles Mar, cuyos seis establecimientos reciben cada año a unos noventa mil clientes, encargó en enero un estudio sobre su servicio de reservas. Llevado a cabo entre febrero y abril, el estudio analiza cuatro mil llamadas y mil doscientos correos. Los resultados apuntan a dos problemas principales. En primer lugar, el tiempo medio de respuesta es de nueve horas, mientras que el de la competencia es de aproximadamente dos. En segundo lugar, uno de cada cinco clientes tiene que repetir sus datos, lo cual da lugar a errores y quejas. Dado que ambos problemas se deben a la falta de un sistema común, se propone su puesta en marcha en tres fases, cuya duración total sería de cinco meses. Se estima que la inversión inicial, desglosada en la página ocho, se recuperaría en menos de dos años. Queda fuera del alcance de este informe la renovación de la página web. En vista de lo anterior, convendría tomar una decisión antes del verano, dado que la temporada alta ofrece una ocasión única para comprobar la eficacia de las mejoras."
+    },
+    {
+     "type": "choice",
+     "prompt_ar": "ما الذي لا يشمله التقرير؟",
+     "choices": [
+      "تجديد الموقع",
+      "تحليل المكالمات",
+      "حساب الاستثمار"
+     ],
+     "answer": 0,
+     "skill": "reading",
+     "choices_es": false,
+     "prompt_es": "¿Qué queda fuera del informe?",
+     "stimulus_es": "Resumen ejecutivo. La cadena Hoteles Mar, cuyos seis establecimientos reciben cada año a unos noventa mil clientes, encargó en enero un estudio sobre su servicio de reservas. Llevado a cabo entre febrero y abril, el estudio analiza cuatro mil llamadas y mil doscientos correos. Los resultados apuntan a dos problemas principales. En primer lugar, el tiempo medio de respuesta es de nueve horas, mientras que el de la competencia es de aproximadamente dos. En segundo lugar, uno de cada cinco clientes tiene que repetir sus datos, lo cual da lugar a errores y quejas. Dado que ambos problemas se deben a la falta de un sistema común, se propone su puesta en marcha en tres fases, cuya duración total sería de cinco meses. Se estima que la inversión inicial, desglosada en la página ocho, se recuperaría en menos de dos años. Queda fuera del alcance de este informe la renovación de la página web. En vista de lo anterior, convendría tomar una decisión antes del verano, dado que la temporada alta ofrece una ocasión única para comprobar la eficacia de las mejoras."
+    },
+    {
+     "type": "choice",
+     "prompt_ar": "لماذا القرار قبل الصيف؟",
+     "choices": [
+      "لاختبار التحسينات في موسم الذروة",
+      "لأن السعر سيرتفع",
+      "لأن الفنادق تغلق"
+     ],
+     "answer": 0,
+     "skill": "reading",
+     "choices_es": false,
+     "prompt_es": "¿Por qué decidir antes del verano?",
+     "stimulus_es": "Resumen ejecutivo. La cadena Hoteles Mar, cuyos seis establecimientos reciben cada año a unos noventa mil clientes, encargó en enero un estudio sobre su servicio de reservas. Llevado a cabo entre febrero y abril, el estudio analiza cuatro mil llamadas y mil doscientos correos. Los resultados apuntan a dos problemas principales. En primer lugar, el tiempo medio de respuesta es de nueve horas, mientras que el de la competencia es de aproximadamente dos. En segundo lugar, uno de cada cinco clientes tiene que repetir sus datos, lo cual da lugar a errores y quejas. Dado que ambos problemas se deben a la falta de un sistema común, se propone su puesta en marcha en tres fases, cuya duración total sería de cinco meses. Se estima que la inversión inicial, desglosada en la página ocho, se recuperaría en menos de dos años. Queda fuera del alcance de este informe la renovación de la página web. En vista de lo anterior, convendría tomar una decisión antes del verano, dado que la temporada alta ofrece una ocasión única para comprobar la eficacia de las mejoras."
+    },
+    {
+     "type": "choice",
+     "prompt_ar": "اختر الصيغة الصحيحة:",
+     "choices": [
+      "sobran",
+      "sobra",
+      "faltan"
+     ],
+     "answer": 0,
+     "skill": "grammar",
+     "choices_es": true,
+     "stimulus_es": "En este párrafo ___ dos frases: son repetidas.",
+     "explain_ar": "dos frases جمع، وهي زائدة ← sobran."
+    },
+    {
+     "type": "fill",
+     "es": "Quizá ___ acortar el texto.",
+     "answer": "convendría",
+     "ar": "ربما يحسن اختصار النص.",
+     "options": [
+      "convendría",
+      "convendrá que",
+      "conviniera a"
+     ],
+     "explain_ar": "اقتراح لبق + مصدر ← convendría."
+    },
+    {
+     "type": "match",
+     "items": [
+      "el_parrafo",
+      "sobrar",
+      "convendria",
+      "la_coherencia"
+     ]
+    },
+    {
+     "type": "type_es",
+     "item": "el_parrafo"
+    },
+    {
+     "type": "type_es",
+     "item": "la_coherencia"
+    },
+    {
+     "type": "order",
+     "es": "El resumen ejecutivo tiene que ser claro y conciso.",
+     "ar": "يجب أن يكون الملخص التنفيذي واضحاً وموجزاً."
+    },
+    {
+     "type": "dictation",
+     "es": "Yo reformularía el segundo párrafo para darle coherencia.",
+     "ar": "لو كنت مكانك لأعدت صياغة الفقرة الثانية لمنحها ترابطاً."
+    },
+    {
+     "type": "choice",
+     "prompt_ar": "استمع: ما رأيه في النص؟",
+     "choices": [
+      "بيانات زائدة وخاتمة ناقصة",
+      "خاتمة طويلة",
+      "نص ممتاز بلا ملاحظات"
+     ],
+     "answer": 0,
+     "skill": "listening",
+     "choices_es": false,
+     "prompt_es": "¿Qué opina del texto?",
+     "audio_es": "El texto es bueno, pero sobran datos y falta una conclusión."
+    },
+    {
+     "type": "choice",
+     "prompt_ar": "استمع: بماذا ينصح؟",
+     "choices": [
+      "إضافة مصدر في الفقرة الأولى",
+      "حذف الفقرة الأولى",
+      "تغيير العنوان"
+     ],
+     "answer": 0,
+     "skill": "listening",
+     "choices_es": false,
+     "prompt_es": "¿Qué recomienda?",
+     "audio_es": "Convendría añadir una fuente en el primer párrafo."
+    },
+    {
+     "type": "respond",
+     "prompt_ar": "اكتب ملاحظة: «يحسن إضافة مثال».",
+     "accepted": [
+      "Convendría añadir un ejemplo.",
+      "Quizá convendría añadir un ejemplo.",
+      "Sería conveniente añadir un ejemplo."
+     ],
+     "audio_es": "Convendría añadir un ejemplo."
+    },
+    {
+     "type": "speak",
+     "es": "El texto es claro y conciso, pero convendría citar la fuente.",
+     "ar": "النص واضح وموجز، لكن يحسن ذكر المصدر."
+    }
+   ]
+  }
+ ]
+}

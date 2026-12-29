@@ -11,7 +11,10 @@ import '../features/practice/practice_screen.dart';
 import '../features/progress/progress_screen.dart';
 import '../features/review/review_screen.dart';
 import '../features/settings/settings_screen.dart';
+import '../features/skills/interview_screen.dart';
+import '../features/skills/skill_screens.dart';
 import '../features/tutor/tutor_screen.dart';
+import '../features/tutor/tutor_settings_screen.dart';
 
 GoRouter buildRouter({String initialLocation = '/home'}) => GoRouter(
   initialLocation: initialLocation,
@@ -64,7 +67,26 @@ GoRouter buildRouter({String initialLocation = '/home'}) => GoRouter(
       ),
     ),
     GoRoute(path: '/settings', builder: (_, _) => const SettingsScreen()),
-    GoRoute(path: '/tutor', builder: (_, _) => const TutorScreen()),
+    GoRoute(path: '/reading', builder: (_, _) => const ReadingLibraryScreen()),
+    GoRoute(
+      path: '/reading/:id',
+      builder: (_, state) => ReadingScreen(id: state.pathParameters['id']!),
+    ),
+    GoRoute(path: '/missions', builder: (_, _) => const MissionsScreen()),
+    GoRoute(
+      path: '/missions/:id',
+      builder: (_, state) => MissionScreen(id: state.pathParameters['id']!),
+    ),
+    GoRoute(path: '/interview', builder: (_, _) => const InterviewScreen()),
+    GoRoute(
+      path: '/tutor',
+      builder: (_, state) =>
+          TutorScreen(initialMode: state.uri.queryParameters['mode']),
+    ),
+    GoRoute(
+      path: '/tutor/settings',
+      builder: (_, _) => const TutorSettingsScreen(),
+    ),
   ],
 );
 

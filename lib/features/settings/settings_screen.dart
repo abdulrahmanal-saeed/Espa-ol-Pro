@@ -3,6 +3,7 @@ import 'dart:typed_data';
 
 import 'package:file_picker/file_picker.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:go_router/go_router.dart';
 import 'package:material_ui/material_ui.dart';
 
 import '../../core/backup/backup_service.dart';
@@ -235,19 +236,24 @@ class SettingsScreen extends ConsumerWidget {
             ),
           ]),
           group('الخصوصية والذكاء الاصطناعي', [
-            const ListTile(
-              leading: Icon(Icons.lock_outline_rounded),
-              title: Text('كل بياناتك على جهازك فقط'),
+            ListTile(
+              leading: const Icon(Icons.lock_outline_rounded),
+              title: const Text('بياناتك على جهازك'),
               subtitle: Text(
-                'لا حساب، لا تتبّع، لا إعلانات. لا يُرسَل أي شيء إلى الإنترنت.',
+                s.aiEnabled
+                    ? 'لا حساب، لا تتبّع، لا إعلانات. الاستثناء الوحيد: ما تكتبه للمعلّم الذكي يُرسَل إلى الخدمة التي اخترتها.'
+                    : 'لا حساب، لا تتبّع، لا إعلانات. لا يُرسَل أي شيء إلى الإنترنت ما دام المعلّم الذكي متوقفاً.',
               ),
             ),
-            const ListTile(
-              leading: Icon(Icons.smart_toy_outlined),
-              title: Text('ميزات الذكاء الاصطناعي: غير مفعّلة'),
-              subtitle: Text(
-                'مخططة للمرحلة الثانية مع حدّ يومي وشهري للتكلفة. لا تكلفة حالياً.',
+            ListTile(
+              key: const ValueKey('settings-tutor'),
+              leading: const Icon(Icons.smart_toy_outlined),
+              title: Text(
+                s.aiEnabled ? 'المعلّم الذكي: يعمل' : 'المعلّم الذكي: متوقف',
               ),
+              subtitle: const Text('الخدمة والمفتاح وحدود الاستهلاك'),
+              trailing: const Icon(Icons.arrow_forward_ios_rounded, size: 16),
+              onTap: () => context.push('/tutor/settings'),
             ),
           ]),
           group('عن المحتوى', [

@@ -6,51 +6,37 @@
 A phase is done only when its acceptance criteria are verified by tests or a
 documented manual check — never because screens exist.
 
-## Phase 1 — Educational foundation (merged; engineering approved in REVIEW-004)
+| Phase | Scope | State |
+|---|---|---|
+| 1 | Lesson engine, FSRS, progress, library, backup | built |
+| 1.x | Reminders, listening library, checkpoints, saved phrases, verbs, A1 | built |
+| 2 | AI tutor with limits and kill switch, recording and comparison | built; live services not tested (needs keys) |
+| 3 | Curriculum to B2, readings, level tests | built; native review pending |
+| 4 | Work missions, interview coach | built |
+| 5 | C1, C2, accents | built; DELE-style practice not started |
 
-Working app: navigation, RTL design system, lesson engine, FSRS, progress,
-library, backup, Pre-A1 complete + first A1 unit. Detailed status:
-`IMPLEMENTATION_STATUS.md`.
+## Before a release
 
-Remaining before Phase 1 is fully accepted: a human review of the Spanish
-content. The five core device checks were confirmed by the owner.
+1. Device checks ([`RELEASE.md`](RELEASE.md)).
+2. Native Spanish review: the owner has a teacher who will do it at the end.
+3. Owner's approval to merge, and a signing key.
 
-## Phase 1.x — Foundation hardening (next)
+## Later, if wanted
 
-- Study reminders (local notifications).
-- Listening library: graded dialogues with transcript toggle, sentence repeat
-  and speed control, built from lesson dialogues.
-- Unit checkpoints (task-based mini assessments) — first real CEFR evidence.
-- Saved phrases; verb conjugation reference.
-- Remaining A1 units (A1-U2 … A1-U6).
+- DELE-style original practice.
+- Interview practice from a pasted job description (the tutor's recruiter mode
+  covers part of this).
+- Real pronunciation assessment: needs a paid phoneme-level service. The app
+  shows no pronunciation score until then.
+- Recorded human voices for regional accents.
+- FSRS parameters tuned from the learner's own history.
 
-## Phase 2 — AI and speaking (blocked on owner decisions)
+## Owner decisions
 
-Needs: choice of LLM provider, a backend proxy to hold the key, a cost budget.
-Scope: text tutor with level-aware prompt and validated structured output,
-roleplay personas, writing feedback into the error notebook, recording +
-shadowing playback, pronunciation assessment only if a real phoneme-level
-service is selected. Ships with daily/monthly limits and a kill switch.
-The LLM never writes progress or assessment records directly.
-
-## Phase 3 — Full core curriculum
-
-Complete A1 → B2, reading library, grammar and conjugation reference, unit and
-level assessments, native-speaker review of all content
-(`review_status: native_reviewed`).
-
-## Phase 4 — Professional Spanish
-
-Work missions (discovery call → objection → follow-up email), interview coach
-from a pasted job description, meetings, negotiation, business email.
-
-## Phase 5 — Advanced proficiency
-
-C1/C2, regional accents, DELE-style original practice, deeper personalisation.
-
-## Open owner decisions
-
-1. LLM provider and monthly budget for Phase 2.
-2. Whether a native Spanish teacher will review content, and when.
-3. Repository visibility (currently public; the brief preferred private).
-4. Primary accent stays es-MX?
+| Decision | Answer |
+|---|---|
+| AI services | ChatGPT, Claude, Google API and OpenCode, all four |
+| Budget | No amount given; daily and monthly limits are set in the app |
+| Spanish review | A teacher the owner knows, at the very end |
+| Repository visibility | Stays public |
+| Default voice | es-MX, changeable in Settings |

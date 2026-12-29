@@ -91,6 +91,34 @@ class VerbsView extends ConsumerWidget {
                             formKey: '${tense.uiKey}-${v.id}-$p',
                           ),
                       ],
+                    // Computed from the tenses above: future, imperfect
+                    // subjunctive.
+                    for (final tense in Verb.derivedTenses)
+                      if (tense.forms(v).isNotEmpty) ...[
+                        const SizedBox(height: 6),
+                        _TenseHeader(
+                          tense.labelAr,
+                          key: ValueKey('${tense.uiKey}-${v.id}'),
+                        ),
+                        for (final p in Verb.persons)
+                          _FormRow(
+                            person: p,
+                            form: tense.forms(v)[p] ?? '',
+                            formKey: '${tense.uiKey}-${v.id}-$p',
+                          ),
+                      ],
+                    const SizedBox(height: 6),
+                    const _TenseHeader('الصيغ غير المصرّفة'),
+                    _FormRow(
+                      label: 'participio',
+                      form: v.participle,
+                      formKey: 'verb-participle-${v.id}',
+                    ),
+                    _FormRow(
+                      label: 'gerundio',
+                      form: v.gerund,
+                      formKey: 'verb-gerund-${v.id}',
+                    ),
                     if (v.noteAr.isNotEmpty) ...[
                       const SizedBox(height: 8),
                       Text(v.noteAr, style: const TextStyle(height: 1.7)),
@@ -125,11 +153,15 @@ class _TenseHeader extends StatelessWidget {
 /// One person and its form, always left-to-right.
 class _FormRow extends StatelessWidget {
   const _FormRow({
-    required this.person,
+    this.person,
+    this.label,
     required this.form,
     required this.formKey,
   });
-  final String person;
+  final String? person;
+
+  /// Shown instead of a person for the participle and the gerund.
+  final String? label;
   final String form;
   final String formKey;
 
@@ -143,7 +175,7 @@ class _FormRow extends StatelessWidget {
           SizedBox(
             width: 170,
             child: Text(
-              Verb.personLabels[person]!,
+              label ?? Verb.personLabels[person] ?? '',
               style: TextStyle(
                 fontFamily: spanishFont,
                 color: Theme.of(context).colorScheme.onSurfaceVariant,

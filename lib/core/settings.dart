@@ -1,5 +1,6 @@
 import 'package:drift/drift.dart';
 
+import 'ai/ai_provider.dart';
 import 'db/database.dart';
 
 /// User preferences. Persisted as key/value rows in SQLite.
@@ -15,6 +16,11 @@ class AppSettings {
     this.autoPlayAudio = true,
     this.reminderEnabled = false,
     this.reminderMinuteOfDay = 19 * 60,
+    this.aiEnabled = false,
+    this.aiProvider = 'openai',
+    this.aiModels = const {},
+    this.aiDailyRequests = 40,
+    this.aiMonthlyTokens = 500000,
   });
 
   /// 20 (quick), 45 (standard) or 60 (intensive).
@@ -41,6 +47,24 @@ class AppSettings {
   int get reminderHour => reminderMinuteOfDay ~/ 60;
   int get reminderMinute => reminderMinuteOfDay % 60;
 
+  /// The AI tutor's main switch. Off until the learner turns it on after
+  /// reading what is sent; turning it off stops every request.
+  final bool aiEnabled;
+
+  /// Id of the chosen [AiProvider].
+  final String aiProvider;
+
+  /// Model chosen per provider id; the provider's default when absent.
+  final Map<String, String> aiModels;
+  String aiModelFor(String providerId) =>
+      aiModels[providerId] ?? AiProvider.byId(providerId).defaultModel;
+
+  /// The learner's own limits, enforced before each request.
+  final int aiDailyRequests;
+  final int aiMonthlyTokens;
+  static const aiDailyChoices = [10, 20, 40, 80, 150];
+  static const aiMonthlyChoices = [100000, 300000, 500000, 1000000, 3000000];
+
   static const accents = {
     'es-MX': 'إسبانية المكسيك (أمريكا اللاتينية)',
     'es-ES': 'إسبانية إسبانيا',
@@ -58,6 +82,11 @@ class AppSettings {
     bool? autoPlayAudio,
     bool? reminderEnabled,
     int? reminderMinuteOfDay,
+    bool? aiEnabled,
+    String? aiProvider,
+    Map<String, String>? aiModels,
+    int? aiDailyRequests,
+    int? aiMonthlyTokens,
   }) => AppSettings(
     dailyMinutes: dailyMinutes ?? this.dailyMinutes,
     themeMode: themeMode ?? this.themeMode,
@@ -69,6 +98,11 @@ class AppSettings {
     autoPlayAudio: autoPlayAudio ?? this.autoPlayAudio,
     reminderEnabled: reminderEnabled ?? this.reminderEnabled,
     reminderMinuteOfDay: reminderMinuteOfDay ?? this.reminderMinuteOfDay,
+    aiEnabled: aiEnabled ?? this.aiEnabled,
+    aiProvider: aiProvider ?? this.aiProvider,
+    aiModels: aiModels ?? this.aiModels,
+    aiDailyRequests: aiDailyRequests ?? this.aiDailyRequests,
+    aiMonthlyTokens: aiMonthlyTokens ?? this.aiMonthlyTokens,
   );
 
   Map<String, String> toMap() => {
@@ -82,6 +116,11 @@ class AppSettings {
     'autoPlayAudio': '$autoPlayAudio',
     'reminderEnabled': '$reminderEnabled',
     'reminderMinuteOfDay': '$reminderMinuteOfDay',
+    'aiEnabled': '$aiEnabled',
+    'aiProvider': aiProvider,
+    for (final e in aiModels.entries) 'aiModel_${e.key}': e.value,
+    'aiDailyRequests': '$aiDailyRequests',
+    'aiMonthlyTokens': '$aiMonthlyTokens',
   };
 
   /// Tolerant of missing/corrupt values: anything invalid falls back to the
@@ -93,6 +132,8 @@ class AppSettings {
     final scale = double.tryParse(m['textScale'] ?? '');
     final rate = double.tryParse(m['speechRate'] ?? '');
     final reminderAt = int.tryParse(m['reminderMinuteOfDay'] ?? '');
+    final daily = int.tryParse(m['aiDailyRequests'] ?? '');
+    final monthly = int.tryParse(m['aiMonthlyTokens'] ?? '');
     return AppSettings(
       dailyMinutes: const [20, 45, 60].contains(minutes)
           ? minutes!
@@ -113,6 +154,19 @@ class AppSettings {
           reminderAt != null && reminderAt >= 0 && reminderAt < 1440
           ? reminderAt
           : d.reminderMinuteOfDay,
+      aiEnabled: m['aiEnabled'] == 'true',
+      aiProvider: AiProvider.byId(m['aiProvider'] ?? '').id,
+      aiModels: {
+        for (final p in AiProvider.all)
+          if (AiProvider.isValidModel(m['aiModel_${p.id}'] ?? ''))
+            p.id: m['aiModel_${p.id}']!,
+      },
+      aiDailyRequests: aiDailyChoices.contains(daily)
+          ? daily!
+          : d.aiDailyRequests,
+      aiMonthlyTokens: aiMonthlyChoices.contains(monthly)
+          ? monthly!
+          : d.aiMonthlyTokens,
     );
   }
 }

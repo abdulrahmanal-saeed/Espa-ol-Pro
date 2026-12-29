@@ -1,0 +1,793 @@
+{
+ "missions": [
+  {
+   "id": "mis_visita",
+   "level": "a1",
+   "unit": "a1_u3",
+   "lessons": [
+    "a1_u1_l3",
+    "a1_u3_l4"
+   ],
+   "title_es": "La primera visita",
+   "title_ar": "الزيارة الأولى",
+   "scenario_ar": "عميلة جديدة وصلت إلى مكتبك. استقبلها، وعرّفها بمديرك، وحدّد موعداً.",
+   "goals_ar": [
+    "استقبال زائر",
+    "تقديم شخص",
+    "الاتفاق على موعد"
+   ],
+   "steps": [
+    {
+     "id": "mis_visita.s1",
+     "type": "choice",
+     "prompt_ar": "السيدة رويث عند الباب. ماذا تقول؟",
+     "choices": [
+      "Buenos días, señora Ruiz. Bienvenida.",
+      "Adiós, señora Ruiz.",
+      "¿Cuántos años tiene?"
+     ],
+     "answer": 0,
+     "choices_es": true,
+     "explain_ar": "Bienvenida بصيغة المؤنث لأنها سيدة."
+    },
+    {
+     "id": "mis_visita.s2",
+     "type": "choice",
+     "prompt_ar": "تمدّ يدها وتقول:",
+     "choices": [
+      "El placer es mío.",
+      "De nada.",
+      "Lo siento."
+     ],
+     "answer": 0,
+     "choices_es": true,
+     "explain_ar": "الرد على es un placer.",
+     "text_es": "Es un placer."
+    },
+    {
+     "id": "mis_visita.s3",
+     "type": "order",
+     "prompt_ar": "أقدّم لك السيد لوبيث.",
+     "words": [
+      "Le",
+      "presento",
+      "al",
+      "señor",
+      "López"
+     ],
+     "extra": [
+      "la"
+     ]
+    },
+    {
+     "id": "mis_visita.s4",
+     "type": "write",
+     "prompt_ar": "اسألها كيف يمكنك مساعدتها (بصيغة الاحترام).",
+     "accepted": [
+      "¿En qué puedo ayudarle?",
+      "¿En qué puedo ayudarla?"
+     ]
+    },
+    {
+     "id": "mis_visita.s5",
+     "type": "choice",
+     "prompt_ar": "تطلب موعداً. ماذا تفهم؟",
+     "choices": [
+      "يوم الثلاثاء في العاشرة والنصف",
+      "يوم الخميس في العاشرة",
+      "يوم الثلاثاء في الثانية عشرة"
+     ],
+     "answer": 0,
+     "choices_es": false,
+     "explain_ar": "martes = الثلاثاء، diez y media = 10:30.",
+     "text_es": "¿Le va bien el martes a las diez y media?"
+    },
+    {
+     "id": "mis_visita.s6",
+     "type": "write",
+     "prompt_ar": "وافق على الموعد بكلمة «ممتاز» ثم «نلتقي يوم الثلاثاء».",
+     "accepted": [
+      "Perfecto, nos vemos el martes.",
+      "Perfecto. Nos vemos el martes."
+     ]
+    },
+    {
+     "id": "mis_visita.s7",
+     "type": "speak",
+     "es": "Perfecto. Nos vemos el martes a las diez y media.",
+     "ar": "ممتاز. نلتقي يوم الثلاثاء في العاشرة والنصف."
+    }
+   ]
+  },
+  {
+   "id": "mis_llamada",
+   "level": "a1",
+   "unit": "a1_u6",
+   "lessons": [
+    "a1_u6_l4"
+   ],
+   "title_es": "¿Dígame?",
+   "title_ar": "مكالمة في المكتب",
+   "scenario_ar": "يرنّ هاتف المكتب والمدير غير موجود. ردّ، واعرف المتصل، وخذ الرسالة.",
+   "goals_ar": [
+    "الرد على الهاتف",
+    "سؤال المتصل عن اسمه",
+    "عرض ترك رسالة"
+   ],
+   "steps": [
+    {
+     "id": "mis_llamada.s1",
+     "type": "choice",
+     "prompt_ar": "يرنّ الهاتف. كيف تردّ؟",
+     "choices": [
+      "¿Dígame?",
+      "Hasta luego.",
+      "La cuenta, por favor."
+     ],
+     "answer": 0,
+     "choices_es": true,
+     "explain_ar": "¿Dígame? هي التحية المعتادة على الهاتف في إسبانيا."
+    },
+    {
+     "id": "mis_llamada.s2",
+     "type": "choice",
+     "prompt_ar": "ماذا يريد المتصل؟",
+     "choices": [
+      "أن يتحدث مع السيدة غارثيا",
+      "أن يرسل بريداً",
+      "أن يحجز غرفة"
+     ],
+     "answer": 0,
+     "choices_es": false,
+     "explain_ar": "hablar con = يتحدث مع.",
+     "text_es": "Buenas tardes. ¿Puedo hablar con la señora García?"
+    },
+    {
+     "id": "mis_llamada.s3",
+     "type": "write",
+     "prompt_ar": "اسأله: «مَن المتصل؟»",
+     "accepted": [
+      "¿De parte de quién?"
+     ]
+    },
+    {
+     "id": "mis_llamada.s4",
+     "type": "order",
+     "prompt_ar": "لحظة من فضلك.",
+     "words": [
+      "Un",
+      "momento",
+      "por",
+      "favor"
+     ],
+     "extra": [
+      "no"
+     ]
+    },
+    {
+     "id": "mis_llamada.s5",
+     "type": "write",
+     "prompt_ar": "أخبره أن السيدة غارثيا غير موجودة الآن.",
+     "accepted": [
+      "La señora García no está ahora.",
+      "Ahora la señora García no está.",
+      "La señora García ahora no está.",
+      "Lo siento, la señora García no está ahora."
+     ]
+    },
+    {
+     "id": "mis_llamada.s6",
+     "type": "choice",
+     "prompt_ar": "يقول المتصل جملة. ما المطلوب منك؟",
+     "choices": [
+      "أن تبلّغها أن تتصل به لاحقاً",
+      "أن تتصل أنت به الآن",
+      "أن ترسل التقرير"
+     ],
+     "answer": 0,
+     "choices_es": false,
+     "explain_ar": "llamar más tarde = الاتصال لاحقاً.",
+     "text_es": "El mensaje es: llamar a Pedro más tarde. Mi número es el 612."
+    },
+    {
+     "id": "mis_llamada.s7",
+     "type": "speak",
+     "es": "Un momento, por favor. ¿De parte de quién?",
+     "ar": "لحظة من فضلك. مَن المتصل؟"
+    }
+   ]
+  },
+  {
+   "id": "mis_cliente_enfadado",
+   "level": "a2",
+   "unit": "a2_u2",
+   "lessons": [
+    "a2_u1_l5",
+    "a2_u2_l5"
+   ],
+   "title_es": "Un pedido con error",
+   "title_ar": "طلب فيه خطأ",
+   "scenario_ar": "وصل إلى عميل المنتج الخطأ. اعتذر، وافهم ما حدث، واشرح الحل.",
+   "goals_ar": [
+    "الاعتذار المهني",
+    "الاستفسار عمّا حدث",
+    "شرح ما فعلتَه وما ستفعله"
+   ],
+   "steps": [
+    {
+     "id": "mis_cliente_enfadado.s1",
+     "type": "choice",
+     "prompt_ar": "ما مشكلة العميل؟",
+     "choices": [
+      "وصله منتج غير الذي طلبه",
+      "لم يصل أي شيء",
+      "الفاتورة مرتفعة"
+     ],
+     "answer": 0,
+     "choices_es": false,
+     "explain_ar": "no es correcto = ليس صحيحاً.",
+     "text_es": "Ayer llegó mi pedido, pero no es correcto: el producto es otro."
+    },
+    {
+     "id": "mis_cliente_enfadado.s2",
+     "type": "choice",
+     "prompt_ar": "ما أول جملة تكتبها؟",
+     "choices": [
+      "Disculpe las molestias.",
+      "No es mi problema.",
+      "¿Qué hora es?"
+     ],
+     "answer": 0,
+     "choices_es": true,
+     "explain_ar": "ابدأ بالاعتذار عن الإزعاج."
+    },
+    {
+     "id": "mis_cliente_enfadado.s3",
+     "type": "write",
+     "prompt_ar": "اطلب رقم الطلب بأدب: «ما رقم الطلب؟»",
+     "accepted": [
+      "¿Cuál es el número de pedido?",
+      "¿Cuál es su número de pedido?",
+      "¿Me puede dar el número de pedido?",
+      "¿Me da el número de pedido?"
+     ]
+    },
+    {
+     "id": "mis_cliente_enfadado.s4",
+     "type": "order",
+     "prompt_ar": "سأتحقق من ذلك حالاً.",
+     "words": [
+      "Voy",
+      "a",
+      "comprobarlo",
+      "ahora",
+      "mismo"
+     ],
+     "extra": [
+      "ayer"
+     ]
+    },
+    {
+     "id": "mis_cliente_enfadado.s5",
+     "type": "write",
+     "prompt_ar": "أكمل: «اتصلتُ بالمستودع هذا الصباح.»",
+     "accepted": [
+      "llamé"
+     ],
+     "template_es": "Esta mañana ___ al almacén."
+    },
+    {
+     "id": "mis_cliente_enfadado.s6",
+     "type": "choice",
+     "prompt_ar": "ما أفضل خاتمة؟",
+     "choices": [
+      "Le envío el producto correcto lo antes posible. Gracias por su paciencia.",
+      "Usted no tiene razón.",
+      "No puedo hacer nada."
+     ],
+     "answer": 0,
+     "choices_es": true,
+     "explain_ar": "حلّ واضح + شكر على الصبر."
+    },
+    {
+     "id": "mis_cliente_enfadado.s7",
+     "type": "speak",
+     "es": "Disculpe las molestias. Le envío el producto correcto lo antes posible.",
+     "ar": "نعتذر عن الإزعاج. سأرسل لك المنتج الصحيح في أقرب وقت ممكن."
+    }
+   ]
+  },
+  {
+   "id": "mis_reunion_cierre",
+   "level": "a2",
+   "unit": "a2_u5",
+   "lessons": [
+    "a2_u5_l5"
+   ],
+   "title_es": "Cerrar la reunión",
+   "title_ar": "إنهاء الاجتماع",
+   "scenario_ar": "انتهى اجتماع مع مورّد. لخّص ما اتفقتم عليه وأرسل بريد المتابعة.",
+   "goals_ar": [
+    "تلخيص الاتفاق",
+    "ذكر الموعد النهائي",
+    "كتابة بريد متابعة قصير"
+   ],
+   "steps": [
+    {
+     "id": "mis_reunion_cierre.s1",
+     "type": "choice",
+     "prompt_ar": "كيف تبدأ التلخيص؟",
+     "choices": [
+      "En resumen, acordamos tres puntos.",
+      "Buenas noches a todos.",
+      "No me gusta nada."
+     ],
+     "answer": 0,
+     "choices_es": true,
+     "explain_ar": "En resumen = باختصار."
+    },
+    {
+     "id": "mis_reunion_cierre.s2",
+     "type": "choice",
+     "prompt_ar": "ما الموعد النهائي لإرسال العقد؟",
+     "choices": [
+      "قبل يوم الجمعة",
+      "يوم الاثنين القادم",
+      "نهاية الشهر"
+     ],
+     "answer": 0,
+     "choices_es": false,
+     "explain_ar": "antes del viernes.",
+     "text_es": "Entonces, ustedes envían el contrato antes del viernes y nosotros confirmamos el lunes."
+    },
+    {
+     "id": "mis_reunion_cierre.s3",
+     "type": "write",
+     "prompt_ar": "اكتب سطر الموضوع بكلمتين: «ملخص الاجتماع» (أكمل).",
+     "accepted": [
+      "reunión"
+     ],
+     "template_es": "Asunto: resumen de la ___"
+    },
+    {
+     "id": "mis_reunion_cierre.s4",
+     "type": "order",
+     "prompt_ar": "كما تحدثنا، أرفق العرض.",
+     "words": [
+      "Como",
+      "hablamos",
+      "adjunto",
+      "la",
+      "propuesta"
+     ],
+     "extra": [
+      "caja"
+     ]
+    },
+    {
+     "id": "mis_reunion_cierre.s5",
+     "type": "write",
+     "prompt_ar": "أكمل الخاتمة: «بانتظار ردّكم».",
+     "accepted": [
+      "respuesta"
+     ],
+     "template_es": "Quedo a la espera de su ___."
+    },
+    {
+     "id": "mis_reunion_cierre.s6",
+     "type": "write",
+     "prompt_ar": "اكتب: «شكراً على وقتك» (بصيغة الاحترام).",
+     "accepted": [
+      "Gracias por su tiempo.",
+      "Muchas gracias por su tiempo."
+     ]
+    },
+    {
+     "id": "mis_reunion_cierre.s7",
+     "type": "speak",
+     "es": "En resumen, acordamos el precio y el plazo. Gracias por su tiempo.",
+     "ar": "باختصار، اتفقنا على السعر والمهلة. شكراً على وقتكم."
+    }
+   ]
+  },
+  {
+   "id": "mis_retraso",
+   "level": "b1",
+   "unit": "b1_u3",
+   "lessons": [
+    "b1_u3_l5"
+   ],
+   "title_es": "Avisar de un retraso",
+   "title_ar": "الإبلاغ عن تأخير",
+   "scenario_ar": "لن يصل المشروع في موعده. أبلِغ العميل قبل أن يسأل، واعرض خيارين.",
+   "goals_ar": [
+    "إعلان خبر غير سارّ بوضوح",
+    "اقتراح حلول",
+    "طلب قرار من العميل"
+   ],
+   "steps": [
+    {
+     "id": "mis_retraso.s1",
+     "type": "choice",
+     "prompt_ar": "أي افتتاحية أفضل؟",
+     "choices": [
+      "Le escribo para informarle de que la entrega se va a retrasar tres días.",
+      "Hay un problemilla sin importancia.",
+      "Usted siempre tiene prisa."
+     ],
+     "answer": 0,
+     "choices_es": true,
+     "explain_ar": "خبر محدد وواضح مع المدة، بلا تهوين."
+    },
+    {
+     "id": "mis_retraso.s2",
+     "type": "write",
+     "prompt_ar": "أكمل بصيغة subjuntivo: «أنصحكم بأن تختاروا الخيار الأول.»",
+     "accepted": [
+      "elijan"
+     ],
+     "template_es": "Les recomiendo que ___ la primera opción. (elegir, ustedes)"
+    },
+    {
+     "id": "mis_retraso.s3",
+     "type": "choice",
+     "prompt_ar": "ماذا يقترح زميلك؟",
+     "choices": [
+      "تسليم على مرحلتين",
+      "إلغاء المشروع",
+      "خصم على السعر"
+     ],
+     "answer": 0,
+     "choices_es": false,
+     "explain_ar": "en dos partes = على جزأين.",
+     "text_es": "Podríamos entregar el proyecto en dos partes: la primera el lunes y la segunda el jueves."
+    },
+    {
+     "id": "mis_retraso.s4",
+     "type": "order",
+     "prompt_ar": "أتمنى أن تفهموا الوضع.",
+     "words": [
+      "Espero",
+      "que",
+      "comprendan",
+      "la",
+      "situación"
+     ],
+     "extra": [
+      "comprenden"
+     ]
+    },
+    {
+     "id": "mis_retraso.s5",
+     "type": "choice",
+     "prompt_ar": "كيف تطلب القرار بأدب؟",
+     "choices": [
+      "¿Qué opción les vendría mejor?",
+      "Decidan ya.",
+      "No importa su opinión."
+     ],
+     "answer": 0,
+     "choices_es": true,
+     "explain_ar": "¿Qué … les vendría mejor? سؤال مهذّب بصيغة الشرط."
+    },
+    {
+     "id": "mis_retraso.s6",
+     "type": "write",
+     "prompt_ar": "أكمل: «نأسف للتأخير وسنتابع الأمر عن قرب.»",
+     "accepted": [
+      "retraso"
+     ],
+     "template_es": "Lamentamos el ___ y vamos a seguir el tema de cerca."
+    },
+    {
+     "id": "mis_retraso.s7",
+     "type": "speak",
+     "es": "Le escribo para informarle de que la entrega se va a retrasar tres días.",
+     "ar": "أكتب إليك لإبلاغك بأن التسليم سيتأخر ثلاثة أيام."
+    }
+   ]
+  },
+  {
+   "id": "mis_oferta_escrita",
+   "level": "b1",
+   "unit": "b1_u4",
+   "lessons": [
+    "b1_u4_l5"
+   ],
+   "title_es": "De la oferta al sí",
+   "title_ar": "من العرض إلى الموافقة",
+   "scenario_ar": "أرسلت عرضاً قبل أسبوع ولم يصلك رد. ذكّر العميل دون ضغط، ثم أجب عن سؤاله.",
+   "goals_ar": [
+    "تذكير مهذّب",
+    "استعمال الضمائر lo / se lo",
+    "تأكيد الخطوة التالية"
+   ],
+   "steps": [
+    {
+     "id": "mis_oferta_escrita.s1",
+     "type": "choice",
+     "prompt_ar": "أي تذكير أكثر لباقة؟",
+     "choices": [
+      "Quería saber si ha podido revisar nuestra oferta.",
+      "¿Por qué no contesta?",
+      "Es la última vez que escribo."
+     ],
+     "answer": 0,
+     "choices_es": true,
+     "explain_ar": "Quería saber si… صيغة مهذّبة للمتابعة."
+    },
+    {
+     "id": "mis_oferta_escrita.s2",
+     "type": "choice",
+     "prompt_ar": "ما سؤال العميل؟",
+     "choices": [
+      "هل يشمل السعر الدعم الفني؟",
+      "هل يمكن الدفع نقداً؟",
+      "هل تغيّر الموعد؟"
+     ],
+     "answer": 0,
+     "choices_es": false,
+     "explain_ar": "incluye el soporte técnico.",
+     "text_es": "Gracias por su mensaje. ¿El precio incluye el soporte técnico?"
+    },
+    {
+     "id": "mis_oferta_escrita.s3",
+     "type": "order",
+     "prompt_ar": "نعم، إنه مشمول لمدة عام.",
+     "words": [
+      "Sí",
+      "está",
+      "incluido",
+      "durante",
+      "un",
+      "año"
+     ],
+     "extra": [
+      "desde"
+     ]
+    },
+    {
+     "id": "mis_oferta_escrita.s4",
+     "type": "write",
+     "prompt_ar": "العميل يطلب العقد. اكتب: «سأرسله لك غداً» مبتدئاً بـ Se lo.",
+     "accepted": [
+      "Se lo envío mañana.",
+      "Se lo enviaré mañana.",
+      "Se lo mando mañana.",
+      "Se lo mandaré mañana."
+     ]
+    },
+    {
+     "id": "mis_oferta_escrita.s5",
+     "type": "write",
+     "prompt_ar": "أكمل: «حالما أستلم تأكيدكم نبدأ العمل.»",
+     "accepted": [
+      "reciba"
+     ],
+     "template_es": "En cuanto ___ su confirmación, empezamos a trabajar. (recibir, yo)"
+    },
+    {
+     "id": "mis_oferta_escrita.s6",
+     "type": "choice",
+     "prompt_ar": "ما أنسب خاتمة لبريد رسمي؟",
+     "choices": [
+      "Quedo a su disposición para cualquier consulta.",
+      "Besos.",
+      "Ya hablamos, ¿vale?"
+     ],
+     "answer": 0,
+     "choices_es": true,
+     "explain_ar": "Quedo a su disposición = أنا رهن إشارتكم."
+    },
+    {
+     "id": "mis_oferta_escrita.s7",
+     "type": "speak",
+     "es": "Quería saber si ha podido revisar nuestra oferta.",
+     "ar": "أردت أن أعرف إن كنتم قد تمكنتم من مراجعة عرضنا."
+    }
+   ]
+  },
+  {
+   "id": "mis_negociacion",
+   "level": "b2",
+   "unit": "b2_u4",
+   "lessons": [
+    "b2_u4_l5"
+   ],
+   "title_es": "Negociar sin perder",
+   "title_ar": "التفاوض دون خسارة",
+   "scenario_ar": "مدير مشتريات يطلب خصماً كبيراً. اكتشف حاجته، واربط أي تنازل بمقابل، وأغلق الاتفاق.",
+   "goals_ar": [
+    "سؤال اكتشاف",
+    "تنازل مشروط",
+    "إغلاق بخطوة محددة"
+   ],
+   "steps": [
+    {
+     "id": "mis_negociacion.s1",
+     "type": "choice",
+     "prompt_ar": "يقول المشتري:",
+     "choices": [
+      "Entiendo. ¿Con qué lo está comparando exactamente?",
+      "Vale, le hago un 20 %.",
+      "Pues busque otro proveedor."
+     ],
+     "answer": 0,
+     "choices_es": true,
+     "explain_ar": "اسأل قبل أن تتنازل.",
+     "text_es": "Su propuesta nos parece cara. Necesitamos un 20 % de descuento."
+    },
+    {
+     "id": "mis_negociacion.s2",
+     "type": "choice",
+     "prompt_ar": "ما الذي يهمّه فعلاً؟",
+     "choices": [
+      "سرعة التنفيذ",
+      "لون المنتج",
+      "عدد الموظفين"
+     ],
+     "answer": 0,
+     "choices_es": false,
+     "explain_ar": "lo que más nos preocupa es el plazo.",
+     "text_es": "Mire, el precio importa, pero lo que más nos preocupa es el plazo: necesitamos empezar en enero."
+    },
+    {
+     "id": "mis_negociacion.s3",
+     "type": "write",
+     "prompt_ar": "أكمل بصيغة subjuntivo: «يمكننا خفض السعر بشرط أن توقّعوا لعامين.»",
+     "accepted": [
+      "firmen"
+     ],
+     "template_es": "Podemos ajustar el precio siempre que ___ por dos años. (firmar, ustedes)"
+    },
+    {
+     "id": "mis_negociacion.s4",
+     "type": "order",
+     "prompt_ar": "لو وقّعتم هذا الشهر لبدأنا في يناير.",
+     "words": [
+      "Si",
+      "firmaran",
+      "este",
+      "mes",
+      "empezaríamos",
+      "en",
+      "enero"
+     ],
+     "extra": [
+      "empezamos"
+     ]
+    },
+    {
+     "id": "mis_negociacion.s5",
+     "type": "choice",
+     "prompt_ar": "يوافق مبدئياً. ما الجملة التي تغلق الاتفاق؟",
+     "choices": [
+      "Si le parece bien, le envío el contrato hoy y lo revisamos el jueves.",
+      "Bueno, ya veremos.",
+      "Piénselo y me llama algún día."
+     ],
+     "answer": 0,
+     "choices_es": true,
+     "explain_ar": "خطوة محددة بتاريخ محدد."
+    },
+    {
+     "id": "mis_negociacion.s6",
+     "type": "write",
+     "prompt_ar": "أكمل: «مقابل عقد لعامين نقدّم لكم التدريب مجاناً.»",
+     "accepted": [
+      "cambio"
+     ],
+     "template_es": "A ___ de un contrato de dos años, les ofrecemos la formación gratis."
+    },
+    {
+     "id": "mis_negociacion.s7",
+     "type": "speak",
+     "es": "Podemos ajustar el precio siempre que firmen por dos años.",
+     "ar": "يمكننا تعديل السعر بشرط أن توقّعوا لعامين."
+    }
+   ]
+  },
+  {
+   "id": "mis_presentar_riesgo",
+   "level": "c1",
+   "unit": "c1_u1",
+   "lessons": [
+    "c1_u1_l3"
+   ],
+   "title_es": "Convencer a la dirección",
+   "title_ar": "إقناع الإدارة",
+   "scenario_ar": "عليك إقناع الإدارة بتأجيل إطلاق منتج. اعترف بالحجة المقابلة، وادعم موقفك، واقترح بديلاً.",
+   "goals_ar": [
+    "الاعتراف بالرأي المقابل",
+    "بناء حجة بالبيانات",
+    "اقتراح بديل واضح"
+   ],
+   "steps": [
+    {
+     "id": "mis_presentar_riesgo.s1",
+     "type": "choice",
+     "prompt_ar": "كيف تعترف بالحجة المقابلة دون أن تضعف موقفك؟",
+     "choices": [
+      "Si bien es cierto que el mercado nos espera, lanzar ahora supone un riesgo mayor.",
+      "Están todos equivocados.",
+      "No sé, quizá sí, quizá no."
+     ],
+     "answer": 0,
+     "choices_es": true,
+     "explain_ar": "Si bien es cierto que… يعترف ثم يحوّل الاتجاه."
+    },
+    {
+     "id": "mis_presentar_riesgo.s2",
+     "type": "choice",
+     "prompt_ar": "ما الذي تعنيه المديرة؟",
+     "choices": [
+      "تطلب دليلاً قبل أن تقتنع",
+      "وافقت على التأجيل",
+      "ترفض النقاش نهائياً"
+     ],
+     "answer": 0,
+     "choices_es": false,
+     "explain_ar": "Me cuesta aceptarlo sin datos = يصعب عليّ قبوله دون بيانات.",
+     "text_es": "Entiendo su preocupación, pero me cuesta aceptar un retraso sin datos que lo respalden."
+    },
+    {
+     "id": "mis_presentar_riesgo.s3",
+     "type": "write",
+     "prompt_ar": "أكمل: «تشير البيانات إلى أن اثنين من كل عشرة أجهزة يتعطلان.» (الفعل: apuntar)",
+     "accepted": [
+      "apuntan"
+     ],
+     "template_es": "Los datos ___ a que dos de cada diez equipos fallan."
+    },
+    {
+     "id": "mis_presentar_riesgo.s4",
+     "type": "order",
+     "prompt_ar": "مهما كان الضغط كبيراً، لا ينبغي أن نطلق المنتج.",
+     "words": [
+      "Por",
+      "mucha",
+      "presión",
+      "que",
+      "haya",
+      "no",
+      "deberíamos",
+      "lanzarlo"
+     ],
+     "extra": [
+      "hay"
+     ]
+    },
+    {
+     "id": "mis_presentar_riesgo.s5",
+     "type": "write",
+     "prompt_ar": "أكمل بصيغة subjuntivo: «أقترح أن نؤجّل الإطلاق ثلاثة أسابيع.»",
+     "accepted": [
+      "aplacemos",
+      "retrasemos",
+      "pospongamos"
+     ],
+     "template_es": "Propongo que ___ el lanzamiento tres semanas. (aplazar, nosotros)"
+    },
+    {
+     "id": "mis_presentar_riesgo.s6",
+     "type": "choice",
+     "prompt_ar": "أي خاتمة أقوى؟",
+     "choices": [
+      "En tres semanas tendremos un producto fiable; hoy solo tendríamos uno puntual.",
+      "Eso es todo, más o menos.",
+      "Hagan lo que quieran."
+     ],
+     "answer": 0,
+     "choices_es": true,
+     "explain_ar": "مقابلة موجزة تلخّص الخيار."
+    },
+    {
+     "id": "mis_presentar_riesgo.s7",
+     "type": "speak",
+     "es": "En tres semanas tendremos un producto fiable; hoy solo tendríamos uno puntual.",
+     "ar": "بعد ثلاثة أسابيع سيكون لدينا منتج موثوق؛ أما اليوم فلن يكون لدينا إلا منتج في موعده."
+    }
+   ]
+  }
+ ]
+}

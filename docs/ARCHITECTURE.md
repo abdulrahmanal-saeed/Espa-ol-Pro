@@ -100,26 +100,31 @@ in LTR `Directionality`. Directional icons use mirrored variants.
 
 ## 5. Offline behaviour
 
-Everything in Phase 1 works without a network: content, exercises, FSRS,
-progress, library, backup. Audio works offline when the device has a Spanish
+Everything except the AI tutor works without a network: content, exercises,
+FSRS, progress, library, recording, backup. Audio works offline when the device has a Spanish
 TTS voice; when it does not, the app says so and every non-audio feature keeps
-working. There is no online-only code path yet.
+working. The tutor is the only online feature; without a connection it says so
+and keeps the message for a retry.
 
 ## 6. Security, privacy, cost
 
-- No network permission in the release manifest; no backend; no analytics.
+- `INTERNET` is used only by the AI tutor (off by default); no backend; no
+  analytics. Design, key handling and limits: [`AI_TUTOR.md`](AI_TUTOR.md).
+- `RECORD_AUDIO` is asked for when the learner first taps record. One take is
+  kept in the temporary folder, replaced by the next, and deleted when the
+  screen closes. It is never uploaded or scored.
 - Study reminders are local notifications scheduled on the device by
   `flutter_local_notifications`; nothing is sent to a server. Permissions
   added: `POST_NOTIFICATIONS` (asked only when the learner turns reminders
   on) and `RECEIVE_BOOT_COMPLETED` (to restore the reminder after a
   restart). No exact-alarm permission: the reminder is deliberately inexact.
-- No secrets exist in Phase 1. `.env.example` documents the Phase 2 rule: the
-  LLM key lives only in a backend proxy, never in the app or the repo.
+- No secrets in the repository or the APK. The learner's own AI key is stored
+  by the Android Keystore on their phone and excluded from every backup.
 - CI scans the tree for common key patterns.
 - Learner data: one SQLite file in app-private storage; user-initiated JSON
-  export through the system file dialog. No voice is recorded.
-- Cost today: zero. Phase 2 must ship with a daily/monthly budget and a kill
-  switch before any paid call is enabled.
+  export through the system file dialog.
+- Cost: zero unless the tutor is on; then it is billed by the chosen service,
+  within the learner's daily and monthly limits and a kill switch.
 
 ## 7. Testing strategy
 
@@ -131,6 +136,8 @@ working. There is no online-only code path yet.
 | FSRS | Learning steps, graduation, lapses, retention setting, idempotency, atomic logs, time zones | `test/fsrs_test.dart` |
 | Progress | Unlocking, best score, error notebook lifecycle, streak, planner, settings | `test/progress_test.dart` |
 | Persistence | v1→v2 migration on a real file, restart survival, backup round-trip and rejection | `test/persistence_test.dart` |
+| AI tutor | Request and reply shape per service, refusals, cut-off and malformed answers, limits, no key in URLs or errors, nothing sent when off | `test/ai_provider_test.dart`, `test/tutor_screen_test.dart` |
+| Skills | Readings, missions and interview build, grade and finish; validator rules | `test/skills_test.dart` |
 | UI flows | RTL, navigation, full lesson, wrong answers, review session, practice, settings, small-screen large-text dark mode | `test/app_flow_test.dart` |
 
 Widget tests drive the real app (real content, real in-memory SQLite, real

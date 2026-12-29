@@ -99,10 +99,16 @@ void main() {
   });
 
   group('level gates', () {
-    test('B1 requires lvl_a2; no other level is gated', () {
+    test('from B1 on, each level requires the test of the level before it, '
+        'once that test exists; A1 and A2 stay open', () {
       expect(pack.level('b1')!.requiresPass, 'lvl_a2');
-      for (final l in pack.levels.where((l) => l.id != 'b1')) {
-        expect(l.requiresPass, isNull, reason: l.id);
+      for (var i = 0; i < pack.levels.length; i++) {
+        final l = pack.levels[i];
+        final gated = const ['b1', 'b2', 'c1', 'c2'].contains(l.id);
+        final previous = i == 0
+            ? null
+            : pack.levelAssessmentFor(pack.levels[i - 1].id)?.id;
+        expect(l.requiresPass, gated ? previous : isNull, reason: l.id);
       }
       final gates = LevelGates.from(pack, const []);
       expect(gates.isOpen('b1'), isFalse);
@@ -110,7 +116,10 @@ void main() {
       // A1 → A2 stays as it was: no level test required.
       expect(gates.isOpen('a2'), isTrue);
       expect(gates.isOpen('a1'), isTrue);
-      expect(gates.lockedLevels, ['b1']);
+      expect(gates.lockedLevels, [
+        for (final l in pack.levels)
+          if (l.requiresPass != null) l.id,
+      ]);
     });
 
     test('a failing attempt keeps B1 locked', () {

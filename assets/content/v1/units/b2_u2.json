@@ -1,0 +1,2115 @@
+{
+ "grammar": [
+  {
+   "id": "g_b2_present_open",
+   "title_ar": "بنية افتتاح العرض",
+   "body_ar": "١. الموضوع: Hoy voy a hablar de…\n٢. الهدف: El objetivo es que ustedes conozcan…\n٣. الأقسام: La presentación está dividida en tres partes.\n٤. المدة والأسئلة: Duraré unos quince minutos. Al final habrá tiempo para preguntas.\n\nel objetivo es que + subjuntivo إذا كان الفاعل مختلفاً:\nEl objetivo es que el cliente conozca el producto.\nel objetivo es + مصدر: El objetivo es vender más.\n\nمن conocer: conozco ← conozca.",
+   "examples": [
+    {
+     "es": "El objetivo es que ustedes conozcan el servicio.",
+     "ar": "الهدف أن تتعرّفوا على الخدمة."
+    },
+    {
+     "es": "La charla durará veinte minutos.",
+     "ar": "ستستغرق المحاضرة عشرين دقيقة."
+    }
+   ]
+  },
+  {
+   "id": "g_b2_lets",
+   "title_ar": "لنفعل: الأمر مع nosotros",
+   "body_ar": "= subjuntivo مع nosotros:\npasar → pasemos · ver → veamos · empezar → empecemos · hacer → hagamos\nفي الكلام أيضاً: vamos a + مصدر: Vamos a ver…\nالشاذ: ir → vamos (وليس vayamos في الأمر المثبت الشائع).\n\nلفت الانتباه:\nComo pueden ver en la imagen… · Fíjense en… · Me gustaría destacar…",
+   "examples": [
+    {
+     "es": "Pasemos al segundo punto.",
+     "ar": "لننتقل إلى النقطة الثانية."
+    },
+    {
+     "es": "Veamos un ejemplo.",
+     "ar": "لنرَ مثالاً."
+    }
+   ]
+  },
+  {
+   "id": "g_b2_numbers",
+   "title_ar": "الأرقام والاتجاهات",
+   "body_ar": "النسبة: el 20 % (veinte por ciento) de los clientes\nالفعل يأتي غالباً جمعاً مع اسم جمع: El 20 % de los clientes compran más.\n\nالاتجاه + por/en:\nLas ventas han subido un 10 %. · Los costes han bajado.\nمن… إلى…: De enero a marzo · Pasó de 100 a 150.\n\nالمضاعفات: el doble · la mitad · un tercio\n\nفي إسبانيا الفاصلة عشرية والنقطة للألوف: 1.500,75. وفي المكسيك بالعكس.",
+   "examples": [
+    {
+     "es": "Las ventas han subido un diez por ciento.",
+     "ar": "ارتفعت المبيعات بنسبة عشرة بالمئة."
+    },
+    {
+     "es": "Los pedidos pasaron de cien a ciento cincuenta.",
+     "ar": "ارتفعت الطلبات من مئة إلى مئة وخمسين."
+    }
+   ]
+  },
+  {
+   "id": "g_b2_cause",
+   "title_ar": "السبب والنتيجة والمبني للمجهول",
+   "body_ar": "السبب:\ngracias a + شيء إيجابي · por culpa de + شيء سلبي · debido a + محايد رسمي\n+ جملة: debido a que… / como… (في أول الجملة): Como llovía, no salimos.\n\nالنتيجة:\npor eso · como consecuencia · de modo que\n\nser + participio (رسمي، والفاعل بـ por):\nEl informe fue escrito por Ana. — participio يطابق الاسم:\nLas facturas fueron enviadas ayer.\nفي الكلام نفضّل se: Se enviaron las facturas.",
+   "examples": [
+    {
+     "es": "Gracias al nuevo sistema, trabajamos mejor.",
+     "ar": "بفضل النظام الجديد نعمل بشكل أفضل."
+    },
+    {
+     "es": "El proyecto fue aprobado por la directora.",
+     "ar": "اعتُمد المشروع من المديرة."
+    }
+   ]
+  },
+  {
+   "id": "g_b2_qa",
+   "title_ar": "الردّ على الأسئلة",
+   "body_ar": "كسب الوقت: Es una buena pregunta. · Déjeme pensar.\nعدم المعرفة: No dispongo de ese dato ahora mismo, pero se lo enviaré.\nإعادة الصياغة: Si entiendo bien su pregunta, quiere saber si…\n\nالأمر مع الضمير: déjeme, permítame + مصدر:\nPermítame explicarlo. = اسمح لي أن أشرحه.\n\nlo que = ما / الشيء الذي:\nLo que quiero decir es que…",
+   "examples": [
+    {
+     "es": "No sé lo que piensa el cliente.",
+     "ar": "لا أعرف ما يفكر فيه العميل."
+    },
+    {
+     "es": "Permítame explicar la cifra.",
+     "ar": "اسمح لي أن أشرح الرقم."
+    }
+   ]
+  },
+  {
+   "id": "g_b2_results",
+   "title_ar": "تقرير النتائج",
+   "body_ar": "الرقم ← السبب ← الخطوة\nLas ventas han subido un 12 %. ← Se debe a… ← En 2027 vamos a…\n\nse debe a + اسم: يعود السبب إلى…\ntanto… como…: كلٌّ من… و…\nTanto las ventas como los clientes han subido.",
+   "examples": [
+    {
+     "es": "El crecimiento se debe al nuevo equipo.",
+     "ar": "يعود النمو إلى الفريق الجديد."
+    },
+    {
+     "es": "Tanto Ana como Luis están de acuerdo.",
+     "ar": "كلٌّ من آنا ولويس موافق."
+    }
+   ]
+  }
+ ],
+ "lessons": [
+  {
+   "id": "b2_u2_l1",
+   "title_ar": "افتتاح العرض",
+   "title_es": "Empezar una presentación",
+   "objectives_ar": [
+    "التعريف بالموضوع والهدف",
+    "عرض أقسام العرض",
+    "ضبط المدة والأسئلة"
+   ],
+   "prerequisites": [
+    "b2_u1_l6"
+   ],
+   "minutes": 22,
+   "work_relevance_ar": "أول ثلاثين ثانية تقرر إن كان الجمهور سيتابعك.",
+   "source": "original-v1",
+   "grammar": [
+    "g_b2_present_open"
+   ],
+   "items": [
+    {
+     "id": "la_presentacion",
+     "es": "la presentación",
+     "ar": "العرض التقديمي",
+     "en": "presentation",
+     "pos": "اسم",
+     "examples": [
+      {
+       "es": "La presentación dura quince minutos.",
+       "ar": "العرض يستغرق خمس عشرة دقيقة."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "esta_dividida_en",
+     "es": "está dividida en…",
+     "ar": "مقسّم إلى…",
+     "en": "is divided into",
+     "pos": "تعبير",
+     "examples": [
+      {
+       "es": "La charla está dividida en tres partes.",
+       "ar": "المحاضرة مقسّمة إلى ثلاثة أجزاء."
+      }
+     ],
+     "note_ar": "مع المذكر: está dividido en.",
+     "work": true
+    },
+    {
+     "id": "durar",
+     "es": "durar",
+     "ar": "يستغرق / يدوم",
+     "en": "to last",
+     "pos": "فعل",
+     "examples": [
+      {
+       "es": "El curso dura dos semanas.",
+       "ar": "الدورة تستغرق أسبوعين."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "me_llamo_y_soy_responsable_de",
+     "es": "me llamo… y soy responsable de…",
+     "ar": "اسمي… وأنا مسؤول عن…",
+     "en": "my name is… and I'm in charge of…",
+     "pos": "تعبير",
+     "examples": [
+      {
+       "es": "Me llamo Omar y soy responsable de ventas.",
+       "ar": "اسمي عمر وأنا مسؤول عن المبيعات."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "el_publico",
+     "es": "el público",
+     "ar": "الجمهور",
+     "en": "audience",
+     "pos": "اسم",
+     "examples": [
+      {
+       "es": "El público puede hacer preguntas al final.",
+       "ar": "يمكن للجمهور طرح الأسئلة في النهاية."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "a_lo_largo_de",
+     "es": "a lo largo de…",
+     "ar": "على مدار / خلال",
+     "en": "throughout",
+     "pos": "تعبير",
+     "examples": [
+      {
+       "es": "A lo largo de la charla veremos tres ejemplos.",
+       "ar": "خلال المحاضرة سنرى ثلاثة أمثلة."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "conocer",
+     "es": "conocer",
+     "ar": "يعرف / يتعرّف على",
+     "en": "to know, get to know",
+     "pos": "فعل",
+     "examples": [
+      {
+       "es": "Quiero que conozcan nuestro equipo.",
+       "ar": "أريد أن تتعرّفوا على فريقنا."
+      },
+      {
+       "es": "¿Conoce usted esta empresa?",
+       "ar": "هل تعرف هذه الشركة؟"
+      }
+     ],
+     "note_ar": "مع الأشخاص: conocer a. و saber لمعرفة معلومة.",
+     "work": true
+    },
+    {
+     "id": "habra_tiempo_para_preguntas",
+     "es": "habrá tiempo para preguntas",
+     "ar": "سيكون هناك وقت للأسئلة",
+     "en": "there will be time for questions",
+     "pos": "تعبير",
+     "examples": [
+      {
+       "es": "Al final habrá tiempo para preguntas.",
+       "ar": "في النهاية سيكون هناك وقت للأسئلة."
+      }
+     ],
+     "note_ar": "habrá: مستقبل hay.",
+     "work": true
+    }
+   ],
+   "activities": [
+    {
+     "type": "teach",
+     "item": "la_presentacion"
+    },
+    {
+     "type": "teach",
+     "item": "esta_dividida_en"
+    },
+    {
+     "type": "mcq_meaning",
+     "item": "la_presentacion"
+    },
+    {
+     "type": "listen_choose",
+     "item": "esta_dividida_en"
+    },
+    {
+     "type": "note",
+     "title_ar": "أربع جمل جاهزة",
+     "body_ar": "Hoy voy a hablar de…\nEl objetivo es que…\nEstá dividida en…\nAl final habrá tiempo para…",
+     "examples": [
+      {
+       "es": "Hoy voy a hablar de nuestro nuevo servicio.",
+       "ar": "سأتحدث اليوم عن خدمتنا الجديدة."
+      },
+      {
+       "es": "El objetivo es presentar los resultados.",
+       "ar": "الهدف هو عرض النتائج."
+      }
+     ]
+    },
+    {
+     "type": "teach",
+     "item": "durar"
+    },
+    {
+     "type": "teach",
+     "item": "me_llamo_y_soy_responsable_de"
+    },
+    {
+     "type": "teach",
+     "item": "el_publico"
+    },
+    {
+     "type": "mcq_reverse",
+     "item": "durar"
+    },
+    {
+     "type": "listen_pick_es",
+     "item": "me_llamo_y_soy_responsable_de"
+    },
+    {
+     "type": "mcq_meaning",
+     "item": "el_publico"
+    },
+    {
+     "type": "teach",
+     "item": "a_lo_largo_de"
+    },
+    {
+     "type": "teach",
+     "item": "conocer"
+    },
+    {
+     "type": "teach",
+     "item": "habra_tiempo_para_preguntas"
+    },
+    {
+     "type": "mcq_meaning",
+     "item": "habra_tiempo_para_preguntas"
+    },
+    {
+     "type": "listen_choose",
+     "item": "a_lo_largo_de"
+    },
+    {
+     "type": "mcq_reverse",
+     "item": "conocer"
+    },
+    {
+     "type": "listen_pick_es",
+     "item": "durar"
+    },
+    {
+     "type": "choice",
+     "prompt_ar": "اختر الصيغة الصحيحة:",
+     "choices": [
+      "conozcan",
+      "conocen",
+      "conocer"
+     ],
+     "answer": 0,
+     "skill": "grammar",
+     "choices_es": true,
+     "stimulus_es": "El objetivo es que ustedes ___ el producto.",
+     "explain_ar": "فاعل مختلف بعد que ← subjuntivo: conozcan."
+    },
+    {
+     "type": "fill",
+     "es": "La presentación está ___ en tres partes.",
+     "answer": "dividida",
+     "ar": "العرض مقسّم إلى ثلاثة أجزاء.",
+     "options": [
+      "dividida",
+      "dividido",
+      "dividir"
+     ],
+     "explain_ar": "الصفة تطابق la presentación ← dividida."
+    },
+    {
+     "type": "fill",
+     "es": "Al final ___ tiempo para preguntas.",
+     "answer": "habrá",
+     "ar": "في النهاية سيكون هناك وقت للأسئلة.",
+     "options": [
+      "habrá",
+      "habrán",
+      "será"
+     ],
+     "explain_ar": "مستقبل hay ← habrá، ولا يُجمع أبداً."
+    },
+    {
+     "type": "match",
+     "items": [
+      "esta_dividida_en",
+      "me_llamo_y_soy_responsable_de",
+      "el_publico",
+      "conocer"
+     ]
+    },
+    {
+     "type": "type_es",
+     "item": "durar"
+    },
+    {
+     "type": "type_es",
+     "item": "conocer"
+    },
+    {
+     "type": "order",
+     "es": "La presentación dura quince minutos y está dividida en tres partes.",
+     "ar": "العرض يستغرق خمس عشرة دقيقة ومقسّم إلى ثلاثة أجزاء."
+    },
+    {
+     "type": "dictation",
+     "es": "Hoy voy a hablar de nuestro nuevo servicio. Al final habrá tiempo para preguntas.",
+     "ar": "سأتحدث اليوم عن خدمتنا الجديدة. في النهاية سيكون هناك وقت للأسئلة."
+    },
+    {
+     "type": "choice",
+     "prompt_ar": "متى يمكن للجمهور أن يسأل؟",
+     "choices": [
+      "في النهاية",
+      "في أي وقت",
+      "لا توجد أسئلة"
+     ],
+     "answer": 0,
+     "skill": "reading",
+     "choices_es": false,
+     "prompt_es": "¿Cuándo puede preguntar el público?",
+     "stimulus_es": "«Buenos días. Me llamo Sara Nasser y soy responsable de soporte. Hoy voy a hablar de seguridad. La presentación dura veinte minutos y al final habrá tiempo para preguntas.»"
+    },
+    {
+     "type": "choice",
+     "prompt_ar": "استمع: ما الهدف؟",
+     "choices": [
+      "التعرّف على فريق الدعم",
+      "بيع منتج جديد",
+      "عرض الميزانية"
+     ],
+     "answer": 0,
+     "skill": "listening",
+     "choices_es": false,
+     "prompt_es": "¿Cuál es el objetivo?",
+     "audio_es": "El objetivo de hoy es que conozcan nuestro equipo de soporte."
+    },
+    {
+     "type": "respond",
+     "prompt_ar": "افتتح عرضك: «سأتحدث اليوم عن مشروعنا».",
+     "accepted": [
+      "Hoy voy a hablar de nuestro proyecto.",
+      "Hoy hablaré de nuestro proyecto.",
+      "Hoy voy a hablar sobre nuestro proyecto.",
+      "Voy a hablar hoy de nuestro proyecto."
+     ],
+     "audio_es": "Hoy voy a hablar de nuestro proyecto."
+    },
+    {
+     "type": "speak",
+     "es": "Buenos días. Hoy voy a hablar de los resultados del equipo.",
+     "ar": "صباح الخير. سأتحدث اليوم عن نتائج الفريق."
+    }
+   ]
+  },
+  {
+   "id": "b2_u2_l2",
+   "title_ar": "الانتقال بين الأقسام",
+   "title_es": "Pasemos al siguiente punto",
+   "objectives_ar": [
+    "الانتقال بسلاسة بين الأجزاء",
+    "لفت الانتباه إلى شريحة",
+    "الأمر مع nosotros: pasemos, veamos"
+   ],
+   "prerequisites": [
+    "b2_u2_l1"
+   ],
+   "minutes": 22,
+   "work_relevance_ar": "الجمهور يضيع حين لا تقول أين أنت في العرض.",
+   "source": "original-v1",
+   "grammar": [
+    "g_b2_lets"
+   ],
+   "items": [
+    {
+     "id": "pasemos_a",
+     "es": "pasemos a…",
+     "ar": "لننتقل إلى…",
+     "en": "let's move on to",
+     "pos": "تعبير",
+     "examples": [
+      {
+       "es": "Pasemos a la segunda parte.",
+       "ar": "لننتقل إلى الجزء الثاني."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "veamos",
+     "es": "veamos",
+     "ar": "لنرَ",
+     "en": "let's see",
+     "pos": "فعل",
+     "examples": [
+      {
+       "es": "Veamos un ejemplo real.",
+       "ar": "لنرَ مثالاً حقيقياً."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "como_pueden_ver",
+     "es": "como pueden ver",
+     "ar": "كما ترون",
+     "en": "as you can see",
+     "pos": "تعبير",
+     "examples": [
+      {
+       "es": "Como pueden ver, el proceso es sencillo.",
+       "ar": "كما ترون، العملية بسيطة."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "destacar",
+     "es": "destacar",
+     "ar": "يُبرز / يسلّط الضوء على",
+     "en": "to highlight",
+     "pos": "فعل",
+     "examples": [
+      {
+       "es": "Quiero destacar una idea importante.",
+       "ar": "أريد أن أسلّط الضوء على فكرة مهمة."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "la_diapositiva",
+     "es": "la diapositiva",
+     "ar": "الشريحة (في العرض)",
+     "en": "slide",
+     "pos": "اسم",
+     "examples": [
+      {
+       "es": "En esta diapositiva hay dos imágenes.",
+       "ar": "في هذه الشريحة صورتان."
+      },
+      {
+       "es": "La imagen de la izquierda es del año pasado.",
+       "ar": "الصورة على اليسار من العام الماضي."
+      }
+     ],
+     "note_ar": "في أمريكا اللاتينية أيضاً: la lámina.",
+     "work": true
+    },
+    {
+     "id": "sencillo",
+     "es": "sencillo",
+     "ar": "بسيط / سهل",
+     "en": "simple",
+     "pos": "صفة",
+     "examples": [
+      {
+       "es": "Es una idea sencilla.",
+       "ar": "إنها فكرة بسيطة."
+      }
+     ],
+     "alt": [
+      "sencilla"
+     ],
+     "work": true
+    },
+    {
+     "id": "volviendo_a",
+     "es": "volviendo a…",
+     "ar": "بالعودة إلى…",
+     "en": "going back to",
+     "pos": "تعبير",
+     "examples": [
+      {
+       "es": "Volviendo a su pregunta, la respuesta es sí.",
+       "ar": "بالعودة إلى سؤالك، الإجابة هي نعم."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "el_siguiente",
+     "es": "el siguiente",
+     "ar": "الذي يليه / التالي",
+     "en": "the next one",
+     "pos": "اسم",
+     "examples": [
+      {
+       "es": "Pasemos al siguiente.",
+       "ar": "لننتقل إلى التالي."
+      },
+      {
+       "es": "La siguiente parte es más corta.",
+       "ar": "الجزء التالي أقصر."
+      }
+     ],
+     "work": true
+    }
+   ],
+   "activities": [
+    {
+     "type": "teach",
+     "item": "pasemos_a"
+    },
+    {
+     "type": "teach",
+     "item": "veamos"
+    },
+    {
+     "type": "mcq_meaning",
+     "item": "pasemos_a"
+    },
+    {
+     "type": "listen_choose",
+     "item": "veamos"
+    },
+    {
+     "type": "note",
+     "title_ar": "خريطة الطريق",
+     "body_ar": "البداية: Empecemos por…\nالانتقال: Pasemos a…\nالمثال: Veamos…\nالرجوع: Volviendo a…\nالختام: Para terminar…",
+     "examples": [
+      {
+       "es": "Empecemos por el principio.",
+       "ar": "لنبدأ من البداية."
+      },
+      {
+       "es": "Para terminar, veamos los resultados.",
+       "ar": "في الختام، لنرَ النتائج."
+      }
+     ]
+    },
+    {
+     "type": "teach",
+     "item": "como_pueden_ver"
+    },
+    {
+     "type": "teach",
+     "item": "destacar"
+    },
+    {
+     "type": "teach",
+     "item": "la_diapositiva"
+    },
+    {
+     "type": "mcq_reverse",
+     "item": "como_pueden_ver"
+    },
+    {
+     "type": "listen_pick_es",
+     "item": "destacar"
+    },
+    {
+     "type": "mcq_meaning",
+     "item": "la_diapositiva"
+    },
+    {
+     "type": "teach",
+     "item": "sencillo"
+    },
+    {
+     "type": "teach",
+     "item": "volviendo_a"
+    },
+    {
+     "type": "teach",
+     "item": "el_siguiente"
+    },
+    {
+     "type": "mcq_meaning",
+     "item": "el_siguiente"
+    },
+    {
+     "type": "listen_choose",
+     "item": "sencillo"
+    },
+    {
+     "type": "mcq_reverse",
+     "item": "volviendo_a"
+    },
+    {
+     "type": "listen_pick_es",
+     "item": "como_pueden_ver"
+    },
+    {
+     "type": "choice",
+     "prompt_ar": "اختر الصيغة الصحيحة:",
+     "choices": [
+      "Pasemos",
+      "Pasamos nosotros",
+      "Pasar"
+     ],
+     "answer": 0,
+     "skill": "grammar",
+     "choices_es": true,
+     "stimulus_es": "___ a la siguiente diapositiva.",
+     "explain_ar": "دعوة للجمهور ← subjuntivo مع nosotros: pasemos."
+    },
+    {
+     "type": "fill",
+     "es": "___ un ejemplo de un cliente real.",
+     "answer": "Veamos",
+     "ar": "لنرَ مثالاً لعميل حقيقي.",
+     "options": [
+      "Veamos",
+      "Vemos",
+      "Vean nosotros"
+     ],
+     "explain_ar": "الأمر مع nosotros من ver ← veamos."
+    },
+    {
+     "type": "fill",
+     "es": "Como ___ ver en la imagen, el proceso es sencillo.",
+     "answer": "pueden",
+     "ar": "كما ترون في الصورة، العملية بسيطة.",
+     "options": [
+      "pueden",
+      "puedan",
+      "poder"
+     ],
+     "explain_ar": "وصف حقيقة أمامهم ← indicativo: pueden."
+    },
+    {
+     "type": "match",
+     "items": [
+      "veamos",
+      "destacar",
+      "la_diapositiva",
+      "volviendo_a"
+     ]
+    },
+    {
+     "type": "type_es",
+     "item": "sencillo"
+    },
+    {
+     "type": "type_es",
+     "item": "el_siguiente"
+    },
+    {
+     "type": "order",
+     "es": "Quiero destacar una idea de esta diapositiva.",
+     "ar": "أريد أن أسلّط الضوء على فكرة من هذه الشريحة."
+    },
+    {
+     "type": "dictation",
+     "es": "Como pueden ver, el proceso es sencillo. Pasemos a la segunda parte.",
+     "ar": "كما ترون، العملية بسيطة. لننتقل إلى الجزء الثاني."
+    },
+    {
+     "type": "choice",
+     "prompt_ar": "ماذا سيفعل المقدّم الآن؟",
+     "choices": [
+      "سيعرض مثالاً حقيقياً",
+      "سيجيب عن الأسئلة",
+      "سينهي العرض"
+     ],
+     "answer": 0,
+     "skill": "reading",
+     "choices_es": false,
+     "prompt_es": "¿Qué va a hacer ahora la persona que presenta?",
+     "stimulus_es": "«Como pueden ver en esta diapositiva, el proceso tiene tres fases. Quiero destacar la segunda, porque es la más larga. Ahora veamos un ejemplo real.»"
+    },
+    {
+     "type": "choice",
+     "prompt_ar": "استمع: ماذا يفعل المتكلّم؟",
+     "choices": [
+      "يعود إلى سؤال سابق",
+      "ينهي العرض",
+      "يعرض صورة"
+     ],
+     "answer": 0,
+     "skill": "listening",
+     "choices_es": false,
+     "prompt_es": "¿Qué está haciendo la persona que habla?",
+     "audio_es": "Volviendo a su pregunta, el proceso dura dos semanas."
+    },
+    {
+     "type": "respond",
+     "prompt_ar": "انتقل في عرضك: «لننتقل إلى الجزء الثاني».",
+     "accepted": [
+      "Pasemos a la segunda parte.",
+      "Vamos a pasar a la segunda parte.",
+      "Pasamos a la segunda parte."
+     ],
+     "audio_es": "Pasemos a la segunda parte."
+    },
+    {
+     "type": "speak",
+     "es": "Veamos un ejemplo y después pasemos a los resultados.",
+     "ar": "لنرَ مثالاً ثم لننتقل إلى النتائج."
+    }
+   ]
+  },
+  {
+   "id": "b2_u2_l3",
+   "title_ar": "لغة الأرقام",
+   "title_es": "Hablar de cifras",
+   "objectives_ar": [
+    "النسب المئوية والكسور",
+    "وصف الزيادة والانخفاض",
+    "المقارنة بين فترتين"
+   ],
+   "prerequisites": [
+    "b2_u2_l2"
+   ],
+   "minutes": 24,
+   "work_relevance_ar": "رقم بلا سياق لا يقنع أحداً.",
+   "source": "original-v1",
+   "grammar": [
+    "g_b2_numbers"
+   ],
+   "items": [
+    {
+     "id": "por_ciento",
+     "es": "por ciento",
+     "ar": "بالمئة",
+     "en": "per cent",
+     "pos": "تعبير",
+     "examples": [
+      {
+       "es": "El veinte por ciento de los clientes son nuevos.",
+       "ar": "عشرون بالمئة من العملاء جدد."
+      }
+     ],
+     "note_ar": "porcentaje = النسبة المئوية.",
+     "work": true
+    },
+    {
+     "id": "subir",
+     "es": "subir",
+     "ar": "يرتفع / يصعد",
+     "en": "to go up",
+     "pos": "فعل",
+     "examples": [
+      {
+       "es": "Los precios han subido este año.",
+       "ar": "ارتفعت الأسعار هذا العام."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "bajar",
+     "es": "bajar",
+     "ar": "ينخفض / ينزل",
+     "en": "to go down",
+     "pos": "فعل",
+     "examples": [
+      {
+       "es": "Las quejas bajaron en mayo.",
+       "ar": "انخفضت الشكاوى في مايو."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "la_mitad",
+     "es": "la mitad",
+     "ar": "النصف",
+     "en": "half",
+     "pos": "اسم",
+     "examples": [
+      {
+       "es": "La mitad del equipo trabaja en casa.",
+       "ar": "نصف الفريق يعمل من المنزل."
+      }
+     ],
+     "note_ar": "la mitad de + اسم معرّف.",
+     "work": true
+    },
+    {
+     "id": "el_doble",
+     "es": "el doble",
+     "ar": "الضعف",
+     "en": "double",
+     "pos": "اسم",
+     "examples": [
+      {
+       "es": "Este mes hemos vendido el doble.",
+       "ar": "بعنا هذا الشهر الضعف."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "la_cifra",
+     "es": "la cifra",
+     "ar": "الرقم / الإحصائية",
+     "en": "figure",
+     "pos": "اسم",
+     "examples": [
+      {
+       "es": "Las cifras de abril son excelentes.",
+       "ar": "أرقام أبريل ممتازة."
+      }
+     ],
+     "note_ar": "arabic_origin: من العربية «صِفر»، مثل cero، ومنها أيضاً descifrar (يفكّ الشفرة).",
+     "work": true
+    },
+    {
+     "id": "el_crecimiento",
+     "es": "el crecimiento",
+     "ar": "النمو",
+     "en": "growth",
+     "pos": "اسم",
+     "examples": [
+      {
+       "es": "El crecimiento ha sido muy rápido.",
+       "ar": "كان النمو سريعاً جداً."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "comparado_con",
+     "es": "comparado con…",
+     "ar": "مقارنةً بـ…",
+     "en": "compared with",
+     "pos": "تعبير",
+     "examples": [
+      {
+       "es": "Comparado con el año pasado, vendemos más.",
+       "ar": "مقارنةً بالعام الماضي، نبيع أكثر."
+      }
+     ],
+     "work": true
+    }
+   ],
+   "activities": [
+    {
+     "type": "teach",
+     "item": "por_ciento"
+    },
+    {
+     "type": "teach",
+     "item": "subir"
+    },
+    {
+     "type": "mcq_meaning",
+     "item": "por_ciento"
+    },
+    {
+     "type": "listen_choose",
+     "item": "subir"
+    },
+    {
+     "type": "note",
+     "title_ar": "قل الرقم ثم معناه",
+     "body_ar": "Las ventas han subido un 10 %. (الرقم)\nEs el mejor resultado en tres años. (المعنى)",
+     "examples": [
+      {
+       "es": "Un tercio de los pedidos son urgentes.",
+       "ar": "ثلث الطلبات عاجلة."
+      },
+      {
+       "es": "Las visitas se han mantenido estables.",
+       "ar": "بقيت الزيارات مستقرة."
+      }
+     ]
+    },
+    {
+     "type": "teach",
+     "item": "bajar"
+    },
+    {
+     "type": "teach",
+     "item": "la_mitad"
+    },
+    {
+     "type": "teach",
+     "item": "el_doble"
+    },
+    {
+     "type": "mcq_reverse",
+     "item": "bajar"
+    },
+    {
+     "type": "listen_pick_es",
+     "item": "la_mitad"
+    },
+    {
+     "type": "mcq_meaning",
+     "item": "el_doble"
+    },
+    {
+     "type": "teach",
+     "item": "la_cifra"
+    },
+    {
+     "type": "teach",
+     "item": "el_crecimiento"
+    },
+    {
+     "type": "teach",
+     "item": "comparado_con"
+    },
+    {
+     "type": "mcq_meaning",
+     "item": "comparado_con"
+    },
+    {
+     "type": "listen_choose",
+     "item": "la_cifra"
+    },
+    {
+     "type": "mcq_reverse",
+     "item": "el_crecimiento"
+    },
+    {
+     "type": "listen_pick_es",
+     "item": "bajar"
+    },
+    {
+     "type": "choice",
+     "prompt_ar": "اختر الصيغة الصحيحة:",
+     "choices": [
+      "han subido",
+      "ha subido",
+      "han subidas"
+     ],
+     "answer": 0,
+     "skill": "grammar",
+     "choices_es": true,
+     "stimulus_es": "Las ventas ___ un cinco por ciento este mes.",
+     "explain_ar": "las ventas جمع ← han، والـ participio مع haber لا يتغيّر."
+    },
+    {
+     "type": "fill",
+     "es": "Los pedidos pasaron ___ cien a doscientos.",
+     "answer": "de",
+     "ar": "ارتفعت الطلبات من مئة إلى مئتين.",
+     "options": [
+      "de",
+      "desde",
+      "por"
+     ],
+     "explain_ar": "pasar de… a…."
+    },
+    {
+     "type": "fill",
+     "es": "___ con el año pasado, los costes son más bajos.",
+     "answer": "Comparado",
+     "ar": "مقارنةً بالعام الماضي، التكاليف أقل.",
+     "options": [
+      "Comparado",
+      "Comparando de",
+      "Comparar"
+     ],
+     "explain_ar": "التعبير الثابت: comparado con…."
+    },
+    {
+     "type": "match",
+     "items": [
+      "subir",
+      "la_mitad",
+      "el_doble",
+      "el_crecimiento"
+     ]
+    },
+    {
+     "type": "type_es",
+     "item": "la_mitad"
+    },
+    {
+     "type": "type_es",
+     "item": "el_doble"
+    },
+    {
+     "type": "order",
+     "es": "La mitad de los clientes son nuevos.",
+     "ar": "نصف العملاء جدد."
+    },
+    {
+     "type": "dictation",
+     "es": "Las ventas han subido un veinte por ciento comparado con mayo.",
+     "ar": "ارتفعت المبيعات عشرين بالمئة مقارنةً بمايو."
+    },
+    {
+     "type": "choice",
+     "prompt_ar": "ما الذي انخفض؟",
+     "choices": [
+      "الشكاوى",
+      "المبيعات",
+      "عدد العملاء"
+     ],
+     "answer": 0,
+     "skill": "reading",
+     "choices_es": false,
+     "prompt_es": "¿Qué ha bajado?",
+     "stimulus_es": "«Las cifras de este año son buenas. Las ventas han subido un 15 % y tenemos el doble de clientes. Además, las quejas han bajado a la mitad.»"
+    },
+    {
+     "type": "choice",
+     "prompt_ar": "استمع: كم نسبة العملاء الجدد؟",
+     "choices": [
+      "ثلاثون بالمئة",
+      "ثلاثة عشر بالمئة",
+      "ثلاثة بالمئة"
+     ],
+     "answer": 0,
+     "skill": "listening",
+     "choices_es": false,
+     "prompt_es": "¿Cuántos clientes son nuevos?",
+     "audio_es": "El treinta por ciento de los clientes son nuevos."
+    },
+    {
+     "type": "respond",
+     "prompt_ar": "اكتب: «ارتفعت المبيعات بنسبة عشرة بالمئة».",
+     "accepted": [
+      "Las ventas han subido un diez por ciento.",
+      "Las ventas subieron un diez por ciento.",
+      "Las ventas han aumentado un diez por ciento.",
+      "Las ventas aumentaron un diez por ciento."
+     ],
+     "audio_es": "Las ventas han subido un diez por ciento."
+    },
+    {
+     "type": "speak",
+     "es": "Las cifras son buenas: las ventas han subido y las quejas han bajado.",
+     "ar": "الأرقام جيدة: ارتفعت المبيعات وانخفضت الشكاوى."
+    }
+   ]
+  },
+  {
+   "id": "b2_u2_l4",
+   "title_ar": "السبب والنتيجة",
+   "title_es": "Causas y consecuencias",
+   "objectives_ar": [
+    "شرح الأسباب: debido a, gracias a",
+    "ذكر النتائج",
+    "المبني للمجهول ser + participio"
+   ],
+   "prerequisites": [
+    "b2_u2_l3"
+   ],
+   "minutes": 22,
+   "work_relevance_ar": "الأرقام تخبر ماذا حدث، والأسباب تقنع.",
+   "source": "original-v1",
+   "grammar": [
+    "g_b2_cause"
+   ],
+   "items": [
+    {
+     "id": "debido_a",
+     "es": "debido a…",
+     "ar": "بسبب…",
+     "en": "due to",
+     "pos": "تعبير",
+     "examples": [
+      {
+       "es": "Debido al retraso, perdimos un cliente.",
+       "ar": "بسبب التأخير خسرنا عميلاً."
+      }
+     ],
+     "note_ar": "a + el ← al.",
+     "work": true
+    },
+    {
+     "id": "gracias_a",
+     "es": "gracias a…",
+     "ar": "بفضل…",
+     "en": "thanks to",
+     "pos": "تعبير",
+     "examples": [
+      {
+       "es": "Gracias a su ayuda, terminamos ayer.",
+       "ar": "بفضل مساعدتك انتهينا أمس."
+      }
+     ],
+     "note_ar": "قارن: gracias por (شكراً على).",
+     "work": true
+    },
+    {
+     "id": "por_culpa_de",
+     "es": "por culpa de…",
+     "ar": "بسبب (خطأ)…",
+     "en": "because of (blame)",
+     "pos": "تعبير",
+     "examples": [
+      {
+       "es": "Por culpa del error, tuvimos que repetir todo.",
+       "ar": "بسبب الخطأ اضطررنا إلى إعادة كل شيء."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "la_causa",
+     "es": "la causa",
+     "ar": "السبب",
+     "en": "cause",
+     "pos": "اسم",
+     "examples": [
+      {
+       "es": "La causa principal es la falta de tiempo.",
+       "ar": "السبب الرئيسي هو نقص الوقت."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "como_consecuencia",
+     "es": "como consecuencia",
+     "ar": "ونتيجةً لذلك",
+     "en": "as a consequence",
+     "pos": "تعبير",
+     "examples": [
+      {
+       "es": "Como consecuencia, los precios subieron.",
+       "ar": "ونتيجةً لذلك ارتفعت الأسعار."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "el_sistema",
+     "es": "el sistema",
+     "ar": "النظام",
+     "en": "system",
+     "pos": "اسم",
+     "examples": [
+      {
+       "es": "El nuevo sistema funciona muy bien.",
+       "ar": "النظام الجديد يعمل جيداً جداً."
+      }
+     ],
+     "note_ar": "مذكّر رغم الألف: el sistema.",
+     "work": true
+    },
+    {
+     "id": "perder",
+     "es": "perder",
+     "ar": "يخسر / يفقد",
+     "en": "to lose",
+     "pos": "فعل",
+     "examples": [
+      {
+       "es": "No queremos perder este cliente.",
+       "ar": "لا نريد أن نخسر هذا العميل."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "fue_aprobado",
+     "es": "fue aprobado",
+     "ar": "اعتُمد (مبني للمجهول)",
+     "en": "was approved",
+     "pos": "تعبير",
+     "examples": [
+      {
+       "es": "El plan fue aprobado en abril.",
+       "ar": "اعتُمدت الخطة في أبريل."
+      }
+     ],
+     "note_ar": "يطابق: fue aprobada, fueron aprobados.",
+     "work": true
+    }
+   ],
+   "activities": [
+    {
+     "type": "teach",
+     "item": "debido_a"
+    },
+    {
+     "type": "teach",
+     "item": "gracias_a"
+    },
+    {
+     "type": "mcq_meaning",
+     "item": "debido_a"
+    },
+    {
+     "type": "listen_choose",
+     "item": "gracias_a"
+    },
+    {
+     "type": "note",
+     "title_ar": "اختر أداة السبب",
+     "body_ar": "إيجابي ← gracias a\nسلبي مع لوم ← por culpa de\nرسمي محايد ← debido a",
+     "examples": [
+      {
+       "es": "Como no había datos, esperamos.",
+       "ar": "لأنه لم تكن هناك بيانات انتظرنا."
+      },
+      {
+       "es": "Los contratos fueron firmados el lunes.",
+       "ar": "وُقّعت العقود يوم الاثنين."
+      }
+     ]
+    },
+    {
+     "type": "teach",
+     "item": "por_culpa_de"
+    },
+    {
+     "type": "teach",
+     "item": "la_causa"
+    },
+    {
+     "type": "teach",
+     "item": "como_consecuencia"
+    },
+    {
+     "type": "mcq_reverse",
+     "item": "por_culpa_de"
+    },
+    {
+     "type": "listen_pick_es",
+     "item": "la_causa"
+    },
+    {
+     "type": "mcq_meaning",
+     "item": "como_consecuencia"
+    },
+    {
+     "type": "teach",
+     "item": "el_sistema"
+    },
+    {
+     "type": "teach",
+     "item": "perder"
+    },
+    {
+     "type": "teach",
+     "item": "fue_aprobado"
+    },
+    {
+     "type": "mcq_meaning",
+     "item": "fue_aprobado"
+    },
+    {
+     "type": "listen_choose",
+     "item": "el_sistema"
+    },
+    {
+     "type": "mcq_reverse",
+     "item": "perder"
+    },
+    {
+     "type": "listen_pick_es",
+     "item": "por_culpa_de"
+    },
+    {
+     "type": "choice",
+     "prompt_ar": "اختر الصيغة الصحيحة:",
+     "choices": [
+      "Gracias al",
+      "Gracias por el",
+      "Por culpa del"
+     ],
+     "answer": 0,
+     "skill": "grammar",
+     "choices_es": true,
+     "stimulus_es": "___ nuevo sistema, terminamos antes.",
+     "explain_ar": "نتيجة إيجابية + سبب ← gracias a + el = al."
+    },
+    {
+     "type": "fill",
+     "es": "Las facturas fueron ___ ayer.",
+     "answer": "enviadas",
+     "ar": "أُرسلت الفواتير أمس.",
+     "options": [
+      "enviadas",
+      "enviado",
+      "enviados"
+     ],
+     "explain_ar": "مع ser يطابق participio الاسم: las facturas ← enviadas."
+    },
+    {
+     "type": "fill",
+     "es": "___ no teníamos técnico, el proyecto se retrasó.",
+     "answer": "Como",
+     "ar": "لأنه لم يكن لدينا فني تأخّر المشروع.",
+     "options": [
+      "Como",
+      "Porque",
+      "Debido a"
+     ],
+     "explain_ar": "سبب في أول الجملة + فعل ← como. و debido a يأتي بعده اسم."
+    },
+    {
+     "type": "match",
+     "items": [
+      "gracias_a",
+      "la_causa",
+      "como_consecuencia",
+      "perder"
+     ]
+    },
+    {
+     "type": "type_es",
+     "item": "el_sistema"
+    },
+    {
+     "type": "type_es",
+     "item": "perder"
+    },
+    {
+     "type": "order",
+     "es": "Debido al retraso, el cliente canceló el pedido.",
+     "ar": "بسبب التأخير ألغى العميل الطلب."
+    },
+    {
+     "type": "dictation",
+     "es": "La causa principal es la falta de tiempo.",
+     "ar": "السبب الرئيسي هو نقص الوقت."
+    },
+    {
+     "type": "choice",
+     "prompt_ar": "لماذا ارتفعت المبيعات؟",
+     "choices": [
+      "بفضل نظام الطلبات الجديد",
+      "بفضل عميلين جديدين",
+      "بسبب خفض الأسعار"
+     ],
+     "answer": 0,
+     "skill": "reading",
+     "choices_es": false,
+     "prompt_es": "¿Por qué subieron las ventas?",
+     "stimulus_es": "«En enero perdimos dos clientes por culpa de los retrasos. En marzo fue aprobado un nuevo sistema de pedidos. Gracias a él, las entregas son más rápidas y, como consecuencia, las ventas han subido.»"
+    },
+    {
+     "type": "choice",
+     "prompt_ar": "استمع: ماذا حدث بسبب التأخير؟",
+     "choices": [
+      "تغيّر موعد التسليم",
+      "أُلغي الطلب",
+      "ارتفع السعر"
+     ],
+     "answer": 0,
+     "skill": "listening",
+     "choices_es": false,
+     "prompt_es": "¿Qué pasó debido al retraso?",
+     "audio_es": "Debido al retraso, tuvimos que cambiar la fecha de entrega."
+    },
+    {
+     "type": "respond",
+     "prompt_ar": "اكتب: «بفضل النظام الجديد نعمل بشكل أفضل».",
+     "accepted": [
+      "Gracias al nuevo sistema, trabajamos mejor.",
+      "Gracias al nuevo sistema trabajamos mejor.",
+      "Trabajamos mejor gracias al nuevo sistema."
+     ],
+     "audio_es": "Gracias al nuevo sistema, trabajamos mejor."
+    },
+    {
+     "type": "speak",
+     "es": "Gracias al equipo, el proyecto fue aprobado a tiempo.",
+     "ar": "بفضل الفريق اعتُمد المشروع في الوقت المحدد."
+    }
+   ]
+  },
+  {
+   "id": "b2_u2_l5",
+   "title_ar": "الأسئلة الصعبة",
+   "title_es": "Preguntas difíciles",
+   "objectives_ar": [
+    "كسب الوقت والردّ على سؤال صعب",
+    "الاعتراف بعدم المعرفة باحتراف",
+    "اختتام العرض"
+   ],
+   "prerequisites": [
+    "b2_u2_l4"
+   ],
+   "minutes": 22,
+   "work_relevance_ar": "الردّ الصادق «سأتحقق وأعود إليك» أفضل من إجابة مختلقة.",
+   "source": "original-v1",
+   "grammar": [
+    "g_b2_qa"
+   ],
+   "items": [
+    {
+     "id": "es_una_buena_pregunta",
+     "es": "es una buena pregunta",
+     "ar": "إنه سؤال جيد",
+     "en": "that's a good question",
+     "pos": "تعبير",
+     "examples": [
+      {
+       "es": "Es una buena pregunta; déjeme pensar.",
+       "ar": "إنه سؤال جيد؛ دعني أفكر."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "dejeme",
+     "es": "déjeme…",
+     "ar": "دعني… (حضرتك)",
+     "en": "let me",
+     "pos": "تعبير",
+     "examples": [
+      {
+       "es": "Déjeme comprobar los datos.",
+       "ar": "دعني أتحقق من البيانات."
+      }
+     ],
+     "note_ar": "dejar + me، وبعدها مصدر.",
+     "work": true
+    },
+    {
+     "id": "no_dispongo_de",
+     "es": "no dispongo de…",
+     "ar": "لا يتوفر لديّ…",
+     "en": "I don't have available",
+     "pos": "تعبير",
+     "examples": [
+      {
+       "es": "No dispongo de esa información.",
+       "ar": "لا تتوفر لديّ هذه المعلومة."
+      }
+     ],
+     "note_ar": "disponer من نوع poner: dispongo.",
+     "work": true
+    },
+    {
+     "id": "lo_que_quiero_decir_es_que",
+     "es": "lo que quiero decir es que…",
+     "ar": "ما أريد قوله هو أن…",
+     "en": "what I mean is that",
+     "pos": "تعبير",
+     "examples": [
+      {
+       "es": "Lo que quiero decir es que hay tiempo.",
+       "ar": "ما أريد قوله هو أن هناك وقتاً."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "permitame",
+     "es": "permítame",
+     "ar": "اسمح لي",
+     "en": "allow me",
+     "pos": "فعل",
+     "examples": [
+      {
+       "es": "Permítame añadir una cosa más.",
+       "ar": "اسمح لي أن أضيف شيئاً آخر."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "en_otras_palabras",
+     "es": "en otras palabras",
+     "ar": "بعبارة أخرى",
+     "en": "in other words",
+     "pos": "تعبير",
+     "examples": [
+      {
+       "es": "En otras palabras, es más barato.",
+       "ar": "بعبارة أخرى، إنه أرخص."
+      }
+     ],
+     "note_ar": "مثل es decir.",
+     "work": true
+    },
+    {
+     "id": "la_conclusion",
+     "es": "la conclusión",
+     "ar": "الخلاصة / الاستنتاج",
+     "en": "conclusion",
+     "pos": "اسم",
+     "examples": [
+      {
+       "es": "La conclusión es clara: hay que cambiar.",
+       "ar": "الخلاصة واضحة: يجب التغيير."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "claro",
+     "es": "claro",
+     "ar": "واضح",
+     "en": "clear",
+     "pos": "صفة",
+     "examples": [
+      {
+       "es": "¿Está claro hasta aquí?",
+       "ar": "هل الأمر واضح حتى الآن؟"
+      },
+      {
+       "es": "Su explicación fue muy clara.",
+       "ar": "كان شرحك واضحاً جداً."
+      }
+     ],
+     "alt": [
+      "clara"
+     ],
+     "note_ar": "claro وحدها في الكلام = «طبعاً».",
+     "work": true
+    }
+   ],
+   "activities": [
+    {
+     "type": "teach",
+     "item": "es_una_buena_pregunta"
+    },
+    {
+     "type": "teach",
+     "item": "dejeme"
+    },
+    {
+     "type": "mcq_meaning",
+     "item": "es_una_buena_pregunta"
+    },
+    {
+     "type": "listen_choose",
+     "item": "dejeme"
+    },
+    {
+     "type": "note",
+     "title_ar": "ثلاث خطوات للسؤال الصعب",
+     "body_ar": "١. أعد الصياغة: Si entiendo bien…\n٢. أجب أو اعترف: No dispongo de ese dato…\n٣. تعهّد: …pero se lo enviaré mañana.",
+     "examples": [
+      {
+       "es": "Déjeme explicarlo en otras palabras.",
+       "ar": "دعني أشرحه بعبارة أخرى."
+      },
+      {
+       "es": "Eso es todo. Gracias por su atención.",
+       "ar": "هذا كل شيء. شكراً على انتباهكم."
+      }
+     ]
+    },
+    {
+     "type": "teach",
+     "item": "no_dispongo_de"
+    },
+    {
+     "type": "teach",
+     "item": "lo_que_quiero_decir_es_que"
+    },
+    {
+     "type": "teach",
+     "item": "permitame"
+    },
+    {
+     "type": "mcq_reverse",
+     "item": "no_dispongo_de"
+    },
+    {
+     "type": "listen_pick_es",
+     "item": "lo_que_quiero_decir_es_que"
+    },
+    {
+     "type": "mcq_meaning",
+     "item": "permitame"
+    },
+    {
+     "type": "teach",
+     "item": "en_otras_palabras"
+    },
+    {
+     "type": "teach",
+     "item": "la_conclusion"
+    },
+    {
+     "type": "teach",
+     "item": "claro"
+    },
+    {
+     "type": "mcq_meaning",
+     "item": "claro"
+    },
+    {
+     "type": "listen_choose",
+     "item": "en_otras_palabras"
+    },
+    {
+     "type": "mcq_reverse",
+     "item": "la_conclusion"
+    },
+    {
+     "type": "listen_pick_es",
+     "item": "no_dispongo_de"
+    },
+    {
+     "type": "choice",
+     "prompt_ar": "اختر الصيغة الصحيحة:",
+     "choices": [
+      "Lo que",
+      "Que",
+      "El que"
+     ],
+     "answer": 0,
+     "skill": "grammar",
+     "choices_es": true,
+     "stimulus_es": "___ quiero decir es que necesitamos más tiempo.",
+     "explain_ar": "«ما / الشيء الذي» ← lo que."
+    },
+    {
+     "type": "fill",
+     "es": "No ___ de ese dato ahora mismo.",
+     "answer": "dispongo",
+     "ar": "لا يتوفر لديّ هذا البيان الآن.",
+     "options": [
+      "dispongo",
+      "dispono",
+      "dispone"
+     ],
+     "explain_ar": "disponer مثل poner: yo dispongo."
+    },
+    {
+     "type": "fill",
+     "es": "___ explicar la última cifra.",
+     "answer": "Permítame",
+     "ar": "اسمح لي أن أشرح الرقم الأخير.",
+     "options": [
+      "Permítame",
+      "Me permita",
+      "Permite me"
+     ],
+     "explain_ar": "الأمر المثبت مع usted: الضمير يلتصق بآخره ← permítame."
+    },
+    {
+     "type": "match",
+     "items": [
+      "dejeme",
+      "lo_que_quiero_decir_es_que",
+      "permitame",
+      "la_conclusion"
+     ]
+    },
+    {
+     "type": "type_es",
+     "item": "la_conclusion"
+    },
+    {
+     "type": "type_es",
+     "item": "claro"
+    },
+    {
+     "type": "order",
+     "es": "Es una buena pregunta, déjeme comprobar los datos.",
+     "ar": "إنه سؤال جيد، دعني أتحقق من البيانات."
+    },
+    {
+     "type": "dictation",
+     "es": "No dispongo de ese dato, pero se lo enviaré mañana.",
+     "ar": "لا يتوفر لديّ هذا البيان، لكني سأرسله لك غداً."
+    },
+    {
+     "type": "choice",
+     "prompt_ar": "ماذا سيفعل المقدّم؟",
+     "choices": [
+      "سيتحقق من الرقم ويرسله",
+      "سيعطي الرقم الآن",
+      "سيتجاهل السؤال"
+     ],
+     "answer": 0,
+     "skill": "reading",
+     "choices_es": false,
+     "prompt_es": "¿Qué hará la persona que presenta?",
+     "stimulus_es": "«— ¿Cuánto costará el servicio en 2027? — Es una buena pregunta. No dispongo de esa cifra ahora mismo, pero la comprobaré y se la enviaré por correo.»"
+    },
+    {
+     "type": "choice",
+     "prompt_ar": "استمع: ما الخلاصة؟",
+     "choices": [
+      "النظام الجديد أسرع وأرخص",
+      "النظام الجديد أبطأ",
+      "لا فرق بين النظامين"
+     ],
+     "answer": 0,
+     "skill": "listening",
+     "choices_es": false,
+     "prompt_es": "¿Cuál es la conclusión?",
+     "audio_es": "En otras palabras, el nuevo sistema es más rápido y más barato."
+    },
+    {
+     "type": "respond",
+     "prompt_ar": "ردّ على سؤال: «إنه سؤال جيد».",
+     "accepted": [
+      "Es una buena pregunta.",
+      "Es una muy buena pregunta.",
+      "Buena pregunta."
+     ],
+     "audio_es": "Es una buena pregunta."
+    },
+    {
+     "type": "speak",
+     "es": "Es una buena pregunta. No dispongo de ese dato, pero se lo enviaré.",
+     "ar": "إنه سؤال جيد. لا يتوفر لديّ هذا البيان، لكني سأرسله لك."
+    }
+   ]
+  },
+  {
+   "id": "b2_u2_l6",
+   "title_ar": "قراءة واستماع: عرض النتائج السنوية",
+   "title_es": "Lectura y escucha: los resultados del año",
+   "objectives_ar": [
+    "قراءة ملخص نتائج مكتوب",
+    "متابعة عرض مسموع من أربعة عشر دوراً",
+    "ربط الأرقام بأسبابها"
+   ],
+   "prerequisites": [
+    "b2_u2_l5"
+   ],
+   "minutes": 28,
+   "work_relevance_ar": "قراءة تقرير نتائج واستخراج الرقم والسبب والخطوة التالية.",
+   "source": "original-v1",
+   "grammar": [
+    "g_b2_results"
+   ],
+   "items": [
+    {
+     "id": "se_debe_a",
+     "es": "se debe a…",
+     "ar": "يعود (السبب) إلى…",
+     "en": "is due to",
+     "pos": "تعبير",
+     "examples": [
+      {
+       "es": "El retraso se debe a un error del proveedor.",
+       "ar": "يعود التأخير إلى خطأ من المورّد."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "tanto_como",
+     "es": "tanto… como…",
+     "ar": "كلٌّ من… و…",
+     "en": "both… and…",
+     "pos": "تعبير",
+     "examples": [
+      {
+       "es": "Tanto la calidad como el precio son importantes.",
+       "ar": "كلٌّ من الجودة والسعر مهم."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "alcanzar",
+     "es": "alcanzar",
+     "ar": "يحقّق / يبلغ",
+     "en": "to reach, achieve",
+     "pos": "فعل",
+     "examples": [
+      {
+       "es": "Hemos alcanzado todos los objetivos.",
+       "ar": "حقّقنا كل الأهداف."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "el_mercado",
+     "es": "el mercado",
+     "ar": "السوق",
+     "en": "market",
+     "pos": "اسم",
+     "examples": [
+      {
+       "es": "Queremos entrar en un nuevo mercado.",
+       "ar": "نريد دخول سوق جديدة."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "invertir",
+     "es": "invertir",
+     "ar": "يستثمر",
+     "en": "to invest",
+     "pos": "فعل",
+     "examples": [
+      {
+       "es": "La empresa va a invertir en tecnología.",
+       "ar": "الشركة ستستثمر في التكنولوجيا."
+      }
+     ],
+     "connections": [
+      {
+       "type": "cognate",
+       "ar": "قريبة من invest، لكن بلا s في الوسط."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "el_gasto",
+     "es": "el gasto",
+     "ar": "المصروف / النفقة",
+     "en": "expense",
+     "pos": "اسم",
+     "examples": [
+      {
+       "es": "Los gastos de transporte son altos.",
+       "ar": "مصاريف النقل عالية."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "las_previsiones",
+     "es": "las previsiones",
+     "ar": "التوقعات",
+     "en": "forecasts",
+     "pos": "اسم",
+     "examples": [
+      {
+       "es": "Las previsiones para el próximo año son buenas.",
+       "ar": "التوقعات للعام القادم جيدة."
+      }
+     ],
+     "work": true
+    }
+   ],
+   "activities": [
+    {
+     "type": "teach",
+     "item": "se_debe_a"
+    },
+    {
+     "type": "teach",
+     "item": "tanto_como"
+    },
+    {
+     "type": "mcq_meaning",
+     "item": "se_debe_a"
+    },
+    {
+     "type": "listen_choose",
+     "item": "tanto_como"
+    },
+    {
+     "type": "note",
+     "title_ar": "اربط كل رقم بسبب",
+     "body_ar": "Las ventas han subido… gracias a…\nLos gastos han subido… debido a…\nEsto se debe a…",
+     "examples": [
+      {
+       "es": "El éxito se debe tanto al producto como al equipo.",
+       "ar": "يعود النجاح إلى المنتج والفريق معاً."
+      }
+     ]
+    },
+    {
+     "type": "teach",
+     "item": "alcanzar"
+    },
+    {
+     "type": "teach",
+     "item": "el_mercado"
+    },
+    {
+     "type": "teach",
+     "item": "invertir"
+    },
+    {
+     "type": "mcq_reverse",
+     "item": "alcanzar"
+    },
+    {
+     "type": "listen_pick_es",
+     "item": "el_mercado"
+    },
+    {
+     "type": "mcq_meaning",
+     "item": "invertir"
+    },
+    {
+     "type": "teach",
+     "item": "el_gasto"
+    },
+    {
+     "type": "teach",
+     "item": "las_previsiones"
+    },
+    {
+     "type": "mcq_meaning",
+     "item": "las_previsiones"
+    },
+    {
+     "type": "listen_choose",
+     "item": "el_gasto"
+    },
+    {
+     "type": "listen_pick_es",
+     "item": "alcanzar"
+    },
+    {
+     "type": "choice",
+     "prompt_ar": "اقرأ التقرير: إلى ماذا يعود النمو؟",
+     "choices": [
+      "قسم الدعم الجديد",
+      "خفض الأسعار",
+      "فتح سوق جديدة"
+     ],
+     "answer": 0,
+     "skill": "reading",
+     "choices_es": false,
+     "prompt_es": "¿A qué se debe el crecimiento?",
+     "stimulus_es": "Resultados de 2026. Este año hemos alcanzado casi todos nuestros objetivos. Las ventas han subido un doce por ciento comparado con el año anterior y tenemos cuarenta clientes nuevos. Este crecimiento se debe, en primer lugar, al nuevo departamento de soporte: el tiempo de respuesta ha bajado a la mitad y, como consecuencia, los clientes están más contentos. No todo ha sido positivo. Los gastos de transporte han subido un veinte por ciento debido al precio de la gasolina, y en verano perdimos un cliente importante por culpa de dos retrasos. Para el próximo año, las previsiones son buenas. Vamos a invertir en un sistema que permita seguir los pedidos en tiempo real, tanto desde el ordenador como desde el teléfono. El presupuesto ya fue aprobado por la dirección en noviembre."
+    },
+    {
+     "type": "choice",
+     "prompt_ar": "ما الذي انخفض إلى النصف؟",
+     "choices": [
+      "زمن الردّ",
+      "مصاريف النقل",
+      "عدد العملاء"
+     ],
+     "answer": 0,
+     "skill": "reading",
+     "choices_es": false,
+     "prompt_es": "¿Qué ha bajado a la mitad?",
+     "stimulus_es": "Resultados de 2026. Este año hemos alcanzado casi todos nuestros objetivos. Las ventas han subido un doce por ciento comparado con el año anterior y tenemos cuarenta clientes nuevos. Este crecimiento se debe, en primer lugar, al nuevo departamento de soporte: el tiempo de respuesta ha bajado a la mitad y, como consecuencia, los clientes están más contentos. No todo ha sido positivo. Los gastos de transporte han subido un veinte por ciento debido al precio de la gasolina, y en verano perdimos un cliente importante por culpa de dos retrasos. Para el próximo año, las previsiones son buenas. Vamos a invertir en un sistema que permita seguir los pedidos en tiempo real, tanto desde el ordenador como desde el teléfono. El presupuesto ya fue aprobado por la dirección en noviembre."
+    },
+    {
+     "type": "choice",
+     "prompt_ar": "لماذا خسروا عميلاً؟",
+     "choices": [
+      "بسبب تأخيرين",
+      "بسبب السعر",
+      "بسبب خطأ في الفاتورة"
+     ],
+     "answer": 0,
+     "skill": "reading",
+     "choices_es": false,
+     "prompt_es": "¿Por qué perdieron un cliente?",
+     "stimulus_es": "Resultados de 2026. Este año hemos alcanzado casi todos nuestros objetivos. Las ventas han subido un doce por ciento comparado con el año anterior y tenemos cuarenta clientes nuevos. Este crecimiento se debe, en primer lugar, al nuevo departamento de soporte: el tiempo de respuesta ha bajado a la mitad y, como consecuencia, los clientes están más contentos. No todo ha sido positivo. Los gastos de transporte han subido un veinte por ciento debido al precio de la gasolina, y en verano perdimos un cliente importante por culpa de dos retrasos. Para el próximo año, las previsiones son buenas. Vamos a invertir en un sistema que permita seguir los pedidos en tiempo real, tanto desde el ordenador como desde el teléfono. El presupuesto ya fue aprobado por la dirección en noviembre."
+    },
+    {
+     "type": "choice",
+     "prompt_ar": "في ماذا سيستثمرون؟",
+     "choices": [
+      "نظام لتتبّع الطلبات",
+      "سيارات نقل",
+      "مكتب جديد"
+     ],
+     "answer": 0,
+     "skill": "reading",
+     "choices_es": false,
+     "prompt_es": "¿En qué van a invertir?",
+     "stimulus_es": "Resultados de 2026. Este año hemos alcanzado casi todos nuestros objetivos. Las ventas han subido un doce por ciento comparado con el año anterior y tenemos cuarenta clientes nuevos. Este crecimiento se debe, en primer lugar, al nuevo departamento de soporte: el tiempo de respuesta ha bajado a la mitad y, como consecuencia, los clientes están más contentos. No todo ha sido positivo. Los gastos de transporte han subido un veinte por ciento debido al precio de la gasolina, y en verano perdimos un cliente importante por culpa de dos retrasos. Para el próximo año, las previsiones son buenas. Vamos a invertir en un sistema que permita seguir los pedidos en tiempo real, tanto desde el ordenador como desde el teléfono. El presupuesto ya fue aprobado por la dirección en noviembre."
+    },
+    {
+     "type": "choice",
+     "prompt_ar": "اختر الصيغة الصحيحة:",
+     "choices": [
+      "fue aprobado",
+      "se aprobó",
+      "ha aprobado"
+     ],
+     "answer": 0,
+     "skill": "grammar",
+     "choices_es": true,
+     "stimulus_es": "El nuevo sistema ___ por la dirección en noviembre.",
+     "explain_ar": "مع ذكر الفاعل بـ por ← ser + participio: fue aprobado."
+    },
+    {
+     "type": "fill",
+     "es": "El retraso ___ debe a un error del proveedor.",
+     "answer": "se",
+     "ar": "يعود التأخير إلى خطأ من المورّد.",
+     "options": [
+      "se",
+      "le",
+      "lo"
+     ],
+     "explain_ar": "التعبير: deberse a ← se debe a."
+    },
+    {
+     "type": "match",
+     "items": [
+      "tanto_como",
+      "el_mercado",
+      "invertir",
+      "las_previsiones"
+     ]
+    },
+    {
+     "type": "type_es",
+     "item": "alcanzar"
+    },
+    {
+     "type": "type_es",
+     "item": "el_gasto"
+    },
+    {
+     "type": "order",
+     "es": "Tanto las ventas como los clientes han subido este año.",
+     "ar": "ارتفع كلٌّ من المبيعات والعملاء هذا العام."
+    },
+    {
+     "type": "dictation",
+     "es": "Hemos alcanzado nuestros objetivos y las previsiones son buenas.",
+     "ar": "حقّقنا أهدافنا والتوقعات جيدة."
+    },
+    {
+     "type": "choice",
+     "prompt_ar": "استمع: ما سبب المصاريف؟",
+     "choices": [
+      "النقل أغلى",
+      "الموظفون أكثر",
+      "المكتب أكبر"
+     ],
+     "answer": 0,
+     "skill": "listening",
+     "choices_es": false,
+     "prompt_es": "¿A qué se deben los gastos?",
+     "audio_es": "Los gastos han subido porque el transporte es más caro."
+    },
+    {
+     "type": "choice",
+     "prompt_ar": "استمع: ماذا تريد الشركة؟",
+     "choices": [
+      "دخول سوق جديدة",
+      "إغلاق مكتب",
+      "خفض الأسعار"
+     ],
+     "answer": 0,
+     "skill": "listening",
+     "choices_es": false,
+     "prompt_es": "¿Qué quiere hacer la empresa?",
+     "audio_es": "El próximo año queremos entrar en un nuevo mercado."
+    },
+    {
+     "type": "respond",
+     "prompt_ar": "اكتب: «حقّقنا كل الأهداف».",
+     "accepted": [
+      "Hemos alcanzado todos los objetivos.",
+      "Alcanzamos todos los objetivos.",
+      "Hemos conseguido todos los objetivos."
+     ],
+     "audio_es": "Hemos alcanzado todos los objetivos."
+    },
+    {
+     "type": "speak",
+     "es": "El crecimiento se debe tanto al producto como al equipo.",
+     "ar": "يعود النمو إلى المنتج والفريق معاً."
+    }
+   ]
+  }
+ ]
+}

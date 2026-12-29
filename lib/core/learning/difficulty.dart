@@ -50,7 +50,8 @@ class LearnerExposure {
   final Set<String> grammarIds;
 
   /// Everything taught by [completedLessonIds]: vocabulary, its examples,
-  /// and the examples of the lessons' grammar notes.
+  /// the examples of the lessons' grammar notes, and every activity sentence
+  /// the learner met together with its Arabic translation.
   factory LearnerExposure.from(
     ContentPack pack,
     Iterable<String> completedLessonIds,
@@ -64,6 +65,17 @@ class LearnerExposure {
         words.addAll(wordsOf(item.es));
         for (final e in item.examples) {
           words.addAll(wordsOf(e.es));
+        }
+      }
+      for (final a in lesson.activities) {
+        final es = a.data['es'];
+        if (es is String && a.data['ar'] is String) {
+          words.addAll(
+            wordsOf(es.replaceAll('___', a.data['answer'] as String? ?? '')),
+          );
+        }
+        for (final e in a.data['examples'] as List? ?? const []) {
+          words.addAll(wordsOf((e as Map)['es'] as String));
         }
       }
       for (final g in lesson.grammarIds) {
@@ -190,10 +202,13 @@ DifficultyEstimate estimateDifficulty({
   );
 }
 
-/// The estimate for a dialogue.
+final _sentenceBreak = RegExp(r'(?<=[.?!…])\s+');
+
+/// The estimate for a dialogue. A turn may hold several sentences; each one
+/// counts, so a long turn of short sentences is not mistaken for hard syntax.
 DifficultyEstimate estimateDialogue(Dialogue d, LearnerExposure exposure) =>
     estimateDifficulty(
-      sentences: [for (final t in d.turns) t.es],
+      sentences: [for (final t in d.turns) ...t.es.split(_sentenceBreak)],
       grammarIds: d.grammarIds,
       exposure: exposure,
       names: {for (final s in d.speakers) s.name},

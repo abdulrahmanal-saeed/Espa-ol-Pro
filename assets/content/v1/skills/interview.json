@@ -1,0 +1,268 @@
+{
+ "questions": [
+  {
+   "id": "int_presentacion",
+   "level": "a2",
+   "es": "Hábleme de usted.",
+   "ar": "حدّثني عن نفسك.",
+   "tips_ar": [
+    "ابدأ بالحاضر ثم الماضي ثم سبب اهتمامك.",
+    "دقيقة واحدة تكفي؛ لا تسرد سيرتك كاملة."
+   ],
+   "frames": [
+    {
+     "es": "Soy … y trabajo en …",
+     "ar": "أنا … وأعمل في …"
+    },
+    {
+     "es": "Tengo … años de experiencia en …",
+     "ar": "لديّ … سنوات خبرة في …"
+    }
+   ],
+   "model_es": "Soy Omar y trabajo en ventas. Tengo cinco años de experiencia en una empresa de tecnología. Hablo árabe e inglés, y ahora estudio español para trabajar con clientes de España.",
+   "model_ar": "أنا عمر وأعمل في المبيعات. لديّ خمس سنوات خبرة في شركة تقنية. أتحدث العربية والإنجليزية، وأدرس الآن الإسبانية للعمل مع عملاء من إسبانيا."
+  },
+  {
+   "id": "int_motivo",
+   "level": "b1",
+   "es": "¿Por qué quiere trabajar con nosotros?",
+   "ar": "لماذا تريد العمل معنا؟",
+   "tips_ar": [
+    "اذكر شيئاً محدداً عن الشركة.",
+    "اربطه بما تستطيع تقديمه."
+   ],
+   "frames": [
+    {
+     "es": "Me interesa su empresa porque …",
+     "ar": "تهمّني شركتكم لأن …"
+    },
+    {
+     "es": "Creo que puedo aportar …",
+     "ar": "أعتقد أنني أستطيع أن أقدّم …"
+    }
+   ],
+   "model_es": "Me interesa su empresa porque trabaja con clientes internacionales. Creo que puedo aportar mi experiencia en ventas y mi conocimiento del mercado árabe.",
+   "model_ar": "تهمّني شركتكم لأنها تعمل مع عملاء دوليين. أعتقد أنني أستطيع أن أقدّم خبرتي في المبيعات ومعرفتي بالسوق العربية."
+  },
+  {
+   "id": "int_fortaleza",
+   "level": "b1",
+   "es": "¿Cuál es su mayor fortaleza?",
+   "ar": "ما أكبر نقاط قوتك؟",
+   "tips_ar": [
+    "نقطة واحدة مع مثال حقيقي.",
+    "تجنّب الصفات العامة بلا دليل."
+   ],
+   "frames": [
+    {
+     "es": "Mi mayor fortaleza es …",
+     "ar": "أكبر نقاط قوتي هي …"
+    },
+    {
+     "es": "Por ejemplo, el año pasado …",
+     "ar": "مثلاً، في العام الماضي …"
+    }
+   ],
+   "model_es": "Mi mayor fortaleza es la constancia. Por ejemplo, el año pasado un cliente dijo que no tres veces. Seguí en contacto con él y, al final, firmó el contrato.",
+   "model_ar": "أكبر نقاط قوتي هي المثابرة. مثلاً، رفض عميل ثلاث مرات في العام الماضي. بقيت على تواصل معه، وفي النهاية وقّع العقد."
+  },
+  {
+   "id": "int_debilidad",
+   "level": "b1",
+   "es": "¿Y un punto débil?",
+   "ar": "وما نقطة ضعفك؟",
+   "tips_ar": [
+    "نقطة حقيقية لا تمنعك من أداء الوظيفة.",
+    "اذكر ما تفعله لتحسينها."
+   ],
+   "frames": [
+    {
+     "es": "A veces me cuesta …",
+     "ar": "أحياناً يصعب عليّ …"
+    },
+    {
+     "es": "Para mejorarlo, …",
+     "ar": "ولتحسين ذلك …"
+    }
+   ],
+   "model_es": "A veces me cuesta delegar. Para mejorarlo, ahora divido cada proyecto en tareas y las reparto con el equipo desde el principio.",
+   "model_ar": "أحياناً يصعب عليّ التفويض. ولتحسين ذلك أقسّم الآن كل مشروع إلى مهام وأوزّعها على الفريق منذ البداية."
+  },
+  {
+   "id": "int_experiencia",
+   "level": "b1",
+   "es": "¿Qué hacía en su último trabajo?",
+   "ar": "ماذا كنت تعمل في وظيفتك الأخيرة؟",
+   "tips_ar": [
+    "استعمل imperfecto للمهام المعتادة وindefinido للإنجاز.",
+    "اختم بنتيجة."
+   ],
+   "frames": [
+    {
+     "es": "Me encargaba de …",
+     "ar": "كنت مسؤولاً عن …"
+    },
+    {
+     "es": "Conseguí …",
+     "ar": "تمكنت من …"
+    }
+   ],
+   "model_es": "Me encargaba de la relación con los clientes. Hacía unas veinte llamadas al día y preparaba las ofertas. En un año conseguí doce clientes nuevos.",
+   "model_ar": "كنت مسؤولاً عن العلاقة مع العملاء. كنت أجري نحو عشرين مكالمة يومياً وأجهّز العروض. وفي عام واحد حصلت على اثني عشر عميلاً جديداً."
+  },
+  {
+   "id": "int_reto",
+   "level": "b2",
+   "es": "Cuénteme una situación difícil y cómo la resolvió.",
+   "ar": "حدّثني عن موقف صعب وكيف حللته.",
+   "tips_ar": [
+    "اتّبع: الموقف، المهمة، ما فعلتَه أنت، النتيجة.",
+    "ركّز على «أنا» لا على «نحن»."
+   ],
+   "frames": [
+    {
+     "es": "El problema era que …",
+     "ar": "كانت المشكلة أن …"
+    },
+    {
+     "es": "Decidí … y, como resultado, …",
+     "ar": "قررت … ونتيجة لذلك …"
+    }
+   ],
+   "model_es": "Un cliente importante iba a cancelar el contrato porque habíamos entregado tarde dos veces. Le propuse una reunión semanal de quince minutos y un único contacto. Como resultado, renovó por dos años.",
+   "model_ar": "كان عميل مهم على وشك إلغاء العقد لأننا تأخرنا في التسليم مرتين. اقترحت عليه اجتماعاً أسبوعياً لربع ساعة وجهة اتصال واحدة. ونتيجة لذلك جدّد العقد لعامين."
+  },
+  {
+   "id": "int_error",
+   "level": "b2",
+   "es": "Hábleme de un error que cometió.",
+   "ar": "حدّثني عن خطأ ارتكبته.",
+   "tips_ar": [
+    "اعترف به بوضوح دون لوم غيرك.",
+    "أهم جزء هو ما تغيّر بعده."
+   ],
+   "frames": [
+    {
+     "es": "Cometí el error de …",
+     "ar": "ارتكبت خطأ …"
+    },
+    {
+     "es": "Desde entonces, …",
+     "ar": "ومنذ ذلك الحين …"
+    }
+   ],
+   "model_es": "Cometí el error de prometer un plazo sin consultarlo con el equipo técnico. Tuvimos que trabajar un fin de semana. Desde entonces, no confirmo ninguna fecha sin hablar antes con ellos.",
+   "model_ar": "ارتكبت خطأ الوعد بموعد دون استشارة الفريق التقني. واضطررنا إلى العمل في عطلة نهاية الأسبوع. ومنذ ذلك الحين لا أؤكد أي تاريخ قبل التحدث معهم."
+  },
+  {
+   "id": "int_equipo",
+   "level": "b2",
+   "es": "¿Cómo actuaría si no estuviera de acuerdo con su jefe?",
+   "ar": "كيف ستتصرف لو لم تتفق مع مديرك؟",
+   "tips_ar": [
+    "سؤال افتراضي: أجب بصيغة condicional.",
+    "أظهر الاحترام مع الاستقلالية."
+   ],
+   "frames": [
+    {
+     "es": "Primero, intentaría …",
+     "ar": "أولاً سأحاول …"
+    },
+    {
+     "es": "Si aun así …",
+     "ar": "وإن ظلّ مع ذلك …"
+    }
+   ],
+   "model_es": "Primero, intentaría entender sus razones. Después le explicaría mi punto de vista con datos y en privado. Si aun así mantuviera su decisión, la respetaría y trabajaría para que saliera bien.",
+   "model_ar": "أولاً سأحاول فهم أسبابه. ثم أشرح له وجهة نظري بالبيانات وعلى انفراد. وإن تمسّك بقراره مع ذلك فسأحترمه وأعمل على إنجاحه."
+  },
+  {
+   "id": "int_futuro",
+   "level": "b2",
+   "es": "¿Dónde se ve dentro de cinco años?",
+   "ar": "أين ترى نفسك بعد خمس سنوات؟",
+   "tips_ar": [
+    "طموح واقعي مرتبط بالشركة.",
+    "تجنّب «في منصبك»."
+   ],
+   "frames": [
+    {
+     "es": "Me gustaría …",
+     "ar": "أودّ أن …"
+    },
+    {
+     "es": "Mi objetivo es …",
+     "ar": "هدفي أن …"
+    }
+   ],
+   "model_es": "Me gustaría dirigir un equipo comercial pequeño y hablar español con soltura. Mi objetivo es que los clientes de habla hispana me consideren su contacto de confianza.",
+   "model_ar": "أودّ أن أقود فريق مبيعات صغيراً وأن أتحدث الإسبانية بطلاقة. هدفي أن يعدّني العملاء الناطقون بالإسبانية جهة اتصالهم الموثوقة."
+  },
+  {
+   "id": "int_salario",
+   "level": "b2",
+   "es": "¿Cuáles son sus expectativas salariales?",
+   "ar": "ما توقعاتك للراتب؟",
+   "tips_ar": [
+    "اذكر نطاقاً مبنياً على بحث في السوق.",
+    "اترك مجالاً للتفاوض."
+   ],
+   "frames": [
+    {
+     "es": "Según mi experiencia y el mercado, …",
+     "ar": "بحسب خبرتي والسوق …"
+    },
+    {
+     "es": "Estoy abierto a hablar de …",
+     "ar": "أنا منفتح على مناقشة …"
+    }
+   ],
+   "model_es": "Según mi experiencia y el mercado, espero una cifra acorde con el puesto. Estoy abierto a hablar del conjunto: salario fijo, comisiones y formación. ¿Qué rango tienen previsto?",
+   "model_ar": "بحسب خبرتي والسوق أتوقع رقماً يناسب المنصب. وأنا منفتح على مناقشة العرض كاملاً: الراتب الثابت والعمولات والتدريب. ما النطاق المحدد لديكم؟"
+  },
+  {
+   "id": "int_persuasion",
+   "level": "c1",
+   "es": "¿Por qué deberíamos elegirle a usted y no a otro candidato?",
+   "ar": "لماذا نختارك أنت دون غيرك؟",
+   "tips_ar": [
+    "لا تقلّل من الآخرين.",
+    "حوّل خبرتك إلى فائدة للشركة."
+   ],
+   "frames": [
+    {
+     "es": "Más que …, lo que aporto es …",
+     "ar": "أكثر من …، ما أقدّمه هو …"
+    },
+    {
+     "es": "Dicho de otro modo, …",
+     "ar": "بعبارة أخرى …"
+    }
+   ],
+   "model_es": "No conozco a los demás candidatos, así que hablaré de lo que aporto: seis años vendiendo servicios técnicos a empresas árabes y europeas. Dicho de otro modo, entiendo tanto al que compra como al que instala, y eso acorta las negociaciones.",
+   "model_ar": "لا أعرف المرشحين الآخرين، لذا سأتحدث عمّا أقدّمه: ست سنوات في بيع الخدمات التقنية لشركات عربية وأوروبية. بعبارة أخرى، أفهم المشتري كما أفهم من ينفّذ، وهذا يختصر المفاوضات."
+  },
+  {
+   "id": "int_preguntas",
+   "level": "b1",
+   "es": "¿Tiene alguna pregunta para nosotros?",
+   "ar": "هل لديك أسئلة لنا؟",
+   "tips_ar": [
+    "لا تقل «لا» أبداً؛ جهّز سؤالين.",
+    "اسأل عن العمل نفسه لا عن الإجازات."
+   ],
+   "frames": [
+    {
+     "es": "¿Cómo es un día normal en …?",
+     "ar": "كيف يبدو اليوم العادي في …؟"
+    },
+    {
+     "es": "¿Cuáles son los próximos pasos?",
+     "ar": "ما الخطوات التالية؟"
+    }
+   ],
+   "model_es": "Sí, dos. ¿Cómo es un día normal en el equipo comercial? ¿Y cuáles son los próximos pasos del proceso?",
+   "model_ar": "نعم، سؤالان. كيف يبدو اليوم العادي في فريق المبيعات؟ وما الخطوات التالية في عملية الاختيار؟"
+  }
+ ]
+}

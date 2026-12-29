@@ -1,0 +1,2146 @@
+{
+ "grammar": [
+  {
+   "id": "g_c1_concession",
+   "title_ar": "التنازل البلاغي",
+   "body_ar": "حقيقة أعترف بها ← indicativo:\nsi bien + indicativo (رسمي): Si bien es cierto que cuesta más, dura el doble.\na pesar de que + indicativo · a pesar de + مصدر/اسم\n\nلا يغيّر النتيجة مهما بلغ ← subjuntivo:\npor más que / por mucho que: Por más que insistan, no cederemos.\npor + صفة + que: Por difícil que parezca, es posible.\n\nثم الردّ: no obstante · ahora bien · aun así",
+   "examples": [
+    {
+     "es": "Si bien es caro, se paga solo.",
+     "ar": "صحيح أنه غالٍ، لكنه يغطي ثمنه."
+    },
+    {
+     "es": "Por mucho que cueste, vale la pena.",
+     "ar": "مهما كلّف فهو يستحق."
+    }
+   ]
+  },
+  {
+   "id": "g_c1_si_past",
+   "title_ar": "شرط لم يتحقق في الماضي",
+   "body_ar": "Si + hubiera + participio, habría + participio:\nSi hubiéramos firmado en mayo, habríamos ahorrado mucho.\n(الاثنان يقبلان hubiera في النتيجة أيضاً: …hubiéramos ahorrado)\n\nنتيجة حاضرة ← condicional بسيط:\nSi hubieras estudiado, ahora hablarías mejor.\n\nصيغة رسمية مختصرة: de haber + participio:\nDe haberlo sabido, no habríamos aceptado.",
+   "examples": [
+    {
+     "es": "Si nos hubieran avisado, habríamos venido antes.",
+     "ar": "لو أخبرونا لجئنا أبكر."
+    },
+    {
+     "es": "De haberlo sabido, lo habría dicho.",
+     "ar": "لو عرفت ذلك لقلته."
+    }
+   ]
+  },
+  {
+   "id": "g_c1_cleft",
+   "title_ar": "إبراز جزء من الجملة",
+   "body_ar": "lo que + فعل + es + (que)…: Lo que necesitamos es tiempo.\nser + شخص + quien: Fue Ana quien encontró el error.\nser + مكان + donde · زمان + cuando: Es aquí donde empieza el problema.\nes por eso por lo que… (في الكلام: por eso)\n\nتقديم المفعول به مع ضمير مكرّر:\nEse contrato lo firmé yo. (ذلك العقد أنا من وقّعه)\n\nالتأكيد: sí que: Eso sí que es importante.",
+   "examples": [
+    {
+     "es": "Lo que me preocupa es el plazo.",
+     "ar": "ما يقلقني هو المهلة."
+    },
+    {
+     "es": "Fue el cliente quien llamó.",
+     "ar": "العميل هو من اتصل."
+    }
+   ]
+  },
+  {
+   "id": "g_c1_refute",
+   "title_ar": "التفنيد المهذّب",
+   "body_ar": "نفي رأي ← subjuntivo:\nNo creo que sea… · No es cierto que tenga… · Dudo que funcione.\nإثبات ← indicativo: Es evidente que… · Está claro que…\n\nلكن: el hecho de que + subjuntivo غالباً:\nEl hecho de que sea barato no significa que sea bueno.\n(no significa que + subjuntivo)\n\nكشف الافتراض: Usted da por sentado que…",
+   "examples": [
+    {
+     "es": "No es cierto que todos estén de acuerdo.",
+     "ar": "ليس صحيحاً أن الجميع موافق."
+    },
+    {
+     "es": "Que sea popular no significa que sea eficaz.",
+     "ar": "كونه شائعاً لا يعني أنه فعّال."
+    }
+   ]
+  },
+  {
+   "id": "g_c1_nuance",
+   "title_ar": "التخفيف والاحتمال",
+   "body_ar": "عبارات رسمية + مصدر:\ncabe señalar que… · conviene recordar que… · resulta difícil decir si…\n\nالاحتمال ← subjuntivo:\npuede que · es probable que · quizá(s) (غالباً)\na lo mejor + indicativo (كلام يومي)\n\nالتخفيف: en cierta medida · por lo general · tiende a + مصدر\nالتخمين بالمستقبل: Serán las diez. (لعلها العاشرة) · Habrá salido. (لعله خرج)",
+   "examples": [
+    {
+     "es": "Puede que tengan razón.",
+     "ar": "ربما كانوا على حق."
+    },
+    {
+     "es": "Los precios tienden a subir en verano.",
+     "ar": "تميل الأسعار إلى الارتفاع صيفاً."
+    }
+   ]
+  },
+  {
+   "id": "g_c1_opinion",
+   "title_ar": "بنية مقال الرأي",
+   "body_ar": "الأطروحة ← الحجة ← الاعتراض المتوقّع ← الردّ ← الدعوة\n\nعلامات الكاتب:\nsin duda (رأي) · según un estudio (حقيقة منسوبة)\n¿Acaso…? = سؤال بلاغي يتوقع النفي: ¿Acaso alguien lo duda?\n\nأدوات الترتيب الرسمية: en primer lugar · por otra parte · en definitiva",
+   "examples": [
+    {
+     "es": "¿Acaso no es evidente?",
+     "ar": "أليس ذلك واضحاً؟"
+    },
+    {
+     "es": "En definitiva, hay que decidir ya.",
+     "ar": "خلاصة القول، يجب القرار الآن."
+    }
+   ]
+  }
+ ],
+ "lessons": [
+  {
+   "id": "c1_u1_l1",
+   "title_ar": "أعترف ثم أردّ",
+   "title_es": "Conceder para convencer",
+   "objectives_ar": [
+    "الاعتراف بحجة الطرف الآخر ثم تجاوزها",
+    "si bien, por más que, a pesar de que",
+    "بناء جملة متوازنة"
+   ],
+   "prerequisites": [
+    "b2_u5_l6"
+   ],
+   "minutes": 26,
+   "work_relevance_ar": "من يعترف بنقطة خصمه يكسب ثقة المستمع.",
+   "source": "original-v1",
+   "grammar": [
+    "g_c1_concession"
+   ],
+   "items": [
+    {
+     "id": "si_bien_es_cierto_que",
+     "es": "si bien es cierto que…",
+     "ar": "صحيح أن… (إلا أن)",
+     "en": "while it is true that",
+     "pos": "تعبير",
+     "examples": [
+      {
+       "es": "Si bien es cierto que hay riesgos, son pequeños.",
+       "ar": "صحيح أن هناك مخاطر، لكنها صغيرة."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "por_mas_que",
+     "es": "por más que",
+     "ar": "مهما (فعل)",
+     "en": "however much",
+     "pos": "أداة ربط",
+     "examples": [
+      {
+       "es": "Por más que busquemos, no hay otra opción.",
+       "ar": "مهما بحثنا فلا خيار آخر."
+      }
+     ],
+     "note_ar": "+ subjuntivo للمستقبل أو الافتراض.",
+     "work": true
+    },
+    {
+     "id": "a_pesar_de_que",
+     "es": "a pesar de que",
+     "ar": "على الرغم من أن",
+     "en": "despite the fact that",
+     "pos": "أداة ربط",
+     "examples": [
+      {
+       "es": "Firmaron a pesar de que tenían dudas.",
+       "ar": "وقّعوا على الرغم من أنه كانت لديهم شكوك."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "aun_asi",
+     "es": "aun así",
+     "ar": "ومع ذلك",
+     "en": "even so",
+     "pos": "تعبير",
+     "examples": [
+      {
+       "es": "Era tarde; aun así, contestaron.",
+       "ar": "كان الوقت متأخراً؛ ومع ذلك ردّوا."
+      }
+     ],
+     "note_ar": "aun بلا نبر = حتى؛ و aún = ما زال.",
+     "work": true
+    },
+    {
+     "id": "ahora_bien",
+     "es": "ahora bien",
+     "ar": "غير أنّ / لكن (رسمي)",
+     "en": "however, that said",
+     "pos": "أداة ربط",
+     "examples": [
+      {
+       "es": "El plan es bueno. Ahora bien, falta dinero.",
+       "ar": "الخطة جيدة، غير أن المال ينقص."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "valer_la_pena",
+     "es": "valer la pena",
+     "ar": "يستحق العناء",
+     "en": "to be worth it",
+     "pos": "تعبير",
+     "examples": [
+      {
+       "es": "Vale la pena invertir en formación.",
+       "ar": "الاستثمار في التدريب يستحق العناء."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "persuadir",
+     "es": "persuadir",
+     "ar": "يُقنع (بالحجة)",
+     "en": "to persuade",
+     "pos": "فعل",
+     "examples": [
+      {
+       "es": "Logró persuadir al cliente.",
+       "ar": "نجح في إقناع العميل."
+      },
+      {
+       "es": "Sus argumentos no me convencen.",
+       "ar": "حججه لا تقنعني."
+      }
+     ],
+     "note_ar": "persuadir a alguien de algo، ومرادفه الأشيع convencer.",
+     "work": true
+    },
+    {
+     "id": "el_inconveniente",
+     "es": "el inconveniente",
+     "ar": "العيب / العائق",
+     "en": "drawback",
+     "pos": "اسم",
+     "examples": [
+      {
+       "es": "El plan tiene un inconveniente.",
+       "ar": "للخطة عيب واحد."
+      },
+      {
+       "es": "Ese argumento tiene varios inconvenientes.",
+       "ar": "لتلك الحجة عدة عيوب."
+      }
+     ],
+     "work": true
+    }
+   ],
+   "activities": [
+    {
+     "type": "teach",
+     "item": "si_bien_es_cierto_que"
+    },
+    {
+     "type": "teach",
+     "item": "por_mas_que"
+    },
+    {
+     "type": "mcq_meaning",
+     "item": "si_bien_es_cierto_que"
+    },
+    {
+     "type": "listen_choose",
+     "item": "por_mas_que"
+    },
+    {
+     "type": "note",
+     "title_ar": "اعترافٌ ثم ردّ",
+     "body_ar": "Si bien es cierto que…, …\nReconozco que… Ahora bien, …\nPor más que…, …",
+     "examples": [
+      {
+       "es": "Reconozco que tiene razón en parte.",
+       "ar": "أعترف أنه محق جزئياً."
+      },
+      {
+       "es": "Por barato que sea, no lo necesitamos.",
+       "ar": "مهما كان رخيصاً فلا نحتاجه."
+      }
+     ]
+    },
+    {
+     "type": "teach",
+     "item": "a_pesar_de_que"
+    },
+    {
+     "type": "teach",
+     "item": "aun_asi"
+    },
+    {
+     "type": "teach",
+     "item": "ahora_bien"
+    },
+    {
+     "type": "mcq_reverse",
+     "item": "a_pesar_de_que"
+    },
+    {
+     "type": "listen_pick_es",
+     "item": "aun_asi"
+    },
+    {
+     "type": "mcq_meaning",
+     "item": "ahora_bien"
+    },
+    {
+     "type": "teach",
+     "item": "valer_la_pena"
+    },
+    {
+     "type": "teach",
+     "item": "persuadir"
+    },
+    {
+     "type": "teach",
+     "item": "el_inconveniente"
+    },
+    {
+     "type": "mcq_meaning",
+     "item": "el_inconveniente"
+    },
+    {
+     "type": "listen_choose",
+     "item": "valer_la_pena"
+    },
+    {
+     "type": "mcq_reverse",
+     "item": "persuadir"
+    },
+    {
+     "type": "listen_pick_es",
+     "item": "a_pesar_de_que"
+    },
+    {
+     "type": "choice",
+     "prompt_ar": "اختر الصيغة الصحيحة:",
+     "choices": [
+      "insistan",
+      "insisten",
+      "insistirán"
+     ],
+     "answer": 0,
+     "skill": "grammar",
+     "choices_es": true,
+     "stimulus_es": "Por más que ___, no cambiaremos el precio.",
+     "explain_ar": "مهما فعلوا مستقبلاً ← subjuntivo: insistan."
+    },
+    {
+     "type": "fill",
+     "es": "Si bien ___ cierto que cuesta más, dura el doble.",
+     "answer": "es",
+     "ar": "صحيح أنه يكلف أكثر، لكنه يدوم الضعف.",
+     "options": [
+      "es",
+      "sea",
+      "fuera"
+     ],
+     "explain_ar": "si bien + حقيقة ← indicativo."
+    },
+    {
+     "type": "fill",
+     "es": "Por difícil que ___, lo terminaremos.",
+     "answer": "parezca",
+     "ar": "مهما بدا صعباً فسننهيه.",
+     "options": [
+      "parezca",
+      "parece",
+      "parecerá"
+     ],
+     "explain_ar": "por + صفة + que ← subjuntivo."
+    },
+    {
+     "type": "match",
+     "items": [
+      "por_mas_que",
+      "aun_asi",
+      "ahora_bien",
+      "persuadir"
+     ]
+    },
+    {
+     "type": "type_es",
+     "item": "persuadir"
+    },
+    {
+     "type": "type_es",
+     "item": "el_inconveniente"
+    },
+    {
+     "type": "order",
+     "es": "Firmaron el contrato a pesar de que tenían dudas.",
+     "ar": "وقّعوا العقد على الرغم من أنه كانت لديهم شكوك."
+    },
+    {
+     "type": "dictation",
+     "es": "Si bien es cierto que hay riesgos, vale la pena intentarlo.",
+     "ar": "صحيح أن هناك مخاطر، لكن المحاولة تستحق."
+    },
+    {
+     "type": "choice",
+     "prompt_ar": "ما رأي الكاتبة؟",
+     "choices": [
+      "مع العمل عن بُعد مع لقاء أسبوعي",
+      "ضد العمل عن بُعد",
+      "مع العودة الكاملة للمكتب"
+     ],
+     "answer": 0,
+     "skill": "reading",
+     "choices_es": false,
+     "prompt_es": "¿Cuál es la opinión de la autora?",
+     "stimulus_es": "«Si bien es cierto que el teletrabajo tiene inconvenientes, por más que algunos jefes insistan en volver a la oficina, los datos muestran que los equipos rinden igual o mejor. Aun así, conviene verse una vez por semana.»"
+    },
+    {
+     "type": "choice",
+     "prompt_ar": "استمع: ماذا قرّروا؟",
+     "choices": [
+      "المضيّ رغم المخاطرة",
+      "إلغاء المشروع",
+      "التأجيل"
+     ],
+     "answer": 0,
+     "skill": "listening",
+     "choices_es": false,
+     "prompt_es": "¿Qué decidieron?",
+     "audio_es": "El proyecto era arriesgado; aun así, decidieron seguir adelante."
+    },
+    {
+     "type": "respond",
+     "prompt_ar": "اكتب: «الاستثمار في التدريب يستحق العناء».",
+     "accepted": [
+      "Vale la pena invertir en formación.",
+      "Merece la pena invertir en formación.",
+      "Invertir en formación vale la pena.",
+      "Invertir en formación merece la pena."
+     ],
+     "audio_es": "Vale la pena invertir en formación."
+    },
+    {
+     "type": "speak",
+     "es": "Reconozco que tiene razón en parte; ahora bien, falta un dato importante.",
+     "ar": "أعترف أنك محق جزئياً، غير أن معلومة مهمة تنقص."
+    }
+   ]
+  },
+  {
+   "id": "c1_u1_l2",
+   "title_ar": "لو كنّا فعلنا…",
+   "title_es": "Si lo hubiéramos hecho…",
+   "objectives_ar": [
+    "الشرط المستحيل في الماضي",
+    "الحديث عن فرص ضائعة ودروس",
+    "de haber + participio"
+   ],
+   "prerequisites": [
+    "c1_u1_l1"
+   ],
+   "minutes": 26,
+   "work_relevance_ar": "تحليل قرار سابق دون لوم.",
+   "source": "original-v1",
+   "grammar": [
+    "g_c1_si_past"
+   ],
+   "items": [
+    {
+     "id": "de_haberlo_sabido",
+     "es": "de haberlo sabido",
+     "ar": "لو كنت أعلم ذلك",
+     "en": "had I known",
+     "pos": "تعبير",
+     "examples": [
+      {
+       "es": "De haberlo sabido, habríamos esperado.",
+       "ar": "لو كنا نعلم ذلك لانتظرنا."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "desaprovechar",
+     "es": "desaprovechar",
+     "ar": "يُضيّع (فرصة)",
+     "en": "to waste, miss",
+     "pos": "فعل",
+     "examples": [
+      {
+       "es": "No desaprovechemos esta ocasión.",
+       "ar": "لا نضيّع هذه المناسبة."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "arrepentirse_de",
+     "es": "arrepentirse de…",
+     "ar": "يندم على…",
+     "en": "to regret",
+     "pos": "فعل",
+     "examples": [
+      {
+       "es": "No me arrepiento de haberlo intentado.",
+       "ar": "لا أندم على أنني حاولت."
+      }
+     ],
+     "note_ar": "me arrepiento: e ← ie.",
+     "work": true
+    },
+    {
+     "id": "en_retrospectiva",
+     "es": "en retrospectiva",
+     "ar": "بالنظر إلى الماضي",
+     "en": "in retrospect",
+     "pos": "تعبير",
+     "examples": [
+      {
+       "es": "En retrospectiva, fue una buena decisión.",
+       "ar": "بالنظر إلى الماضي، كان قراراً جيداً."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "a_tiempo_de",
+     "es": "a tiempo de…",
+     "ar": "في الوقت المناسب لـ…",
+     "en": "in time to",
+     "pos": "تعبير",
+     "examples": [
+      {
+       "es": "Estamos a tiempo de corregirlo.",
+       "ar": "ما زال لدينا وقت لتصحيحه."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "prever",
+     "es": "prever",
+     "ar": "يتوقّع / يستشرف",
+     "en": "to foresee",
+     "pos": "فعل",
+     "examples": [
+      {
+       "es": "Nadie previó esta crisis.",
+       "ar": "لم يتوقّع أحد هذه الأزمة."
+      }
+     ],
+     "note_ar": "يُصرَّف مثل ver: preveo, previsto.",
+     "work": true
+    },
+    {
+     "id": "el_fracaso",
+     "es": "el fracaso",
+     "ar": "الفشل",
+     "en": "failure",
+     "pos": "اسم",
+     "examples": [
+      {
+       "es": "Aquel proyecto fue un fracaso.",
+       "ar": "كان ذلك المشروع فشلاً."
+      },
+      {
+       "es": "Sacamos una lección de cada fracaso.",
+       "ar": "نستخلص درساً من كل فشل."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "de_lo_contrario",
+     "es": "de lo contrario",
+     "ar": "وإلا",
+     "en": "otherwise",
+     "pos": "تعبير",
+     "examples": [
+      {
+       "es": "Hay que actuar ya; de lo contrario, será tarde.",
+       "ar": "يجب التحرك الآن، وإلا فسيفوت الأوان."
+      }
+     ],
+     "work": true
+    }
+   ],
+   "activities": [
+    {
+     "type": "teach",
+     "item": "de_haberlo_sabido"
+    },
+    {
+     "type": "teach",
+     "item": "desaprovechar"
+    },
+    {
+     "type": "mcq_meaning",
+     "item": "de_haberlo_sabido"
+    },
+    {
+     "type": "listen_choose",
+     "item": "desaprovechar"
+    },
+    {
+     "type": "note",
+     "title_ar": "تحليل بلا لوم",
+     "body_ar": "الواقع: No firmamos en mayo.\nالبديل: Si hubiéramos firmado…\nالدرس: La lección es que…",
+     "examples": [
+      {
+       "es": "Si hubiera leído la cláusula, ahora no tendríamos este problema.",
+       "ar": "لو قرأتُ البند لما كانت لدينا هذه المشكلة الآن."
+      }
+     ]
+    },
+    {
+     "type": "teach",
+     "item": "arrepentirse_de"
+    },
+    {
+     "type": "teach",
+     "item": "en_retrospectiva"
+    },
+    {
+     "type": "teach",
+     "item": "a_tiempo_de"
+    },
+    {
+     "type": "mcq_reverse",
+     "item": "arrepentirse_de"
+    },
+    {
+     "type": "listen_pick_es",
+     "item": "en_retrospectiva"
+    },
+    {
+     "type": "mcq_meaning",
+     "item": "a_tiempo_de"
+    },
+    {
+     "type": "teach",
+     "item": "prever"
+    },
+    {
+     "type": "teach",
+     "item": "el_fracaso"
+    },
+    {
+     "type": "teach",
+     "item": "de_lo_contrario"
+    },
+    {
+     "type": "mcq_meaning",
+     "item": "de_lo_contrario"
+    },
+    {
+     "type": "listen_choose",
+     "item": "prever"
+    },
+    {
+     "type": "mcq_reverse",
+     "item": "el_fracaso"
+    },
+    {
+     "type": "listen_pick_es",
+     "item": "arrepentirse_de"
+    },
+    {
+     "type": "choice",
+     "prompt_ar": "اختر الصيغة الصحيحة:",
+     "choices": [
+      "hubieran llamado",
+      "habrían llamado",
+      "llamaran"
+     ],
+     "answer": 0,
+     "skill": "grammar",
+     "choices_es": true,
+     "stimulus_es": "Si ___ antes, habríamos encontrado una solución.",
+     "explain_ar": "شرط ماضٍ لم يتحقق ← hubieran + participio."
+    },
+    {
+     "type": "fill",
+     "es": "Si hubiéramos firmado en mayo, ___ mucho dinero.",
+     "answer": "habríamos ahorrado",
+     "ar": "لو وقّعنا في مايو لوفّرنا مالاً كثيراً.",
+     "options": [
+      "habríamos ahorrado",
+      "ahorraremos",
+      "habremos ahorrado"
+     ],
+     "explain_ar": "النتيجة ← habría + participio."
+    },
+    {
+     "type": "fill",
+     "es": "De ___ sabido, no habría aceptado.",
+     "answer": "haberlo",
+     "ar": "لو كنت أعلم ذلك لما قبلت.",
+     "options": [
+      "haberlo",
+      "lo haber",
+      "habiéndolo"
+     ],
+     "explain_ar": "de + haber + participio والضمير يلتصق بـ haber."
+    },
+    {
+     "type": "match",
+     "items": [
+      "desaprovechar",
+      "en_retrospectiva",
+      "a_tiempo_de",
+      "el_fracaso"
+     ]
+    },
+    {
+     "type": "type_es",
+     "item": "prever"
+    },
+    {
+     "type": "type_es",
+     "item": "el_fracaso"
+    },
+    {
+     "type": "order",
+     "es": "No me arrepiento de haberlo intentado.",
+     "ar": "لا أندم على أنني حاولت."
+    },
+    {
+     "type": "dictation",
+     "es": "De haberlo sabido, habríamos esperado una semana más.",
+     "ar": "لو كنا نعلم ذلك لانتظرنا أسبوعاً آخر."
+    },
+    {
+     "type": "choice",
+     "prompt_ar": "ما العبرة التي يستخلصها الفريق؟",
+     "choices": [
+      "الاستماع قبل التصميم",
+      "العمل أسرع",
+      "خفض السعر"
+     ],
+     "answer": 0,
+     "skill": "reading",
+     "choices_es": false,
+     "prompt_es": "¿Qué lección saca el equipo?",
+     "stimulus_es": "«En retrospectiva, desaprovechamos una gran ocasión. Si hubiéramos preguntado al cliente qué necesitaba, no habríamos perdido tres meses. La lección es clara: primero escuchar, después diseñar.»"
+    },
+    {
+     "type": "choice",
+     "prompt_ar": "استمع: ماذا حدث فعلاً؟",
+     "choices": [
+      "لم يُخبَر ولم يساعد",
+      "أُخبِر وساعد",
+      "ساعد دون أن يُخبَر"
+     ],
+     "answer": 0,
+     "skill": "listening",
+     "choices_es": false,
+     "prompt_es": "¿Qué pasó realmente?",
+     "audio_es": "Si me hubieras avisado, te habría ayudado."
+    },
+    {
+     "type": "respond",
+     "prompt_ar": "ابدأ بـ De haberlo: «لو كنا نعلم ذلك لانتظرنا».",
+     "accepted": [
+      "De haberlo sabido, habríamos esperado.",
+      "De haberlo sabido, hubiéramos esperado."
+     ],
+     "audio_es": "De haberlo sabido, habríamos esperado."
+    },
+    {
+     "type": "speak",
+     "es": "Si nos hubieran avisado, habríamos actuado a tiempo.",
+     "ar": "لو أخبرونا لتحركنا في الوقت المناسب."
+    }
+   ]
+  },
+  {
+   "id": "c1_u1_l3",
+   "title_ar": "ما يهمّ فعلاً هو…",
+   "title_es": "Lo que de verdad importa es…",
+   "objectives_ar": [
+    "إبراز المعلومة: lo que… es que…, fue… quien",
+    "تغيير ترتيب الجملة",
+    "بناء ذروة في الخطاب"
+   ],
+   "prerequisites": [
+    "c1_u1_l2"
+   ],
+   "minutes": 26,
+   "work_relevance_ar": "الجملة نفسها تقنع أكثر حين تُبرز كلمتها المهمة.",
+   "source": "original-v1",
+   "grammar": [
+    "g_c1_cleft"
+   ],
+   "items": [
+    {
+     "id": "lo_que_esta_en_juego",
+     "es": "lo que está en juego",
+     "ar": "ما هو على المحكّ",
+     "en": "what is at stake",
+     "pos": "تعبير",
+     "examples": [
+      {
+       "es": "Lo que está en juego es nuestra credibilidad.",
+       "ar": "ما هو على المحكّ هو مصداقيتنا."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "ante_todo",
+     "es": "ante todo",
+     "ar": "قبل كل شيء",
+     "en": "above all",
+     "pos": "تعبير",
+     "examples": [
+      {
+       "es": "Ante todo, quiero ser honesto.",
+       "ar": "قبل كل شيء، أريد أن أكون صادقاً."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "si_que",
+     "es": "sí que",
+     "ar": "بالفعل / حقاً (تأكيد)",
+     "en": "really, indeed",
+     "pos": "تعبير",
+     "examples": [
+      {
+       "es": "Eso sí que es un cambio.",
+       "ar": "هذا حقاً تغيير."
+      }
+     ],
+     "note_ar": "للتأكيد؛ لا تكتب si بلا نبر.",
+     "work": true
+    },
+    {
+     "id": "de_ahi_que",
+     "es": "de ahí que…",
+     "ar": "ومن هنا فإن…",
+     "en": "hence",
+     "pos": "تعبير",
+     "examples": [
+      {
+       "es": "Faltan médicos en los hospitales; de ahí que haya tanta espera.",
+       "ar": "ينقص أطباء في المستشفيات؛ ومن هنا هذا الانتظار الطويل."
+      }
+     ],
+     "note_ar": "+ subjuntivo دائماً.",
+     "work": true
+    },
+    {
+     "id": "subrayar",
+     "es": "subrayar",
+     "ar": "يشدّد على",
+     "en": "to stress, underline",
+     "pos": "فعل",
+     "examples": [
+      {
+       "es": "Quiero subrayar dos ideas.",
+       "ar": "أريد أن أشدّد على فكرتين."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "el_quid_de_la_cuestion",
+     "es": "el quid de la cuestión",
+     "ar": "لبّ المسألة",
+     "en": "the crux of the matter",
+     "pos": "تعبير",
+     "examples": [
+      {
+       "es": "Ese es el quid de la cuestión.",
+       "ar": "هذا هو لبّ المسألة."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "creible",
+     "es": "creíble",
+     "ar": "قابل للتصديق / موثوق",
+     "en": "credible",
+     "pos": "صفة",
+     "examples": [
+      {
+       "es": "Los datos tienen que ser creíbles.",
+       "ar": "يجب أن تكون البيانات موثوقة."
+      },
+      {
+       "es": "Fue Ana quien dio la versión más creíble.",
+       "ar": "آنا هي من قدّمت الرواية الأكثر مصداقية."
+      }
+     ],
+     "note_ar": "العكس: increíble.",
+     "work": true
+    },
+    {
+     "id": "en_ultima_instancia",
+     "es": "en última instancia",
+     "ar": "في نهاية المطاف",
+     "en": "ultimately",
+     "pos": "تعبير",
+     "examples": [
+      {
+       "es": "En última instancia, decide el cliente.",
+       "ar": "في نهاية المطاف العميل هو من يقرّر."
+      }
+     ],
+     "work": true
+    }
+   ],
+   "activities": [
+    {
+     "type": "teach",
+     "item": "lo_que_esta_en_juego"
+    },
+    {
+     "type": "teach",
+     "item": "ante_todo"
+    },
+    {
+     "type": "mcq_meaning",
+     "item": "lo_que_esta_en_juego"
+    },
+    {
+     "type": "listen_choose",
+     "item": "ante_todo"
+    },
+    {
+     "type": "note",
+     "title_ar": "من عادية إلى مُبرَزة",
+     "body_ar": "Necesitamos tiempo. ← Lo que necesitamos es tiempo.\nAna lo descubrió. ← Fue Ana quien lo descubrió.",
+     "examples": [
+      {
+       "es": "Es en marzo cuando subirán los precios.",
+       "ar": "في مارس تحديداً سترتفع الأسعار."
+      },
+      {
+       "es": "Esa decisión la tomó la directora.",
+       "ar": "ذلك القرار اتخذته المديرة."
+      }
+     ]
+    },
+    {
+     "type": "teach",
+     "item": "si_que"
+    },
+    {
+     "type": "teach",
+     "item": "de_ahi_que"
+    },
+    {
+     "type": "teach",
+     "item": "subrayar"
+    },
+    {
+     "type": "mcq_reverse",
+     "item": "si_que"
+    },
+    {
+     "type": "listen_pick_es",
+     "item": "de_ahi_que"
+    },
+    {
+     "type": "mcq_meaning",
+     "item": "subrayar"
+    },
+    {
+     "type": "teach",
+     "item": "el_quid_de_la_cuestion"
+    },
+    {
+     "type": "teach",
+     "item": "creible"
+    },
+    {
+     "type": "teach",
+     "item": "en_ultima_instancia"
+    },
+    {
+     "type": "mcq_meaning",
+     "item": "en_ultima_instancia"
+    },
+    {
+     "type": "listen_choose",
+     "item": "el_quid_de_la_cuestion"
+    },
+    {
+     "type": "mcq_reverse",
+     "item": "creible"
+    },
+    {
+     "type": "listen_pick_es",
+     "item": "si_que"
+    },
+    {
+     "type": "choice",
+     "prompt_ar": "اختر الصيغة الصحيحة:",
+     "choices": [
+      "quien",
+      "que quien",
+      "lo que"
+     ],
+     "answer": 0,
+     "skill": "grammar",
+     "choices_es": true,
+     "stimulus_es": "Fue el cliente ___ propuso el cambio.",
+     "explain_ar": "إبراز الشخص ← fue… quien."
+    },
+    {
+     "type": "fill",
+     "es": "___ necesitamos es más tiempo.",
+     "answer": "Lo que",
+     "ar": "ما نحتاجه هو وقت أكثر.",
+     "options": [
+      "Lo que",
+      "Que",
+      "El que"
+     ],
+     "explain_ar": "إبراز الشيء ← lo que… es…."
+    },
+    {
+     "type": "fill",
+     "es": "Faltan datos; de ahí que no ___ decidir todavía.",
+     "answer": "podamos",
+     "ar": "تنقص بيانات؛ ومن هنا لا نستطيع القرار بعد.",
+     "options": [
+      "podamos",
+      "podemos",
+      "podremos"
+     ],
+     "explain_ar": "de ahí que ← subjuntivo دائماً."
+    },
+    {
+     "type": "match",
+     "items": [
+      "ante_todo",
+      "de_ahi_que",
+      "subrayar",
+      "creible"
+     ]
+    },
+    {
+     "type": "type_es",
+     "item": "subrayar"
+    },
+    {
+     "type": "type_es",
+     "item": "creible"
+    },
+    {
+     "type": "order",
+     "es": "Lo que está en juego es la confianza del cliente.",
+     "ar": "ما هو على المحكّ هو ثقة العميل."
+    },
+    {
+     "type": "dictation",
+     "es": "Ante todo, quiero subrayar que el cliente decide.",
+     "ar": "قبل كل شيء، أريد أن أشدّد على أن العميل هو من يقرّر."
+    },
+    {
+     "type": "choice",
+     "prompt_ar": "ما لبّ المسألة حسب النص؟",
+     "choices": [
+      "من يستطيع رؤية البيانات",
+      "السعر",
+      "سرعة الخدمة"
+     ],
+     "answer": 0,
+     "skill": "reading",
+     "choices_es": false,
+     "prompt_es": "Según el texto, ¿cuál es el quid de la cuestión?",
+     "stimulus_es": "«Se habla mucho del precio, pero lo que de verdad importa es otra cosa: quién puede ver los datos. Ese es el quid de la cuestión. En última instancia, lo que está en juego es la confianza.»"
+    },
+    {
+     "type": "choice",
+     "prompt_ar": "استمع: من اكتشف الخطأ؟",
+     "choices": [
+      "عميلة",
+      "الفني",
+      "المديرة"
+     ],
+     "answer": 0,
+     "skill": "listening",
+     "choices_es": false,
+     "prompt_es": "¿Quién encontró el error?",
+     "audio_es": "No fue el técnico quien encontró el error, sino una clienta."
+    },
+    {
+     "type": "respond",
+     "prompt_ar": "ابدأ بـ Lo que: «ما يقلقني هو السعر».",
+     "accepted": [
+      "Lo que me preocupa es el precio.",
+      "Lo que a mí me preocupa es el precio.",
+      "Lo que me inquieta es el precio."
+     ],
+     "audio_es": "Lo que me preocupa es el precio."
+    },
+    {
+     "type": "speak",
+     "es": "Lo que de verdad importa no es el precio, sino la confianza.",
+     "ar": "ما يهمّ فعلاً ليس السعر بل الثقة."
+    }
+   ]
+  },
+  {
+   "id": "c1_u1_l4",
+   "title_ar": "تفنيد حجة",
+   "title_es": "Rebatir un argumento",
+   "objectives_ar": [
+    "كشف ضعف الحجة",
+    "dar por sentado, partir de",
+    "الردّ على الفكرة لا على الشخص"
+   ],
+   "prerequisites": [
+    "c1_u1_l3"
+   ],
+   "minutes": 26,
+   "work_relevance_ar": "تفند الحجة وتحترم صاحبها.",
+   "source": "original-v1",
+   "grammar": [
+    "g_c1_refute"
+   ],
+   "items": [
+    {
+     "id": "dar_por_sentado",
+     "es": "dar por sentado",
+     "ar": "يسلّم بأن / يفترض",
+     "en": "to take for granted",
+     "pos": "تعبير",
+     "examples": [
+      {
+       "es": "No demos por sentado que aceptarán.",
+       "ar": "لا نفترض أنهم سيقبلون."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "partir_de",
+     "es": "partir de…",
+     "ar": "ينطلق من…",
+     "en": "to start from",
+     "pos": "تعبير",
+     "examples": [
+      {
+       "es": "Su argumento parte de una idea falsa.",
+       "ar": "حجته تنطلق من فكرة خاطئة."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "el_hecho_de_que",
+     "es": "el hecho de que…",
+     "ar": "كونُ أن… / حقيقة أن…",
+     "en": "the fact that",
+     "pos": "تعبير",
+     "examples": [
+      {
+       "es": "El hecho de que llueva no cambia nada.",
+       "ar": "كون السماء تمطر لا يغيّر شيئاً."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "carecer_de",
+     "es": "carecer de…",
+     "ar": "يفتقر إلى…",
+     "en": "to lack",
+     "pos": "فعل",
+     "examples": [
+      {
+       "es": "El informe carece de pruebas.",
+       "ar": "التقرير يفتقر إلى أدلة."
+      }
+     ],
+     "note_ar": "من نوع conocer: carezco.",
+     "work": true
+    },
+    {
+     "id": "la_prueba",
+     "es": "la prueba",
+     "ar": "الدليل / الاختبار",
+     "en": "proof; test",
+     "pos": "اسم",
+     "examples": [
+      {
+       "es": "No hay ninguna prueba de ello.",
+       "ar": "لا يوجد أي دليل على ذلك."
+      },
+      {
+       "es": "Las pruebas demuestran lo contrario.",
+       "ar": "الأدلة تثبت العكس."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "demostrar",
+     "es": "demostrar",
+     "ar": "يُثبت / يبرهن",
+     "en": "to prove, show",
+     "pos": "فعل",
+     "examples": [
+      {
+       "es": "Los datos demuestran que funciona.",
+       "ar": "البيانات تثبت أنه يعمل."
+      }
+     ],
+     "note_ar": "o ← ue: demuestra.",
+     "work": true
+    },
+    {
+     "id": "mas_bien",
+     "es": "más bien",
+     "ar": "بالأحرى",
+     "en": "rather",
+     "pos": "تعبير",
+     "examples": [
+      {
+       "es": "No es un fracaso, sino más bien una lección.",
+       "ar": "ليس فشلاً، بل بالأحرى درس."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "a_mi_juicio",
+     "es": "a mi juicio",
+     "ar": "في تقديري",
+     "en": "in my judgement",
+     "pos": "تعبير",
+     "examples": [
+      {
+       "es": "A mi juicio, el argumento no es sólido.",
+       "ar": "في تقديري الحجة ليست متينة."
+      }
+     ],
+     "work": true
+    }
+   ],
+   "activities": [
+    {
+     "type": "teach",
+     "item": "dar_por_sentado"
+    },
+    {
+     "type": "teach",
+     "item": "partir_de"
+    },
+    {
+     "type": "mcq_meaning",
+     "item": "dar_por_sentado"
+    },
+    {
+     "type": "listen_choose",
+     "item": "partir_de"
+    },
+    {
+     "type": "note",
+     "title_ar": "أربع خطوات للتفنيد",
+     "body_ar": "١. أعد الحجة بأمانة: Usted sostiene que…\n٢. اكشف الافتراض: Da por sentado que…\n٣. الدليل المضاد: Los datos demuestran que…\n٤. البديل: Más bien, …",
+     "examples": [
+      {
+       "es": "Dudo que esa cifra sea correcta.",
+       "ar": "أشك في أن هذا الرقم صحيح."
+      },
+      {
+       "es": "Que pregunten no significa que decidan hoy.",
+       "ar": "كونهم يسألون لا يعني أنهم يقرّرون اليوم."
+      },
+      {
+       "es": "Usted da por sentado algo; tú das por sentado algo.",
+       "ar": "حضرتك تفترض شيئاً؛ أنت تفترض شيئاً."
+      }
+     ]
+    },
+    {
+     "type": "teach",
+     "item": "el_hecho_de_que"
+    },
+    {
+     "type": "teach",
+     "item": "carecer_de"
+    },
+    {
+     "type": "teach",
+     "item": "la_prueba"
+    },
+    {
+     "type": "mcq_reverse",
+     "item": "el_hecho_de_que"
+    },
+    {
+     "type": "listen_pick_es",
+     "item": "carecer_de"
+    },
+    {
+     "type": "mcq_meaning",
+     "item": "la_prueba"
+    },
+    {
+     "type": "teach",
+     "item": "demostrar"
+    },
+    {
+     "type": "teach",
+     "item": "mas_bien"
+    },
+    {
+     "type": "teach",
+     "item": "a_mi_juicio"
+    },
+    {
+     "type": "mcq_meaning",
+     "item": "a_mi_juicio"
+    },
+    {
+     "type": "listen_choose",
+     "item": "demostrar"
+    },
+    {
+     "type": "mcq_reverse",
+     "item": "mas_bien"
+    },
+    {
+     "type": "listen_pick_es",
+     "item": "el_hecho_de_que"
+    },
+    {
+     "type": "choice",
+     "prompt_ar": "اختر الصيغة الصحيحة:",
+     "choices": [
+      "sea",
+      "es",
+      "será"
+     ],
+     "answer": 0,
+     "skill": "grammar",
+     "choices_es": true,
+     "stimulus_es": "Que sea barato no significa que ___ bueno.",
+     "explain_ar": "no significa que ← subjuntivo."
+    },
+    {
+     "type": "fill",
+     "es": "Los datos ___ que el método funciona.",
+     "answer": "demuestran",
+     "ar": "البيانات تثبت أن الطريقة تنجح.",
+     "options": [
+      "demuestran",
+      "demuestren",
+      "demostran"
+     ],
+     "explain_ar": "إثبات + indicativo، والفعل o ← ue: demuestran."
+    },
+    {
+     "type": "fill",
+     "es": "No es cierto que todos ___ de acuerdo.",
+     "answer": "estén",
+     "ar": "ليس صحيحاً أن الجميع موافق.",
+     "options": [
+      "estén",
+      "están",
+      "estarán"
+     ],
+     "explain_ar": "نفي الحقيقة ← subjuntivo."
+    },
+    {
+     "type": "match",
+     "items": [
+      "partir_de",
+      "carecer_de",
+      "la_prueba",
+      "mas_bien"
+     ]
+    },
+    {
+     "type": "type_es",
+     "item": "la_prueba"
+    },
+    {
+     "type": "type_es",
+     "item": "demostrar"
+    },
+    {
+     "type": "order",
+     "es": "No demos por sentado que el cliente aceptará.",
+     "ar": "لا نفترض أن العميل سيقبل."
+    },
+    {
+     "type": "dictation",
+     "es": "A mi juicio, su argumento parte de una idea falsa.",
+     "ar": "في تقديري حجته تنطلق من فكرة خاطئة."
+    },
+    {
+     "type": "choice",
+     "prompt_ar": "كيف يفنّد الكاتب الفكرة؟",
+     "choices": [
+      "ببيانات تُظهر أن معظمهم يختار للخدمة",
+      "بخفض السعر",
+      "بمهاجمة العملاء"
+     ],
+     "answer": 0,
+     "skill": "reading",
+     "choices_es": false,
+     "prompt_es": "¿Cómo rebate el autor la idea?",
+     "stimulus_es": "«Se dice que los clientes solo buscan el precio más bajo. Esa afirmación carece de pruebas. El hecho de que pregunten por el precio no significa que decidan por él: nuestros datos demuestran que siete de cada diez eligen por el servicio.»"
+    },
+    {
+     "type": "choice",
+     "prompt_ar": "استمع: ماذا ينتقد المتكلّم؟",
+     "choices": [
+      "نقص البيانات الحديثة",
+      "طول التقرير",
+      "لغة التقرير"
+     ],
+     "answer": 0,
+     "skill": "listening",
+     "choices_es": false,
+     "prompt_es": "¿Qué critica la persona que habla?",
+     "audio_es": "El informe es interesante, pero carece de datos recientes."
+    },
+    {
+     "type": "respond",
+     "prompt_ar": "اكتب: «لا يوجد أي دليل على ذلك».",
+     "accepted": [
+      "No hay ninguna prueba de ello.",
+      "No hay ninguna prueba de eso.",
+      "No existe ninguna prueba de ello.",
+      "No hay pruebas de ello."
+     ],
+     "audio_es": "No hay ninguna prueba de ello."
+    },
+    {
+     "type": "speak",
+     "es": "El hecho de que sea popular no significa que sea eficaz.",
+     "ar": "كونه شائعاً لا يعني أنه فعّال."
+    }
+   ]
+  },
+  {
+   "id": "c1_u1_l5",
+   "title_ar": "درجات اليقين",
+   "title_es": "Matizar una opinión",
+   "objectives_ar": [
+    "تخفيف الحكم: cabe, conviene, resulta",
+    "التعبير عن الاحتمال: puede que, quizá, es probable que",
+    "تجنّب التعميم"
+   ],
+   "prerequisites": [
+    "c1_u1_l4"
+   ],
+   "minutes": 26,
+   "work_relevance_ar": "في مستوى متقدم، الدقة أقوى من الجزم.",
+   "source": "original-v1",
+   "grammar": [
+    "g_c1_nuance"
+   ],
+   "items": [
+    {
+     "id": "cabe_senalar_que",
+     "es": "cabe señalar que…",
+     "ar": "تجدر الإشارة إلى أن…",
+     "en": "it should be noted that",
+     "pos": "تعبير",
+     "examples": [
+      {
+       "es": "Cabe señalar que el estudio es pequeño.",
+       "ar": "تجدر الإشارة إلى أن الدراسة صغيرة."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "conviene_recordar_que",
+     "es": "conviene recordar que…",
+     "ar": "يحسن التذكير بأن…",
+     "en": "it's worth remembering that",
+     "pos": "تعبير",
+     "examples": [
+      {
+       "es": "Conviene recordar que el plazo es corto.",
+       "ar": "يحسن التذكير بأن المهلة قصيرة."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "puede_que",
+     "es": "puede que",
+     "ar": "ربما / قد",
+     "en": "maybe, it may be that",
+     "pos": "تعبير",
+     "examples": [
+      {
+       "es": "Puede que lleguen tarde.",
+       "ar": "قد يصلون متأخرين."
+      },
+      {
+       "es": "Puede que tengas razón.",
+       "ar": "ربما أنت محق."
+      }
+     ],
+     "note_ar": "+ subjuntivo.",
+     "work": true
+    },
+    {
+     "id": "tender_a",
+     "es": "tender a…",
+     "ar": "يميل إلى…",
+     "en": "to tend to",
+     "pos": "فعل",
+     "examples": [
+      {
+       "es": "Los jóvenes tienden a enviar mensajes.",
+       "ar": "يميل الشباب إلى إرسال الرسائل."
+      },
+      {
+       "es": "Muchos jóvenes odian esperar.",
+       "ar": "كثير من الشباب يكرهون الانتظار."
+      }
+     ],
+     "note_ar": "e ← ie: tiendo.",
+     "work": true
+    },
+    {
+     "id": "en_cierta_medida",
+     "es": "en cierta medida",
+     "ar": "إلى حدّ معيّن",
+     "en": "to some extent",
+     "pos": "تعبير",
+     "examples": [
+      {
+       "es": "En cierta medida, todos somos responsables.",
+       "ar": "إلى حدّ معيّن كلنا مسؤولون."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "matizar",
+     "es": "matizar",
+     "ar": "يدقّق / يخفّف الحكم",
+     "en": "to qualify, nuance",
+     "pos": "فعل",
+     "examples": [
+      {
+       "es": "Me gustaría matizar lo que he dicho.",
+       "ar": "أودّ أن أدقّق ما قلته."
+      },
+      {
+       "es": "Ese titular hay que matizarlo.",
+       "ar": "ذلك العنوان يجب تدقيقه."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "probable",
+     "es": "probable",
+     "ar": "محتمل",
+     "en": "likely",
+     "pos": "صفة",
+     "examples": [
+      {
+       "es": "Es probable que cambien el plan.",
+       "ar": "من المحتمل أن يغيّروا الخطة."
+      },
+      {
+       "es": "Lo más probable es que acepten.",
+       "ar": "الأرجح أنهم سيقبلون."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "por_lo_general",
+     "es": "por lo general",
+     "ar": "بوجه عام",
+     "en": "generally",
+     "pos": "تعبير",
+     "examples": [
+      {
+       "es": "Por lo general, es así en todos los países.",
+       "ar": "بوجه عام الأمر كذلك في كل البلدان."
+      },
+      {
+       "es": "La culpa no es mía.",
+       "ar": "الخطأ ليس خطئي."
+      }
+     ],
+     "work": true
+    }
+   ],
+   "activities": [
+    {
+     "type": "teach",
+     "item": "cabe_senalar_que"
+    },
+    {
+     "type": "teach",
+     "item": "conviene_recordar_que"
+    },
+    {
+     "type": "mcq_meaning",
+     "item": "cabe_senalar_que"
+    },
+    {
+     "type": "listen_choose",
+     "item": "conviene_recordar_que"
+    },
+    {
+     "type": "note",
+     "title_ar": "من الجزم إلى الدقة",
+     "body_ar": "Todos los clientes quieren esto. ←\nPor lo general, los clientes tienden a preferir esto.",
+     "examples": [
+      {
+       "es": "Es probable que haya más cambios.",
+       "ar": "من المحتمل أن تكون هناك تغييرات أخرى."
+      },
+      {
+       "es": "A lo mejor vienen mañana.",
+       "ar": "ربما يأتون غداً."
+      }
+     ]
+    },
+    {
+     "type": "teach",
+     "item": "puede_que"
+    },
+    {
+     "type": "teach",
+     "item": "tender_a"
+    },
+    {
+     "type": "teach",
+     "item": "en_cierta_medida"
+    },
+    {
+     "type": "mcq_reverse",
+     "item": "puede_que"
+    },
+    {
+     "type": "listen_pick_es",
+     "item": "tender_a"
+    },
+    {
+     "type": "mcq_meaning",
+     "item": "en_cierta_medida"
+    },
+    {
+     "type": "teach",
+     "item": "matizar"
+    },
+    {
+     "type": "teach",
+     "item": "probable"
+    },
+    {
+     "type": "teach",
+     "item": "por_lo_general"
+    },
+    {
+     "type": "mcq_meaning",
+     "item": "por_lo_general"
+    },
+    {
+     "type": "listen_choose",
+     "item": "matizar"
+    },
+    {
+     "type": "mcq_reverse",
+     "item": "probable"
+    },
+    {
+     "type": "listen_pick_es",
+     "item": "puede_que"
+    },
+    {
+     "type": "choice",
+     "prompt_ar": "اختر الصيغة الصحيحة:",
+     "choices": [
+      "tenga",
+      "tiene",
+      "tendrá"
+     ],
+     "answer": 0,
+     "skill": "grammar",
+     "choices_es": true,
+     "stimulus_es": "Puede que el cliente ___ otra oferta.",
+     "explain_ar": "puede que ← subjuntivo."
+    },
+    {
+     "type": "fill",
+     "es": "Es probable que ___ el plan la semana que viene.",
+     "answer": "cambien",
+     "ar": "من المحتمل أن يغيّروا الخطة الأسبوع القادم.",
+     "options": [
+      "cambien",
+      "cambian",
+      "cambiarán"
+     ],
+     "explain_ar": "es probable que ← subjuntivo."
+    },
+    {
+     "type": "fill",
+     "es": "Los precios tienden ___ subir en verano.",
+     "answer": "a",
+     "ar": "تميل الأسعار إلى الارتفاع صيفاً.",
+     "options": [
+      "a",
+      "de",
+      "en"
+     ],
+     "explain_ar": "tender a + مصدر."
+    },
+    {
+     "type": "match",
+     "items": [
+      "conviene_recordar_que",
+      "tender_a",
+      "en_cierta_medida",
+      "probable"
+     ]
+    },
+    {
+     "type": "type_es",
+     "item": "matizar"
+    },
+    {
+     "type": "type_es",
+     "item": "probable"
+    },
+    {
+     "type": "order",
+     "es": "Cabe señalar que el estudio solo incluye cien personas.",
+     "ar": "تجدر الإشارة إلى أن الدراسة تشمل مئة شخص فقط."
+    },
+    {
+     "type": "dictation",
+     "es": "Por lo general, los clientes tienden a preferir lo conocido.",
+     "ar": "بوجه عام يميل العملاء إلى تفضيل المألوف."
+    },
+    {
+     "type": "choice",
+     "prompt_ar": "ما التدقيق الذي تضيفه الكاتبة؟",
+     "choices": [
+      "قد يكون التأثير أقل مما يبدو",
+      "النتائج خاطئة تماماً",
+      "الدراسة طويلة بما يكفي"
+     ],
+     "answer": 0,
+     "skill": "reading",
+     "choices_es": false,
+     "prompt_es": "¿Qué matiz añade la autora?",
+     "stimulus_es": "«Los resultados son buenos. Ahora bien, conviene recordar que el estudio duró solo dos meses y que, por lo general, las ventas tienden a subir en otoño. Puede que el efecto sea menor de lo que parece.»"
+    },
+    {
+     "type": "choice",
+     "prompt_ar": "استمع: ما درجة يقين المتكلّم؟",
+     "choices": [
+      "مرجّح لكنه غير متأكد",
+      "متأكد تماماً",
+      "يستبعد ذلك"
+     ],
+     "answer": 0,
+     "skill": "listening",
+     "choices_es": false,
+     "prompt_es": "¿Qué seguridad tiene la persona que habla?",
+     "audio_es": "Lo más probable es que acepten, pero no lo sé con certeza."
+    },
+    {
+     "type": "respond",
+     "prompt_ar": "ابدأ بـ Puede que: «قد يصلون متأخرين».",
+     "accepted": [
+      "Puede que lleguen tarde.",
+      "Puede que lleguen con retraso."
+     ],
+     "audio_es": "Puede que lleguen tarde."
+    },
+    {
+     "type": "speak",
+     "es": "Me gustaría matizar lo que he dicho: en cierta medida, usted tiene razón.",
+     "ar": "أودّ أن أدقّق ما قلته: إلى حدّ معيّن أنت محق."
+    }
+   ]
+  },
+  {
+   "id": "c1_u1_l6",
+   "title_ar": "قراءة واستماع: مقال رأي ومناظرة",
+   "title_es": "Lectura y escucha: una columna y un debate",
+   "objectives_ar": [
+    "تحليل بنية مقال رأي",
+    "متابعة مناظرة من ستة عشر دوراً",
+    "تمييز الحقيقة من الرأي"
+   ],
+   "prerequisites": [
+    "c1_u1_l5"
+   ],
+   "minutes": 32,
+   "work_relevance_ar": "قراءة مقال رأي وتفكيك حجته قبل الاقتناع بها.",
+   "source": "original-v1",
+   "grammar": [
+    "g_c1_opinion"
+   ],
+   "items": [
+    {
+     "id": "sostener_que",
+     "es": "sostener que…",
+     "ar": "يرى / يؤكد أن…",
+     "en": "to maintain that",
+     "pos": "فعل",
+     "examples": [
+      {
+       "es": "La autora sostiene que hay que cambiar la ley.",
+       "ar": "ترى الكاتبة أنه يجب تغيير القانون."
+      },
+      {
+       "es": "Yo sostengo lo contrario.",
+       "ar": "أنا أرى العكس."
+      }
+     ],
+     "note_ar": "يُصرَّف مثل tener.",
+     "work": true
+    },
+    {
+     "id": "en_definitiva",
+     "es": "en definitiva",
+     "ar": "خلاصة القول",
+     "en": "in short, ultimately",
+     "pos": "تعبير",
+     "examples": [
+      {
+       "es": "En definitiva, ganamos todos.",
+       "ar": "خلاصة القول، نربح جميعاً."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "acaso",
+     "es": "acaso",
+     "ar": "هل يا تُرى / أ… (سؤال بلاغي)",
+     "en": "perhaps, by any chance",
+     "pos": "ظرف",
+     "examples": [
+      {
+       "es": "¿Acaso alguien lo sabía?",
+       "ar": "وهل كان أحد يعرف؟"
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "la_jornada_laboral",
+     "es": "la jornada laboral",
+     "ar": "يوم العمل / الدوام",
+     "en": "working day",
+     "pos": "اسم",
+     "examples": [
+      {
+       "es": "Quieren reducir la jornada laboral.",
+       "ar": "يريدون تقليل ساعات الدوام."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "el_rendimiento",
+     "es": "el rendimiento",
+     "ar": "الأداء / المردود",
+     "en": "performance",
+     "pos": "اسم",
+     "examples": [
+      {
+       "es": "El rendimiento del equipo ha mejorado.",
+       "ar": "تحسّن أداء الفريق."
+      },
+      {
+       "es": "El rendimiento se mantiene en varios sectores.",
+       "ar": "يبقى الأداء كما هو في عدة قطاعات."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "cuestionar",
+     "es": "cuestionar",
+     "ar": "يشكّك في",
+     "en": "to question",
+     "pos": "فعل",
+     "examples": [
+      {
+       "es": "Nadie cuestiona su experiencia.",
+       "ar": "لا أحد يشكّك في خبرته."
+      },
+      {
+       "es": "Hoy debatimos esa cuestión.",
+       "ar": "نناقش اليوم تلك المسألة."
+      }
+     ],
+     "connections": [
+      {
+       "type": "false_friend",
+       "ar": "لا تعني «يسأل»؛ يسأل = preguntar."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "el_empleado",
+     "es": "el empleado",
+     "ar": "الموظف",
+     "en": "employee",
+     "pos": "اسم",
+     "examples": [
+      {
+       "es": "Los empleados están más motivados.",
+       "ar": "الموظفون أكثر تحفيزاً."
+      },
+      {
+       "es": "Cada empleado trabaja cuatro días.",
+       "ar": "كل موظف يعمل أربعة أيام."
+      }
+     ],
+     "work": true
+    }
+   ],
+   "activities": [
+    {
+     "type": "teach",
+     "item": "sostener_que"
+    },
+    {
+     "type": "teach",
+     "item": "en_definitiva"
+    },
+    {
+     "type": "mcq_meaning",
+     "item": "sostener_que"
+    },
+    {
+     "type": "listen_choose",
+     "item": "en_definitiva"
+    },
+    {
+     "type": "note",
+     "title_ar": "حقيقة أم رأي؟",
+     "body_ar": "حقيقة: Según el estudio, el 40 %…\nرأي: Es evidente que… / Sin duda…\nاسأل: أين الدليل؟",
+     "examples": [
+      {
+       "es": "Sostiene que el cambio es urgente.",
+       "ar": "يرى أن التغيير عاجل."
+      }
+     ]
+    },
+    {
+     "type": "teach",
+     "item": "acaso"
+    },
+    {
+     "type": "teach",
+     "item": "la_jornada_laboral"
+    },
+    {
+     "type": "teach",
+     "item": "el_rendimiento"
+    },
+    {
+     "type": "mcq_reverse",
+     "item": "acaso"
+    },
+    {
+     "type": "listen_pick_es",
+     "item": "la_jornada_laboral"
+    },
+    {
+     "type": "mcq_meaning",
+     "item": "el_rendimiento"
+    },
+    {
+     "type": "teach",
+     "item": "cuestionar"
+    },
+    {
+     "type": "teach",
+     "item": "el_empleado"
+    },
+    {
+     "type": "mcq_meaning",
+     "item": "el_empleado"
+    },
+    {
+     "type": "listen_choose",
+     "item": "cuestionar"
+    },
+    {
+     "type": "listen_pick_es",
+     "item": "acaso"
+    },
+    {
+     "type": "choice",
+     "prompt_ar": "اقرأ المقال: ما أطروحته؟",
+     "choices": [
+      "المهم أن نعمل بشكل أفضل لا أقل",
+      "يجب إغلاق كل الشركات أيام الجمعة",
+      "التجربة فشلت"
+     ],
+     "answer": 0,
+     "skill": "reading",
+     "choices_es": false,
+     "prompt_es": "¿Cuál es la tesis del texto?",
+     "stimulus_es": "Cuatro días bastan. Hace un año, una empresa valenciana de sesenta empleados decidió reducir la jornada laboral a cuatro días sin bajar los sueldos. Muchos dieron por sentado que sería un desastre. Se equivocaron: según los datos de la propia empresa, el rendimiento se ha mantenido y las bajas médicas han caído un tercio. Si bien es cierto que no todos los sectores pueden hacer lo mismo —un hospital no cierra los viernes—, el hecho de que sea difícil en algunos casos no significa que sea imposible en todos. ¿Acaso no se dijo lo mismo cuando se aprobó la jornada de ocho horas? Cabe señalar, además, que el ejemplo valenciano es pequeño y reciente; puede que los resultados cambien con el tiempo. Ahora bien, lo que de verdad importa no es el número de días, sino cómo trabajamos. De haber mantenido las reuniones de dos horas, la empresa habría fracasado. En definitiva, no se trata de trabajar menos, sino de trabajar mejor."
+    },
+    {
+     "type": "choice",
+     "prompt_ar": "أي اعتراض يعترف به الكاتب؟",
+     "choices": [
+      "ليست كل القطاعات قادرة على ذلك",
+      "الرواتب ستنخفض",
+      "الموظفون يرفضون"
+     ],
+     "answer": 0,
+     "skill": "reading",
+     "choices_es": false,
+     "prompt_es": "¿Qué objeción reconoce el autor?",
+     "stimulus_es": "Cuatro días bastan. Hace un año, una empresa valenciana de sesenta empleados decidió reducir la jornada laboral a cuatro días sin bajar los sueldos. Muchos dieron por sentado que sería un desastre. Se equivocaron: según los datos de la propia empresa, el rendimiento se ha mantenido y las bajas médicas han caído un tercio. Si bien es cierto que no todos los sectores pueden hacer lo mismo —un hospital no cierra los viernes—, el hecho de que sea difícil en algunos casos no significa que sea imposible en todos. ¿Acaso no se dijo lo mismo cuando se aprobó la jornada de ocho horas? Cabe señalar, además, que el ejemplo valenciano es pequeño y reciente; puede que los resultados cambien con el tiempo. Ahora bien, lo que de verdad importa no es el número de días, sino cómo trabajamos. De haber mantenido las reuniones de dos horas, la empresa habría fracasado. En definitiva, no se trata de trabajar menos, sino de trabajar mejor."
+    },
+    {
+     "type": "choice",
+     "prompt_ar": "ما التحفّظ الذي يذكره عن المثال؟",
+     "choices": [
+      "أنه صغير وحديث",
+      "أنه من بلد آخر",
+      "أن بياناته مزيفة"
+     ],
+     "answer": 0,
+     "skill": "reading",
+     "choices_es": false,
+     "prompt_es": "¿Qué matiz añade sobre el ejemplo?",
+     "stimulus_es": "Cuatro días bastan. Hace un año, una empresa valenciana de sesenta empleados decidió reducir la jornada laboral a cuatro días sin bajar los sueldos. Muchos dieron por sentado que sería un desastre. Se equivocaron: según los datos de la propia empresa, el rendimiento se ha mantenido y las bajas médicas han caído un tercio. Si bien es cierto que no todos los sectores pueden hacer lo mismo —un hospital no cierra los viernes—, el hecho de que sea difícil en algunos casos no significa que sea imposible en todos. ¿Acaso no se dijo lo mismo cuando se aprobó la jornada de ocho horas? Cabe señalar, además, que el ejemplo valenciano es pequeño y reciente; puede que los resultados cambien con el tiempo. Ahora bien, lo que de verdad importa no es el número de días, sino cómo trabajamos. De haber mantenido las reuniones de dos horas, la empresa habría fracasado. En definitiva, no se trata de trabajar menos, sino de trabajar mejor."
+    },
+    {
+     "type": "choice",
+     "prompt_ar": "ماذا كان سيحدث لو بقيت الاجتماعات الطويلة؟",
+     "choices": [
+      "لفشلت التجربة",
+      "لتحسّن الأداء",
+      "لزادت الرواتب"
+     ],
+     "answer": 0,
+     "skill": "reading",
+     "choices_es": false,
+     "prompt_es": "¿Qué habría pasado con las reuniones largas?",
+     "stimulus_es": "Cuatro días bastan. Hace un año, una empresa valenciana de sesenta empleados decidió reducir la jornada laboral a cuatro días sin bajar los sueldos. Muchos dieron por sentado que sería un desastre. Se equivocaron: según los datos de la propia empresa, el rendimiento se ha mantenido y las bajas médicas han caído un tercio. Si bien es cierto que no todos los sectores pueden hacer lo mismo —un hospital no cierra los viernes—, el hecho de que sea difícil en algunos casos no significa que sea imposible en todos. ¿Acaso no se dijo lo mismo cuando se aprobó la jornada de ocho horas? Cabe señalar, además, que el ejemplo valenciano es pequeño y reciente; puede que los resultados cambien con el tiempo. Ahora bien, lo que de verdad importa no es el número de días, sino cómo trabajamos. De haber mantenido las reuniones de dos horas, la empresa habría fracasado. En definitiva, no se trata de trabajar menos, sino de trabajar mejor."
+    },
+    {
+     "type": "choice",
+     "prompt_ar": "اختر الصيغة الصحيحة:",
+     "choices": [
+      "Acaso",
+      "Quizá que",
+      "Puede que"
+     ],
+     "answer": 0,
+     "skill": "grammar",
+     "choices_es": true,
+     "stimulus_es": "¿___ alguien puede dudarlo?",
+     "explain_ar": "سؤال بلاغي يتوقع النفي ← ¿Acaso…?"
+    },
+    {
+     "type": "fill",
+     "es": "El hecho de que ___ difícil no significa que sea imposible.",
+     "answer": "sea",
+     "ar": "كونه صعباً لا يعني أنه مستحيل.",
+     "options": [
+      "sea",
+      "será",
+      "era"
+     ],
+     "explain_ar": "el hecho de que هنا ← subjuntivo."
+    },
+    {
+     "type": "match",
+     "items": [
+      "en_definitiva",
+      "la_jornada_laboral",
+      "el_rendimiento",
+      "el_empleado"
+     ]
+    },
+    {
+     "type": "type_es",
+     "item": "cuestionar"
+    },
+    {
+     "type": "type_es",
+     "item": "el_empleado"
+    },
+    {
+     "type": "order",
+     "es": "En definitiva, no se trata de trabajar menos, sino mejor.",
+     "ar": "خلاصة القول، ليست المسألة أن نعمل أقل بل أفضل."
+    },
+    {
+     "type": "dictation",
+     "es": "La autora sostiene que el rendimiento de los empleados ha mejorado.",
+     "ar": "ترى الكاتبة أن أداء الموظفين تحسّن."
+    },
+    {
+     "type": "choice",
+     "prompt_ar": "استمع: حقيقة منسوبة أم رأي؟",
+     "choices": [
+      "حقيقة منسوبة إلى تقرير",
+      "رأي شخصي",
+      "سؤال بلاغي"
+     ],
+     "answer": 0,
+     "skill": "listening",
+     "choices_es": false,
+     "prompt_es": "¿Es un dato o una opinión?",
+     "audio_es": "Según el informe, seis de cada diez empleados prefieren la jornada corta."
+    },
+    {
+     "type": "choice",
+     "prompt_ar": "استمع: فيمَ يشكّك المتكلّم؟",
+     "choices": [
+      "في توقيت التطبيق لا في الفكرة",
+      "في الفكرة نفسها",
+      "في صاحب الفكرة"
+     ],
+     "answer": 0,
+     "skill": "listening",
+     "choices_es": false,
+     "prompt_es": "¿Qué cuestiona la persona que habla?",
+     "audio_es": "Nadie cuestiona la idea; lo que se discute es cuándo aplicarla."
+    },
+    {
+     "type": "respond",
+     "prompt_ar": "اختتم بـ En definitiva: «خلاصة القول، نربح جميعاً».",
+     "accepted": [
+      "En definitiva, ganamos todos.",
+      "En definitiva, todos ganamos.",
+      "En definitiva, salimos ganando todos.",
+      "En definitiva, todos salimos ganando."
+     ],
+     "audio_es": "En definitiva, ganamos todos."
+    },
+    {
+     "type": "speak",
+     "es": "Si bien es cierto que hay dudas, los datos demuestran lo contrario.",
+     "ar": "صحيح أن هناك شكوكاً، لكن البيانات تثبت العكس."
+    }
+   ]
+  }
+ ]
+}

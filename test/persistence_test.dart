@@ -192,7 +192,8 @@ void main() {
         await fresh.close();
         final v3 = raw.sqlite3.open(file.path);
         v3.execute(
-          'DROP TABLE saved_phrases; DROP TABLE assessment_answers; '
+          'DROP TABLE ai_usage; DROP TABLE saved_phrases; '
+          'DROP TABLE assessment_answers; '
           'DROP TABLE assessment_attempts; PRAGMA user_version = 3;',
         );
         v3.execute(
@@ -245,6 +246,7 @@ void main() {
         await fresh.close();
         final v4 = raw.sqlite3.open(file.path);
         v4.execute(
+          'DROP TABLE ai_usage; '
           'DROP INDEX IF EXISTS idx_assessment_answers_attempt; '
           'DROP TABLE assessment_answers; DROP TABLE assessment_attempts; '
           'PRAGMA user_version = 4;',
@@ -304,7 +306,10 @@ void main() {
         await db.close();
 
         final check = raw.sqlite3.open(file.path);
-        expect(check.select('PRAGMA user_version').single.values.single, 5);
+        expect(
+          check.select('PRAGMA user_version').single.values.single,
+          AppDatabase.latestSchemaVersion,
+        );
         final indexes = check
             .select("SELECT name FROM sqlite_master WHERE type = 'index'")
             .map((r) => r['name'])
@@ -312,6 +317,25 @@ void main() {
         expect(indexes, contains('idx_assessment_answers_attempt'));
         expect(indexes, contains('idx_assessment_answers_question'));
         check.close();
+      },
+    );
+
+    test(
+      'v5 → v6 adds an empty tutor usage table and keeps the rest',
+      () async {
+        final file = File('${tmp.path}/v5.sqlite');
+        final fresh = open(file);
+        await fresh.select(fresh.settings).get();
+        await fresh.close();
+        final v5 = raw.sqlite3.open(file.path);
+        v5.execute('DROP TABLE ai_usage; PRAGMA user_version = 5;');
+        v5.execute("INSERT INTO settings VALUES ('dailyMinutes', '20');");
+        v5.close();
+
+        final db = open(file);
+        expect((await SettingsRepository(db).load()).dailyMinutes, 20);
+        expect(await db.select(db.aiUsage).get(), isEmpty);
+        await db.close();
       },
     );
 

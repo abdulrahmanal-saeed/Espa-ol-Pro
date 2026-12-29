@@ -1,0 +1,2093 @@
+{
+ "grammar": [
+  {
+   "id": "g_b2_open_questions",
+   "title_ar": "الأسئلة المفتوحة",
+   "body_ar": "السؤال المغلق ينتهي بـ sí/no: ¿Tiene problemas?\nالمفتوح يفتح الحوار:\n¿Cómo gestionan ahora…? · ¿Qué pasaría si…? · ¿En qué medida…? · ¿Qué es lo que más…?\n\nحروف الجر تسبق أداة السؤال في الإسبانية، ولا تأتي في آخر الجملة:\n¿Con quién trabajan? · ¿De qué depende? · ¿Para qué lo necesitan?",
+   "examples": [
+    {
+     "es": "¿Con qué proveedor trabajan ahora?",
+     "ar": "مع أي مورّد تعملون الآن؟"
+    },
+    {
+     "es": "¿Qué es lo que más les preocupa?",
+     "ar": "ما أكثر ما يقلقكم؟"
+    }
+   ]
+  },
+  {
+   "id": "g_b2_compare_clause",
+   "title_ar": "المقارنة بجملة كاملة",
+   "body_ar": "más / menos + de lo que + فعل:\nEs más caro de lo que esperaba. (أغلى مما توقّعت)\nمع عدد: más de cien euros (وليس más que).\n\nالنتيجة القوية:\ntan + صفة + que · tanto/a + اسم + que:\nEs tan fácil que no necesita formación.\n\nهيكل الردّ: Entiendo que… → Precisamente por eso… → ¿Le parece si…?",
+   "examples": [
+    {
+     "es": "Cuesta menos de lo que piensa.",
+     "ar": "يكلف أقل مما تظن."
+    },
+    {
+     "es": "Es tan rápido que ahorra dos horas al día.",
+     "ar": "إنه سريع لدرجة أنه يوفّر ساعتين في اليوم."
+    }
+   ]
+  },
+  {
+   "id": "g_b2_conditions",
+   "title_ar": "روابط الشرط + subjuntivo",
+   "body_ar": "siempre que / siempre y cuando (بشرط أن)\na menos que / a no ser que (إلا إذا)\ncon tal de que (شرط أن، يكفي أن)\nsin que (دون أن)\nكلها + subjuntivo دائماً:\nPodemos bajar el precio siempre que firmen hoy.\n\nانتبه: siempre que + indicativo = «كلما»:\nSiempre que viajo, trabajo en el tren.",
+   "examples": [
+    {
+     "es": "No firmaremos a menos que cambien el plazo.",
+     "ar": "لن نوقّع إلا إذا غيّروا المهلة."
+    },
+    {
+     "es": "Lo hacemos siempre y cuando paguen antes.",
+     "ar": "نفعل ذلك بشرط أن يدفعوا قبل ذلك."
+    }
+   ]
+  },
+  {
+   "id": "g_b2_negotiate_si",
+   "title_ar": "التفاوض بصيغة افتراضية",
+   "body_ar": "الصيغة الافتراضية ألطف ولا تلزمك:\nSi nos hicieran un descuento, podríamos firmar hoy.\n¿Y si pagáramos la mitad ahora? (اقتراح)\n\nمقابل: Si nos hacen un descuento, firmamos hoy. (عرض مباشر ملزم)\n\ncuanto más…, más…: كلما زاد… زاد…\nCuanto más grande sea el pedido, más bajo será el precio.",
+   "examples": [
+    {
+     "es": "¿Y si dividiéramos el pago en dos partes?",
+     "ar": "وماذا لو قسمنا الدفع إلى جزأين؟"
+    },
+    {
+     "es": "Cuanto antes firmemos, mejor.",
+     "ar": "كلما وقّعنا أبكر كان أفضل."
+    }
+   ]
+  },
+  {
+   "id": "g_b2_close",
+   "title_ar": "الإغلاق: التلخيص ثم السؤال",
+   "body_ar": "التلخيص: Entonces, hemos quedado en que…\nquedar en que + indicativo · quedar en + مصدر\nالسؤال: ¿Le parece bien si preparo el contrato?\n\nلغة البنود:\nen un plazo de treinta días · con un aviso de un mes · a partir de la firma\n\nتاريخ قادم: el 1 de julio (بلا en).",
+   "examples": [
+    {
+     "es": "Hemos quedado en que el pago es a plazos.",
+     "ar": "اتفقنا على أن الدفع بالتقسيط."
+    },
+    {
+     "es": "El contrato empieza el 1 de julio.",
+     "ar": "العقد يبدأ في ١ يوليو."
+    }
+   ]
+  },
+  {
+   "id": "g_b2_haya",
+   "title_ar": "انتهى قبل ذلك: haya + participio",
+   "body_ar": "subjuntivo لحدث انتهى:\nhaya · hayas · haya · hayamos · hayáis · hayan + participio\nEspero que hayan recibido la oferta. (أتمنى أن تكونوا قد استلمتم)\nMe alegro de que hayamos llegado a un acuerdo.\nCuando haya firmado, se lo enviaré.\n\nقارن: Espero que reciban… (لاحقاً) / hayan recibido (قبل الآن).",
+   "examples": [
+    {
+     "es": "Me alegro de que hayan aceptado.",
+     "ar": "يسعدني أنكم قبلتم."
+    },
+    {
+     "es": "Es posible que ya haya llegado.",
+     "ar": "من الممكن أن يكون قد وصل بالفعل."
+    }
+   ]
+  }
+ ],
+ "lessons": [
+  {
+   "id": "b2_u4_l1",
+   "title_ar": "أسئلة الاكتشاف",
+   "title_es": "Preguntas de descubrimiento",
+   "objectives_ar": [
+    "طرح أسئلة مفتوحة عن الاحتياج",
+    "استكشاف أثر المشكلة",
+    "إظهار الإصغاء"
+   ],
+   "prerequisites": [
+    "b2_u3_l6"
+   ],
+   "minutes": 24,
+   "work_relevance_ar": "من يفهم احتياج العميل أولاً يبيع بلا ضغط.",
+   "source": "original-v1",
+   "grammar": [
+    "g_b2_open_questions"
+   ],
+   "items": [
+    {
+     "id": "como_gestionan",
+     "es": "¿Cómo gestionan…?",
+     "ar": "كيف تديرون…؟",
+     "en": "how do you manage…?",
+     "pos": "سؤال",
+     "examples": [
+      {
+       "es": "¿Cómo gestionan ahora los pedidos?",
+       "ar": "كيف تديرون الطلبات الآن؟"
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "la_necesidad",
+     "es": "la necesidad",
+     "ar": "الاحتياج / الحاجة",
+     "en": "need",
+     "pos": "اسم",
+     "examples": [
+      {
+       "es": "Queremos entender sus necesidades.",
+       "ar": "نريد أن نفهم احتياجاتكم."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "me_preocupa",
+     "es": "me preocupa…",
+     "ar": "يقلقني…",
+     "en": "I'm worried about",
+     "pos": "تعبير",
+     "examples": [
+      {
+       "es": "Me preocupa la seguridad de los datos.",
+       "ar": "يقلقني أمان البيانات."
+      }
+     ],
+     "note_ar": "مثل gustar: me preocupa / me preocupan.",
+     "work": true
+    },
+    {
+     "id": "afectar_a",
+     "es": "afectar a…",
+     "ar": "يؤثّر على…",
+     "en": "to affect",
+     "pos": "فعل",
+     "examples": [
+      {
+       "es": "¿Cómo afecta este problema a su equipo?",
+       "ar": "كيف تؤثّر هذه المشكلة على فريقكم؟"
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "que_pasaria_si",
+     "es": "¿Qué pasaría si…?",
+     "ar": "ماذا سيحدث لو…؟",
+     "en": "what would happen if…?",
+     "pos": "سؤال",
+     "examples": [
+      {
+       "es": "¿Qué pasaría si no cambiaran nada?",
+       "ar": "ماذا سيحدث لو لم تغيّروا شيئاً؟"
+      }
+     ],
+     "note_ar": "بعد si الافتراضية: imperfecto de subjuntivo.",
+     "work": true
+    },
+    {
+     "id": "hoy_en_dia",
+     "es": "hoy en día",
+     "ar": "في الوقت الحاضر",
+     "en": "nowadays",
+     "pos": "تعبير",
+     "examples": [
+      {
+       "es": "Hoy en día todo es más rápido.",
+       "ar": "في الوقت الحاضر كل شيء أسرع."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "tomar_nota",
+     "es": "tomar nota",
+     "ar": "يدوّن ملاحظة",
+     "en": "to take note",
+     "pos": "تعبير",
+     "examples": [
+      {
+       "es": "Tomo nota de su comentario.",
+       "ar": "أدوّن ملاحظتك."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "la_prioridad",
+     "es": "la prioridad",
+     "ar": "الأولوية",
+     "en": "priority",
+     "pos": "اسم",
+     "examples": [
+      {
+       "es": "Nuestra prioridad es ahorrar tiempo.",
+       "ar": "أولويتنا هي توفير الوقت."
+      },
+      {
+       "es": "Hoy en día perdemos muchas horas.",
+       "ar": "نخسر حالياً ساعات كثيرة."
+      }
+     ],
+     "work": true
+    }
+   ],
+   "activities": [
+    {
+     "type": "teach",
+     "item": "como_gestionan"
+    },
+    {
+     "type": "teach",
+     "item": "la_necesidad"
+    },
+    {
+     "type": "mcq_meaning",
+     "item": "como_gestionan"
+    },
+    {
+     "type": "listen_choose",
+     "item": "la_necesidad"
+    },
+    {
+     "type": "note",
+     "title_ar": "اكتشاف في أربع أسئلة",
+     "body_ar": "الوضع: ¿Cómo gestionan…?\nالمشكلة: ¿Qué es lo que más les preocupa?\nالأثر: ¿Cómo afecta a…?\nالحلم: ¿Qué cambiaría si…?",
+     "examples": [
+      {
+       "es": "¿De qué depende la decisión?",
+       "ar": "على ماذا يعتمد القرار؟"
+      },
+      {
+       "es": "¿Para qué necesitan el sistema?",
+       "ar": "لماذا تحتاجون النظام؟"
+      }
+     ]
+    },
+    {
+     "type": "teach",
+     "item": "me_preocupa"
+    },
+    {
+     "type": "teach",
+     "item": "afectar_a"
+    },
+    {
+     "type": "teach",
+     "item": "que_pasaria_si"
+    },
+    {
+     "type": "mcq_reverse",
+     "item": "me_preocupa"
+    },
+    {
+     "type": "listen_pick_es",
+     "item": "afectar_a"
+    },
+    {
+     "type": "mcq_meaning",
+     "item": "que_pasaria_si"
+    },
+    {
+     "type": "teach",
+     "item": "hoy_en_dia"
+    },
+    {
+     "type": "teach",
+     "item": "tomar_nota"
+    },
+    {
+     "type": "teach",
+     "item": "la_prioridad"
+    },
+    {
+     "type": "mcq_meaning",
+     "item": "la_prioridad"
+    },
+    {
+     "type": "listen_choose",
+     "item": "hoy_en_dia"
+    },
+    {
+     "type": "mcq_reverse",
+     "item": "tomar_nota"
+    },
+    {
+     "type": "listen_pick_es",
+     "item": "me_preocupa"
+    },
+    {
+     "type": "choice",
+     "prompt_ar": "اختر الصيغة الصحيحة:",
+     "choices": [
+      "De qué",
+      "Qué de",
+      "De que"
+     ],
+     "answer": 0,
+     "skill": "grammar",
+     "choices_es": true,
+     "stimulus_es": "¿___ depende la decisión?",
+     "explain_ar": "حرف الجر يسبق أداة السؤال: de qué، مع علامة النبر."
+    },
+    {
+     "type": "fill",
+     "es": "¿Qué pasaría si no ___ nada?",
+     "answer": "cambiaran",
+     "ar": "ماذا سيحدث لو لم تغيّروا شيئاً؟",
+     "options": [
+      "cambiaran",
+      "cambiarían",
+      "cambian"
+     ],
+     "explain_ar": "بعد si الافتراضية ← imperfecto de subjuntivo."
+    },
+    {
+     "type": "fill",
+     "es": "Nos ___ mucho los costes.",
+     "answer": "preocupan",
+     "ar": "تقلقنا التكاليف كثيراً.",
+     "options": [
+      "preocupan",
+      "preocupa",
+      "preocupamos"
+     ],
+     "explain_ar": "مثل gustar: الفاعل los costes جمع ← preocupan."
+    },
+    {
+     "type": "match",
+     "items": [
+      "la_necesidad",
+      "afectar_a",
+      "que_pasaria_si",
+      "tomar_nota"
+     ]
+    },
+    {
+     "type": "type_es",
+     "item": "afectar_a"
+    },
+    {
+     "type": "type_es",
+     "item": "la_prioridad"
+    },
+    {
+     "type": "order",
+     "es": "¿Cómo afecta este problema a su equipo?",
+     "ar": "كيف تؤثّر هذه المشكلة على فريقكم؟"
+    },
+    {
+     "type": "dictation",
+     "es": "Nuestra prioridad es ahorrar tiempo y entender sus necesidades.",
+     "ar": "أولويتنا هي توفير الوقت وفهم احتياجاتكم."
+    },
+    {
+     "type": "choice",
+     "prompt_ar": "ما أولوية العميلة؟",
+     "choices": [
+      "أن يصل الطلب صحيحاً",
+      "خفض السعر",
+      "زيادة عدد الموظفين"
+     ],
+     "answer": 0,
+     "skill": "reading",
+     "choices_es": false,
+     "prompt_es": "¿Cuál es la prioridad de la clienta?",
+     "stimulus_es": "«Hoy en día gestionamos los pedidos por correo y perdemos muchas horas. No me preocupa el precio, me preocupan los errores. Nuestra prioridad es que el cliente reciba bien su pedido.»"
+    },
+    {
+     "type": "choice",
+     "prompt_ar": "استمع: ما الذي يقلق المتكلّم؟",
+     "choices": [
+      "أمان البيانات",
+      "سعر الخدمة",
+      "مدة العقد"
+     ],
+     "answer": 0,
+     "skill": "listening",
+     "choices_es": false,
+     "prompt_es": "¿Qué le preocupa a la persona que habla?",
+     "audio_es": "Me preocupa la seguridad de nuestros datos."
+    },
+    {
+     "type": "respond",
+     "prompt_ar": "اسأل العميل (ustedes): «كيف تديرون الطلبات الآن؟»",
+     "accepted": [
+      "¿Cómo gestionan ahora los pedidos?",
+      "¿Cómo gestionan los pedidos ahora?",
+      "¿Cómo gestionan ustedes ahora los pedidos?"
+     ],
+     "audio_es": "¿Cómo gestionan ahora los pedidos?"
+    },
+    {
+     "type": "speak",
+     "es": "¿Qué es lo que más les preocupa? ¿Cómo afecta a su equipo?",
+     "ar": "ما أكثر ما يقلقكم؟ كيف يؤثّر ذلك على فريقكم؟"
+    }
+   ]
+  },
+  {
+   "id": "b2_u4_l2",
+   "title_ar": "معالجة الاعتراض",
+   "title_es": "Responder a una objeción",
+   "objectives_ar": [
+    "الاعتراف بالاعتراض قبل الردّ",
+    "إعادة تأطير السعر كقيمة",
+    "المقارنة: más de lo que, tan… que"
+   ],
+   "prerequisites": [
+    "b2_u4_l1"
+   ],
+   "minutes": 24,
+   "work_relevance_ar": "«السعر مرتفع» ليست نهاية الحديث بل بدايته.",
+   "source": "original-v1",
+   "grammar": [
+    "g_b2_compare_clause"
+   ],
+   "items": [
+    {
+     "id": "de_lo_que",
+     "es": "de lo que…",
+     "ar": "مما… (بعد المقارنة)",
+     "en": "than (+ clause)",
+     "pos": "تعبير",
+     "examples": [
+      {
+       "es": "Es más sencillo de lo que parece.",
+       "ar": "إنه أبسط مما يبدو."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "la_objecion",
+     "es": "la objeción",
+     "ar": "الاعتراض",
+     "en": "objection",
+     "pos": "اسم",
+     "examples": [
+      {
+       "es": "Es una objeción muy habitual.",
+       "ar": "إنه اعتراض معتاد جداً."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "ahorrar",
+     "es": "ahorrar",
+     "ar": "يوفّر / يدّخر",
+     "en": "to save",
+     "pos": "فعل",
+     "examples": [
+      {
+       "es": "Con este sistema ahorran diez horas al mes.",
+       "ar": "بهذا النظام توفّرون عشر ساعات في الشهر."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "precisamente_por_eso",
+     "es": "precisamente por eso",
+     "ar": "لهذا السبب تحديداً",
+     "en": "precisely for that reason",
+     "pos": "تعبير",
+     "examples": [
+      {
+       "es": "Precisamente por eso ofrecemos una prueba.",
+       "ar": "لهذا السبب تحديداً نقدّم تجربة."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "la_prueba_gratuita",
+     "es": "la prueba gratuita",
+     "ar": "التجربة المجانية",
+     "en": "free trial",
+     "pos": "اسم",
+     "examples": [
+      {
+       "es": "La prueba gratuita dura un mes.",
+       "ar": "التجربة المجانية تستمر شهراً."
+      }
+     ],
+     "connections": [
+      {
+       "type": "false_friend",
+       "ar": "gratuito = مجاني، لا gratuitous."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "se_sale_de",
+     "es": "se sale de…",
+     "ar": "يتجاوز (الميزانية)",
+     "en": "it goes beyond",
+     "pos": "تعبير",
+     "examples": [
+      {
+       "es": "El precio se sale de nuestro presupuesto.",
+       "ar": "السعر يتجاوز ميزانيتنا."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "rentable",
+     "es": "rentable",
+     "ar": "مُجدٍ / مربح",
+     "en": "profitable, cost-effective",
+     "pos": "صفة",
+     "examples": [
+      {
+       "es": "A largo plazo es más rentable.",
+       "ar": "على المدى الطويل هو أكثر جدوى."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "ya_tenemos_proveedor",
+     "es": "ya tenemos proveedor",
+     "ar": "لدينا مورّد بالفعل",
+     "en": "we already have a supplier",
+     "pos": "تعبير",
+     "examples": [
+      {
+       "es": "Gracias, pero ya tenemos proveedor.",
+       "ar": "شكراً، لكن لدينا مورّد بالفعل."
+      }
+     ],
+     "note_ar": "اسم المهنة أو الدور بلا أداة بعد tener في هذا الاستعمال.",
+     "work": true
+    }
+   ],
+   "activities": [
+    {
+     "type": "teach",
+     "item": "de_lo_que"
+    },
+    {
+     "type": "teach",
+     "item": "la_objecion"
+    },
+    {
+     "type": "mcq_meaning",
+     "item": "de_lo_que"
+    },
+    {
+     "type": "listen_choose",
+     "item": "la_objecion"
+    },
+    {
+     "type": "note",
+     "title_ar": "ثلاث خطوات",
+     "body_ar": "١. Entiendo que el precio es importante.\n٢. Precisamente por eso…\n٣. ¿Le parece si hacemos una prueba?",
+     "examples": [
+      {
+       "es": "Es más rentable de lo que parece.",
+       "ar": "إنه أكثر جدوى مما يبدو."
+      },
+      {
+       "es": "El ahorro es de más de cien euros al mes.",
+       "ar": "التوفير أكثر من مئة يورو في الشهر."
+      }
+     ]
+    },
+    {
+     "type": "teach",
+     "item": "ahorrar"
+    },
+    {
+     "type": "teach",
+     "item": "precisamente_por_eso"
+    },
+    {
+     "type": "teach",
+     "item": "la_prueba_gratuita"
+    },
+    {
+     "type": "mcq_reverse",
+     "item": "ahorrar"
+    },
+    {
+     "type": "listen_pick_es",
+     "item": "precisamente_por_eso"
+    },
+    {
+     "type": "mcq_meaning",
+     "item": "la_prueba_gratuita"
+    },
+    {
+     "type": "teach",
+     "item": "se_sale_de"
+    },
+    {
+     "type": "teach",
+     "item": "rentable"
+    },
+    {
+     "type": "teach",
+     "item": "ya_tenemos_proveedor"
+    },
+    {
+     "type": "mcq_meaning",
+     "item": "ya_tenemos_proveedor"
+    },
+    {
+     "type": "listen_choose",
+     "item": "se_sale_de"
+    },
+    {
+     "type": "mcq_reverse",
+     "item": "rentable"
+    },
+    {
+     "type": "listen_pick_es",
+     "item": "ahorrar"
+    },
+    {
+     "type": "choice",
+     "prompt_ar": "اختر الصيغة الصحيحة:",
+     "choices": [
+      "de lo que",
+      "que lo que",
+      "de que"
+     ],
+     "answer": 0,
+     "skill": "grammar",
+     "choices_es": true,
+     "stimulus_es": "El sistema es más fácil ___ parece.",
+     "explain_ar": "مقارنة بجملة ← de lo que."
+    },
+    {
+     "type": "fill",
+     "es": "Es ___ rápido que ahorra dos horas al día.",
+     "answer": "tan",
+     "ar": "إنه سريع لدرجة أنه يوفّر ساعتين في اليوم.",
+     "options": [
+      "tan",
+      "tanto",
+      "más"
+     ],
+     "explain_ar": "tan + صفة + que للنتيجة."
+    },
+    {
+     "type": "fill",
+     "es": "Cuesta más ___ mil euros.",
+     "answer": "de",
+     "ar": "يكلف أكثر من ألف يورو.",
+     "options": [
+      "de",
+      "que",
+      "a"
+     ],
+     "explain_ar": "مع الأعداد: más de."
+    },
+    {
+     "type": "match",
+     "items": [
+      "la_objecion",
+      "precisamente_por_eso",
+      "la_prueba_gratuita",
+      "rentable"
+     ]
+    },
+    {
+     "type": "type_es",
+     "item": "ahorrar"
+    },
+    {
+     "type": "type_es",
+     "item": "rentable"
+    },
+    {
+     "type": "order",
+     "es": "Precisamente por eso ofrecemos una prueba gratuita.",
+     "ar": "لهذا السبب تحديداً نقدّم تجربة مجانية."
+    },
+    {
+     "type": "dictation",
+     "es": "El precio se sale de nuestro presupuesto, pero es más rentable de lo que parece.",
+     "ar": "السعر يتجاوز ميزانيتنا، لكنه أكثر جدوى مما يبدو."
+    },
+    {
+     "type": "choice",
+     "prompt_ar": "كيف يردّ البائع على الاعتراض؟",
+     "choices": [
+      "يقترح تجربة مجانية",
+      "يخفض السعر",
+      "ينهي المكالمة"
+     ],
+     "answer": 0,
+     "skill": "reading",
+     "choices_es": false,
+     "prompt_es": "¿Cómo responde el vendedor a la objeción?",
+     "stimulus_es": "«— Ya tenemos proveedor y su oferta es más cara. — Lo entiendo. Precisamente por eso le propongo una prueba gratuita de un mes. Si no ahorran tiempo, no pagan nada.»"
+    },
+    {
+     "type": "choice",
+     "prompt_ar": "استمع: ما اعتراض العميل؟",
+     "choices": [
+      "السعر فوق الميزانية",
+      "المهلة قصيرة",
+      "لديه مورّد آخر"
+     ],
+     "answer": 0,
+     "skill": "listening",
+     "choices_es": false,
+     "prompt_es": "¿Qué objeción tiene el cliente?",
+     "audio_es": "Es interesante, pero se sale de nuestro presupuesto."
+    },
+    {
+     "type": "respond",
+     "prompt_ar": "أجب العميل: «إنه أبسط مما يبدو».",
+     "accepted": [
+      "Es más sencillo de lo que parece.",
+      "Es más fácil de lo que parece.",
+      "Es más simple de lo que parece."
+     ],
+     "audio_es": "Es más sencillo de lo que parece."
+    },
+    {
+     "type": "speak",
+     "es": "Entiendo su objeción. Precisamente por eso ofrecemos una prueba gratuita.",
+     "ar": "أتفهّم اعتراضك. لهذا السبب تحديداً نقدّم تجربة مجانية."
+    }
+   ]
+  },
+  {
+   "id": "b2_u4_l3",
+   "title_ar": "بشرط أن…",
+   "title_es": "Siempre que…",
+   "objectives_ar": [
+    "وضع شروط: siempre que, a menos que, con tal de que",
+    "صياغة عرض مشروط",
+    "تحديد ما لا يمكن قبوله"
+   ],
+   "prerequisites": [
+    "b2_u4_l2"
+   ],
+   "minutes": 24,
+   "work_relevance_ar": "كل تنازل بلا مقابل يُضعف موقفك.",
+   "source": "original-v1",
+   "grammar": [
+    "g_b2_conditions"
+   ],
+   "items": [
+    {
+     "id": "siempre_que",
+     "es": "siempre que",
+     "ar": "بشرط أن",
+     "en": "provided that",
+     "pos": "تعبير",
+     "examples": [
+      {
+       "es": "Acepto siempre que incluya el soporte.",
+       "ar": "أقبل بشرط أن يشمل الدعم."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "a_menos_que",
+     "es": "a menos que",
+     "ar": "إلا إذا",
+     "en": "unless",
+     "pos": "تعبير",
+     "examples": [
+      {
+       "es": "No es posible a menos que cambiemos la fecha.",
+       "ar": "ليس ممكناً إلا إذا غيّرنا التاريخ."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "con_tal_de_que",
+     "es": "con tal de que",
+     "ar": "شرط أن (يكفي أن)",
+     "en": "as long as",
+     "pos": "تعبير",
+     "examples": [
+      {
+       "es": "Esperamos una semana con tal de que nos avisen.",
+       "ar": "ننتظر أسبوعاً شرط أن تخبرونا."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "aceptar",
+     "es": "aceptar",
+     "ar": "يقبل",
+     "en": "to accept",
+     "pos": "فعل",
+     "examples": [
+      {
+       "es": "No podemos aceptar esas condiciones.",
+       "ar": "لا نستطيع قبول هذه الشروط."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "rechazar",
+     "es": "rechazar",
+     "ar": "يرفض",
+     "en": "to reject",
+     "pos": "فعل",
+     "examples": [
+      {
+       "es": "El cliente rechazó la primera oferta.",
+       "ar": "رفض العميل العرض الأول."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "estar_dispuesto_a",
+     "es": "estar dispuesto a…",
+     "ar": "يكون مستعداً لـ…",
+     "en": "to be willing to",
+     "pos": "تعبير",
+     "examples": [
+      {
+       "es": "Estamos dispuestos a negociar el plazo.",
+       "ar": "نحن مستعدون للتفاوض على المهلة."
+      }
+     ],
+     "note_ar": "يطابق: dispuesta, dispuestos.",
+     "work": true
+    },
+    {
+     "id": "el_margen",
+     "es": "el margen",
+     "ar": "الهامش / مجال المناورة",
+     "en": "margin, leeway",
+     "pos": "اسم",
+     "examples": [
+      {
+       "es": "Tenemos poco margen en el precio.",
+       "ar": "لدينا هامش ضيّق في السعر."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "sin_que",
+     "es": "sin que",
+     "ar": "دون أن",
+     "en": "without (+ clause)",
+     "pos": "تعبير",
+     "examples": [
+      {
+       "es": "Podemos cambiarlo sin que cueste más.",
+       "ar": "يمكننا تغييره دون أن يكلف أكثر."
+      }
+     ],
+     "work": true
+    }
+   ],
+   "activities": [
+    {
+     "type": "teach",
+     "item": "siempre_que"
+    },
+    {
+     "type": "teach",
+     "item": "a_menos_que"
+    },
+    {
+     "type": "mcq_meaning",
+     "item": "siempre_que"
+    },
+    {
+     "type": "listen_choose",
+     "item": "a_menos_que"
+    },
+    {
+     "type": "note",
+     "title_ar": "شرط مقابل تنازل",
+     "body_ar": "Podemos… (التنازل) + siempre que… (الشرط)\nPodemos ampliar el plazo siempre que paguen la mitad ahora.",
+     "examples": [
+      {
+       "es": "A no ser que paguen antes, no hay descuento.",
+       "ar": "إلا إذا دفعوا قبل ذلك، لا خصم."
+      }
+     ]
+    },
+    {
+     "type": "teach",
+     "item": "con_tal_de_que"
+    },
+    {
+     "type": "teach",
+     "item": "aceptar"
+    },
+    {
+     "type": "teach",
+     "item": "rechazar"
+    },
+    {
+     "type": "mcq_reverse",
+     "item": "con_tal_de_que"
+    },
+    {
+     "type": "listen_pick_es",
+     "item": "aceptar"
+    },
+    {
+     "type": "mcq_meaning",
+     "item": "rechazar"
+    },
+    {
+     "type": "teach",
+     "item": "estar_dispuesto_a"
+    },
+    {
+     "type": "teach",
+     "item": "el_margen"
+    },
+    {
+     "type": "teach",
+     "item": "sin_que"
+    },
+    {
+     "type": "mcq_meaning",
+     "item": "sin_que"
+    },
+    {
+     "type": "listen_choose",
+     "item": "estar_dispuesto_a"
+    },
+    {
+     "type": "mcq_reverse",
+     "item": "el_margen"
+    },
+    {
+     "type": "listen_pick_es",
+     "item": "con_tal_de_que"
+    },
+    {
+     "type": "choice",
+     "prompt_ar": "اختر الصيغة الصحيحة:",
+     "choices": [
+      "firmen",
+      "firman",
+      "firmarán"
+     ],
+     "answer": 0,
+     "skill": "grammar",
+     "choices_es": true,
+     "stimulus_es": "Podemos bajar el precio siempre que ___ este mes.",
+     "explain_ar": "siempre que (شرط) ← subjuntivo: firmen."
+    },
+    {
+     "type": "fill",
+     "es": "No aceptaremos a menos que ___ el plazo.",
+     "answer": "cambien",
+     "ar": "لن نقبل إلا إذا غيّروا المهلة.",
+     "options": [
+      "cambien",
+      "cambian",
+      "cambiarán"
+     ],
+     "explain_ar": "a menos que ← subjuntivo دائماً."
+    },
+    {
+     "type": "fill",
+     "es": "Estamos dispuestos ___ negociar las condiciones.",
+     "answer": "a",
+     "ar": "نحن مستعدون للتفاوض على الشروط.",
+     "options": [
+      "a",
+      "de",
+      "para"
+     ],
+     "explain_ar": "estar dispuesto a + مصدر."
+    },
+    {
+     "type": "match",
+     "items": [
+      "a_menos_que",
+      "aceptar",
+      "rechazar",
+      "el_margen"
+     ]
+    },
+    {
+     "type": "type_es",
+     "item": "aceptar"
+    },
+    {
+     "type": "type_es",
+     "item": "rechazar"
+    },
+    {
+     "type": "order",
+     "es": "Acepto las condiciones siempre que incluyan el soporte.",
+     "ar": "أقبل الشروط بشرط أن تشمل الدعم."
+    },
+    {
+     "type": "dictation",
+     "es": "Estamos dispuestos a esperar con tal de que nos avisen.",
+     "ar": "نحن مستعدون للانتظار شرط أن تخبرونا."
+    },
+    {
+     "type": "choice",
+     "prompt_ar": "بأي شرط يخفضون السعر؟",
+     "choices": [
+      "عقد لمدة سنتين",
+      "الدفع نقداً",
+      "التوقيع اليوم"
+     ],
+     "answer": 0,
+     "skill": "reading",
+     "choices_es": false,
+     "prompt_es": "¿Con qué condición bajan el precio?",
+     "stimulus_es": "«Tenemos poco margen, pero estamos dispuestos a bajar el precio un cinco por ciento siempre que el contrato sea de dos años. A menos que acepten esa condición, el precio no cambia.»"
+    },
+    {
+     "type": "choice",
+     "prompt_ar": "استمع: ماذا فعل العميل؟",
+     "choices": [
+      "رفض العرض الأول لكنه مستعد للتفاوض",
+      "قبل العرض الأول",
+      "ألغى المفاوضات"
+     ],
+     "answer": 0,
+     "skill": "listening",
+     "choices_es": false,
+     "prompt_es": "¿Qué hizo el cliente?",
+     "audio_es": "El cliente rechazó la primera oferta, pero está dispuesto a negociar."
+    },
+    {
+     "type": "respond",
+     "prompt_ar": "قل: «نحن مستعدون للتفاوض».",
+     "accepted": [
+      "Estamos dispuestos a negociar.",
+      "Estamos dispuestas a negociar.",
+      "Nosotros estamos dispuestos a negociar."
+     ],
+     "audio_es": "Estamos dispuestos a negociar."
+    },
+    {
+     "type": "speak",
+     "es": "Podemos ampliar el plazo siempre que paguen la mitad ahora.",
+     "ar": "يمكننا تمديد المهلة بشرط أن تدفعوا النصف الآن."
+    }
+   ]
+  },
+  {
+   "id": "b2_u4_l4",
+   "title_ar": "تنازل مقابل تنازل",
+   "title_es": "Ceder y pedir a cambio",
+   "objectives_ar": [
+    "تقديم تنازل وطلب مقابله",
+    "si + imperfecto de subjuntivo في التفاوض",
+    "اقتراح حلّ وسط"
+   ],
+   "prerequisites": [
+    "b2_u4_l3"
+   ],
+   "minutes": 24,
+   "work_relevance_ar": "الحلّ الوسط يبقي الطرفين راضيين بعد التوقيع.",
+   "source": "original-v1",
+   "grammar": [
+    "g_b2_negotiate_si"
+   ],
+   "items": [
+    {
+     "id": "ceder",
+     "es": "ceder",
+     "ar": "يتنازل",
+     "en": "to give way, concede",
+     "pos": "فعل",
+     "examples": [
+      {
+       "es": "No podemos ceder en la calidad.",
+       "ar": "لا نستطيع التنازل في الجودة."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "y_si",
+     "es": "¿Y si…?",
+     "ar": "وماذا لو…؟",
+     "en": "what if…?",
+     "pos": "سؤال",
+     "examples": [
+      {
+       "es": "¿Y si firmáramos por dos años?",
+       "ar": "وماذا لو وقّعنا لسنتين؟"
+      }
+     ],
+     "note_ar": "للاقتراح مع imperfecto de subjuntivo.",
+     "work": true
+    },
+    {
+     "id": "el_termino_medio",
+     "es": "el término medio",
+     "ar": "الحلّ الوسط",
+     "en": "middle ground",
+     "pos": "تعبير",
+     "examples": [
+      {
+       "es": "Busquemos un término medio.",
+       "ar": "لنبحث عن حلّ وسط."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "cuanto_antes",
+     "es": "cuanto antes",
+     "ar": "في أقرب وقت",
+     "en": "as soon as possible",
+     "pos": "تعبير",
+     "examples": [
+      {
+       "es": "Necesitamos una respuesta cuanto antes.",
+       "ar": "نحتاج ردّاً في أقرب وقت."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "negociar",
+     "es": "negociar",
+     "ar": "يتفاوض",
+     "en": "to negotiate",
+     "pos": "فعل",
+     "examples": [
+      {
+       "es": "Prefiero negociar en persona.",
+       "ar": "أفضّل التفاوض وجهاً لوجه."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "salir_ganando",
+     "es": "salir ganando",
+     "ar": "يخرج رابحاً",
+     "en": "to come out ahead",
+     "pos": "تعبير",
+     "examples": [
+      {
+       "es": "Con este acuerdo los dos salimos ganando.",
+       "ar": "بهذا الاتفاق نربح نحن الاثنان."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "a_plazos",
+     "es": "a plazos",
+     "ar": "بالتقسيط",
+     "en": "in instalments",
+     "pos": "تعبير",
+     "examples": [
+      {
+       "es": "¿Se puede pagar a plazos?",
+       "ar": "هل يمكن الدفع بالتقسيط؟"
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "razonable",
+     "es": "razonable",
+     "ar": "معقول",
+     "en": "reasonable",
+     "pos": "صفة",
+     "examples": [
+      {
+       "es": "Me parece una propuesta razonable.",
+       "ar": "يبدو لي اقتراحاً معقولاً."
+      }
+     ],
+     "work": true
+    }
+   ],
+   "activities": [
+    {
+     "type": "teach",
+     "item": "ceder"
+    },
+    {
+     "type": "teach",
+     "item": "y_si"
+    },
+    {
+     "type": "mcq_meaning",
+     "item": "ceder"
+    },
+    {
+     "type": "listen_choose",
+     "item": "y_si"
+    },
+    {
+     "type": "note",
+     "title_ar": "اطلب المقابل دائماً",
+     "body_ar": "Si ustedes…, nosotros podríamos…\n¿Y si…?\nCuanto más…, más…",
+     "examples": [
+      {
+       "es": "Si pagaran antes, podríamos bajar el precio.",
+       "ar": "لو دفعتم قبل ذلك لاستطعنا خفض السعر."
+      },
+      {
+       "es": "Cuanto más grande sea el pedido, mejor.",
+       "ar": "كلما كان الطلب أكبر كان أفضل."
+      }
+     ]
+    },
+    {
+     "type": "teach",
+     "item": "el_termino_medio"
+    },
+    {
+     "type": "teach",
+     "item": "cuanto_antes"
+    },
+    {
+     "type": "teach",
+     "item": "negociar"
+    },
+    {
+     "type": "mcq_reverse",
+     "item": "el_termino_medio"
+    },
+    {
+     "type": "listen_pick_es",
+     "item": "cuanto_antes"
+    },
+    {
+     "type": "mcq_meaning",
+     "item": "negociar"
+    },
+    {
+     "type": "teach",
+     "item": "salir_ganando"
+    },
+    {
+     "type": "teach",
+     "item": "a_plazos"
+    },
+    {
+     "type": "teach",
+     "item": "razonable"
+    },
+    {
+     "type": "mcq_meaning",
+     "item": "razonable"
+    },
+    {
+     "type": "listen_choose",
+     "item": "salir_ganando"
+    },
+    {
+     "type": "mcq_reverse",
+     "item": "a_plazos"
+    },
+    {
+     "type": "listen_pick_es",
+     "item": "el_termino_medio"
+    },
+    {
+     "type": "choice",
+     "prompt_ar": "اختر الصيغة الصحيحة:",
+     "choices": [
+      "hicieran",
+      "harían",
+      "hacen"
+     ],
+     "answer": 0,
+     "skill": "grammar",
+     "choices_es": true,
+     "stimulus_es": "Si nos ___ un descuento, podríamos firmar hoy.",
+     "explain_ar": "افتراض مع podríamos ← imperfecto de subjuntivo: hicieran."
+    },
+    {
+     "type": "fill",
+     "es": "¿Y si ___ el pago en dos partes?",
+     "answer": "dividiéramos",
+     "ar": "وماذا لو قسمنا الدفع إلى جزأين؟",
+     "options": [
+      "dividiéramos",
+      "dividiríamos",
+      "dividir"
+     ],
+     "explain_ar": "¿Y si…? للاقتراح ← imperfecto de subjuntivo: dividiéramos."
+    },
+    {
+     "type": "fill",
+     "es": "Cuanto más grande sea el pedido, más bajo ___ el precio.",
+     "answer": "será",
+     "ar": "كلما كان الطلب أكبر كان السعر أقل.",
+     "options": [
+      "será",
+      "sea",
+      "fuera"
+     ],
+     "explain_ar": "الشطر الثاني نتيجة مستقبلية ← indicativo: será."
+    },
+    {
+     "type": "match",
+     "items": [
+      "y_si",
+      "cuanto_antes",
+      "negociar",
+      "a_plazos"
+     ]
+    },
+    {
+     "type": "type_es",
+     "item": "negociar"
+    },
+    {
+     "type": "type_es",
+     "item": "razonable"
+    },
+    {
+     "type": "order",
+     "es": "Busquemos un término medio para que todos salgamos ganando.",
+     "ar": "لنبحث عن حلّ وسط لكي نربح جميعاً."
+    },
+    {
+     "type": "dictation",
+     "es": "No podemos ceder en el precio, pero se puede pagar a plazos.",
+     "ar": "لا نستطيع التنازل في السعر، لكن يمكن الدفع بالتقسيط."
+    },
+    {
+     "type": "choice",
+     "prompt_ar": "ماذا تقترح المورّدة؟",
+     "choices": [
+      "تركيباً مجانياً وتقسيطاً مقابل سنتين",
+      "خصماً إضافياً",
+      "عقداً لسنة واحدة"
+     ],
+     "answer": 0,
+     "skill": "reading",
+     "choices_es": false,
+     "prompt_es": "¿Qué propone la proveedora?",
+     "stimulus_es": "«No podemos ceder más en el precio. ¿Y si buscáramos un término medio? Si firmaran por dos años, la instalación sería gratuita y podrían pagar a plazos.»"
+    },
+    {
+     "type": "choice",
+     "prompt_ar": "استمع: ما رأي المتكلّم؟",
+     "choices": [
+      "الاقتراح معقول",
+      "الاقتراح غالٍ",
+      "يحتاج وقتاً"
+     ],
+     "answer": 0,
+     "skill": "listening",
+     "choices_es": false,
+     "prompt_es": "¿Qué opina la persona que habla?",
+     "audio_es": "Me parece una propuesta razonable. Los dos salimos ganando."
+    },
+    {
+     "type": "respond",
+     "prompt_ar": "اقترح: «لنبحث عن حلّ وسط».",
+     "accepted": [
+      "Busquemos un término medio.",
+      "Vamos a buscar un término medio.",
+      "Busquemos un punto medio."
+     ],
+     "audio_es": "Busquemos un término medio."
+    },
+    {
+     "type": "speak",
+     "es": "Si nos hicieran un descuento, podríamos firmar cuanto antes.",
+     "ar": "لو منحتمونا خصماً لاستطعنا التوقيع في أقرب وقت."
+    }
+   ]
+  },
+  {
+   "id": "b2_u4_l5",
+   "title_ar": "الإغلاق",
+   "title_es": "Cerrar el acuerdo",
+   "objectives_ar": [
+    "تلخيص الشروط المتفق عليها",
+    "طلب القرار بلا ضغط",
+    "ذكر البنود الأساسية"
+   ],
+   "prerequisites": [
+    "b2_u4_l4"
+   ],
+   "minutes": 24,
+   "work_relevance_ar": "الصفقة لا تنتهي بـ «نعم» بل بخطوة تالية مكتوبة.",
+   "source": "original-v1",
+   "grammar": [
+    "g_b2_close"
+   ],
+   "items": [
+    {
+     "id": "hemos_quedado_en_que",
+     "es": "hemos quedado en que…",
+     "ar": "اتفقنا على أن…",
+     "en": "we have agreed that",
+     "pos": "تعبير",
+     "examples": [
+      {
+       "es": "Hemos quedado en que la prueba dura un mes.",
+       "ar": "اتفقنا على أن التجربة تستمر شهراً."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "cerrar_el_trato",
+     "es": "cerrar el trato",
+     "ar": "يُتمّ الصفقة",
+     "en": "to close the deal",
+     "pos": "تعبير",
+     "examples": [
+      {
+       "es": "Me gustaría cerrar el trato esta semana.",
+       "ar": "أودّ إتمام الصفقة هذا الأسبوع."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "la_clausula",
+     "es": "la cláusula",
+     "ar": "البند",
+     "en": "clause",
+     "pos": "اسم",
+     "examples": [
+      {
+       "es": "Hay una cláusula sobre los retrasos.",
+       "ar": "هناك بند عن التأخيرات."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "renovar",
+     "es": "renovar",
+     "ar": "يجدّد",
+     "en": "to renew",
+     "pos": "فعل",
+     "examples": [
+      {
+       "es": "El contrato se renueva cada año.",
+       "ar": "يتجدّد العقد كل سنة."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "con_un_mes_de_aviso",
+     "es": "con un mes de aviso",
+     "ar": "بإشعار قبل شهر",
+     "en": "with one month's notice",
+     "pos": "تعبير",
+     "examples": [
+      {
+       "es": "Se puede cancelar con un mes de aviso.",
+       "ar": "يمكن الإلغاء بإشعار قبل شهر."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "el_compromiso",
+     "es": "el compromiso",
+     "ar": "الالتزام",
+     "en": "commitment",
+     "pos": "اسم",
+     "examples": [
+      {
+       "es": "Es una prueba sin compromiso.",
+       "ar": "إنها تجربة بلا التزام."
+      }
+     ],
+     "connections": [
+      {
+       "type": "false_friend",
+       "ar": "ليست compromise (حلّ وسط = término medio)."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "dar_el_visto_bueno",
+     "es": "dar el visto bueno",
+     "ar": "يعطي الموافقة",
+     "en": "to give the go-ahead",
+     "pos": "تعبير",
+     "examples": [
+      {
+       "es": "La directora ya dio el visto bueno.",
+       "ar": "المديرة أعطت الموافقة بالفعل."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "de_antemano",
+     "es": "de antemano",
+     "ar": "مسبقاً",
+     "en": "in advance",
+     "pos": "تعبير",
+     "examples": [
+      {
+       "es": "Gracias de antemano por su confianza.",
+       "ar": "شكراً مسبقاً على ثقتكم."
+      }
+     ],
+     "work": true
+    }
+   ],
+   "activities": [
+    {
+     "type": "teach",
+     "item": "hemos_quedado_en_que"
+    },
+    {
+     "type": "teach",
+     "item": "cerrar_el_trato"
+    },
+    {
+     "type": "mcq_meaning",
+     "item": "hemos_quedado_en_que"
+    },
+    {
+     "type": "listen_choose",
+     "item": "cerrar_el_trato"
+    },
+    {
+     "type": "note",
+     "title_ar": "ملخّص الإغلاق",
+     "body_ar": "Hemos quedado en que… (السعر)\nLa entrega será el… (الموعد)\nPreparo el contrato y se lo envío. (الخطوة)",
+     "examples": [
+      {
+       "es": "¿Le parece bien si lo firmamos el lunes?",
+       "ar": "هل يناسبك أن نوقّعه الاثنين؟"
+      },
+      {
+       "es": "Se renueva cada doce meses.",
+       "ar": "يتجدّد كل اثني عشر شهراً."
+      }
+     ]
+    },
+    {
+     "type": "teach",
+     "item": "la_clausula"
+    },
+    {
+     "type": "teach",
+     "item": "renovar"
+    },
+    {
+     "type": "teach",
+     "item": "con_un_mes_de_aviso"
+    },
+    {
+     "type": "mcq_reverse",
+     "item": "la_clausula"
+    },
+    {
+     "type": "listen_pick_es",
+     "item": "renovar"
+    },
+    {
+     "type": "mcq_meaning",
+     "item": "con_un_mes_de_aviso"
+    },
+    {
+     "type": "teach",
+     "item": "el_compromiso"
+    },
+    {
+     "type": "teach",
+     "item": "dar_el_visto_bueno"
+    },
+    {
+     "type": "teach",
+     "item": "de_antemano"
+    },
+    {
+     "type": "mcq_meaning",
+     "item": "de_antemano"
+    },
+    {
+     "type": "listen_choose",
+     "item": "el_compromiso"
+    },
+    {
+     "type": "mcq_reverse",
+     "item": "dar_el_visto_bueno"
+    },
+    {
+     "type": "listen_pick_es",
+     "item": "la_clausula"
+    },
+    {
+     "type": "choice",
+     "prompt_ar": "اختر الصيغة الصحيحة:",
+     "choices": [
+      "será",
+      "sea",
+      "fuera"
+     ],
+     "answer": 0,
+     "skill": "grammar",
+     "choices_es": true,
+     "stimulus_es": "Hemos quedado en que el pago ___ en dos partes.",
+     "explain_ar": "quedar en que ← indicativo: será."
+    },
+    {
+     "type": "fill",
+     "es": "El contrato se ___ cada año.",
+     "answer": "renueva",
+     "ar": "يتجدّد العقد كل سنة.",
+     "options": [
+      "renueva",
+      "renova",
+      "renuevo"
+     ],
+     "explain_ar": "renovar: o ← ue، والفاعل el contrato ← renueva."
+    },
+    {
+     "type": "fill",
+     "es": "¿Le parece bien si ___ el contrato hoy?",
+     "answer": "preparo",
+     "ar": "هل يناسبك إن جهّزت العقد اليوم؟",
+     "options": [
+      "preparo",
+      "prepare",
+      "preparara"
+     ],
+     "explain_ar": "si مع اقتراح حقيقي ← indicativo حاضر."
+    },
+    {
+     "type": "match",
+     "items": [
+      "cerrar_el_trato",
+      "renovar",
+      "con_un_mes_de_aviso",
+      "dar_el_visto_bueno"
+     ]
+    },
+    {
+     "type": "type_es",
+     "item": "renovar"
+    },
+    {
+     "type": "type_es",
+     "item": "el_compromiso"
+    },
+    {
+     "type": "order",
+     "es": "La directora ya dio el visto bueno al contrato.",
+     "ar": "المديرة أعطت الموافقة على العقد بالفعل."
+    },
+    {
+     "type": "dictation",
+     "es": "Hemos quedado en que se puede cancelar con un mes de aviso.",
+     "ar": "اتفقنا على أنه يمكن الإلغاء بإشعار قبل شهر."
+    },
+    {
+     "type": "choice",
+     "prompt_ar": "كيف يمكن إلغاء العقد؟",
+     "choices": [
+      "بإشعار قبل شهر وبلا تكلفة",
+      "بعد سنة فقط",
+      "بدفع غرامة"
+     ],
+     "answer": 0,
+     "skill": "reading",
+     "choices_es": false,
+     "prompt_es": "¿Cómo se puede cancelar el contrato?",
+     "stimulus_es": "«Entonces, hemos quedado en que el servicio empieza el 1 de julio y se renueva cada año. Hay una cláusula importante: se puede cancelar con un mes de aviso, sin coste.»"
+    },
+    {
+     "type": "choice",
+     "prompt_ar": "استمع: ماذا ينقص لإتمام الصفقة؟",
+     "choices": [
+      "موافقة المديرة",
+      "توقيع العميل",
+      "رقم الحساب"
+     ],
+     "answer": 0,
+     "skill": "listening",
+     "choices_es": false,
+     "prompt_es": "¿Qué falta para cerrar el trato?",
+     "audio_es": "Solo falta que la directora dé el visto bueno."
+    },
+    {
+     "type": "respond",
+     "prompt_ar": "قل: «أودّ إتمام الصفقة هذا الأسبوع».",
+     "accepted": [
+      "Me gustaría cerrar el trato esta semana.",
+      "Me gustaría cerrar el trato esta misma semana."
+     ],
+     "audio_es": "Me gustaría cerrar el trato esta semana."
+    },
+    {
+     "type": "speak",
+     "es": "Hemos quedado en que preparo el contrato y se lo envío mañana.",
+     "ar": "اتفقنا على أن أجهّز العقد وأرسله لك غداً."
+    }
+   ]
+  },
+  {
+   "id": "b2_u4_l6",
+   "title_ar": "قراءة واستماع: مفاوضات من البداية إلى النهاية",
+   "title_es": "Lectura y escucha: una negociación completa",
+   "objectives_ar": [
+    "قراءة ملخص مفاوضات وفهم مواقف الطرفين",
+    "متابعة مفاوضة من ستة عشر دوراً",
+    "تمييز ما قُبل وما رُفض"
+   ],
+   "prerequisites": [
+    "b2_u4_l5"
+   ],
+   "minutes": 30,
+   "work_relevance_ar": "مراجعة ما اتُّفق عليه قبل كتابة العقد.",
+   "source": "original-v1",
+   "grammar": [
+    "g_b2_haya"
+   ],
+   "items": [
+    {
+     "id": "la_postura",
+     "es": "la postura",
+     "ar": "الموقف",
+     "en": "stance, position",
+     "pos": "اسم",
+     "examples": [
+      {
+       "es": "Las dos posturas eran muy diferentes.",
+       "ar": "كان الموقفان مختلفين جداً."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "me_alegro_de_que",
+     "es": "me alegro de que…",
+     "ar": "يسعدني أن…",
+     "en": "I'm glad that",
+     "pos": "تعبير",
+     "examples": [
+      {
+       "es": "Me alegro de que hayan venido.",
+       "ar": "يسعدني أنكم جئتم."
+      }
+     ],
+     "note_ar": "بعدها subjuntivo.",
+     "work": true
+    },
+    {
+     "id": "ampliar",
+     "es": "ampliar",
+     "ar": "يمدّد / يوسّع",
+     "en": "to extend, expand",
+     "pos": "فعل",
+     "examples": [
+      {
+       "es": "Pidieron ampliar el plazo un mes.",
+       "ar": "طلبوا تمديد المهلة شهراً."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "la_inversion_inicial",
+     "es": "la inversión inicial",
+     "ar": "الاستثمار الأولي",
+     "en": "initial investment",
+     "pos": "تعبير",
+     "examples": [
+      {
+       "es": "La inversión inicial es de cinco mil euros.",
+       "ar": "الاستثمار الأولي خمسة آلاف يورو."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "la_penalizacion",
+     "es": "la penalización",
+     "ar": "الغرامة",
+     "en": "penalty",
+     "pos": "اسم",
+     "examples": [
+      {
+       "es": "Hay una penalización por cada día de retraso.",
+       "ar": "هناك غرامة عن كل يوم تأخير."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "ambos",
+     "es": "ambos",
+     "ar": "كلا (الطرفين)",
+     "en": "both",
+     "pos": "صفة",
+     "examples": [
+      {
+       "es": "Ambas partes están satisfechas.",
+       "ar": "كلا الطرفين راضٍ."
+      },
+      {
+       "es": "Ambos equipos trabajan juntos.",
+       "ar": "كلا الفريقين يعملان معاً."
+      }
+     ],
+     "alt": [
+      "ambas"
+     ],
+     "work": true
+    },
+    {
+     "id": "en_principio",
+     "es": "en principio",
+     "ar": "مبدئياً",
+     "en": "in principle",
+     "pos": "تعبير",
+     "examples": [
+      {
+       "es": "En principio, estamos de acuerdo.",
+       "ar": "مبدئياً نحن موافقون."
+      }
+     ],
+     "work": true
+    }
+   ],
+   "activities": [
+    {
+     "type": "teach",
+     "item": "la_postura"
+    },
+    {
+     "type": "teach",
+     "item": "me_alegro_de_que"
+    },
+    {
+     "type": "mcq_meaning",
+     "item": "la_postura"
+    },
+    {
+     "type": "listen_choose",
+     "item": "me_alegro_de_que"
+    },
+    {
+     "type": "note",
+     "title_ar": "اقرأ المفاوضات",
+     "body_ar": "من يطلب ماذا؟ ← pide, exige\nمن تنازل؟ ← cedió, aceptó\nبأي شرط؟ ← siempre que, a cambio",
+     "examples": [
+      {
+       "es": "Es posible que hayan rechazado la oferta.",
+       "ar": "من الممكن أن يكونوا قد رفضوا العرض."
+      }
+     ]
+    },
+    {
+     "type": "teach",
+     "item": "ampliar"
+    },
+    {
+     "type": "teach",
+     "item": "la_inversion_inicial"
+    },
+    {
+     "type": "teach",
+     "item": "la_penalizacion"
+    },
+    {
+     "type": "mcq_reverse",
+     "item": "ampliar"
+    },
+    {
+     "type": "listen_pick_es",
+     "item": "la_inversion_inicial"
+    },
+    {
+     "type": "mcq_meaning",
+     "item": "la_penalizacion"
+    },
+    {
+     "type": "teach",
+     "item": "ambos"
+    },
+    {
+     "type": "teach",
+     "item": "en_principio"
+    },
+    {
+     "type": "mcq_meaning",
+     "item": "en_principio"
+    },
+    {
+     "type": "listen_choose",
+     "item": "ambos"
+    },
+    {
+     "type": "listen_pick_es",
+     "item": "ampliar"
+    },
+    {
+     "type": "choice",
+     "prompt_ar": "اقرأ الملخص: ما الاعتراض الرئيسي للعميل؟",
+     "choices": [
+      "الاستثمار الأولي فوق ميزانيته",
+      "مدة التجربة",
+      "جودة الدعم"
+     ],
+     "answer": 0,
+     "skill": "reading",
+     "choices_es": false,
+     "prompt_es": "¿Cuál era la objeción principal del cliente?",
+     "stimulus_es": "Resumen de la negociación con Hoteles Mar. Primera reunión. El cliente nos explicó que gestionaba las reservas de seis hoteles con tres sistemas diferentes y que perdía muchas horas. Le presentamos nuestra plataforma, pero su postura era clara: la inversión inicial de doce mil euros se salía de su presupuesto. Además, querían una penalización por cada día de retraso. Segunda reunión. Propusimos un término medio: pagar a plazos durante un año, siempre que el contrato fuera de dos años. En principio, el cliente aceptó, pero pidió que ampliáramos la prueba gratuita de dos a cuatro semanas. Nosotros cedimos en la prueba y rechazamos la penalización. A cambio, ofrecimos soporte los fines de semana sin coste. Me alegro de que hayamos llegado a un acuerdo: ambas partes salen ganando. Solo falta que su directora financiera dé el visto bueno. Si todo va bien, firmaremos el 3 de octubre."
+    },
+    {
+     "type": "choice",
+     "prompt_ar": "بأي شرط يمكن الدفع بالتقسيط؟",
+     "choices": [
+      "عقد لمدة سنتين",
+      "دفع النصف مقدماً",
+      "ستة فنادق إضافية"
+     ],
+     "answer": 0,
+     "skill": "reading",
+     "choices_es": false,
+     "prompt_es": "¿Con qué condición se puede pagar a plazos?",
+     "stimulus_es": "Resumen de la negociación con Hoteles Mar. Primera reunión. El cliente nos explicó que gestionaba las reservas de seis hoteles con tres sistemas diferentes y que perdía muchas horas. Le presentamos nuestra plataforma, pero su postura era clara: la inversión inicial de doce mil euros se salía de su presupuesto. Además, querían una penalización por cada día de retraso. Segunda reunión. Propusimos un término medio: pagar a plazos durante un año, siempre que el contrato fuera de dos años. En principio, el cliente aceptó, pero pidió que ampliáramos la prueba gratuita de dos a cuatro semanas. Nosotros cedimos en la prueba y rechazamos la penalización. A cambio, ofrecimos soporte los fines de semana sin coste. Me alegro de que hayamos llegado a un acuerdo: ambas partes salen ganando. Solo falta que su directora financiera dé el visto bueno. Si todo va bien, firmaremos el 3 de octubre."
+    },
+    {
+     "type": "choice",
+     "prompt_ar": "ماذا رفضت الشركة؟",
+     "choices": [
+      "غرامة التأخير",
+      "تمديد التجربة",
+      "الدعم في نهاية الأسبوع"
+     ],
+     "answer": 0,
+     "skill": "reading",
+     "choices_es": false,
+     "prompt_es": "¿Qué rechazó la empresa?",
+     "stimulus_es": "Resumen de la negociación con Hoteles Mar. Primera reunión. El cliente nos explicó que gestionaba las reservas de seis hoteles con tres sistemas diferentes y que perdía muchas horas. Le presentamos nuestra plataforma, pero su postura era clara: la inversión inicial de doce mil euros se salía de su presupuesto. Además, querían una penalización por cada día de retraso. Segunda reunión. Propusimos un término medio: pagar a plazos durante un año, siempre que el contrato fuera de dos años. En principio, el cliente aceptó, pero pidió que ampliáramos la prueba gratuita de dos a cuatro semanas. Nosotros cedimos en la prueba y rechazamos la penalización. A cambio, ofrecimos soporte los fines de semana sin coste. Me alegro de que hayamos llegado a un acuerdo: ambas partes salen ganando. Solo falta que su directora financiera dé el visto bueno. Si todo va bien, firmaremos el 3 de octubre."
+    },
+    {
+     "type": "choice",
+     "prompt_ar": "ماذا ينقص للتوقيع؟",
+     "choices": [
+      "موافقة المديرة المالية",
+      "اجتماع ثالث",
+      "نهاية التجربة"
+     ],
+     "answer": 0,
+     "skill": "reading",
+     "choices_es": false,
+     "prompt_es": "¿Qué falta para firmar?",
+     "stimulus_es": "Resumen de la negociación con Hoteles Mar. Primera reunión. El cliente nos explicó que gestionaba las reservas de seis hoteles con tres sistemas diferentes y que perdía muchas horas. Le presentamos nuestra plataforma, pero su postura era clara: la inversión inicial de doce mil euros se salía de su presupuesto. Además, querían una penalización por cada día de retraso. Segunda reunión. Propusimos un término medio: pagar a plazos durante un año, siempre que el contrato fuera de dos años. En principio, el cliente aceptó, pero pidió que ampliáramos la prueba gratuita de dos a cuatro semanas. Nosotros cedimos en la prueba y rechazamos la penalización. A cambio, ofrecimos soporte los fines de semana sin coste. Me alegro de que hayamos llegado a un acuerdo: ambas partes salen ganando. Solo falta que su directora financiera dé el visto bueno. Si todo va bien, firmaremos el 3 de octubre."
+    },
+    {
+     "type": "choice",
+     "prompt_ar": "اختر الصيغة الصحيحة:",
+     "choices": [
+      "hayamos llegado",
+      "hemos llegado",
+      "habíamos llegado"
+     ],
+     "answer": 0,
+     "skill": "grammar",
+     "choices_es": true,
+     "stimulus_es": "Me alegro de que ___ a un acuerdo.",
+     "explain_ar": "me alegro de que + حدث انتهى ← haya + participio."
+    },
+    {
+     "type": "fill",
+     "es": "Es posible que el cliente ya ___ firmado.",
+     "answer": "haya",
+     "ar": "من الممكن أن يكون العميل قد وقّع بالفعل.",
+     "options": [
+      "haya",
+      "ha",
+      "había"
+     ],
+     "explain_ar": "es posible que ← subjuntivo: haya firmado."
+    },
+    {
+     "type": "match",
+     "items": [
+      "me_alegro_de_que",
+      "la_inversion_inicial",
+      "la_penalizacion",
+      "en_principio"
+     ]
+    },
+    {
+     "type": "type_es",
+     "item": "ampliar"
+    },
+    {
+     "type": "type_es",
+     "item": "ambos"
+    },
+    {
+     "type": "order",
+     "es": "En principio, ambas partes están de acuerdo.",
+     "ar": "مبدئياً، كلا الطرفين موافق."
+    },
+    {
+     "type": "dictation",
+     "es": "El cliente pidió que ampliáramos el plazo un mes.",
+     "ar": "طلب العميل أن نمدّد المهلة شهراً."
+    },
+    {
+     "type": "choice",
+     "prompt_ar": "استمع: ماذا يحدث إذا وقع تأخير؟",
+     "choices": [
+      "غرامة مئة يورو عن كل يوم",
+      "إلغاء العقد",
+      "خصم على الطلب القادم"
+     ],
+     "answer": 0,
+     "skill": "listening",
+     "choices_es": false,
+     "prompt_es": "¿Qué pasa si hay un retraso?",
+     "audio_es": "Hay una penalización de cien euros por cada día de retraso."
+    },
+    {
+     "type": "choice",
+     "prompt_ar": "استمع: كيف كان الوضع في البداية؟",
+     "choices": [
+      "الموقفان مختلفان جداً",
+      "الطرفان متفقان",
+      "لا اهتمام من العميل"
+     ],
+     "answer": 0,
+     "skill": "listening",
+     "choices_es": false,
+     "prompt_es": "¿Cómo era la situación al principio?",
+     "audio_es": "Al principio las dos posturas eran muy diferentes."
+    },
+    {
+     "type": "respond",
+     "prompt_ar": "اكتب: «مبدئياً نحن موافقون».",
+     "accepted": [
+      "En principio, estamos de acuerdo.",
+      "En principio estamos de acuerdo."
+     ],
+     "audio_es": "En principio, estamos de acuerdo."
+    },
+    {
+     "type": "speak",
+     "es": "Me alegro de que hayamos llegado a un acuerdo razonable.",
+     "ar": "يسعدني أننا توصّلنا إلى اتفاق معقول."
+    }
+   ]
+  }
+ ]
+}

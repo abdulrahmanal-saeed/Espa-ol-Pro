@@ -1,0 +1,2118 @@
+{
+ "grammar": [
+  {
+   "id": "g_c2_academic",
+   "title_ar": "الجملة الأكاديمية",
+   "body_ar": "الأطروحة: El presente trabajo sostiene que…\nالسياق: Pese a los avances recientes, sigue sin saberse si…\nالمنهج: A partir de una muestra de…\nالحدود: Conviene interpretar estos datos con prudencia.\n\npese a = a pesar de (رسمي)\nseguir sin + مصدر = ما زال لم…: Seguimos sin saber la causa.\ndicho/a = المذكور: dicho estudio\n\nأفعال الإحالة بدرجاتها:\nseñala (محايد) · demuestra (تأييد قوي) · sostiene (رأي) · pretende (تشكيك)",
+   "examples": [
+    {
+     "es": "Pese a los avances, quedan preguntas abiertas.",
+     "ar": "رغم التقدّم تبقى أسئلة مفتوحة."
+    },
+    {
+     "es": "Dicho estudio carece de datos recientes.",
+     "ar": "الدراسة المذكورة تفتقر إلى بيانات حديثة."
+    }
+   ]
+  },
+  {
+   "id": "g_c2_abstract",
+   "title_ar": "خمس جمل للملخص",
+   "body_ar": "١. السياق: En los últimos años ha crecido el interés por…\n٢. الثغرة: Sin embargo, apenas se ha estudiado…\n٣. الهدف: El objetivo de este trabajo es…\n٤. المنهج: Para ello, se entrevistó a…\n٥. النتيجة: Los resultados ponen de manifiesto que…\n\napenas = بالكاد / قلّما: Apenas hay datos.\nponer de manifiesto = يُظهر بوضوح\nPara ello = ولهذا الغرض",
+   "examples": [
+    {
+     "es": "Apenas se ha estudiado este tema.",
+     "ar": "قلّما دُرس هذا الموضوع."
+    },
+    {
+     "es": "Para ello, se analizaron cien textos.",
+     "ar": "ولهذا الغرض حُلّل مئة نص."
+    }
+   ]
+  },
+  {
+   "id": "g_c2_debate",
+   "title_ar": "أدوات المناظرة",
+   "body_ar": "إعطاء الكلمة: Tiene la palabra la señora Ruiz.\nالضبط: Le ruego que concluya. · Ciñámonos al tema.\nالإنصاف: Si no interpreto mal sus palabras, …\nالردّ: Permítame discrepar. · Su argumento se vuelve en su contra.\nالتنازل المشروط: Aun admitiendo que…, …\n\naun + gerundio = حتى مع: Aun admitiendo que es caro, compensa.\n\nno por + مصدر + deja de: No por repetirlo deja de ser falso.",
+   "examples": [
+    {
+     "es": "Aun admitiendo que tiene razón, el riesgo existe.",
+     "ar": "حتى مع التسليم بأنه محق، فالمخاطرة قائمة."
+    },
+    {
+     "es": "No por ser popular deja de ser falso.",
+     "ar": "كونه شائعاً لا يجعله صحيحاً."
+    }
+   ]
+  },
+  {
+   "id": "g_c2_mediation",
+   "title_ar": "الوساطة: المعنى قبل الكلمة",
+   "body_ar": "دمج مصدرين:\nAmbos textos coinciden en que… · Difieren en…\nMientras que el primero…, el segundo…\n\nالنقل بين اللغتين:\n«إن شاء الله» في رسالة عمل ← حدّد: Lo confirmo el jueves.\n«على راسي» ← Con mucho gusto.\nلا تترجم المثل حرفياً؛ ابحث عن مقابله الوظيفي.\n\nالتكييف: من تقرير إلى رسالة للعميل: احذف المصطلح وأضف الفائدة.\nel uno… el otro · aquel (الأول) / este (الأخير)",
+   "examples": [
+    {
+     "es": "Ambas fuentes coinciden en la causa.",
+     "ar": "يتفق المصدران على السبب."
+    },
+    {
+     "es": "Difieren en la solución.",
+     "ar": "يختلفان في الحلّ."
+    }
+   ]
+  },
+  {
+   "id": "g_c2_tasks",
+   "title_ar": "استراتيجيات المهام المتقدمة",
+   "body_ar": "إكمال الفراغات: اقرأ الفقرة كلها، ثم حدّد: زمن؟ صيغة؟ متلازمة؟\nالتلخيص الشفهي: دوّن ٥ كلمات لا جملاً.\nالكتابة: خطّة ٥ دقائق، كتابة، مراجعة ١٠ دقائق.\n\nصيغ تُختبر كثيراً:\nsea como sea (مهما يكن) · digan lo que digan (ليقولوا ما يشاؤون)\ncomo + subjuntivo (تهديد/تحذير): Como llegues tarde, me voy.\nhubiera / hubiese = الصيغتان صحيحتان\n\nتنبيه: هذه الدروس تدريب داخلي، وامتحان DELE الرسمي يقدّمه معهد ثربانتس فقط.",
+   "examples": [
+    {
+     "es": "Digan lo que digan, seguiremos.",
+     "ar": "ليقولوا ما يشاؤون، سنستمر."
+    },
+    {
+     "es": "Como no contestes hoy, cancelo el pedido.",
+     "ar": "إن لم تردّ اليوم سألغي الطلب."
+    }
+   ]
+  },
+  {
+   "id": "g_c2_essay",
+   "title_ar": "قراءة المقال الفكري",
+   "body_ar": "الاستعارة الممتدة: اللغة كبيت: la habitamos, abrimos ventanas.\nالتناقض الظاهر: Cuanto más se sabe, más se duda.\nالإحالات: aquello, lo anterior, tal idea\n\nquien = من يـ…: Quien aprende una lengua gana un mundo.\nمستقبل subjuntivo نادر جداً، تراه في القوانين فقط: quien infringiere…\n\nاسأل المقال: ما الذي يعارضه الكاتب دون تصريح؟",
+   "examples": [
+    {
+     "es": "Quien no duda no aprende.",
+     "ar": "من لا يشكّ لا يتعلّم."
+    },
+    {
+     "es": "Tal idea no es nueva.",
+     "ar": "فكرة كهذه ليست جديدة."
+    }
+   ]
+  }
+ ],
+ "lessons": [
+  {
+   "id": "c2_u2_l1",
+   "title_ar": "أطروحة وحدودها",
+   "title_es": "La tesis y sus límites",
+   "objectives_ar": [
+    "صياغة أطروحة دقيقة",
+    "الإشارة إلى دراسات سابقة",
+    "الاعتراف بحدود البحث"
+   ],
+   "prerequisites": [
+    "c2_u1_l6"
+   ],
+   "minutes": 28,
+   "work_relevance_ar": "خطابك في مؤتمر يُحاسَب على كل كلمة.",
+   "source": "original-v1",
+   "grammar": [
+    "g_c2_academic"
+   ],
+   "items": [
+    {
+     "id": "pese_a",
+     "es": "pese a",
+     "ar": "على الرغم من (رسمي)",
+     "en": "despite",
+     "pos": "أداة ربط",
+     "examples": [
+      {
+       "es": "Pese a la lluvia, vinieron todos.",
+       "ar": "رغم المطر جاء الجميع."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "seguir_sin",
+     "es": "seguir sin…",
+     "ar": "ما زال لم…",
+     "en": "still not",
+     "pos": "تعبير",
+     "examples": [
+      {
+       "es": "Seguimos sin conocer la causa.",
+       "ar": "ما زلنا لا نعرف السبب."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "la_muestra",
+     "es": "la muestra",
+     "ar": "العيّنة",
+     "en": "sample",
+     "pos": "اسم",
+     "examples": [
+      {
+       "es": "La muestra es de quinientas personas.",
+       "ar": "العيّنة خمسمئة شخص."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "el_presente_trabajo",
+     "es": "el presente trabajo",
+     "ar": "هذا البحث (الحالي)",
+     "en": "the present paper",
+     "pos": "تعبير",
+     "examples": [
+      {
+       "es": "El presente trabajo analiza tres casos.",
+       "ar": "يحلّل هذا البحث ثلاث حالات."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "analizar",
+     "es": "analizar",
+     "ar": "يحلّل",
+     "en": "to analyse",
+     "pos": "فعل",
+     "examples": [
+      {
+       "es": "Analizamos la tesis de otros autores.",
+       "ar": "حلّلنا أطروحة مؤلفين آخرين."
+      },
+      {
+       "es": "Lo añado y lo leo; hay que leerlo todo.",
+       "ar": "أضيفه وأقرؤه؛ يجب قراءته كله."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "los_avances",
+     "es": "los avances",
+     "ar": "التقدّم / الإنجازات (العلمية)",
+     "en": "advances",
+     "pos": "اسم",
+     "examples": [
+      {
+       "es": "Los avances han sido enormes.",
+       "ar": "كان التقدّم هائلاً."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "el_ambito",
+     "es": "el ámbito",
+     "ar": "المجال",
+     "en": "field, sphere",
+     "pos": "اسم",
+     "examples": [
+      {
+       "es": "Nadie deja el ámbito sin razón.",
+       "ar": "لا أحد يترك المجال بلا سبب."
+      },
+      {
+       "es": "En el ámbito laboral, todo cambia.",
+       "ar": "في مجال العمل كل شيء يتغيّر."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "con_prudencia",
+     "es": "con prudencia",
+     "ar": "بحذر / بتحفّظ",
+     "en": "with caution",
+     "pos": "تعبير",
+     "examples": [
+      {
+       "es": "Hay que leer estos datos con prudencia.",
+       "ar": "يجب قراءة هذه البيانات بتحفّظ."
+      }
+     ],
+     "work": true
+    }
+   ],
+   "activities": [
+    {
+     "type": "teach",
+     "item": "pese_a"
+    },
+    {
+     "type": "teach",
+     "item": "seguir_sin"
+    },
+    {
+     "type": "mcq_meaning",
+     "item": "pese_a"
+    },
+    {
+     "type": "listen_choose",
+     "item": "seguir_sin"
+    },
+    {
+     "type": "note",
+     "title_ar": "أطروحة ضعيفة وقوية",
+     "body_ar": "ضعيفة: Este trabajo habla de los idiomas.\nقوية: Este trabajo sostiene que hablar desde el primer día acelera el aprendizaje.",
+     "examples": [
+      {
+       "es": "Este estudio analiza un ámbito poco conocido.",
+       "ar": "تحلّل هذه الدراسة مجالاً قليل المعرفة."
+      }
+     ]
+    },
+    {
+     "type": "teach",
+     "item": "la_muestra"
+    },
+    {
+     "type": "teach",
+     "item": "el_presente_trabajo"
+    },
+    {
+     "type": "teach",
+     "item": "analizar"
+    },
+    {
+     "type": "mcq_reverse",
+     "item": "la_muestra"
+    },
+    {
+     "type": "listen_pick_es",
+     "item": "el_presente_trabajo"
+    },
+    {
+     "type": "mcq_meaning",
+     "item": "analizar"
+    },
+    {
+     "type": "teach",
+     "item": "los_avances"
+    },
+    {
+     "type": "teach",
+     "item": "el_ambito"
+    },
+    {
+     "type": "teach",
+     "item": "con_prudencia"
+    },
+    {
+     "type": "mcq_meaning",
+     "item": "con_prudencia"
+    },
+    {
+     "type": "listen_choose",
+     "item": "los_avances"
+    },
+    {
+     "type": "mcq_reverse",
+     "item": "el_ambito"
+    },
+    {
+     "type": "listen_pick_es",
+     "item": "la_muestra"
+    },
+    {
+     "type": "choice",
+     "prompt_ar": "اختر الصيغة الصحيحة:",
+     "choices": [
+      "Pese a",
+      "Aunque",
+      "A pesar"
+     ],
+     "answer": 0,
+     "skill": "grammar",
+     "choices_es": true,
+     "stimulus_es": "___ los avances, quedan preguntas abiertas.",
+     "explain_ar": "قبل اسم في سجل رسمي ← pese a."
+    },
+    {
+     "type": "fill",
+     "es": "Seguimos ___ conocer la causa.",
+     "answer": "sin",
+     "ar": "ما زلنا لا نعرف السبب.",
+     "options": [
+      "sin",
+      "no",
+      "de no"
+     ],
+     "explain_ar": "seguir sin + مصدر."
+    },
+    {
+     "type": "fill",
+     "es": "___ estudio carece de datos recientes.",
+     "answer": "Dicho",
+     "ar": "الدراسة المذكورة تفتقر إلى بيانات حديثة.",
+     "options": [
+      "Dicho",
+      "Dicha",
+      "Lo dicho"
+     ],
+     "explain_ar": "dicho يطابق estudio (مذكر)."
+    },
+    {
+     "type": "match",
+     "items": [
+      "seguir_sin",
+      "el_presente_trabajo",
+      "analizar",
+      "el_ambito"
+     ]
+    },
+    {
+     "type": "type_es",
+     "item": "analizar"
+    },
+    {
+     "type": "type_es",
+     "item": "el_ambito"
+    },
+    {
+     "type": "order",
+     "es": "El presente trabajo analiza una muestra de quinientas personas.",
+     "ar": "يحلّل هذا البحث عيّنة من خمسمئة شخص."
+    },
+    {
+     "type": "dictation",
+     "es": "Conviene interpretar estos datos con prudencia.",
+     "ar": "يحسن تفسير هذه البيانات بتحفّظ."
+    },
+    {
+     "type": "choice",
+     "prompt_ar": "أي حدّ يعترف به المؤلفون؟",
+     "choices": [
+      "العيّنة طلاب فقط",
+      "النتائج غير واضحة",
+      "لا توجد أطروحة"
+     ],
+     "answer": 0,
+     "skill": "reading",
+     "choices_es": false,
+     "prompt_es": "¿Qué limitación reconocen los autores?",
+     "stimulus_es": "«El presente trabajo sostiene que el descanso mejora la memoria. Pese a la claridad de los resultados, la muestra incluye solo a estudiantes, por lo que conviene leerlos con prudencia.»"
+    },
+    {
+     "type": "choice",
+     "prompt_ar": "استمع: ما المعروف وما المجهول؟",
+     "choices": [
+      "الآثار معروفة والسبب مجهول",
+      "السبب معروف والآثار مجهولة",
+      "كل شيء معروف"
+     ],
+     "answer": 0,
+     "skill": "listening",
+     "choices_es": false,
+     "prompt_es": "¿Qué se sabe y qué no?",
+     "audio_es": "Conocemos los efectos, pero seguimos sin conocer la causa."
+    },
+    {
+     "type": "respond",
+     "prompt_ar": "اكتب: «يحلّل هذا البحث ثلاث حالات».",
+     "accepted": [
+      "El presente trabajo analiza tres casos.",
+      "Este trabajo analiza tres casos."
+     ],
+     "audio_es": "El presente trabajo analiza tres casos."
+    },
+    {
+     "type": "speak",
+     "es": "Pese a los avances, seguimos sin conocer la causa.",
+     "ar": "رغم التقدّم ما زلنا لا نعرف السبب."
+    }
+   ]
+  },
+  {
+   "id": "c2_u2_l2",
+   "title_ar": "ملخص في مئة كلمة",
+   "title_es": "El resumen académico",
+   "objectives_ar": [
+    "كتابة ملخص: السياق والهدف والمنهج والنتيجة",
+    "ضغط المعلومات دون تشويه",
+    "عنوان وكلمات مفتاحية"
+   ],
+   "prerequisites": [
+    "c2_u2_l1"
+   ],
+   "minutes": 28,
+   "work_relevance_ar": "القارئ يقرّر من الملخص إن كان سيكمل.",
+   "source": "original-v1",
+   "grammar": [
+    "g_c2_abstract"
+   ],
+   "items": [
+    {
+     "id": "apenas",
+     "es": "apenas",
+     "ar": "بالكاد / قلّما",
+     "en": "hardly, barely",
+     "pos": "ظرف",
+     "examples": [
+      {
+       "es": "Apenas tenemos información.",
+       "ar": "بالكاد لدينا معلومات."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "para_ello",
+     "es": "para ello",
+     "ar": "ولهذا الغرض",
+     "en": "to this end",
+     "pos": "تعبير",
+     "examples": [
+      {
+       "es": "Para ello, se necesitan más recursos.",
+       "ar": "ولهذا الغرض يلزم المزيد من الموارد."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "poner_de_manifiesto",
+     "es": "poner de manifiesto",
+     "ar": "يُظهر بوضوح",
+     "en": "to make evident",
+     "pos": "تعبير",
+     "examples": [
+      {
+       "es": "El estudio pone de manifiesto un problema.",
+       "ar": "تُظهر الدراسة مشكلة بوضوح."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "entrevistar",
+     "es": "entrevistar",
+     "ar": "يجري مقابلة مع",
+     "en": "to interview",
+     "pos": "فعل",
+     "examples": [
+      {
+       "es": "Entrevistamos a doscientas personas y a un profesor.",
+       "ar": "أجرينا مقابلات مع مئتي شخص ومعلم."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "el_interes",
+     "es": "el interés",
+     "ar": "الاهتمام / الفائدة",
+     "en": "interest",
+     "pos": "اسم",
+     "examples": [
+      {
+       "es": "Hay mucho interés por este tema.",
+       "ar": "هناك اهتمام كبير بهذا الموضوع."
+      },
+      {
+       "es": "Ha crecido el interés de los jóvenes.",
+       "ar": "زاد اهتمام الشباب."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "las_palabras_clave",
+     "es": "las palabras clave",
+     "ar": "الكلمات المفتاحية",
+     "en": "keywords",
+     "pos": "تعبير",
+     "examples": [
+      {
+       "es": "Añada cinco palabras clave.",
+       "ar": "أضف خمس كلمات مفتاحية."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "en_los_ultimos_anos",
+     "es": "en los últimos años",
+     "ar": "في السنوات الأخيرة",
+     "en": "in recent years",
+     "pos": "تعبير",
+     "examples": [
+      {
+       "es": "En los últimos años todo ha cambiado.",
+       "ar": "في السنوات الأخيرة تغيّر كل شيء."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "el_hallazgo",
+     "es": "el hallazgo",
+     "ar": "الاكتشاف / النتيجة المهمة",
+     "en": "finding",
+     "pos": "اسم",
+     "examples": [
+      {
+       "es": "El principal hallazgo es sorprendente.",
+       "ar": "النتيجة الرئيسية مفاجئة."
+      }
+     ],
+     "work": true
+    }
+   ],
+   "activities": [
+    {
+     "type": "teach",
+     "item": "apenas"
+    },
+    {
+     "type": "teach",
+     "item": "para_ello"
+    },
+    {
+     "type": "mcq_meaning",
+     "item": "apenas"
+    },
+    {
+     "type": "listen_choose",
+     "item": "para_ello"
+    },
+    {
+     "type": "note",
+     "title_ar": "اضغط دون تشويه",
+     "body_ar": "احذف الأمثلة والتكرار.\nأبقِ الأرقام الحاسمة.\nلا تضف رأياً ليس في الأصل.",
+     "examples": [
+      {
+       "es": "Los hallazgos ponen de manifiesto dos tendencias.",
+       "ar": "تُظهر النتائج اتجاهين بوضوح."
+      }
+     ]
+    },
+    {
+     "type": "teach",
+     "item": "poner_de_manifiesto"
+    },
+    {
+     "type": "teach",
+     "item": "entrevistar"
+    },
+    {
+     "type": "teach",
+     "item": "el_interes"
+    },
+    {
+     "type": "mcq_reverse",
+     "item": "poner_de_manifiesto"
+    },
+    {
+     "type": "listen_pick_es",
+     "item": "entrevistar"
+    },
+    {
+     "type": "mcq_meaning",
+     "item": "el_interes"
+    },
+    {
+     "type": "teach",
+     "item": "las_palabras_clave"
+    },
+    {
+     "type": "teach",
+     "item": "en_los_ultimos_anos"
+    },
+    {
+     "type": "teach",
+     "item": "el_hallazgo"
+    },
+    {
+     "type": "mcq_meaning",
+     "item": "el_hallazgo"
+    },
+    {
+     "type": "listen_choose",
+     "item": "las_palabras_clave"
+    },
+    {
+     "type": "mcq_reverse",
+     "item": "en_los_ultimos_anos"
+    },
+    {
+     "type": "listen_pick_es",
+     "item": "poner_de_manifiesto"
+    },
+    {
+     "type": "choice",
+     "prompt_ar": "اختر الصيغة الصحيحة:",
+     "choices": [
+      "Apenas",
+      "A penas",
+      "Casi"
+     ],
+     "answer": 0,
+     "skill": "grammar",
+     "choices_es": true,
+     "stimulus_es": "___ se ha estudiado este tema: hay solo dos artículos.",
+     "explain_ar": "«قلّما» ← apenas (كلمة واحدة)."
+    },
+    {
+     "type": "fill",
+     "es": "El estudio ___ de manifiesto un problema grave.",
+     "answer": "pone",
+     "ar": "تُظهر الدراسة مشكلة خطيرة بوضوح.",
+     "options": [
+      "pone",
+      "hace",
+      "da"
+     ],
+     "explain_ar": "التعبير: poner de manifiesto."
+    },
+    {
+     "type": "fill",
+     "es": "Para ___, se entrevistó a cien personas.",
+     "answer": "ello",
+     "ar": "ولهذا الغرض أُجريت مقابلات مع مئة شخص.",
+     "options": [
+      "ello",
+      "lo",
+      "él"
+     ],
+     "explain_ar": "بعد حرف الجر للإشارة إلى فكرة ← ello."
+    },
+    {
+     "type": "match",
+     "items": [
+      "para_ello",
+      "entrevistar",
+      "el_interes",
+      "en_los_ultimos_anos"
+     ]
+    },
+    {
+     "type": "type_es",
+     "item": "el_interes"
+    },
+    {
+     "type": "type_es",
+     "item": "el_hallazgo"
+    },
+    {
+     "type": "order",
+     "es": "En los últimos años ha crecido el interés por este tema.",
+     "ar": "في السنوات الأخيرة زاد الاهتمام بهذا الموضوع."
+    },
+    {
+     "type": "dictation",
+     "es": "El principal hallazgo pone de manifiesto un problema grave.",
+     "ar": "النتيجة الرئيسية تُظهر مشكلة خطيرة بوضوح."
+    },
+    {
+     "type": "choice",
+     "prompt_ar": "ما النتيجة الرئيسية؟",
+     "choices": [
+      "يتركونها لقلة التواصل مع متحدثيها",
+      "يتركونها لصعوبتها",
+      "لا يتركونها"
+     ],
+     "answer": 0,
+     "skill": "reading",
+     "choices_es": false,
+     "prompt_es": "¿Cuál es el principal hallazgo?",
+     "stimulus_es": "«En los últimos años ha crecido el interés por los idiomas. Sin embargo, apenas se ha estudiado por qué la gente los abandona. Para ello, entrevistamos a doscientos adultos. El principal hallazgo es que no los dejan por dificultad, sino por falta de contacto con hablantes.»"
+    },
+    {
+     "type": "choice",
+     "prompt_ar": "استمع: كيف أُجريت الدراسة؟",
+     "choices": [
+      "مقابلات مع ستين طبيباً",
+      "تحليل ثلاثة نصوص",
+      "استطلاع ستين مريضاً"
+     ],
+     "answer": 0,
+     "skill": "listening",
+     "choices_es": false,
+     "prompt_es": "¿Cómo se hizo el estudio?",
+     "audio_es": "Para ello, se entrevistó a sesenta médicos de tres hospitales."
+    },
+    {
+     "type": "respond",
+     "prompt_ar": "اكتب: «في السنوات الأخيرة تغيّر كل شيء».",
+     "accepted": [
+      "En los últimos años ha cambiado todo.",
+      "En los últimos años todo ha cambiado.",
+      "Todo ha cambiado en los últimos años."
+     ],
+     "audio_es": "En los últimos años ha cambiado todo."
+    },
+    {
+     "type": "speak",
+     "es": "Los hallazgos ponen de manifiesto un cambio profundo.",
+     "ar": "تُظهر النتائج تغيّراً عميقاً بوضوح."
+    }
+   ]
+  },
+  {
+   "id": "c2_u2_l3",
+   "title_ar": "في قلب المناظرة",
+   "title_es": "Moderar y debatir",
+   "objectives_ar": [
+    "إدارة مناظرة وتوزيع الكلمة",
+    "ردّ سريع محكم",
+    "إعادة صياغة موقف الآخر بإنصاف"
+   ],
+   "prerequisites": [
+    "c2_u2_l2"
+   ],
+   "minutes": 28,
+   "work_relevance_ar": "مدير الحوار الجيد يُسمَع أقل ويُنصَت إليه أكثر.",
+   "source": "original-v1",
+   "grammar": [
+    "g_c2_debate"
+   ],
+   "items": [
+    {
+     "id": "tener_la_palabra",
+     "es": "tener la palabra",
+     "ar": "له الكلمة",
+     "en": "to have the floor",
+     "pos": "تعبير",
+     "examples": [
+      {
+       "es": "Tiene la palabra el señor Vega.",
+       "ar": "الكلمة للسيد بيغا."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "cenirse_a",
+     "es": "ceñirse a…",
+     "ar": "يلتزم بـ… (الموضوع)",
+     "en": "to stick to",
+     "pos": "فعل",
+     "examples": [
+      {
+       "es": "Ciñámonos al tema, por favor.",
+       "ar": "لنلتزم بالموضوع من فضلكم."
+      }
+     ],
+     "note_ar": "e ← i: me ciño.",
+     "work": true
+    },
+    {
+     "id": "discrepar_de",
+     "es": "discrepar de…",
+     "ar": "يخالف / يختلف مع…",
+     "en": "to disagree with",
+     "pos": "فعل",
+     "examples": [
+      {
+       "es": "Permítame discrepar de su opinión.",
+       "ar": "اسمح لي أن أخالفك الرأي."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "aun_admitiendo_que",
+     "es": "aun admitiendo que…",
+     "ar": "حتى مع التسليم بأن…",
+     "en": "even granting that",
+     "pos": "تعبير",
+     "examples": [
+      {
+       "es": "Aun admitiendo que es posible, no conviene.",
+       "ar": "حتى مع التسليم بأنه ممكن، فهو غير مستحسن."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "compensar",
+     "es": "compensar",
+     "ar": "يستحق / يعوّض",
+     "en": "to be worth it; to compensate",
+     "pos": "فعل",
+     "examples": [
+      {
+       "es": "Las máquinas son caras, pero compensan.",
+       "ar": "الآلات غالية لكنها تستحق."
+      },
+      {
+       "es": "Los traductores entienden los matices.",
+       "ar": "المترجمون يفهمون الفوارق الدقيقة."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "volverse_en_contra",
+     "es": "volverse en contra",
+     "ar": "ينقلب ضدّه",
+     "en": "to backfire",
+     "pos": "تعبير",
+     "examples": [
+      {
+       "es": "Su argumento se vuelve en su contra.",
+       "ar": "حجته تنقلب ضدّه."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "la_replica",
+     "es": "la réplica",
+     "ar": "الردّ (في مناظرة)",
+     "en": "rebuttal, reply",
+     "pos": "اسم",
+     "examples": [
+      {
+       "es": "Tiene un minuto para la réplica.",
+       "ar": "لديك دقيقة للردّ."
+      },
+      {
+       "es": "Fue una réplica brillante.",
+       "ar": "كان ردّاً بارعاً."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "la_matizacion",
+     "es": "la matización",
+     "ar": "تدقيق / تحفّظ",
+     "en": "qualification, nuance",
+     "pos": "اسم",
+     "examples": [
+      {
+       "es": "Una matización: hablo solo de adultos.",
+       "ar": "تدقيق واحد: أتحدث عن البالغين فقط."
+      }
+     ],
+     "work": true
+    }
+   ],
+   "activities": [
+    {
+     "type": "teach",
+     "item": "tener_la_palabra"
+    },
+    {
+     "type": "teach",
+     "item": "cenirse_a"
+    },
+    {
+     "type": "mcq_meaning",
+     "item": "tener_la_palabra"
+    },
+    {
+     "type": "listen_choose",
+     "item": "cenirse_a"
+    },
+    {
+     "type": "note",
+     "title_ar": "أنصف ثم انقض",
+     "body_ar": "Si no interpreto mal sus palabras, usted sostiene que…\nAun admitiendo que así fuera, …",
+     "examples": [
+      {
+       "es": "Ambas partes han tenido la palabra.",
+       "ar": "أُعطي الطرفان الكلمة."
+      }
+     ]
+    },
+    {
+     "type": "teach",
+     "item": "discrepar_de"
+    },
+    {
+     "type": "teach",
+     "item": "aun_admitiendo_que"
+    },
+    {
+     "type": "teach",
+     "item": "compensar"
+    },
+    {
+     "type": "mcq_reverse",
+     "item": "discrepar_de"
+    },
+    {
+     "type": "listen_pick_es",
+     "item": "aun_admitiendo_que"
+    },
+    {
+     "type": "mcq_meaning",
+     "item": "compensar"
+    },
+    {
+     "type": "teach",
+     "item": "volverse_en_contra"
+    },
+    {
+     "type": "teach",
+     "item": "la_replica"
+    },
+    {
+     "type": "teach",
+     "item": "la_matizacion"
+    },
+    {
+     "type": "mcq_meaning",
+     "item": "la_matizacion"
+    },
+    {
+     "type": "listen_choose",
+     "item": "volverse_en_contra"
+    },
+    {
+     "type": "mcq_reverse",
+     "item": "la_replica"
+    },
+    {
+     "type": "listen_pick_es",
+     "item": "discrepar_de"
+    },
+    {
+     "type": "choice",
+     "prompt_ar": "اختر الصيغة الصحيحة:",
+     "choices": [
+      "Aun",
+      "Aún",
+      "Aunque"
+     ],
+     "answer": 0,
+     "skill": "grammar",
+     "choices_es": true,
+     "stimulus_es": "___ admitiendo que es caro, compensa.",
+     "explain_ar": "«حتى مع» + gerundio ← aun بلا نبر."
+    },
+    {
+     "type": "fill",
+     "es": "Permítame ___ de su opinión.",
+     "answer": "discrepar",
+     "ar": "اسمح لي أن أخالفك الرأي.",
+     "options": [
+      "discrepar",
+      "discreparle",
+      "desacordar"
+     ],
+     "explain_ar": "discrepar de."
+    },
+    {
+     "type": "fill",
+     "es": "Su argumento se ___ en su contra.",
+     "answer": "volvió",
+     "ar": "انقلبت حجته ضدّه.",
+     "options": [
+      "volvió",
+      "volvía de",
+      "devolvió"
+     ],
+     "explain_ar": "volverse en contra."
+    },
+    {
+     "type": "match",
+     "items": [
+      "cenirse_a",
+      "aun_admitiendo_que",
+      "compensar",
+      "la_replica"
+     ]
+    },
+    {
+     "type": "type_es",
+     "item": "la_replica"
+    },
+    {
+     "type": "type_es",
+     "item": "la_matizacion"
+    },
+    {
+     "type": "order",
+     "es": "Ciñámonos al tema: tiene la palabra la señora Ruiz.",
+     "ar": "لنلتزم بالموضوع: الكلمة للسيدة رويث."
+    },
+    {
+     "type": "dictation",
+     "es": "Aun admitiendo que es posible, el riesgo no compensa.",
+     "ar": "حتى مع التسليم بأنه ممكن، فالمخاطرة لا تستحق."
+    },
+    {
+     "type": "choice",
+     "prompt_ar": "كيف تردّ المتحدثة؟",
+     "choices": [
+      "تكشف أن حجته تناقض فعله",
+      "توافقه تماماً",
+      "ترفض الإجابة"
+     ],
+     "answer": 0,
+     "skill": "reading",
+     "choices_es": false,
+     "prompt_es": "¿Cómo responde la ponente?",
+     "stimulus_es": "«Si no interpreto mal sus palabras, usted sostiene que traducir ya no hace falta. Aun admitiendo que las máquinas traducen bien un menú, un contrato es otra cosa. Y permítame una matización: usted mismo ha traído hoy a una intérprete.»"
+    },
+    {
+     "type": "choice",
+     "prompt_ar": "استمع: ماذا يطلب مدير الحوار؟",
+     "choices": [
+      "أن يختم كلامه",
+      "أن يبدأ الكلام",
+      "أن يغيّر الموضوع"
+     ],
+     "answer": 0,
+     "skill": "listening",
+     "choices_es": false,
+     "prompt_es": "¿Qué pide el moderador?",
+     "audio_es": "Le ruego que concluya: solo queda un minuto para la réplica."
+    },
+    {
+     "type": "respond",
+     "prompt_ar": "اكتب: «اسمح لي أن أخالفك الرأي».",
+     "accepted": [
+      "Permítame discrepar.",
+      "Permítame discrepar de su opinión.",
+      "Permítame que discrepe."
+     ],
+     "audio_es": "Permítame discrepar."
+    },
+    {
+     "type": "speak",
+     "es": "Tiene la palabra la señora Ruiz; después habrá una réplica.",
+     "ar": "الكلمة للسيدة رويث؛ وبعدها سيكون هناك ردّ."
+    }
+   ]
+  },
+  {
+   "id": "c2_u2_l4",
+   "title_ar": "جسر بين نصين",
+   "title_es": "Mediar y sintetizar",
+   "objectives_ar": [
+    "تلخيص مصدرين مختلفين في نص واحد",
+    "نقل المعنى بين العربية والإسبانية",
+    "تكييف النص مع القارئ"
+   ],
+   "prerequisites": [
+    "c2_u2_l3"
+   ],
+   "minutes": 28,
+   "work_relevance_ar": "في العمل كثيراً ما تنقل المعنى لا الكلمات.",
+   "source": "original-v1",
+   "grammar": [
+    "g_c2_mediation"
+   ],
+   "items": [
+    {
+     "id": "coincidir_en",
+     "es": "coincidir en…",
+     "ar": "يتفق على… / يتطابق",
+     "en": "to agree, coincide",
+     "pos": "فعل",
+     "examples": [
+      {
+       "es": "Los dos informes coinciden en la fecha.",
+       "ar": "يتفق التقريران على التاريخ."
+      }
+     ],
+     "connections": [
+      {
+       "type": "false_friend",
+       "ar": "لا تعني «يصادف» فقط؛ في النقاش = يتفق."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "diferir",
+     "es": "diferir",
+     "ar": "يختلف",
+     "en": "to differ",
+     "pos": "فعل",
+     "examples": [
+      {
+       "es": "Las versiones difieren mucho.",
+       "ar": "تختلف الروايتان كثيراً."
+      },
+      {
+       "es": "Uno propone subir los sueldos; otro, no.",
+       "ar": "أحدهما يقترح رفع الرواتب والآخر لا."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "resumir",
+     "es": "resumir",
+     "ar": "يلخّص",
+     "en": "to summarise",
+     "pos": "فعل",
+     "examples": [
+      {
+       "es": "Resuma el texto en cien palabras.",
+       "ar": "لخّص النص في مئة كلمة."
+      },
+      {
+       "es": "Resume las ideas en tres frases.",
+       "ar": "لخّص الأفكار في ثلاث جمل."
+      }
+     ],
+     "connections": [
+      {
+       "type": "false_friend",
+       "ar": "ليست resume (يستأنف = reanudar)."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "a_grandes_rasgos",
+     "es": "a grandes rasgos",
+     "ar": "بخطوط عريضة",
+     "en": "broadly speaking",
+     "pos": "تعبير",
+     "examples": [
+      {
+       "es": "A grandes rasgos, el plan es este.",
+       "ar": "بخطوط عريضة، هذه هي الخطة."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "traducir",
+     "es": "traducir",
+     "ar": "يترجم",
+     "en": "to translate",
+     "pos": "فعل",
+     "examples": [
+      {
+       "es": "No se puede traducir palabra por palabra.",
+       "ar": "لا يمكن الترجمة كلمة كلمة."
+      }
+     ],
+     "note_ar": "مثل conducir: traduzco, traduje.",
+     "work": true
+    },
+    {
+     "id": "al_pie_de_la_letra",
+     "es": "al pie de la letra",
+     "ar": "حرفياً",
+     "en": "to the letter, literally",
+     "pos": "تعبير",
+     "examples": [
+      {
+       "es": "No lo traduzca al pie de la letra.",
+       "ar": "لا تترجمه حرفياً."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "el_lector",
+     "es": "el lector",
+     "ar": "القارئ",
+     "en": "reader",
+     "pos": "اسم",
+     "examples": [
+      {
+       "es": "Hay que pensar en el lector.",
+       "ar": "يجب التفكير في القارئ."
+      },
+      {
+       "es": "Los lectores no conocen el tema.",
+       "ar": "القرّاء لا يعرفون الموضوع."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "equivaler_a",
+     "es": "equivaler a…",
+     "ar": "يعادل…",
+     "en": "to be equivalent to",
+     "pos": "فعل",
+     "examples": [
+      {
+       "es": "Un refrán equivale a otro en cada idioma.",
+       "ar": "كل مثل يعادله آخر في كل لغة."
+      }
+     ],
+     "work": true
+    }
+   ],
+   "activities": [
+    {
+     "type": "teach",
+     "item": "coincidir_en"
+    },
+    {
+     "type": "teach",
+     "item": "diferir"
+    },
+    {
+     "type": "mcq_meaning",
+     "item": "coincidir_en"
+    },
+    {
+     "type": "listen_choose",
+     "item": "diferir"
+    },
+    {
+     "type": "note",
+     "title_ar": "أربع خطوات للوساطة",
+     "body_ar": "١. من القارئ؟\n٢. ما الذي يحتاجه؟\n٣. ما المشترك وما المختلف؟\n٤. اكتب بلغتك أنت لا بلغة المصدر.",
+     "examples": [
+      {
+       "es": "El primer texto es más técnico que el segundo.",
+       "ar": "النص الأول أكثر تقنية من الثاني."
+      }
+     ]
+    },
+    {
+     "type": "teach",
+     "item": "resumir"
+    },
+    {
+     "type": "teach",
+     "item": "a_grandes_rasgos"
+    },
+    {
+     "type": "teach",
+     "item": "traducir"
+    },
+    {
+     "type": "mcq_reverse",
+     "item": "resumir"
+    },
+    {
+     "type": "listen_pick_es",
+     "item": "a_grandes_rasgos"
+    },
+    {
+     "type": "mcq_meaning",
+     "item": "traducir"
+    },
+    {
+     "type": "teach",
+     "item": "al_pie_de_la_letra"
+    },
+    {
+     "type": "teach",
+     "item": "el_lector"
+    },
+    {
+     "type": "teach",
+     "item": "equivaler_a"
+    },
+    {
+     "type": "mcq_meaning",
+     "item": "equivaler_a"
+    },
+    {
+     "type": "listen_choose",
+     "item": "al_pie_de_la_letra"
+    },
+    {
+     "type": "mcq_reverse",
+     "item": "el_lector"
+    },
+    {
+     "type": "listen_pick_es",
+     "item": "resumir"
+    },
+    {
+     "type": "choice",
+     "prompt_ar": "اختر الصيغة الصحيحة:",
+     "choices": [
+      "coinciden",
+      "coincide",
+      "equivalen"
+     ],
+     "answer": 0,
+     "skill": "grammar",
+     "choices_es": true,
+     "stimulus_es": "Los dos textos ___ en la causa, pero difieren en la solución.",
+     "explain_ar": "الاتفاق على نقطة ← coincidir en، والفاعل جمع."
+    },
+    {
+     "type": "fill",
+     "es": "Las dos versiones ___ mucho.",
+     "answer": "difieren",
+     "ar": "تختلف الروايتان كثيراً.",
+     "options": [
+      "difieren",
+      "diferen",
+      "difiere"
+     ],
+     "explain_ar": "diferir: e ← ie: difieren."
+    },
+    {
+     "type": "fill",
+     "es": "No lo traduzca al ___ de la letra.",
+     "answer": "pie",
+     "ar": "لا تترجمه حرفياً.",
+     "options": [
+      "pie",
+      "paso",
+      "mano"
+     ],
+     "explain_ar": "التعبير الثابت: al pie de la letra."
+    },
+    {
+     "type": "match",
+     "items": [
+      "diferir",
+      "a_grandes_rasgos",
+      "traducir",
+      "el_lector"
+     ]
+    },
+    {
+     "type": "type_es",
+     "item": "traducir"
+    },
+    {
+     "type": "type_es",
+     "item": "el_lector"
+    },
+    {
+     "type": "order",
+     "es": "A grandes rasgos, ambos informes coinciden en la causa.",
+     "ar": "بخطوط عريضة يتفق التقريران على السبب."
+    },
+    {
+     "type": "dictation",
+     "es": "Hay que pensar en el lector antes de traducir.",
+     "ar": "يجب التفكير في القارئ قبل الترجمة."
+    },
+    {
+     "type": "choice",
+     "prompt_ar": "فيمَ يختلف التقريران؟",
+     "choices": [
+      "في الحلّ المقترح",
+      "في سبب المشكلة",
+      "في تاريخ الدراسة"
+     ],
+     "answer": 0,
+     "skill": "reading",
+     "choices_es": false,
+     "prompt_es": "¿En qué difieren los dos informes?",
+     "stimulus_es": "«Ambos informes coinciden en que faltan técnicos. Mientras que el primero propone subir los sueldos, el segundo defiende invertir en formación. A grandes rasgos, aquel busca un efecto rápido y este, uno duradero.»"
+    },
+    {
+     "type": "choice",
+     "prompt_ar": "استمع: بماذا ينصح؟",
+     "choices": [
+      "البحث عن مثل معادل",
+      "الترجمة الحرفية",
+      "حذف المثل دائماً"
+     ],
+     "answer": 0,
+     "skill": "listening",
+     "choices_es": false,
+     "prompt_es": "¿Qué consejo da?",
+     "audio_es": "No traduzca el refrán: busque uno que equivalga en español."
+    },
+    {
+     "type": "respond",
+     "prompt_ar": "اكتب (usted): «لخّص النص في مئة كلمة».",
+     "accepted": [
+      "Resuma el texto en cien palabras.",
+      "Resuma este texto en cien palabras."
+     ],
+     "audio_es": "Resuma el texto en cien palabras."
+    },
+    {
+     "type": "speak",
+     "es": "Ambos textos coinciden en la causa, pero difieren en la solución.",
+     "ar": "يتفق النصان على السبب لكنهما يختلفان في الحلّ."
+    }
+   ]
+  },
+  {
+   "id": "c2_u2_l5",
+   "title_ar": "مهام الإتقان",
+   "title_es": "Tareas de dominio",
+   "objectives_ar": [
+    "التعرّف على مهام على نمط امتحانات الإتقان",
+    "اختيار الرابط والشكل الأدق",
+    "إدارة الوقت والمراجعة"
+   ],
+   "prerequisites": [
+    "c2_u2_l4"
+   ],
+   "minutes": 30,
+   "work_relevance_ar": "تدريب على نوع المهام، وليس امتحاناً رسمياً ولا شهادة.",
+   "source": "original-v1",
+   "grammar": [
+    "g_c2_tasks"
+   ],
+   "items": [
+    {
+     "id": "sea_como_sea",
+     "es": "sea como sea",
+     "ar": "مهما يكن الأمر",
+     "en": "be that as it may",
+     "pos": "تعبير",
+     "examples": [
+      {
+       "es": "Sea como sea, hay que terminar hoy.",
+       "ar": "مهما يكن الأمر، يجب الانتهاء اليوم."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "digan_lo_que_digan",
+     "es": "digan lo que digan",
+     "ar": "ليقولوا ما يشاؤون",
+     "en": "whatever they say",
+     "pos": "تعبير",
+     "examples": [
+      {
+       "es": "Digan lo que digan, el plan es bueno.",
+       "ar": "ليقولوا ما يشاؤون، الخطة جيدة."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "el_dominio",
+     "es": "el dominio",
+     "ar": "الإتقان / السيطرة",
+     "en": "mastery, command",
+     "pos": "اسم",
+     "examples": [
+      {
+       "es": "Tiene un gran dominio del español.",
+       "ar": "لديه إتقان كبير للإسبانية."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "dominar",
+     "es": "dominar",
+     "ar": "يُتقن",
+     "en": "to master",
+     "pos": "فعل",
+     "examples": [
+      {
+       "es": "Domina tres idiomas.",
+       "ar": "يُتقن ثلاث لغات."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "rellenar",
+     "es": "rellenar",
+     "ar": "يملأ (فراغاً/نموذجاً)",
+     "en": "to fill in",
+     "pos": "فعل",
+     "examples": [
+      {
+       "es": "Rellene los espacios en blanco.",
+       "ar": "املأ الفراغات."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "el_borrador",
+     "es": "el borrador",
+     "ar": "المسوّدة",
+     "en": "draft",
+     "pos": "اسم",
+     "examples": [
+      {
+       "es": "Esto es solo un borrador.",
+       "ar": "هذه مجرد مسوّدة."
+      }
+     ],
+     "note_ar": "وتعني أيضاً الممحاة.",
+     "work": true
+    },
+    {
+     "id": "repasar",
+     "es": "repasar",
+     "ar": "يراجع (دراسة)",
+     "en": "to review, go over",
+     "pos": "فعل",
+     "examples": [
+      {
+       "es": "Repase el texto antes de entregarlo.",
+       "ar": "راجع النص قبل تسليمه."
+      },
+      {
+       "es": "Repasa y no traduzcas todo.",
+       "ar": "راجِع ولا تترجم كل شيء."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "contra_reloj",
+     "es": "contra reloj",
+     "ar": "ضد الساعة / على عجل",
+     "en": "against the clock",
+     "pos": "تعبير",
+     "examples": [
+      {
+       "es": "Trabajamos contra reloj.",
+       "ar": "نعمل ضد الساعة."
+      }
+     ],
+     "work": true
+    }
+   ],
+   "activities": [
+    {
+     "type": "teach",
+     "item": "sea_como_sea"
+    },
+    {
+     "type": "teach",
+     "item": "digan_lo_que_digan"
+    },
+    {
+     "type": "mcq_meaning",
+     "item": "sea_como_sea"
+    },
+    {
+     "type": "listen_choose",
+     "item": "digan_lo_que_digan"
+    },
+    {
+     "type": "note",
+     "title_ar": "قائمة مراجعة قبل التسليم",
+     "body_ar": "١. هل أجبت عن كل المطلوب؟\n٢. المطابقة: الجنس والعدد.\n٣. ser/estar, por/para, subjuntivo.\n٤. النبر والفواصل.",
+     "examples": [
+      {
+       "es": "Como no lo entregues hoy, no lo aceptarán.",
+       "ar": "إن لم تسلّمه اليوم فلن يقبلوه."
+      }
+     ]
+    },
+    {
+     "type": "teach",
+     "item": "el_dominio"
+    },
+    {
+     "type": "teach",
+     "item": "dominar"
+    },
+    {
+     "type": "teach",
+     "item": "rellenar"
+    },
+    {
+     "type": "mcq_reverse",
+     "item": "el_dominio"
+    },
+    {
+     "type": "listen_pick_es",
+     "item": "dominar"
+    },
+    {
+     "type": "mcq_meaning",
+     "item": "rellenar"
+    },
+    {
+     "type": "teach",
+     "item": "el_borrador"
+    },
+    {
+     "type": "teach",
+     "item": "repasar"
+    },
+    {
+     "type": "teach",
+     "item": "contra_reloj"
+    },
+    {
+     "type": "mcq_meaning",
+     "item": "contra_reloj"
+    },
+    {
+     "type": "listen_choose",
+     "item": "el_borrador"
+    },
+    {
+     "type": "mcq_reverse",
+     "item": "repasar"
+    },
+    {
+     "type": "listen_pick_es",
+     "item": "el_dominio"
+    },
+    {
+     "type": "choice",
+     "prompt_ar": "اختر الصيغة الصحيحة:",
+     "choices": [
+      "lo que",
+      "que",
+      "cuanto que"
+     ],
+     "answer": 0,
+     "skill": "grammar",
+     "choices_es": true,
+     "stimulus_es": "Digan ___ digan, seguiremos adelante.",
+     "explain_ar": "الصيغة الثابتة: digan lo que digan."
+    },
+    {
+     "type": "fill",
+     "es": "Como no ___ hoy, cancelo el pedido.",
+     "answer": "contestes",
+     "ar": "إن لم تردّ اليوم سألغي الطلب.",
+     "options": [
+      "contestes",
+      "contestas",
+      "contestarás"
+     ],
+     "explain_ar": "como للتحذير ← subjuntivo."
+    },
+    {
+     "type": "fill",
+     "es": "Sea como ___, hay que terminar hoy.",
+     "answer": "sea",
+     "ar": "مهما يكن الأمر يجب الانتهاء اليوم.",
+     "options": [
+      "sea",
+      "es",
+      "fuera a"
+     ],
+     "explain_ar": "الصيغة: sea como sea."
+    },
+    {
+     "type": "match",
+     "items": [
+      "digan_lo_que_digan",
+      "dominar",
+      "rellenar",
+      "repasar"
+     ]
+    },
+    {
+     "type": "type_es",
+     "item": "rellenar"
+    },
+    {
+     "type": "type_es",
+     "item": "repasar"
+    },
+    {
+     "type": "order",
+     "es": "Repase el borrador antes de entregar el texto definitivo.",
+     "ar": "راجع المسوّدة قبل تسليم النص النهائي."
+    },
+    {
+     "type": "dictation",
+     "es": "Tiene un gran dominio del idioma y trabaja bien contra reloj.",
+     "ar": "لديه إتقان كبير للغة ويعمل جيداً ضد الساعة."
+    },
+    {
+     "type": "choice",
+     "prompt_ar": "اختر التلخيص الأدق.",
+     "choices": [
+      "الشبكات نقلت المحادثة ولم تُنهها",
+      "الشبكات أنهت المحادثة",
+      "الهاتف أسوأ من الشبكات"
+     ],
+     "answer": 0,
+     "skill": "reading",
+     "choices_es": false,
+     "prompt_es": "Elija el resumen más fiel.",
+     "stimulus_es": "«No es que las redes sociales hayan acabado con la conversación, sino que la han trasladado. Quien las culpa de todo olvida que hace cien años se decía lo mismo del teléfono.»"
+    },
+    {
+     "type": "choice",
+     "prompt_ar": "استمع: ما التحذير؟",
+     "choices": [
+      "يجب تسليم المسوّدة اليوم",
+      "المسوّدة سيئة",
+      "انتهى الوقت بالفعل"
+     ],
+     "answer": 0,
+     "skill": "listening",
+     "choices_es": false,
+     "prompt_es": "¿Qué advertencia hace?",
+     "audio_es": "Como no entregues el borrador hoy, no llegamos a tiempo."
+    },
+    {
+     "type": "respond",
+     "prompt_ar": "اكتب: «ليقولوا ما يشاؤون، الخطة جيدة».",
+     "accepted": [
+      "Digan lo que digan, el plan es bueno."
+     ],
+     "audio_es": "Digan lo que digan, el plan es bueno."
+    },
+    {
+     "type": "speak",
+     "es": "Sea como sea, hay que repasar el texto antes de entregarlo.",
+     "ar": "مهما يكن الأمر، يجب مراجعة النص قبل تسليمه."
+    }
+   ]
+  },
+  {
+   "id": "c2_u2_l6",
+   "title_ar": "قراءة واستماع: اللغة التي نسكنها",
+   "title_es": "Lectura y escucha: la lengua que habitamos",
+   "objectives_ar": [
+    "قراءة مقال فكري كثيف",
+    "متابعة ندوة من ستة عشر دوراً",
+    "صياغة موقف شخصي من النص"
+   ],
+   "prerequisites": [
+    "c2_u2_l5"
+   ],
+   "minutes": 36,
+   "work_relevance_ar": "الدرس الأخير: لا نهاية لتعلّم لغة، لكن هناك لحظة تصير فيها لغتك.",
+   "source": "original-v1",
+   "grammar": [
+    "g_c2_essay"
+   ],
+   "items": [
+    {
+     "id": "la_lengua_materna",
+     "es": "la lengua materna",
+     "ar": "اللغة الأم",
+     "en": "mother tongue",
+     "pos": "تعبير",
+     "examples": [
+      {
+       "es": "Su lengua materna es el árabe.",
+       "ar": "لغته الأم هي العربية."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "habitar",
+     "es": "habitar",
+     "ar": "يسكن",
+     "en": "to inhabit",
+     "pos": "فعل",
+     "examples": [
+      {
+       "es": "Yo habito entre dos lenguas.",
+       "ar": "أنا أسكن بين لغتين."
+      },
+      {
+       "es": "Es otra forma de vivir en el mundo.",
+       "ar": "إنها طريقة أخرى للعيش في العالم."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "la_mirada",
+     "es": "la mirada",
+     "ar": "النظرة",
+     "en": "gaze, outlook",
+     "pos": "اسم",
+     "examples": [
+      {
+       "es": "Cada lengua ofrece otra mirada.",
+       "ar": "كل لغة تقدّم نظرة أخرى."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "pertenecer_a",
+     "es": "pertenecer a…",
+     "ar": "ينتمي إلى…",
+     "en": "to belong to",
+     "pos": "فعل",
+     "examples": [
+      {
+       "es": "Las palabras no pertenecen a nadie.",
+       "ar": "الكلمات لا تنتمي إلى أحد."
+      }
+     ],
+     "note_ar": "yo pertenezco.",
+     "work": true
+    },
+    {
+     "id": "ajeno",
+     "es": "ajeno",
+     "ar": "غريب / يخصّ الغير",
+     "en": "someone else's; foreign",
+     "pos": "صفة",
+     "examples": [
+      {
+       "es": "Ya no es una lengua ajena.",
+       "ar": "لم تعد لغة غريبة."
+      }
+     ],
+     "alt": [
+      "ajena"
+     ],
+     "work": true
+    },
+    {
+     "id": "de_algun_modo",
+     "es": "de algún modo",
+     "ar": "بشكل ما",
+     "en": "in some way",
+     "pos": "تعبير",
+     "examples": [
+      {
+       "es": "De algún modo, ya conocía estas puertas.",
+       "ar": "بشكل ما كنت أعرف هذه الأبواب من قبل."
+      },
+      {
+       "es": "Coincido con usted, profesor.",
+       "ar": "أتفق معك يا أستاذ."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "la_huella",
+     "es": "la huella",
+     "ar": "الأثر / البصمة",
+     "en": "trace, footprint",
+     "pos": "اسم",
+     "examples": [
+      {
+       "es": "El árabe dejó una huella profunda en el español.",
+       "ar": "تركت العربية أثراً عميقاً في الإسبانية."
+      },
+      {
+       "es": "«Azúcar» y «aceite» son palabras árabes.",
+       "ar": "كلمتا «السكر» و«الزيت» عربيتان."
+      }
+     ],
+     "connections": [
+      {
+       "type": "arabic_origin",
+       "ar": "ليست كلمة عربية الأصل، لكن آثار العربية في الإسبانية آلاف الكلمات."
+      }
+     ],
+     "work": true
+    }
+   ],
+   "activities": [
+    {
+     "type": "teach",
+     "item": "la_lengua_materna"
+    },
+    {
+     "type": "teach",
+     "item": "habitar"
+    },
+    {
+     "type": "mcq_meaning",
+     "item": "la_lengua_materna"
+    },
+    {
+     "type": "listen_choose",
+     "item": "habitar"
+    },
+    {
+     "type": "note",
+     "title_ar": "بعد القراءة",
+     "body_ar": "لخّص في جملة.\nاختر جملة أعجبتك وانقضها.\nما الذي كنت ستضيفه؟",
+     "examples": [
+      {
+       "es": "Quien aprende otra lengua, de algún modo, cambia.",
+       "ar": "من يتعلّم لغة أخرى يتغيّر بشكل ما."
+      }
+     ]
+    },
+    {
+     "type": "teach",
+     "item": "la_mirada"
+    },
+    {
+     "type": "teach",
+     "item": "pertenecer_a"
+    },
+    {
+     "type": "teach",
+     "item": "ajeno"
+    },
+    {
+     "type": "mcq_reverse",
+     "item": "la_mirada"
+    },
+    {
+     "type": "listen_pick_es",
+     "item": "pertenecer_a"
+    },
+    {
+     "type": "mcq_meaning",
+     "item": "ajeno"
+    },
+    {
+     "type": "teach",
+     "item": "de_algun_modo"
+    },
+    {
+     "type": "teach",
+     "item": "la_huella"
+    },
+    {
+     "type": "mcq_meaning",
+     "item": "la_huella"
+    },
+    {
+     "type": "listen_choose",
+     "item": "de_algun_modo"
+    },
+    {
+     "type": "listen_pick_es",
+     "item": "la_mirada"
+    },
+    {
+     "type": "choice",
+     "prompt_ar": "اقرأ المقال: بماذا يشبّه الكاتب تعلّم لغة؟",
+     "choices": [
+      "بالانتقال إلى بيت آخر",
+      "برحلة قصيرة",
+      "بشراء أثاث"
+     ],
+     "answer": 0,
+     "skill": "reading",
+     "choices_es": false,
+     "prompt_es": "¿Con qué compara el autor aprender una lengua?",
+     "stimulus_es": "La casa de las palabras. Dicen que nadie habita un país, sino una lengua. Si es así, quien aprende otra no hace un viaje: se muda. Al principio, la casa es ajena; uno pide permiso para todo y no encuentra la luz. Se vive entonces de prestado, con cuatro muebles: hola, gracias, cuánto cuesta. Después llegan los pasillos de la gramática, donde es fácil perderse, y un día, sin saber cómo, se discute en ella, se sueña en ella, se cuenta un chiste y alguien se ríe. Hay en esta casa, además, una sorpresa para quien viene del árabe: muchas de sus puertas llevan nombres familiares. Almohada, azúcar, aceite, ojalá. Ocho siglos de convivencia dejaron una huella que los propios habitantes apenas advierten, y es el recién llegado quien se la enseña. Pese a lo que se cree, dominar una lengua no consiste en borrar el acento, como si hubiera que pedir perdón por venir de otro lugar. Consiste en decir en ella algo que nadie más diría. Las palabras no pertenecen a quien nació con ellas, sino a quien las necesita. Quien haya llegado hasta aquí, por tanto, ya no es un invitado: tiene llave."
+    },
+    {
+     "type": "choice",
+     "prompt_ar": "ما المفاجأة لمن يأتي من العربية؟",
+     "choices": [
+      "كلمات إسبانية مألوفة الأصل",
+      "قواعد متطابقة",
+      "أن العربية اختفت تماماً"
+     ],
+     "answer": 0,
+     "skill": "reading",
+     "choices_es": false,
+     "prompt_es": "¿Qué sorpresa espera a quien viene del árabe?",
+     "stimulus_es": "La casa de las palabras. Dicen que nadie habita un país, sino una lengua. Si es así, quien aprende otra no hace un viaje: se muda. Al principio, la casa es ajena; uno pide permiso para todo y no encuentra la luz. Se vive entonces de prestado, con cuatro muebles: hola, gracias, cuánto cuesta. Después llegan los pasillos de la gramática, donde es fácil perderse, y un día, sin saber cómo, se discute en ella, se sueña en ella, se cuenta un chiste y alguien se ríe. Hay en esta casa, además, una sorpresa para quien viene del árabe: muchas de sus puertas llevan nombres familiares. Almohada, azúcar, aceite, ojalá. Ocho siglos de convivencia dejaron una huella que los propios habitantes apenas advierten, y es el recién llegado quien se la enseña. Pese a lo que se cree, dominar una lengua no consiste en borrar el acento, como si hubiera que pedir perdón por venir de otro lugar. Consiste en decir en ella algo que nadie más diría. Las palabras no pertenecen a quien nació con ellas, sino a quien las necesita. Quien haya llegado hasta aquí, por tanto, ya no es un invitado: tiene llave."
+    },
+    {
+     "type": "choice",
+     "prompt_ar": "ما رأي الكاتب في اللكنة؟",
+     "choices": [
+      "لا حاجة إلى محوها",
+      "يجب التخلّص منها",
+      "تمنع الإتقان"
+     ],
+     "answer": 0,
+     "skill": "reading",
+     "choices_es": false,
+     "prompt_es": "¿Qué piensa el autor del acento?",
+     "stimulus_es": "La casa de las palabras. Dicen que nadie habita un país, sino una lengua. Si es así, quien aprende otra no hace un viaje: se muda. Al principio, la casa es ajena; uno pide permiso para todo y no encuentra la luz. Se vive entonces de prestado, con cuatro muebles: hola, gracias, cuánto cuesta. Después llegan los pasillos de la gramática, donde es fácil perderse, y un día, sin saber cómo, se discute en ella, se sueña en ella, se cuenta un chiste y alguien se ríe. Hay en esta casa, además, una sorpresa para quien viene del árabe: muchas de sus puertas llevan nombres familiares. Almohada, azúcar, aceite, ojalá. Ocho siglos de convivencia dejaron una huella que los propios habitantes apenas advierten, y es el recién llegado quien se la enseña. Pese a lo que se cree, dominar una lengua no consiste en borrar el acento, como si hubiera que pedir perdón por venir de otro lugar. Consiste en decir en ella algo que nadie más diría. Las palabras no pertenecen a quien nació con ellas, sino a quien las necesita. Quien haya llegado hasta aquí, por tanto, ya no es un invitado: tiene llave."
+    },
+    {
+     "type": "choice",
+     "prompt_ar": "ماذا تعني «لديه مفتاح» في الختام؟",
+     "choices": [
+      "أصبحت اللغة لغته أيضاً",
+      "اشترى بيتاً",
+      "عليه أن يغادر"
+     ],
+     "answer": 0,
+     "skill": "reading",
+     "choices_es": false,
+     "prompt_es": "¿Qué significa «tiene llave» al final?",
+     "stimulus_es": "La casa de las palabras. Dicen que nadie habita un país, sino una lengua. Si es así, quien aprende otra no hace un viaje: se muda. Al principio, la casa es ajena; uno pide permiso para todo y no encuentra la luz. Se vive entonces de prestado, con cuatro muebles: hola, gracias, cuánto cuesta. Después llegan los pasillos de la gramática, donde es fácil perderse, y un día, sin saber cómo, se discute en ella, se sueña en ella, se cuenta un chiste y alguien se ríe. Hay en esta casa, además, una sorpresa para quien viene del árabe: muchas de sus puertas llevan nombres familiares. Almohada, azúcar, aceite, ojalá. Ocho siglos de convivencia dejaron una huella que los propios habitantes apenas advierten, y es el recién llegado quien se la enseña. Pese a lo que se cree, dominar una lengua no consiste en borrar el acento, como si hubiera que pedir perdón por venir de otro lugar. Consiste en decir en ella algo que nadie más diría. Las palabras no pertenecen a quien nació con ellas, sino a quien las necesita. Quien haya llegado hasta aquí, por tanto, ya no es un invitado: tiene llave."
+    },
+    {
+     "type": "choice",
+     "prompt_ar": "اختر الصيغة الصحيحة:",
+     "choices": [
+      "sino",
+      "pero",
+      "si no"
+     ],
+     "answer": 0,
+     "skill": "grammar",
+     "choices_es": true,
+     "stimulus_es": "Las palabras no pertenecen a quien nació con ellas, ___ a quien las necesita.",
+     "explain_ar": "تصحيح بعد نفي ← sino."
+    },
+    {
+     "type": "fill",
+     "es": "___ no duda no aprende.",
+     "answer": "Quien",
+     "ar": "من لا يشكّ لا يتعلّم.",
+     "options": [
+      "Quien",
+      "Que",
+      "Cual"
+     ],
+     "explain_ar": "«من يـ…» ← quien."
+    },
+    {
+     "type": "match",
+     "items": [
+      "habitar",
+      "pertenecer_a",
+      "ajeno",
+      "la_huella"
+     ]
+    },
+    {
+     "type": "type_es",
+     "item": "pertenecer_a"
+    },
+    {
+     "type": "type_es",
+     "item": "la_huella"
+    },
+    {
+     "type": "order",
+     "es": "El árabe dejó una huella profunda en la lengua española.",
+     "ar": "تركت العربية أثراً عميقاً في اللغة الإسبانية."
+    },
+    {
+     "type": "dictation",
+     "es": "De algún modo, quien aprende una lengua gana otra mirada.",
+     "ar": "بشكل ما، من يتعلّم لغة يكسب نظرة أخرى."
+    },
+    {
+     "type": "choice",
+     "prompt_ar": "استمع: ما رأي المتكلّم؟",
+     "choices": [
+      "صارت الإسبانية لغته أيضاً",
+      "الإسبانية غريبة عليه",
+      "لا يحب الإسبانية"
+     ],
+     "answer": 0,
+     "skill": "listening",
+     "choices_es": false,
+     "prompt_es": "¿Qué piensa la persona que habla?",
+     "audio_es": "Para mí, el español ya no es una lengua ajena."
+    },
+    {
+     "type": "choice",
+     "prompt_ar": "استمع: ما لغتها الأم؟",
+     "choices": [
+      "العربية",
+      "الإسبانية",
+      "الإنجليزية"
+     ],
+     "answer": 0,
+     "skill": "listening",
+     "choices_es": false,
+     "prompt_es": "¿Cuál es su lengua materna?",
+     "audio_es": "Mi lengua materna es el árabe, pero trabajo en español desde hace años."
+    },
+    {
+     "type": "respond",
+     "prompt_ar": "اكتب: «لغتي الأم هي العربية».",
+     "accepted": [
+      "Mi lengua materna es el árabe.",
+      "El árabe es mi lengua materna."
+     ],
+     "audio_es": "Mi lengua materna es el árabe."
+    },
+    {
+     "type": "speak",
+     "es": "Quien aprende otra lengua habita otra casa.",
+     "ar": "من يتعلّم لغة أخرى يسكن بيتاً آخر."
+    }
+   ]
+  }
+ ]
+}

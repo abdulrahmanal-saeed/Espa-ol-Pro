@@ -1,0 +1,2126 @@
+{
+ "grammar": [
+  {
+   "id": "g_c2_precise_verbs",
+   "title_ar": "الفعل الدقيق",
+   "body_ar": "بدل hacer: redactar un informe · cometer un error · formular una pregunta · emprender un viaje\nبدل decir: afirmar (يؤكد) · alegar (يحتج بـ) · matizar · desmentir (ينفي خبراً)\nبدل tener: disponer de tiempo · padecer una enfermedad · gozar de buena salud\n\nفروق: \noír (يسمع) / escuchar (يستمع)\nsaber (معلومة، مهارة) / conocer (شخص، مكان)\nlento (بطيء) / pausado (متأنٍّ، إيجابي)",
+   "examples": [
+    {
+     "es": "Cometió un error y lo reconoció.",
+     "ar": "ارتكب خطأً واعترف به."
+    },
+    {
+     "es": "La empresa desmintió la noticia.",
+     "ar": "نفت الشركة الخبر."
+    }
+   ]
+  },
+  {
+   "id": "g_c2_irony",
+   "title_ar": "علامات السخرية والتلميح",
+   "body_ar": "تناقض بين الكلام والموقف: (بعد تأخير ساعتين) ¡Qué puntualidad!\nمبالغة: Sí, claro, un éxito rotundo.\nعبارات شائعة:\n¡Menudo lío! (يا لها من فوضى) · ¡Vaya tela! · Lo que me faltaba (هذا ما كان ينقصني)\n\nالتلطيف (eufemismo): reajuste de plantilla = تسريح موظفين\nالنفي المخفّف (litote): No está nada mal. = جيد جداً\n\nفي الكتابة المهنية تجنّب السخرية: لا يُسمع صوتك.",
+   "examples": [
+    {
+     "es": "No es precisamente barato.",
+     "ar": "ليس رخيصاً تماماً (= غالٍ)."
+    },
+    {
+     "es": "¡Menuda sorpresa!",
+     "ar": "يا لها من مفاجأة!"
+    }
+   ]
+  },
+  {
+   "id": "g_c2_idioms",
+   "title_ar": "أمثال وتعابير",
+   "body_ar": "أمثال (كثيراً ما يُقال نصفها فقط):\nMás vale tarde que nunca. (أن تصل متأخراً خير من ألا تصل)\nA quien madruga, Dios le ayuda. (من بكّر نال)\nNo hay mal que por bien no venga. (رُبّ ضارة نافعة)\nEn boca cerrada no entran moscas. (السكوت سلامة)\n\nتعابير:\ntomar el pelo (يمازح/يستغفل) · no tener pelos en la lengua (صريح) · meter la pata (يرتكب حماقة) · costar un ojo de la cara (باهظ الثمن)",
+   "examples": [
+    {
+     "es": "Metí la pata en la reunión.",
+     "ar": "ارتكبت حماقة في الاجتماع."
+    },
+    {
+     "es": "¿Me estás tomando el pelo?",
+     "ar": "هل تمازحني؟"
+    }
+   ]
+  },
+  {
+   "id": "g_c2_registers",
+   "title_ar": "سلّم السجل",
+   "body_ar": "عامي: No me da la gana. / Paso.\nحيادي: No quiero hacerlo.\nمهذّب: Preferiría no hacerlo.\nرسمي: Lamento no poder acceder a su petición.\n\nعلامات الرسمي: usted, condicional, أسماء بدل الأفعال, a la mayor brevedad.\nعلامات العامي: tú, أدوات الحديث, اختصارات: finde, profe, boli.\n\nالنشاز: خلط السجلين في نص واحد: ✗ Estimado señor: ¿qué tal, tío?",
+   "examples": [
+    {
+     "es": "Le ruego que me disculpe.",
+     "ar": "أرجو المعذرة. (رسمي)"
+    },
+    {
+     "es": "Lo siento, tío.",
+     "ar": "آسف يا رجل. (عامي)"
+    }
+   ]
+  },
+  {
+   "id": "g_c2_ser_estar_se",
+   "title_ar": "الفارق في كلمة واحدة",
+   "body_ar": "ser listo (ذكي) / estar listo (جاهز)\nser rico (غني) / estar rico (لذيذ)\nser aburrido (ممل) / estar aburrido (يشعر بالملل)\nser atento (لطيف) / estar atento (منتبه)\nser consciente de (مدرك) / estar consciente (واعٍ، غير مغمى عليه)\n\nمع se:\nir / irse (يغادر) · dormir / dormirse (يغفو) · acordar (يتفق) / acordarse de (يتذكر)\nnegar (ينكر) / negarse a (يرفض)\n\nse العفوي لنزع المسؤولية: Se me cayó el vaso. (سقط مني الكأس)",
+   "examples": [
+    {
+     "es": "Se me olvidó la cita.",
+     "ar": "نسيت الموعد (غاب عني)."
+    },
+    {
+     "es": "Se negó a firmar.",
+     "ar": "رفض أن يوقّع."
+    }
+   ]
+  },
+  {
+   "id": "g_c2_implicit",
+   "title_ar": "المعنى الضمني",
+   "body_ar": "ما لا يُصرَّح به يظهر في:\nالافتراض المسبق: «Has dejado de llegar tarde» ← كنتَ تتأخّر.\nاختيار الكلمة: «confesó» بدل «dijo» ← كان يخفي شيئاً.\nما حُذف: رسالة توصية تمدح الخطّ فقط.\n\nhasta / incluso: Hasta el director vino. ← لم يُتوقَّع مجيئه.\nni siquiera: Ni siquiera saludó. (لم يُلقِ حتى التحية)",
+   "examples": [
+    {
+     "es": "Ni siquiera contestó.",
+     "ar": "لم يردّ حتى."
+    },
+    {
+     "es": "Hasta mi abuela lo entendió.",
+     "ar": "حتى جدتي فهمته."
+    }
+   ]
+  }
+ ],
+ "lessons": [
+  {
+   "id": "c2_u1_l1",
+   "title_ar": "كلمات متقاربة لا متطابقة",
+   "title_es": "Casi sinónimos",
+   "objectives_ar": [
+    "التمييز بين شبه المترادفات",
+    "اختيار الفعل الدقيق بدل hacer وdecir وtener",
+    "المتلازمات اللفظية"
+   ],
+   "prerequisites": [
+    "c1_u3_l6"
+   ],
+   "minutes": 28,
+   "work_relevance_ar": "الكلمة الدقيقة تختصر جملة كاملة.",
+   "source": "original-v1",
+   "grammar": [
+    "g_c2_precise_verbs"
+   ],
+   "items": [
+    {
+     "id": "cometer_un_error",
+     "es": "cometer un error",
+     "ar": "يرتكب خطأً",
+     "en": "to make a mistake",
+     "pos": "تعبير",
+     "examples": [
+      {
+       "es": "Todos cometemos errores.",
+       "ar": "كلنا نرتكب أخطاء."
+      }
+     ],
+     "note_ar": "لا تقل hacer un error.",
+     "work": true
+    },
+    {
+     "id": "desmentir",
+     "es": "desmentir",
+     "ar": "ينفي (خبراً)",
+     "en": "to deny, refute",
+     "pos": "فعل",
+     "examples": [
+      {
+       "es": "El ministro desmiente el rumor.",
+       "ar": "الوزير ينفي الشائعة."
+      },
+      {
+       "es": "Si alguien niega una noticia, la desmiente.",
+       "ar": "إن أنكر أحد خبراً فهو ينفيه."
+      }
+     ],
+     "note_ar": "مثل sentir: desmiento, desmintió.",
+     "work": true
+    },
+    {
+     "id": "alegar",
+     "es": "alegar",
+     "ar": "يحتجّ بـ / يتذرّع بـ",
+     "en": "to claim, plead",
+     "pos": "فعل",
+     "examples": [
+      {
+       "es": "Alegó falta de tiempo.",
+       "ar": "تذرّع بضيق الوقت."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "gozar_de",
+     "es": "gozar de…",
+     "ar": "يتمتّع بـ…",
+     "en": "to enjoy (have)",
+     "pos": "فعل",
+     "examples": [
+      {
+       "es": "Goza de buena fama.",
+       "ar": "يتمتّع بسمعة جيدة."
+      }
+     ],
+     "note_ar": "رسمي؛ في الكلام: tener.",
+     "work": true
+    },
+    {
+     "id": "pausado",
+     "es": "pausado",
+     "ar": "متأنٍّ",
+     "en": "unhurried, deliberate",
+     "pos": "صفة",
+     "examples": [
+      {
+       "es": "Habla de forma pausada.",
+       "ar": "يتحدث بتأنٍّ."
+      }
+     ],
+     "alt": [
+      "pausada"
+     ],
+     "work": true
+    },
+    {
+     "id": "emprender",
+     "es": "emprender",
+     "ar": "يشرع في / يؤسّس مشروعاً",
+     "en": "to undertake, start",
+     "pos": "فعل",
+     "examples": [
+      {
+       "es": "Emprendieron un proyecto muy ambicioso.",
+       "ar": "شرعوا في مشروع طموح جداً."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "el_matiz",
+     "es": "el matiz",
+     "ar": "الظلّ / الفارق الدقيق",
+     "en": "nuance",
+     "pos": "اسم",
+     "examples": [
+      {
+       "es": "Hay un matiz entre las dos palabras.",
+       "ar": "هناك فارق دقيق بين الكلمتين."
+      },
+      {
+       "es": "Los matices son importantes.",
+       "ar": "الفوارق الدقيقة مهمة."
+      }
+     ],
+     "note_ar": "الجمع: los matices.",
+     "work": true
+    },
+    {
+     "id": "rotundo",
+     "es": "rotundo",
+     "ar": "قاطع",
+     "en": "emphatic, categorical",
+     "pos": "صفة",
+     "examples": [
+      {
+       "es": "La respuesta fue un no rotundo.",
+       "ar": "كان الجواب رفضاً قاطعاً."
+      },
+      {
+       "es": "Dio una respuesta rotunda.",
+       "ar": "أعطى إجابة قاطعة."
+      }
+     ],
+     "work": true
+    }
+   ],
+   "activities": [
+    {
+     "type": "teach",
+     "item": "cometer_un_error"
+    },
+    {
+     "type": "teach",
+     "item": "desmentir"
+    },
+    {
+     "type": "mcq_meaning",
+     "item": "cometer_un_error"
+    },
+    {
+     "type": "listen_choose",
+     "item": "desmentir"
+    },
+    {
+     "type": "note",
+     "title_ar": "اسأل: ما الفارق؟",
+     "body_ar": "terco (عنيد، سلبي) / perseverante (مثابر، إيجابي)\nbarato (رخيص) / económico (اقتصادي، ألطف)\nproblema / contratiempo (عارض بسيط)",
+     "examples": [
+      {
+       "es": "Es perseverante, no terco.",
+       "ar": "إنه مثابر لا عنيد."
+      }
+     ]
+    },
+    {
+     "type": "teach",
+     "item": "alegar"
+    },
+    {
+     "type": "teach",
+     "item": "gozar_de"
+    },
+    {
+     "type": "teach",
+     "item": "pausado"
+    },
+    {
+     "type": "mcq_reverse",
+     "item": "alegar"
+    },
+    {
+     "type": "listen_pick_es",
+     "item": "gozar_de"
+    },
+    {
+     "type": "mcq_meaning",
+     "item": "pausado"
+    },
+    {
+     "type": "teach",
+     "item": "emprender"
+    },
+    {
+     "type": "teach",
+     "item": "el_matiz"
+    },
+    {
+     "type": "teach",
+     "item": "rotundo"
+    },
+    {
+     "type": "mcq_meaning",
+     "item": "rotundo"
+    },
+    {
+     "type": "listen_choose",
+     "item": "emprender"
+    },
+    {
+     "type": "mcq_reverse",
+     "item": "el_matiz"
+    },
+    {
+     "type": "listen_pick_es",
+     "item": "alegar"
+    },
+    {
+     "type": "choice",
+     "prompt_ar": "اختر الصيغة الصحيحة:",
+     "choices": [
+      "desmintió",
+      "alegó",
+      "gozó"
+     ],
+     "answer": 0,
+     "skill": "grammar",
+     "choices_es": true,
+     "stimulus_es": "La empresa ___ la noticia: no es verdad.",
+     "explain_ar": "نفي خبر ← desmentir."
+    },
+    {
+     "type": "fill",
+     "es": "Todos ___ errores alguna vez.",
+     "answer": "cometemos",
+     "ar": "كلنا نرتكب أخطاء أحياناً.",
+     "options": [
+      "cometemos",
+      "hacemos de",
+      "gozamos"
+     ],
+     "explain_ar": "المتلازمة: cometer un error."
+    },
+    {
+     "type": "fill",
+     "es": "El hotel goza ___ muy buena fama.",
+     "answer": "de",
+     "ar": "يتمتّع الفندق بسمعة ممتازة.",
+     "options": [
+      "de",
+      "con",
+      "por"
+     ],
+     "explain_ar": "gozar de."
+    },
+    {
+     "type": "match",
+     "items": [
+      "desmentir",
+      "gozar_de",
+      "pausado",
+      "el_matiz"
+     ]
+    },
+    {
+     "type": "type_es",
+     "item": "pausado"
+    },
+    {
+     "type": "type_es",
+     "item": "el_matiz"
+    },
+    {
+     "type": "order",
+     "es": "Alegó falta de tiempo para no asistir a la reunión.",
+     "ar": "تذرّع بضيق الوقت كي لا يحضر الاجتماع."
+    },
+    {
+     "type": "dictation",
+     "es": "Hay un matiz importante entre las dos palabras.",
+     "ar": "هناك فارق دقيق مهم بين الكلمتين."
+    },
+    {
+     "type": "choice",
+     "prompt_ar": "ما الفارق الذي يشير إليه النص؟",
+     "choices": [
+      "العنيد لا يستمع والمثابر يستمع",
+      "المثابر يستسلم",
+      "لا فارق بينهما"
+     ],
+     "answer": 0,
+     "skill": "reading",
+     "choices_es": false,
+     "prompt_es": "¿Qué diferencia señala el texto?",
+     "stimulus_es": "«Decir de alguien que es terco no es lo mismo que llamarlo perseverante. Los dos siguen adelante, pero el primero no escucha y el segundo, sí. El matiz lo es todo.»"
+    },
+    {
+     "type": "choice",
+     "prompt_ar": "استمع: كيف كان الجواب؟",
+     "choices": [
+      "رفضاً قاطعاً",
+      "قبولاً متردداً",
+      "بلا جواب"
+     ],
+     "answer": 0,
+     "skill": "listening",
+     "choices_es": false,
+     "prompt_es": "¿Cómo fue la respuesta?",
+     "audio_es": "Le preguntamos si aceptaba y nos dio un no rotundo."
+    },
+    {
+     "type": "respond",
+     "prompt_ar": "اكتب: «كلنا نرتكب أخطاء».",
+     "accepted": [
+      "Todos cometemos errores."
+     ],
+     "audio_es": "Todos cometemos errores."
+    },
+    {
+     "type": "speak",
+     "es": "El director desmintió el rumor de forma pausada.",
+     "ar": "نفى المدير الشائعة بتأنٍّ."
+    }
+   ]
+  },
+  {
+   "id": "c2_u1_l2",
+   "title_ar": "يقول عكس ما يعني",
+   "title_es": "Ironía e insinuaciones",
+   "objectives_ar": [
+    "التقاط السخرية من السياق",
+    "فهم التلميح والتلطيف",
+    "الردّ دون سوء فهم"
+   ],
+   "prerequisites": [
+    "c2_u1_l1"
+   ],
+   "minutes": 28,
+   "work_relevance_ar": "المدح في غير موضعه غالباً نقد.",
+   "source": "original-v1",
+   "grammar": [
+    "g_c2_irony"
+   ],
+   "items": [
+    {
+     "id": "menudo_lio",
+     "es": "¡menudo lío!",
+     "ar": "يا لها من فوضى!",
+     "en": "what a mess!",
+     "pos": "تعبير",
+     "examples": [
+      {
+       "es": "¡Menudo lío con las reservas!",
+       "ar": "يا لها من فوضى في الحجوزات!"
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "lo_que_me_faltaba",
+     "es": "lo que me faltaba",
+     "ar": "هذا ما كان ينقصني",
+     "en": "just what I needed (ironic)",
+     "pos": "تعبير",
+     "examples": [
+      {
+       "es": "¿Otra reunión? Lo que me faltaba.",
+       "ar": "اجتماع آخر؟ هذا ما كان ينقصني."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "no_esta_nada_mal",
+     "es": "no está nada mal",
+     "ar": "لا بأس به إطلاقاً (جيد جداً)",
+     "en": "not bad at all",
+     "pos": "تعبير",
+     "examples": [
+      {
+       "es": "Tu primer informe no está nada mal.",
+       "ar": "تقريرك الأول جيد جداً."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "insinuar",
+     "es": "insinuar",
+     "ar": "يلمّح إلى",
+     "en": "to hint, insinuate",
+     "pos": "فعل",
+     "examples": [
+      {
+       "es": "¿Qué insinúas?",
+       "ar": "إلامَ تلمّح؟"
+      }
+     ],
+     "note_ar": "insinúo: ú بعلامة نبر.",
+     "work": true
+    },
+    {
+     "id": "la_indirecta",
+     "es": "la indirecta",
+     "ar": "التلميح (غير المباشر)",
+     "en": "hint",
+     "pos": "اسم",
+     "examples": [
+      {
+       "es": "Captó la indirecta enseguida.",
+       "ar": "فهم التلميح فوراً."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "captar",
+     "es": "captar",
+     "ar": "يلتقط / يفهم (المقصود)",
+     "en": "to grasp, pick up",
+     "pos": "فعل",
+     "examples": [
+      {
+       "es": "Capto la ironía.",
+       "ar": "فهمت السخرية."
+      },
+      {
+       "es": "Tu idea es genial.",
+       "ar": "فكرتك رائعة."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "la_ironia",
+     "es": "la ironía",
+     "ar": "السخرية",
+     "en": "irony",
+     "pos": "اسم",
+     "examples": [
+      {
+       "es": "Lo dijo con ironía.",
+       "ar": "قالها بسخرية."
+      },
+      {
+       "es": "La ironía no siempre se entiende.",
+       "ar": "السخرية لا تُفهم دائماً."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "con_segundas",
+     "es": "con segundas",
+     "ar": "بنية مبطّنة",
+     "en": "with a hidden meaning",
+     "pos": "تعبير",
+     "examples": [
+      {
+       "es": "Lo dijo con segundas.",
+       "ar": "قالها بنية مبطّنة."
+      }
+     ],
+     "note_ar": "غير رسمي.",
+     "work": true
+    }
+   ],
+   "activities": [
+    {
+     "type": "teach",
+     "item": "menudo_lio"
+    },
+    {
+     "type": "teach",
+     "item": "lo_que_me_faltaba"
+    },
+    {
+     "type": "mcq_meaning",
+     "item": "menudo_lio"
+    },
+    {
+     "type": "listen_choose",
+     "item": "lo_que_me_faltaba"
+    },
+    {
+     "type": "note",
+     "title_ar": "اختبر الجملة",
+     "body_ar": "هل يناسب الكلام الموقف؟ إن لم يناسب ← سخرية.\nالردّ الآمن: ¿Lo dices en serio?",
+     "examples": [
+      {
+       "es": "¿Lo dices en serio o en broma?",
+       "ar": "هل تقولها جدّاً أم مزاحاً؟"
+      }
+     ]
+    },
+    {
+     "type": "teach",
+     "item": "no_esta_nada_mal"
+    },
+    {
+     "type": "teach",
+     "item": "insinuar"
+    },
+    {
+     "type": "teach",
+     "item": "la_indirecta"
+    },
+    {
+     "type": "mcq_reverse",
+     "item": "no_esta_nada_mal"
+    },
+    {
+     "type": "listen_pick_es",
+     "item": "insinuar"
+    },
+    {
+     "type": "mcq_meaning",
+     "item": "la_indirecta"
+    },
+    {
+     "type": "teach",
+     "item": "captar"
+    },
+    {
+     "type": "teach",
+     "item": "la_ironia"
+    },
+    {
+     "type": "teach",
+     "item": "con_segundas"
+    },
+    {
+     "type": "mcq_meaning",
+     "item": "con_segundas"
+    },
+    {
+     "type": "listen_choose",
+     "item": "captar"
+    },
+    {
+     "type": "mcq_reverse",
+     "item": "la_ironia"
+    },
+    {
+     "type": "listen_pick_es",
+     "item": "no_esta_nada_mal"
+    },
+    {
+     "type": "choice",
+     "prompt_ar": "اختر الصيغة الصحيحة:",
+     "choices": [
+      "puntualidad",
+      "retraso tan corto",
+      "pena da"
+     ],
+     "answer": 0,
+     "skill": "grammar",
+     "choices_es": true,
+     "stimulus_es": "(Después de esperar dos horas) ¡Qué ___!",
+     "explain_ar": "قول عكس الواقع ← سخرية: ¡Qué puntualidad!"
+    },
+    {
+     "type": "fill",
+     "es": "No está ___ mal: es muy bueno.",
+     "answer": "nada",
+     "ar": "لا بأس به إطلاقاً: إنه جيد جداً.",
+     "options": [
+      "nada",
+      "algo",
+      "todo"
+     ],
+     "explain_ar": "النفي المخفّف: no está nada mal."
+    },
+    {
+     "type": "fill",
+     "es": "¿Qué ___? Habla claro.",
+     "answer": "insinúas",
+     "ar": "إلامَ تلمّح؟ تكلم بوضوح.",
+     "options": [
+      "insinúas",
+      "insinuas",
+      "insinúes"
+     ],
+     "explain_ar": "insinuar: tú insinúas (بعلامة نبر)."
+    },
+    {
+     "type": "match",
+     "items": [
+      "lo_que_me_faltaba",
+      "insinuar",
+      "la_indirecta",
+      "la_ironia"
+     ]
+    },
+    {
+     "type": "type_es",
+     "item": "la_ironia"
+    },
+    {
+     "type": "type_es",
+     "item": "con_segundas"
+    },
+    {
+     "type": "order",
+     "es": "¿Otra reunión? Lo que me faltaba.",
+     "ar": "اجتماع آخر؟ هذا ما كان ينقصني."
+    },
+    {
+     "type": "dictation",
+     "es": "Lo dijo con ironía, pero nadie captó la indirecta.",
+     "ar": "قالها بسخرية لكن لم يفهم أحد التلميح."
+    },
+    {
+     "type": "choice",
+     "prompt_ar": "ما رأي العميلة الحقيقي؟",
+     "choices": [
+      "غير راضية إطلاقاً",
+      "راضية جداً",
+      "ستعود قريباً"
+     ],
+     "answer": 0,
+     "skill": "reading",
+     "choices_es": false,
+     "prompt_es": "¿Qué opina realmente la clienta?",
+     "stimulus_es": "«Un servicio de lujo, sin duda: tres horas de espera, café frío y una sonrisa cada vez que preguntaba cuánto faltaba. Volveré, claro que sí… cuando me jubile.»"
+    },
+    {
+     "type": "choice",
+     "prompt_ar": "استمع: ماذا يقصد؟",
+     "choices": [
+      "العرض جيد جداً",
+      "العرض سيئ",
+      "العرض طويل"
+     ],
+     "answer": 0,
+     "skill": "listening",
+     "choices_es": false,
+     "prompt_es": "¿Qué quiere decir?",
+     "audio_es": "Tu presentación no está nada mal para ser la primera."
+    },
+    {
+     "type": "respond",
+     "prompt_ar": "اسأل (tú): «هل تقولها جدّاً؟»",
+     "accepted": [
+      "¿Lo dices en serio?",
+      "¿Lo dices de verdad?"
+     ],
+     "audio_es": "¿Lo dices en serio?"
+    },
+    {
+     "type": "speak",
+     "es": "¡Menudo lío! ¿Lo dices en serio o en broma?",
+     "ar": "يا لها من فوضى! هل تقولها جدّاً أم مزاحاً؟"
+    }
+   ]
+  },
+  {
+   "id": "c2_u1_l3",
+   "title_ar": "ما تقوله الأمثال",
+   "title_es": "Refranes y modismos",
+   "objectives_ar": [
+    "فهم أمثال شائعة",
+    "استعمال تعبير اصطلاحي في موضعه",
+    "تجنّب الترجمة الحرفية"
+   ],
+   "prerequisites": [
+    "c2_u1_l2"
+   ],
+   "minutes": 28,
+   "work_relevance_ar": "مثل واحد في موضعه يقرّبك من المتحدث الأصلي.",
+   "source": "original-v1",
+   "grammar": [
+    "g_c2_idioms"
+   ],
+   "items": [
+    {
+     "id": "mas_vale_tarde_que_nunca",
+     "es": "más vale tarde que nunca",
+     "ar": "أن تصل متأخراً خير من ألا تصل",
+     "en": "better late than never",
+     "pos": "مثل",
+     "examples": [
+      {
+       "es": "¡Por fin! Más vale tarde que nunca.",
+       "ar": "أخيراً! أن تأتي متأخراً خير من ألا تأتي."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "meter_la_pata",
+     "es": "meter la pata",
+     "ar": "يرتكب حماقة / يخطئ",
+     "en": "to put one's foot in it",
+     "pos": "تعبير",
+     "examples": [
+      {
+       "es": "Metí la pata con el nombre del cliente.",
+       "ar": "أخطأت في اسم العميل."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "tomar_el_pelo",
+     "es": "tomar el pelo",
+     "ar": "يمازح / يستغفل",
+     "en": "to pull someone's leg",
+     "pos": "تعبير",
+     "examples": [
+      {
+       "es": "No le hagas caso, te toma el pelo.",
+       "ar": "لا تأخذ كلامه بجدية، إنه يمازحك."
+      },
+      {
+       "es": "¿Ves? Todos se rieron. Ella también se rió.",
+       "ar": "أرأيت؟ ضحك الجميع. وهي أيضاً ضحكت."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "no_hay_mal_que_por_bien_no_venga",
+     "es": "no hay mal que por bien no venga",
+     "ar": "رُبّ ضارة نافعة",
+     "en": "every cloud has a silver lining",
+     "pos": "مثل",
+     "examples": [
+      {
+       "es": "Perdí el tren y te conocí: no hay mal que por bien no venga.",
+       "ar": "فاتني القطار فتعرّفت عليك: رُبّ ضارة نافعة."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "costar_un_ojo_de_la_cara",
+     "es": "costar un ojo de la cara",
+     "ar": "يكلف ثمناً باهظاً",
+     "en": "to cost an arm and a leg",
+     "pos": "تعبير",
+     "examples": [
+      {
+       "es": "El piso es feo y les costó un ojo de la cara.",
+       "ar": "الشقة قبيحة وكلّفتهم ثمناً باهظاً."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "no_tener_pelos_en_la_lengua",
+     "es": "no tener pelos en la lengua",
+     "ar": "يتكلم بصراحة بلا تحفّظ",
+     "en": "not to mince words",
+     "pos": "تعبير",
+     "examples": [
+      {
+       "es": "Mi jefa no tiene pelos en la lengua.",
+       "ar": "مديرتي صريحة بلا تحفّظ."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "el_refran",
+     "es": "el refrán",
+     "ar": "المثل (الشعبي)",
+     "en": "proverb",
+     "pos": "اسم",
+     "examples": [
+      {
+       "es": "Me invitó a comer y le dije un refrán.",
+       "ar": "دعاني إلى الغداء فقلت له مثلاً."
+      },
+      {
+       "es": "Los refranes no se traducen palabra por palabra.",
+       "ar": "الأمثال لا تُترجم كلمة كلمة."
+      }
+     ],
+     "note_ar": "الجمع: los refranes.",
+     "work": true
+    },
+    {
+     "id": "madrugar",
+     "es": "madrugar",
+     "ar": "يستيقظ باكراً",
+     "en": "to get up early",
+     "pos": "فعل",
+     "examples": [
+      {
+       "es": "Mañana tengo que madrugar.",
+       "ar": "غداً عليّ أن أستيقظ باكراً."
+      }
+     ],
+     "work": true
+    }
+   ],
+   "activities": [
+    {
+     "type": "teach",
+     "item": "mas_vale_tarde_que_nunca"
+    },
+    {
+     "type": "teach",
+     "item": "meter_la_pata"
+    },
+    {
+     "type": "mcq_meaning",
+     "item": "mas_vale_tarde_que_nunca"
+    },
+    {
+     "type": "listen_choose",
+     "item": "meter_la_pata"
+    },
+    {
+     "type": "note",
+     "title_ar": "نصف المثل يكفي",
+     "body_ar": "— Llegas tarde. — Bueno, más vale tarde…\n— Se ha estropeado el viaje. — No hay mal que por bien no venga.",
+     "examples": [
+      {
+       "es": "A quien madruga, Dios le ayuda.",
+       "ar": "من بكّر نال."
+      }
+     ]
+    },
+    {
+     "type": "teach",
+     "item": "tomar_el_pelo"
+    },
+    {
+     "type": "teach",
+     "item": "no_hay_mal_que_por_bien_no_venga"
+    },
+    {
+     "type": "teach",
+     "item": "costar_un_ojo_de_la_cara"
+    },
+    {
+     "type": "mcq_reverse",
+     "item": "tomar_el_pelo"
+    },
+    {
+     "type": "listen_pick_es",
+     "item": "no_hay_mal_que_por_bien_no_venga"
+    },
+    {
+     "type": "mcq_meaning",
+     "item": "costar_un_ojo_de_la_cara"
+    },
+    {
+     "type": "teach",
+     "item": "no_tener_pelos_en_la_lengua"
+    },
+    {
+     "type": "teach",
+     "item": "el_refran"
+    },
+    {
+     "type": "teach",
+     "item": "madrugar"
+    },
+    {
+     "type": "mcq_meaning",
+     "item": "madrugar"
+    },
+    {
+     "type": "listen_choose",
+     "item": "no_tener_pelos_en_la_lengua"
+    },
+    {
+     "type": "mcq_reverse",
+     "item": "el_refran"
+    },
+    {
+     "type": "listen_pick_es",
+     "item": "tomar_el_pelo"
+    },
+    {
+     "type": "choice",
+     "prompt_ar": "اختر الصيغة الصحيحة:",
+     "choices": [
+      "nunca",
+      "siempre",
+      "pronto"
+     ],
+     "answer": 0,
+     "skill": "grammar",
+     "choices_es": true,
+     "stimulus_es": "Llegó dos días tarde, pero más vale tarde que ___.",
+     "explain_ar": "نهاية المثل: más vale tarde que nunca."
+    },
+    {
+     "type": "fill",
+     "es": "Metí la ___ con el nombre del cliente.",
+     "answer": "pata",
+     "ar": "أخطأت في اسم العميل.",
+     "options": [
+      "pata",
+      "mano",
+      "lengua"
+     ],
+     "explain_ar": "meter la pata = يرتكب حماقة."
+    },
+    {
+     "type": "fill",
+     "es": "El coche le costó un ojo de la ___.",
+     "answer": "cara",
+     "ar": "كلّفته السيارة ثمناً باهظاً.",
+     "options": [
+      "cara",
+      "cabeza",
+      "casa"
+     ],
+     "explain_ar": "التعبير: un ojo de la cara."
+    },
+    {
+     "type": "match",
+     "items": [
+      "meter_la_pata",
+      "no_hay_mal_que_por_bien_no_venga",
+      "costar_un_ojo_de_la_cara",
+      "el_refran"
+     ]
+    },
+    {
+     "type": "type_es",
+     "item": "el_refran"
+    },
+    {
+     "type": "type_es",
+     "item": "madrugar"
+    },
+    {
+     "type": "order",
+     "es": "Mi jefa no tiene pelos en la lengua.",
+     "ar": "مديرتي صريحة بلا تحفّظ."
+    },
+    {
+     "type": "dictation",
+     "es": "Hay un refrán para cada situación.",
+     "ar": "هناك مثل لكل موقف."
+    },
+    {
+     "type": "choice",
+     "prompt_ar": "أي مثل يلخّص القصة؟",
+     "choices": [
+      "رُبّ ضارة نافعة",
+      "السكوت سلامة",
+      "من بكّر نال"
+     ],
+     "answer": 0,
+     "skill": "reading",
+     "choices_es": false,
+     "prompt_es": "¿Qué refrán resume la historia?",
+     "stimulus_es": "«Se cayó el sistema y tuvimos que llamar a cada cliente por teléfono. Fue un día horrible, pero en esas llamadas vendimos más que en todo el mes.»"
+    },
+    {
+     "type": "choice",
+     "prompt_ar": "استمع: ماذا حدث؟",
+     "choices": [
+      "خاطب المديرة خطأً",
+      "سقط على الدرج",
+      "تأخّر عن الاجتماع"
+     ],
+     "answer": 0,
+     "skill": "listening",
+     "choices_es": false,
+     "prompt_es": "¿Qué pasó?",
+     "audio_es": "Metí la pata: llamé «señor» a la directora."
+    },
+    {
+     "type": "respond",
+     "prompt_ar": "اكتب: «هل تمازحني؟» (tú)",
+     "accepted": [
+      "¿Me estás tomando el pelo?",
+      "¿Me tomas el pelo?"
+     ],
+     "audio_es": "¿Me estás tomando el pelo?"
+    },
+    {
+     "type": "speak",
+     "es": "No hay mal que por bien no venga.",
+     "ar": "رُبّ ضارة نافعة."
+    }
+   ]
+  },
+  {
+   "id": "c2_u1_l4",
+   "title_ar": "الموقف نفسه بأربع لغات",
+   "title_es": "Cambiar de registro",
+   "objectives_ar": [
+    "الانتقال بين الرسمي والحيادي والعامي",
+    "مواءمة الخطاب مع المتلقي",
+    "اكتشاف نشاز السجل"
+   ],
+   "prerequisites": [
+    "c2_u1_l3"
+   ],
+   "minutes": 28,
+   "work_relevance_ar": "الخبر نفسه للمدير والزميل والعميل والقاضي يُقال بأربع طرق.",
+   "source": "original-v1",
+   "grammar": [
+    "g_c2_registers"
+   ],
+   "items": [
+    {
+     "id": "le_ruego_que",
+     "es": "le ruego que…",
+     "ar": "أرجو منك أن… (رسمي)",
+     "en": "I beg you to, kindly",
+     "pos": "تعبير",
+     "examples": [
+      {
+       "es": "Le ruego que me disculpe.",
+       "ar": "أرجو أن تعذرني."
+      }
+     ],
+     "note_ar": "rogar: o ← ue، وبعدها subjuntivo.",
+     "work": true
+    },
+    {
+     "id": "a_la_mayor_brevedad",
+     "es": "a la mayor brevedad",
+     "ar": "في أقرب وقت ممكن (رسمي)",
+     "en": "at your earliest convenience",
+     "pos": "تعبير",
+     "examples": [
+      {
+       "es": "Responderemos a la mayor brevedad.",
+       "ar": "سنردّ في أقرب وقت ممكن."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "acceder_a",
+     "es": "acceder a…",
+     "ar": "يوافق على (طلب) / يدخل إلى",
+     "en": "to agree to; to access",
+     "pos": "فعل",
+     "examples": [
+      {
+       "es": "Accedieron a nuestra petición.",
+       "ar": "وافقوا على طلبنا."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "la_peticion",
+     "es": "la petición",
+     "ar": "الطلب / الالتماس",
+     "en": "request",
+     "pos": "اسم",
+     "examples": [
+      {
+       "es": "Su petición ha sido aceptada.",
+       "ar": "قُبل طلبك."
+      },
+      {
+       "es": "¿Conoces a alguien que acepte esta petición?",
+       "ar": "هل تعرف أحداً يقبل هذا الطلب؟"
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "me_da_igual",
+     "es": "me da igual",
+     "ar": "سيّان عندي",
+     "en": "I don't mind, I don't care",
+     "pos": "تعبير",
+     "examples": [
+      {
+       "es": "Me da igual el color.",
+       "ar": "اللون سيّان عندي."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "el_finde",
+     "es": "el finde",
+     "ar": "نهاية الأسبوع (عامية)",
+     "en": "weekend (colloquial)",
+     "pos": "اسم",
+     "examples": [
+      {
+       "es": "¿Qué haces el finde?",
+       "ar": "ماذا ستفعل في نهاية الأسبوع؟"
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "ni_hablar",
+     "es": "ni hablar",
+     "ar": "مستحيل / لا نقاش",
+     "en": "no way",
+     "pos": "تعبير",
+     "examples": [
+      {
+       "es": "¿Trabajar el domingo? Ni hablar.",
+       "ar": "العمل يوم الأحد؟ مستحيل."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "el_trato",
+     "es": "el trato",
+     "ar": "المعاملة / التعامل",
+     "en": "treatment, dealings",
+     "pos": "اسم",
+     "examples": [
+      {
+       "es": "El trato fue muy correcto.",
+       "ar": "كانت المعاملة لائقة جداً."
+      },
+      {
+       "es": "El trato de tú es normal aquí.",
+       "ar": "المخاطبة بـ tú عادية هنا."
+      }
+     ],
+     "work": true
+    }
+   ],
+   "activities": [
+    {
+     "type": "teach",
+     "item": "le_ruego_que"
+    },
+    {
+     "type": "teach",
+     "item": "a_la_mayor_brevedad"
+    },
+    {
+     "type": "mcq_meaning",
+     "item": "le_ruego_que"
+    },
+    {
+     "type": "listen_choose",
+     "item": "a_la_mayor_brevedad"
+    },
+    {
+     "type": "note",
+     "title_ar": "بدّل السجل",
+     "body_ar": "عامي: Mándame eso ya.\nحيادي: ¿Me lo envías hoy?\nرسمي: Le ruego que me lo remita a la mayor brevedad.",
+     "examples": [
+      {
+       "es": "Lamentamos no poder acceder a su petición.",
+       "ar": "نأسف لعدم قدرتنا على الموافقة على طلبك."
+      }
+     ]
+    },
+    {
+     "type": "teach",
+     "item": "acceder_a"
+    },
+    {
+     "type": "teach",
+     "item": "la_peticion"
+    },
+    {
+     "type": "teach",
+     "item": "me_da_igual"
+    },
+    {
+     "type": "mcq_reverse",
+     "item": "acceder_a"
+    },
+    {
+     "type": "listen_pick_es",
+     "item": "la_peticion"
+    },
+    {
+     "type": "mcq_meaning",
+     "item": "me_da_igual"
+    },
+    {
+     "type": "teach",
+     "item": "el_finde"
+    },
+    {
+     "type": "teach",
+     "item": "ni_hablar"
+    },
+    {
+     "type": "teach",
+     "item": "el_trato"
+    },
+    {
+     "type": "mcq_meaning",
+     "item": "el_trato"
+    },
+    {
+     "type": "listen_choose",
+     "item": "el_finde"
+    },
+    {
+     "type": "mcq_reverse",
+     "item": "ni_hablar"
+    },
+    {
+     "type": "listen_pick_es",
+     "item": "acceder_a"
+    },
+    {
+     "type": "choice",
+     "prompt_ar": "اختر الصيغة الصحيحة:",
+     "choices": [
+      "Le ruego",
+      "Pásame",
+      "Venga"
+     ],
+     "answer": 0,
+     "skill": "grammar",
+     "choices_es": true,
+     "stimulus_es": "Para un cliente nuevo: «___ que me envíe el documento.»",
+     "explain_ar": "سجل رسمي ← Le ruego que + subjuntivo."
+    },
+    {
+     "type": "fill",
+     "es": "Le ruego que me ___.",
+     "answer": "disculpe",
+     "ar": "أرجو أن تعذرني.",
+     "options": [
+      "disculpe",
+      "disculpa",
+      "disculpará"
+     ],
+     "explain_ar": "rogar que ← subjuntivo."
+    },
+    {
+     "type": "fill",
+     "es": "Accedieron ___ nuestra petición.",
+     "answer": "a",
+     "ar": "وافقوا على طلبنا.",
+     "options": [
+      "a",
+      "de",
+      "con"
+     ],
+     "explain_ar": "acceder a."
+    },
+    {
+     "type": "match",
+     "items": [
+      "a_la_mayor_brevedad",
+      "la_peticion",
+      "me_da_igual",
+      "ni_hablar"
+     ]
+    },
+    {
+     "type": "type_es",
+     "item": "el_finde"
+    },
+    {
+     "type": "type_es",
+     "item": "el_trato"
+    },
+    {
+     "type": "order",
+     "es": "Responderemos a su petición a la mayor brevedad.",
+     "ar": "سنردّ على طلبك في أقرب وقت ممكن."
+    },
+    {
+     "type": "dictation",
+     "es": "¿Trabajar el finde? Ni hablar.",
+     "ar": "العمل في نهاية الأسبوع؟ مستحيل."
+    },
+    {
+     "type": "choice",
+     "prompt_ar": "ما مشكلة هذا البريد؟",
+     "choices": [
+      "يخلط الرسمي بالعامي",
+      "طويل جداً",
+      "بلا تحية"
+     ],
+     "answer": 0,
+     "skill": "reading",
+     "choices_es": false,
+     "prompt_es": "¿Qué problema tiene este correo?",
+     "stimulus_es": "«Estimada señora directora: le ruego que revise la propuesta a la mayor brevedad. Si no le mola, me da igual. Atentamente, Hugo.»"
+    },
+    {
+     "type": "choice",
+     "prompt_ar": "استمع: إلى من يتحدث على الأرجح؟",
+     "choices": [
+      "إلى زميل مقرّب",
+      "إلى قاضٍ",
+      "إلى عميل جديد"
+     ],
+     "answer": 0,
+     "skill": "listening",
+     "choices_es": false,
+     "prompt_es": "¿A quién habla probablemente?",
+     "audio_es": "¿Qué tal el finde? ¿Te hace un café?"
+    },
+    {
+     "type": "respond",
+     "prompt_ar": "اكتب بسجل رسمي وابدأ بـ Le ruego: «أرجو أن تعذرني».",
+     "accepted": [
+      "Le ruego que me disculpe.",
+      "Le ruego que me perdone."
+     ],
+     "audio_es": "Le ruego que me disculpe."
+    },
+    {
+     "type": "speak",
+     "es": "Lamentamos no poder acceder a su petición.",
+     "ar": "نأسف لعدم قدرتنا على الموافقة على طلبك."
+    }
+   ]
+  },
+  {
+   "id": "c2_u1_l5",
+   "title_ar": "حرف واحد يغيّر المعنى",
+   "title_es": "Ser, estar y se",
+   "objectives_ar": [
+    "صفات يتغيّر معناها مع ser وestar",
+    "أفعال يتغيّر معناها مع se",
+    "قراءة الفارق في السياق"
+   ],
+   "prerequisites": [
+    "c2_u1_l4"
+   ],
+   "minutes": 28,
+   "work_relevance_ar": "es listo مدح، وestá listo خبر.",
+   "source": "original-v1",
+   "grammar": [
+    "g_c2_ser_estar_se"
+   ],
+   "items": [
+    {
+     "id": "negarse_a",
+     "es": "negarse a…",
+     "ar": "يرفض أن…",
+     "en": "to refuse to",
+     "pos": "فعل",
+     "examples": [
+      {
+       "es": "El cliente se niega a pagar.",
+       "ar": "العميل يرفض الدفع."
+      },
+      {
+       "es": "Añade un comentario.",
+       "ar": "أضف تعليقاً."
+      }
+     ],
+     "note_ar": "negar بلا se = ينكر.",
+     "work": true
+    },
+    {
+     "id": "acordarse_de",
+     "es": "acordarse de…",
+     "ar": "يتذكّر…",
+     "en": "to remember",
+     "pos": "فعل",
+     "examples": [
+      {
+       "es": "¿Te acuerdas de mí?",
+       "ar": "هل تتذكّرني؟"
+      }
+     ],
+     "note_ar": "acordar بلا se = يتفق على.",
+     "work": true
+    },
+    {
+     "id": "se_me_olvido",
+     "es": "se me olvidó",
+     "ar": "غاب عني / نسيت",
+     "en": "I forgot (it slipped my mind)",
+     "pos": "تعبير",
+     "examples": [
+      {
+       "es": "Se me olvidó llamarte.",
+       "ar": "نسيت أن أتصل بك."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "ser_consciente_de",
+     "es": "ser consciente de…",
+     "ar": "يدرك…",
+     "en": "to be aware of",
+     "pos": "تعبير",
+     "examples": [
+      {
+       "es": "Somos conscientes del problema.",
+       "ar": "نحن مدركون للمشكلة."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "estar_atento_a",
+     "es": "estar atento a…",
+     "ar": "ينتبه إلى…",
+     "en": "to be attentive to",
+     "pos": "تعبير",
+     "examples": [
+      {
+       "es": "Hay que estar atento a los detalles.",
+       "ar": "يجب الانتباه إلى التفاصيل."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "aburrido",
+     "es": "aburrido",
+     "ar": "ممل / يشعر بالملل",
+     "en": "boring; bored",
+     "pos": "صفة",
+     "examples": [
+      {
+       "es": "La película es aburrida.",
+       "ar": "الفيلم ممل."
+      },
+      {
+       "es": "Estoy aburrido.",
+       "ar": "أشعر بالملل."
+      }
+     ],
+     "note_ar": "ser = ممل، estar = يشعر بالملل.",
+     "work": true
+    },
+    {
+     "id": "quedarse",
+     "es": "quedarse",
+     "ar": "يبقى / يصبح",
+     "en": "to stay; to become",
+     "pos": "فعل",
+     "examples": [
+      {
+       "es": "Me quedé sin palabras.",
+       "ar": "بقيت بلا كلمات."
+      },
+      {
+       "es": "¿Te quedas a comer?",
+       "ar": "هل تبقى للغداء؟"
+      }
+     ],
+     "note_ar": "quedar بلا se = يتبقّى / يتفق على لقاء.",
+     "work": true
+    },
+    {
+     "id": "dormirse",
+     "es": "dormirse",
+     "ar": "يغفو",
+     "en": "to fall asleep",
+     "pos": "فعل",
+     "examples": [
+      {
+       "es": "Se durmió en la reunión.",
+       "ar": "غفا في الاجتماع."
+      }
+     ],
+     "note_ar": "المضارع: me duermo.",
+     "work": true
+    }
+   ],
+   "activities": [
+    {
+     "type": "teach",
+     "item": "negarse_a"
+    },
+    {
+     "type": "teach",
+     "item": "acordarse_de"
+    },
+    {
+     "type": "mcq_meaning",
+     "item": "negarse_a"
+    },
+    {
+     "type": "listen_choose",
+     "item": "acordarse_de"
+    },
+    {
+     "type": "note",
+     "title_ar": "اسأل نفسك",
+     "body_ar": "صفة دائمة؟ ← ser\nحالة الآن؟ ← estar\nتغيير أو قرار شخصي؟ ← فعل + se",
+     "examples": [
+      {
+       "es": "El café está rico.",
+       "ar": "القهوة لذيذة."
+      },
+      {
+       "es": "Es rico, pero no feliz.",
+       "ar": "هو غني لكنه ليس سعيداً."
+      }
+     ]
+    },
+    {
+     "type": "teach",
+     "item": "se_me_olvido"
+    },
+    {
+     "type": "teach",
+     "item": "ser_consciente_de"
+    },
+    {
+     "type": "teach",
+     "item": "estar_atento_a"
+    },
+    {
+     "type": "mcq_reverse",
+     "item": "se_me_olvido"
+    },
+    {
+     "type": "listen_pick_es",
+     "item": "ser_consciente_de"
+    },
+    {
+     "type": "mcq_meaning",
+     "item": "estar_atento_a"
+    },
+    {
+     "type": "teach",
+     "item": "aburrido"
+    },
+    {
+     "type": "teach",
+     "item": "quedarse"
+    },
+    {
+     "type": "teach",
+     "item": "dormirse"
+    },
+    {
+     "type": "mcq_meaning",
+     "item": "dormirse"
+    },
+    {
+     "type": "listen_choose",
+     "item": "aburrido"
+    },
+    {
+     "type": "mcq_reverse",
+     "item": "quedarse"
+    },
+    {
+     "type": "listen_pick_es",
+     "item": "se_me_olvido"
+    },
+    {
+     "type": "choice",
+     "prompt_ar": "اختر الصيغة الصحيحة:",
+     "choices": [
+      "está",
+      "es",
+      "se está"
+     ],
+     "answer": 0,
+     "skill": "grammar",
+     "choices_es": true,
+     "stimulus_es": "El documento ya ___ listo; puede firmarlo.",
+     "explain_ar": "جاهز (حالة) ← estar listo."
+    },
+    {
+     "type": "fill",
+     "es": "Se me ___ llamarte ayer.",
+     "answer": "olvidó",
+     "ar": "نسيت أن أتصل بك أمس.",
+     "options": [
+      "olvidó",
+      "olvidé",
+      "olvidaron"
+     ],
+     "explain_ar": "الفاعل llamarte مفرد ← se me olvidó."
+    },
+    {
+     "type": "fill",
+     "es": "El proveedor se ___ a cambiar el contrato.",
+     "answer": "negó",
+     "ar": "رفض المورّد تغيير العقد.",
+     "options": [
+      "negó",
+      "negué",
+      "nega"
+     ],
+     "explain_ar": "negarse a في الماضي مع él ← se negó."
+    },
+    {
+     "type": "match",
+     "items": [
+      "acordarse_de",
+      "ser_consciente_de",
+      "estar_atento_a",
+      "quedarse"
+     ]
+    },
+    {
+     "type": "type_es",
+     "item": "aburrido"
+    },
+    {
+     "type": "type_es",
+     "item": "quedarse"
+    },
+    {
+     "type": "order",
+     "es": "Somos conscientes del problema y estamos atentos a los cambios.",
+     "ar": "نحن مدركون للمشكلة ومنتبهون إلى التغييرات."
+    },
+    {
+     "type": "dictation",
+     "es": "¿Te acuerdas de lo que acordamos en mayo?",
+     "ar": "هل تتذكّر ما اتفقنا عليه في مايو؟"
+    },
+    {
+     "type": "choice",
+     "prompt_ar": "ماذا حدث لهوغو؟",
+     "choices": [
+      "نسي العرض في البيت",
+      "رفض أن يقدّم",
+      "ألغى المدير الاجتماع"
+     ],
+     "answer": 0,
+     "skill": "reading",
+     "choices_es": false,
+     "prompt_es": "¿Qué le pasó a Hugo?",
+     "stimulus_es": "«Hugo es listo, pero ayer no estaba listo. Se le olvidó la presentación en casa, se quedó sin palabras y, para colmo, el director se durmió.»"
+    },
+    {
+     "type": "choice",
+     "prompt_ar": "استمع: ماذا فعل العميل؟",
+     "choices": [
+      "رفض الدفع",
+      "دفع كل شيء",
+      "أنكر أنه عميل"
+     ],
+     "answer": 0,
+     "skill": "listening",
+     "choices_es": false,
+     "prompt_es": "¿Qué hizo el cliente?",
+     "audio_es": "El cliente se negó a pagar porque no se acordaba del acuerdo."
+    },
+    {
+     "type": "respond",
+     "prompt_ar": "اكتب: «نسيت أن أتصل بك» وابدأ بـ Se me.",
+     "accepted": [
+      "Se me olvidó llamarte.",
+      "Se me ha olvidado llamarte.",
+      "Se me olvidó llamarle.",
+      "Se me ha olvidado llamarle."
+     ],
+     "audio_es": "Se me olvidó llamarte."
+    },
+    {
+     "type": "speak",
+     "es": "Me quedé sin palabras: se negaron a firmar.",
+     "ar": "بقيت بلا كلمات: رفضوا أن يوقّعوا."
+    }
+   ]
+  },
+  {
+   "id": "c2_u1_l6",
+   "title_ar": "قراءة واستماع: ما لا يُقال",
+   "title_es": "Lectura y escucha: lo que no se dice",
+   "objectives_ar": [
+    "قراءة مقال أدبي بنبرة ساخرة",
+    "متابعة حوار مليء بالتلميح من أربعة عشر دوراً",
+    "استخراج المعنى الضمني"
+   ],
+   "prerequisites": [
+    "c2_u1_l5"
+   ],
+   "minutes": 34,
+   "work_relevance_ar": "المستوى الأعلى هو قراءة ما وراء السطور.",
+   "source": "original-v1",
+   "grammar": [
+    "g_c2_implicit"
+   ],
+   "items": [
+    {
+     "id": "ni_siquiera",
+     "es": "ni siquiera",
+     "ar": "ولا حتى",
+     "en": "not even",
+     "pos": "تعبير",
+     "examples": [
+      {
+       "es": "Ni siquiera leyó el correo.",
+       "ar": "لم يقرأ حتى البريد."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "leer_entre_lineas",
+     "es": "leer entre líneas",
+     "ar": "يقرأ ما بين السطور",
+     "en": "to read between the lines",
+     "pos": "تعبير",
+     "examples": [
+      {
+       "es": "Hay que saber leer entre líneas.",
+       "ar": "يجب أن تعرف كيف تقرأ ما بين السطور."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "por_cortesia",
+     "es": "por cortesía",
+     "ar": "من باب المجاملة",
+     "en": "out of politeness",
+     "pos": "تعبير",
+     "examples": [
+      {
+       "es": "Dijo que era bonito por cortesía.",
+       "ar": "قال إنه جميل من باب المجاملة."
+      },
+      {
+       "es": "No quiero prometerle nada.",
+       "ar": "لا أريد أن أعدك بشيء."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "el_silencio",
+     "es": "el silencio",
+     "ar": "الصمت",
+     "en": "silence",
+     "pos": "اسم",
+     "examples": [
+      {
+       "es": "Hubo un largo silencio.",
+       "ar": "ساد صمت طويل."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "elogiar",
+     "es": "elogiar",
+     "ar": "يمدح",
+     "en": "to praise",
+     "pos": "فعل",
+     "examples": [
+      {
+       "es": "Elogió el trabajo del equipo.",
+       "ar": "مدح عمل الفريق."
+      },
+      {
+       "es": "Elogian el contenido de estas páginas.",
+       "ar": "يمدحون محتوى هذه الصفحات."
+      },
+      {
+       "es": "¿Y si bajamos el precio?",
+       "ar": "وماذا لو خفّضنا السعر؟"
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "dar_a_entender",
+     "es": "dar a entender",
+     "ar": "يُفهم (دون تصريح)",
+     "en": "to imply",
+     "pos": "تعبير",
+     "examples": [
+      {
+       "es": "Dio a entender que no vendría.",
+       "ar": "أفهمنا ضمناً أنه لن يأتي."
+      }
+     ],
+     "work": true
+    },
+    {
+     "id": "cortes",
+     "es": "cortés",
+     "ar": "مهذّب",
+     "en": "courteous",
+     "pos": "صفة",
+     "examples": [
+      {
+       "es": "Es un hombre muy cortés.",
+       "ar": "إنه رجل مهذّب جداً."
+      }
+     ],
+     "note_ar": "الجمع: corteses.",
+     "work": true
+    }
+   ],
+   "activities": [
+    {
+     "type": "teach",
+     "item": "ni_siquiera"
+    },
+    {
+     "type": "teach",
+     "item": "leer_entre_lineas"
+    },
+    {
+     "type": "mcq_meaning",
+     "item": "ni_siquiera"
+    },
+    {
+     "type": "listen_choose",
+     "item": "leer_entre_lineas"
+    },
+    {
+     "type": "note",
+     "title_ar": "ثلاثة أسئلة للضمني",
+     "body_ar": "ماذا قيل؟\nماذا كان متوقعاً أن يُقال؟\nلماذا حُذف؟",
+     "examples": [
+      {
+       "es": "Dio a entender que no le gustaba.",
+       "ar": "أفهمنا ضمناً أنه لا يعجبه."
+      }
+     ]
+    },
+    {
+     "type": "teach",
+     "item": "por_cortesia"
+    },
+    {
+     "type": "teach",
+     "item": "el_silencio"
+    },
+    {
+     "type": "teach",
+     "item": "elogiar"
+    },
+    {
+     "type": "mcq_reverse",
+     "item": "por_cortesia"
+    },
+    {
+     "type": "listen_pick_es",
+     "item": "el_silencio"
+    },
+    {
+     "type": "mcq_meaning",
+     "item": "elogiar"
+    },
+    {
+     "type": "teach",
+     "item": "dar_a_entender"
+    },
+    {
+     "type": "teach",
+     "item": "cortes"
+    },
+    {
+     "type": "mcq_meaning",
+     "item": "cortes"
+    },
+    {
+     "type": "listen_choose",
+     "item": "dar_a_entender"
+    },
+    {
+     "type": "listen_pick_es",
+     "item": "por_cortesia"
+    },
+    {
+     "type": "choice",
+     "prompt_ar": "اقرأ المقال: بمَ تلمّح الرسالة الأولى؟",
+     "choices": [
+      "السيد برادو يصل متأخراً",
+      "السيد برادو سعيد جداً",
+      "السيد برادو لا يبتسم"
+     ],
+     "answer": 0,
+     "skill": "reading",
+     "choices_es": false,
+     "prompt_es": "¿Qué insinúa la primera carta?",
+     "stimulus_es": "Elogio de la carta de recomendación. En mi oficina hay un cajón lleno de cartas de recomendación, y nunca he leído textos tan corteses ni tan crueles. «El señor Prado llega siempre con una sonrisa», dice una. El autor no miente; simplemente no menciona a qué hora. «Sus compañeros nunca olvidarán su paso por el departamento», afirma otra, y uno se imagina el lío. Mi favorita elogia, durante tres párrafos, la buena letra de un contable; de los números, ni una palabra. Quien haya aprendido a leer entre líneas sabe que, en estos textos, lo importante es el silencio. Nadie escribe «es vago»: se dice que «trabaja a un ritmo pausado». Nadie escribe «discute con todos»: se dice que «no tiene pelos en la lengua». Hay quien ve en ello una falta de honestidad. A mí, en cambio, me parece una forma de cortesía: el que recomienda no engaña, y el que lee, si está atento, no se deja engañar. Eso sí, si algún día alguien elogia mi letra, sabré que ha llegado el momento de buscar otro trabajo."
+    },
+    {
+     "type": "choice",
+     "prompt_ar": "لماذا رسالة المحاسب ذات دلالة؟",
+     "choices": [
+      "لا تذكر شيئاً عن الأرقام",
+      "لأن خطه سيئ",
+      "لأنها قصيرة"
+     ],
+     "answer": 0,
+     "skill": "reading",
+     "choices_es": false,
+     "prompt_es": "¿Por qué es significativa la carta del contable?",
+     "stimulus_es": "Elogio de la carta de recomendación. En mi oficina hay un cajón lleno de cartas de recomendación, y nunca he leído textos tan corteses ni tan crueles. «El señor Prado llega siempre con una sonrisa», dice una. El autor no miente; simplemente no menciona a qué hora. «Sus compañeros nunca olvidarán su paso por el departamento», afirma otra, y uno se imagina el lío. Mi favorita elogia, durante tres párrafos, la buena letra de un contable; de los números, ni una palabra. Quien haya aprendido a leer entre líneas sabe que, en estos textos, lo importante es el silencio. Nadie escribe «es vago»: se dice que «trabaja a un ritmo pausado». Nadie escribe «discute con todos»: se dice que «no tiene pelos en la lengua». Hay quien ve en ello una falta de honestidad. A mí, en cambio, me parece una forma de cortesía: el que recomienda no engaña, y el que lee, si está atento, no se deja engañar. Eso sí, si algún día alguien elogia mi letra, sabré que ha llegado el momento de buscar otro trabajo."
+    },
+    {
+     "type": "choice",
+     "prompt_ar": "كيف يفسّر الكاتب هذه الرسائل؟",
+     "choices": [
+      "شكلاً من المجاملة لا كذباً",
+      "غشاً لا يُغتفر",
+      "مديحاً صادقاً بالكامل"
+     ],
+     "answer": 0,
+     "skill": "reading",
+     "choices_es": false,
+     "prompt_es": "¿Cómo interpreta el autor estas cartas?",
+     "stimulus_es": "Elogio de la carta de recomendación. En mi oficina hay un cajón lleno de cartas de recomendación, y nunca he leído textos tan corteses ni tan crueles. «El señor Prado llega siempre con una sonrisa», dice una. El autor no miente; simplemente no menciona a qué hora. «Sus compañeros nunca olvidarán su paso por el departamento», afirma otra, y uno se imagina el lío. Mi favorita elogia, durante tres párrafos, la buena letra de un contable; de los números, ni una palabra. Quien haya aprendido a leer entre líneas sabe que, en estos textos, lo importante es el silencio. Nadie escribe «es vago»: se dice que «trabaja a un ritmo pausado». Nadie escribe «discute con todos»: se dice que «no tiene pelos en la lengua». Hay quien ve en ello una falta de honestidad. A mí, en cambio, me parece una forma de cortesía: el que recomienda no engaña, y el que lee, si está atento, no se deja engañar. Eso sí, si algún día alguien elogia mi letra, sabré que ha llegado el momento de buscar otro trabajo."
+    },
+    {
+     "type": "choice",
+     "prompt_ar": "ما نبرة النص؟",
+     "choices": [
+      "ساخرة ولطيفة",
+      "غاضبة",
+      "محايدة كتقرير"
+     ],
+     "answer": 0,
+     "skill": "reading",
+     "choices_es": false,
+     "prompt_es": "¿Qué tono tiene el texto?",
+     "stimulus_es": "Elogio de la carta de recomendación. En mi oficina hay un cajón lleno de cartas de recomendación, y nunca he leído textos tan corteses ni tan crueles. «El señor Prado llega siempre con una sonrisa», dice una. El autor no miente; simplemente no menciona a qué hora. «Sus compañeros nunca olvidarán su paso por el departamento», afirma otra, y uno se imagina el lío. Mi favorita elogia, durante tres párrafos, la buena letra de un contable; de los números, ni una palabra. Quien haya aprendido a leer entre líneas sabe que, en estos textos, lo importante es el silencio. Nadie escribe «es vago»: se dice que «trabaja a un ritmo pausado». Nadie escribe «discute con todos»: se dice que «no tiene pelos en la lengua». Hay quien ve en ello una falta de honestidad. A mí, en cambio, me parece una forma de cortesía: el que recomienda no engaña, y el que lee, si está atento, no se deja engañar. Eso sí, si algún día alguien elogia mi letra, sabré que ha llegado el momento de buscar otro trabajo."
+    },
+    {
+     "type": "choice",
+     "prompt_ar": "اختر الصيغة الصحيحة:",
+     "choices": [
+      "Ni siquiera",
+      "Hasta",
+      "Siquiera no"
+     ],
+     "answer": 0,
+     "skill": "grammar",
+     "choices_es": true,
+     "stimulus_es": "___ contestó: se fue sin decir nada.",
+     "explain_ar": "«لم يفعل حتى…» ← ni siquiera."
+    },
+    {
+     "type": "fill",
+     "es": "Dio a ___ que no le gustaba la idea.",
+     "answer": "entender",
+     "ar": "أفهمنا ضمناً أن الفكرة لا تعجبه.",
+     "options": [
+      "entender",
+      "entiende",
+      "entendido"
+     ],
+     "explain_ar": "التعبير الثابت: dar a entender."
+    },
+    {
+     "type": "match",
+     "items": [
+      "leer_entre_lineas",
+      "el_silencio",
+      "elogiar",
+      "cortes"
+     ]
+    },
+    {
+     "type": "type_es",
+     "item": "elogiar"
+    },
+    {
+     "type": "type_es",
+     "item": "cortes"
+    },
+    {
+     "type": "order",
+     "es": "Hay que saber leer entre líneas y estar atento a los silencios.",
+     "ar": "يجب أن تعرف كيف تقرأ ما بين السطور وتنتبه إلى الصمت."
+    },
+    {
+     "type": "dictation",
+     "es": "Sonrió por cortesía, pero ni siquiera leyó el informe.",
+     "ar": "ابتسم من باب المجاملة لكنه لم يقرأ حتى التقرير."
+    },
+    {
+     "type": "choice",
+     "prompt_ar": "استمع: ماذا يُفهم من الجملة؟",
+     "choices": [
+      "هوغو يتأخّر عادة",
+      "هوغو دقيق دائماً",
+      "هوغو لم يأتِ"
+     ],
+     "answer": 0,
+     "skill": "listening",
+     "choices_es": false,
+     "prompt_es": "¿Qué se entiende de la frase?",
+     "audio_es": "Esta vez, Hugo ha llegado a su hora."
+    },
+    {
+     "type": "choice",
+     "prompt_ar": "استمع: بمَ لمّحت المديرة؟",
+     "choices": [
+      "أن السعر لم يعجبها",
+      "أن التصميم سيئ",
+      "أنها ستوقّع اليوم"
+     ],
+     "answer": 0,
+     "skill": "listening",
+     "choices_es": false,
+     "prompt_es": "¿Qué dio a entender la directora?",
+     "audio_es": "La directora elogió el diseño, pero no dijo nada del precio."
+    },
+    {
+     "type": "respond",
+     "prompt_ar": "اكتب: «لم يقرأ حتى البريد».",
+     "accepted": [
+      "Ni siquiera leyó el correo.",
+      "Ni siquiera ha leído el correo."
+     ],
+     "audio_es": "Ni siquiera leyó el correo."
+    },
+    {
+     "type": "speak",
+     "es": "Hay que saber leer entre líneas.",
+     "ar": "يجب أن تعرف كيف تقرأ ما بين السطور."
+    }
+   ]
+  }
+ ]
+}

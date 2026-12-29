@@ -29,8 +29,15 @@ class DialogueProgress {
 
   /// Counts only measured first attempts (prompted retries are remediation,
   /// not evidence), and for each question only the most recent run.
-  static DialogueProgress of(Dialogue d, Iterable<ActivityAttempt> attempts) {
-    final ids = {for (final q in d.questions) q.id};
+  static DialogueProgress of(Dialogue d, Iterable<ActivityAttempt> attempts) =>
+      forQuestions({for (final q in d.questions) q.id}, context, attempts);
+
+  /// The same rule for any set of question ids answered in [context].
+  static DialogueProgress forQuestions(
+    Set<String> ids,
+    String context,
+    Iterable<ActivityAttempt> attempts,
+  ) {
     final latest = <String, ActivityAttempt>{};
     for (final a in attempts) {
       if (a.context != context ||
